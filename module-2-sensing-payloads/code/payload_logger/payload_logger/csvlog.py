@@ -25,6 +25,7 @@ COLUMNS = (
     "analogue_gain",
     "lens_position",
     "filename",
+    "burst_event",
 )
 
 # The columns Module 6 and Module 7 depend on. Do not rename them.
@@ -76,6 +77,7 @@ class PhotoLog:
         analogue_gain: float | None,
         lens_position: float | None,
         filename: str,
+        burst_event: str = "",
     ) -> None:
         self._writer.writerow(
             {
@@ -97,6 +99,7 @@ class PhotoLog:
                 "exposure_us": "" if exposure_us is None else int(exposure_us),
                 "analogue_gain": _fmt(analogue_gain, 2),
                 "lens_position": _fmt(lens_position, 2),
+                "burst_event": burst_event,
                 "filename": filename,
             }
         )

@@ -10,10 +10,12 @@ In SITL, with sample images injected near a pretend tarp position:
     python3 -m detector.companion --connect tcp:127.0.0.1:5763 \
         --sim-tarp 42.2015 -71.3995 --events events.csv
 
-On the Pi, reading the photos your Module 2 logger writes:
+On the Pi, reading the photos your Module 2 logger writes. The logger and
+this program cannot both open /dev/serial0, so both connect through the
+MAVLink router in deploy/mavlink-share.service (see ../README.md):
 
-    python3 -m detector.companion --connect /dev/serial0 --photo-dir ~/survey-data \
-        --events ~/survey-data/events.csv
+    python3 -m detector.companion --connect udpin:127.0.0.1:14552 \
+        --photo-dir ~/survey-data --events ~/survey-data/events.csv
 
 The pilot's controls, in order of strength:
   1. Any change of the flight mode switch. The program sees a mode it did not
@@ -85,24 +87,42 @@ class LoggerFrames:
     The Module 2 logger owns the camera, and it only takes a photo when the
     aircraft has moved. So a burst is a request to the logger: this class
     writes burst_request.json into the photo folder and waits for the extra
-    rows to appear in photos.csv.
+    rows to appear in photos.csv. The logger takes the photos, marks their
+    rows in the burst_event column and deletes the request file (see "Bursts"
+    in the Module 2 payload_logger README).
 
-    TODO(learner): teach your Module 2 logger to honor the request. In its
-    main loop, when burst_request.json exists, take `count` photos at the
-    current position with at least 0.5 s between them, then delete the file.
-    Done looks like: with the aircraft still on the bench (props off) and the
-    logger running, you create burst_request.json by hand containing
-    {"count": 5, "event_id": 0}, and 5 new rows appear in photos.csv within
-    15 seconds, all with the same position to within 2 m, and the request
-    file is gone.
+    photo_dir is either the folder that holds photos.csv, or the logger's
+    --out folder when it makes a new run_NNN folder at each start. In that
+    case this class follows the highest numbered run folder, because the
+    logger creates it only when it takes its first photo.
     """
 
     def __init__(self, photo_dir: str):
-        self.dir = photo_dir
-        self.csv_path = os.path.join(photo_dir, "photos.csv")
-        self.request_path = os.path.join(photo_dir, "burst_request.json")
-        self.rows_seen = self._count_rows()      # ignore photos from before we started
+        self.base = photo_dir
+        self.dir = None
+        self.rows_seen = 0
         self._burst_target = None
+        self._follow(first=True)
+
+    def _newest_dir(self) -> str:
+        if os.path.exists(os.path.join(self.base, "photos.csv")):
+            return self.base
+        runs = []
+        if os.path.isdir(self.base):
+            runs = sorted(n for n in os.listdir(self.base) if n.startswith("run_") and n[4:].isdigit()
+                          and os.path.exists(os.path.join(self.base, n, "photos.csv")))
+        return os.path.join(self.base, runs[-1]) if runs else self.base
+
+    def _follow(self, first: bool = False) -> None:
+        """Point at the newest log folder. Photos already in a folder found at
+        start are ignored. A folder that appears later is read from its first row."""
+        newest = self._newest_dir()
+        if newest == self.dir:
+            return
+        self.dir = newest
+        self.csv_path = os.path.join(newest, "photos.csv")
+        self.request_path = os.path.join(newest, "burst_request.json")
+        self.rows_seen = self._count_rows() if first else 0
 
     def _rows(self):
         if not os.path.exists(self.csv_path):
@@ -114,10 +134,14 @@ class LoggerFrames:
         return len(self._rows())
 
     def poll(self, state):
+        if self._burst_target is None:           # never switch folders in the middle of a burst
+            self._follow()
         rows = self._rows()
         new, self.rows_seen = rows[self.rows_seen:], max(self.rows_seen, len(rows))
         frames = []
         for r in new:
+            if r.get("burst_event"):
+                continue                         # burst photos are for people, not for the detector
             try:
                 rgb, shrink = td.load(os.path.join(self.dir, r["filename"]))
                 frames.append((rgb, shrink, float(r["alt_m"]), r["filename"]))
@@ -133,7 +157,10 @@ class LoggerFrames:
         os.replace(tmp, self.request_path)
 
     def burst_done(self) -> bool:
-        return self._burst_target is not None and self._count_rows() >= self._burst_target
+        if self._burst_target is None or self._count_rows() < self._burst_target:
+            return False
+        self._burst_target = None
+        return True
 
 
 # ---- the loop ---------------------------------------------------------------

@@ -62,8 +62,23 @@ File name: `photos.csv`, in the same folder as the photos. UTF-8, comma separate
 | 17 | `analogue_gain` | decimal, 2 places | none | Sensor gain the camera reported |
 | 18 | `lens_position` | decimal, 2 places | dioptres | Focus setting the camera reported. 0 is infinity, 0.5 is 2 m |
 | 19 | `filename` | text | none | Photo file name with no folder, for example `IMG_00012.jpg` |
+| 20 | `burst_event` | text | none | Empty for a normal survey photo. For a burst photo, the event number from the request (see "Bursts" below) |
 
-Columns 2, 3, 4, 5 and 19 (`time_utc`, `lat`, `lon`, `alt_m`, `filename`) are the ones Module 6 requires. New columns may be added at the end of the list but before `filename` only if Module 6 and Module 7 are updated in the same change.
+Columns 2, 3, 4, 5 and 19 (`time_utc`, `lat`, `lon`, `alt_m`, `filename`) are the ones Module 6 requires. Module 6 and Module 7 read columns by name, so a new column goes at the end of the list.
+
+## Bursts
+
+A burst is a few extra photos taken without moving. The Module 4 detector asks for one when it has paused the aircraft over a candidate.
+
+To ask for a burst, write a file named `burst_request.json` into the folder that holds `photos.csv`:
+
+```
+{"count": 5, "event_id": 3}
+```
+
+The logger then takes `count` photos at the current position, 0.5 seconds apart (`--burst-interval`), and writes a row for each with `burst_event` set to the event number. It deletes the file when the last burst photo is logged. That is how the asker knows the burst is done. The distance trigger is paused while a burst runs. A burst is capped at 20 photos. A file that cannot be read is deleted and ignored.
+
+Try it on the laptop: start the logger with `--source synthetic --camera fake`, and create the file by hand while it runs.
 
 Two things the stamp is not:
 

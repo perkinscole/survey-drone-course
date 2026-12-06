@@ -1,0 +1,46 @@
+# systemd unit for the MAVLink router on the Pi.
+#
+# Why: only one program can open /dev/serial0. From Module 4 Lesson 4 on, two
+# programs need the autopilot link at the same time: the Module 2 payload
+# logger and the detector (detector/companion.py). This service lets MAVProxy
+# own the serial port and copy the link to two local UDP ports:
+#
+#   udp 127.0.0.1:14551   the payload logger   (PAYLOAD_DEVICE=udpin:127.0.0.1:14551)
+#   udp 127.0.0.1:14552   the detector         (--connect udpin:127.0.0.1:14552)
+#
+# Messages from the autopilot go to both. Commands from either go to the
+# autopilot. Nothing here is in the flight path: the autopilot and the pilot's
+# radio do not depend on the Pi.
+#
+# Install on the Pi (once):
+#   /home/pi/payload-venv/bin/pip install MAVProxy
+#   sudo cp deploy/mavlink-share.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now mavlink-share
+# Then change PAYLOAD_DEVICE in /etc/payload-logger/payload-logger.env to
+# udpin:127.0.0.1:14551 and restart the logger:
+#   sudo systemctl restart payload-logger
+#
+# To go back to the Module 2 setup (logger alone on the serial port):
+#   sudo systemctl disable --now mavlink-share
+#   and set PAYLOAD_DEVICE=/dev/serial0 again.
+#
+# Change "pi" below if your user name is different. The baud rate must match
+# the autopilot's SERIAL2_BAUD (921 means 921600).
+
+[Unit]
+Description=MAVLink router: share the autopilot serial link (W3) with the logger and the detector
+After=local-fs.target
+Before=payload-logger.service
+
+[Service]
+Type=simple
+User=pi
+SupplementaryGroups=dialout
+WorkingDirectory=/home/pi
+ExecStart=/home/pi/payload-venv/bin/mavproxy.py --master=/dev/serial0 --baudrate=921600 --out=udp:127.0.0.1:14551 --out=udp:127.0.0.1:14552 --non-interactive --daemon
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

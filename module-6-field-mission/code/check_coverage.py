@@ -326,6 +326,15 @@ def run_checks(csv_path: str, bbox=None, expected_lines=None, photo_dir=None,
         report.say(f"Extra columns kept and not checked: {', '.join(extra)}")
     report.say()
     photos, problems = sl.read_logger_csv(csv_path)
+    # Burst photos (Module 4 detector) are extra shots taken while stopped.
+    # They are not part of the transect pattern, so they are set aside here.
+    bursts = [p for p in photos if (p.raw.get("burst_event") or "").strip()]
+    if bursts:
+        photos = [p for p in photos if not (p.raw.get("burst_event") or "").strip()]
+        report.say(f"{len(bursts)} burst photo(s) set aside and not counted in coverage "
+                   f"(rows {[p.row for p in bursts][:10]})")
+        report.say()
+    report.numbers["burst_rows"] = len(bursts)
     report.numbers["rows"] = len(photos)
     if len(photos) < 3:
         report.check("enough rows", False, f"{len(photos)} usable row(s)")

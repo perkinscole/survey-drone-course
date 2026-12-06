@@ -73,3 +73,9 @@ Check name, unit and allowed values in the ground station's parameter list. Copt
 - **A pause over a lodge lengthens time overhead**, which touches MR-10. Lesson 4 keeps the companion disabled at the survey site until the biologist agrees.
 - **14.4 V low battery level** was this module's choice. AIRCRAFT.md now lists it.
 - Only the radio failsafe can be triggered on the ground with props off. Battery and fence are tested in SITL in Lesson 3. SAFETY.md now says this.
+
+## Sharing the serial link (added after the modules were written)
+
+- [ ] `code/deploy/mavlink-share.service` was never run. Its MAVProxy options (`--master`, `--baudrate`, `--out`, `--non-interactive`, `--daemon`) worked on a laptop with MAVProxy 1.8.75 over UDP against the fake autopilot. Confirm them with `mavproxy.py --help` on the Pi, and confirm the path to `mavproxy.py` inside your virtual environment.
+- [ ] MAVProxy sends its own heartbeat to the autopilot as a ground station. Check what that does to the ground station failsafe (`FS_GCS_ENABLE`) on your firmware before relying on that failsafe with the router running.
+- [ ] The Pi 4's load with MAVProxy, the logger and the detector all running was not measured. Watch `top` during the props-off run and check the photo interval still holds.

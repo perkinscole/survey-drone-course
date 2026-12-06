@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import os
 import shutil
@@ -28,6 +29,11 @@ EXIT_DISK = 5        # the SD card is nearly full
 
 MAX_CAMERA_FAILURES = 3
 
+# A burst is a few extra photos taken without moving, asked for by another
+# program (the Module 4 detector) through a small file in the output folder.
+BURST_REQUEST_FILE = "burst_request.json"
+BURST_MAX_COUNT = 20
+
 
 class Stop(Exception):
     def __init__(self, code: int, reason: str):
@@ -41,7 +47,7 @@ class PayloadLogger:
 
     def __init__(self, source, camera: Camera, trigger: DistanceTrigger, out_dir: str,
                  clock=None, time_source: str = "gps", min_free_mb: float = 500.0,
-                 max_photos: int | None = None, free_mb=None):
+                 max_photos: int | None = None, free_mb=None, burst_interval_s: float = 0.5):
         if time_source not in ("gps", "pi"):
             raise ValueError("time_source must be 'gps' or 'pi'")
         self.source = source
@@ -59,6 +65,11 @@ class PayloadLogger:
         self._camera_failures = 0
         self._waiting_reason = ""
         self.csv_path = os.path.join(out_dir, "photos.csv")
+        self.burst_path = os.path.join(out_dir, BURST_REQUEST_FILE)
+        self.burst_interval_s = burst_interval_s
+        self._burst_left = 0
+        self._burst_event = ""
+        self._burst_last = float("-inf")
         self.log: PhotoLog | None = None  # opened at the first photo, so failed starts leave no empty folders
 
     def _disk_free_mb(self) -> float:
@@ -95,18 +106,77 @@ class PayloadLogger:
         if self.time_source == "gps" and not self.timesync.valid:
             self._wait("no GPS time yet (SYSTEM_TIME is still zero)")
             return
+        self._check_burst_request()
+        if self._burst_left > 0:
+            self._burst_step(pos, now)
+            return
         if not self.trigger.should_fire(pos, self.gps, now):
             return
         self._wait("")
-        free = self._free_mb()
-        if free < self.min_free_mb:
-            raise Stop(EXIT_DISK, f"only {free:.0f} MB free in {self.out_dir}, need {self.min_free_mb:.0f} MB. "
-                                  "Copy the photos off the card and delete them.")
+        self._check_disk()
         self._take_photo(pos, now)
         if self.max_photos is not None and self.seq >= self.max_photos:
             raise Stop(EXIT_OK, f"reached {self.max_photos} photos")
 
-    def _take_photo(self, pos: Position, now: float) -> None:
+    def _check_disk(self) -> None:
+        free = self._free_mb()
+        if free < self.min_free_mb:
+            raise Stop(EXIT_DISK, f"only {free:.0f} MB free in {self.out_dir}, need {self.min_free_mb:.0f} MB. "
+                                  "Copy the photos off the card and delete them.")
+
+    # ---- bursts ---------------------------------------------------------
+
+    def _clear_burst_request(self) -> None:
+        try:
+            os.remove(self.burst_path)
+        except FileNotFoundError:
+            pass
+
+    def _check_burst_request(self) -> None:
+        """Start a burst if burst_request.json has appeared in the output folder.
+
+        The file holds {"count": 5, "event_id": 3}. The file is deleted when
+        the last burst photo is logged, which is how the asker knows it is done.
+        A file that cannot be read is deleted and ignored.
+        """
+        if self._burst_left > 0 or not os.path.exists(self.burst_path):
+            return
+        try:
+            with open(self.burst_path, encoding="utf-8") as f:
+                request = json.load(f)
+            count = int(request["count"])
+            event = str(request.get("event_id", ""))
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            log.error("ignoring %s: %s", BURST_REQUEST_FILE, exc)
+            self._clear_burst_request()
+            return
+        if count < 1:
+            log.error("ignoring %s: count is %d", BURST_REQUEST_FILE, count)
+            self._clear_burst_request()
+            return
+        if count > BURST_MAX_COUNT:
+            log.warning("burst of %d asked for, taking %d", count, BURST_MAX_COUNT)
+            count = BURST_MAX_COUNT
+        self._burst_left = count
+        self._burst_event = event
+        log.info("burst of %d photos started, event %s", count, event or "(none)")
+
+    def _burst_step(self, pos: Position, now: float) -> None:
+        """Take the next burst photo if the burst interval has passed."""
+        if now - self._burst_last < self.burst_interval_s:
+            return
+        self._wait("")
+        self._check_disk()
+        before = self.seq
+        self._take_photo(pos, now, burst_event=self._burst_event or "burst")
+        self._burst_last = now
+        if self.seq > before:
+            self._burst_left -= 1
+        if self._burst_left == 0:
+            self._clear_burst_request()
+            log.info("burst finished")
+
+    def _take_photo(self, pos: Position, now: float, burst_event: str = "") -> None:
         if self.log is None:
             os.makedirs(self.out_dir, exist_ok=True)
             self.log = PhotoLog(self.csv_path)
@@ -151,6 +221,7 @@ class PayloadLogger:
             exposure_us=info.exposure_us,
             analogue_gain=info.analogue_gain,
             lens_position=info.lens_position,
+            burst_event=burst_event,
             filename=filename,
         )
         log.info("photo %d at %.7f, %.7f, %.1f m%s", seq, pos.lat, pos.lon, pos.alt_rel_m,
@@ -219,6 +290,8 @@ def build_parser() -> argparse.ArgumentParser:
                    help="clock used for time_utc. PAYLOAD_TIME_SOURCE")
     p.add_argument("--min-free-mb", type=float, default=float(_env("PAYLOAD_MIN_FREE_MB", "500")),
                    help="stop when the card has less free space than this. PAYLOAD_MIN_FREE_MB")
+    p.add_argument("--burst-interval", type=float, default=float(_env("PAYLOAD_BURST_INTERVAL_S", "0.5")),
+                   help="seconds between photos in a burst asked for with burst_request.json. PAYLOAD_BURST_INTERVAL_S")
     p.add_argument("--max-photos", type=int, default=None, help="stop after this many photos")
     p.add_argument("-v", "--verbose", action="store_true")
     return p
@@ -281,7 +354,8 @@ def build_logger(args) -> PayloadLogger:
                               min_height_m=None if args.min_height is None else float(args.min_height))
     log.info("trigger every %.2f m, time from %s, writing to %s", distance, args.time_source, out_dir)
     return PayloadLogger(source, camera, trigger, out_dir, clock=clock, time_source=args.time_source,
-                         min_free_mb=args.min_free_mb, max_photos=args.max_photos)
+                         min_free_mb=args.min_free_mb, max_photos=args.max_photos,
+                         burst_interval_s=args.burst_interval)
 
 
 def main(argv=None) -> int:

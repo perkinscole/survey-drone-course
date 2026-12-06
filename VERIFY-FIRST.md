@@ -53,7 +53,7 @@ Tick a box only after you have read the official page or taken the measurement y
 - [ ] How the fence behaves in Loiter and in AltHold on your firmware was not confirmed. See [module-5-build-quality-test/TO-VERIFY.md](module-5-build-quality-test/TO-VERIFY.md).
 - [ ] The writers never ran ArduPilot SITL. The Module 4 scripts were tested only against a stand-in autopilot. Your first SITL runs are the real test of them. See [module-4-flight-control-autonomy/TO-VERIFY.md](module-4-flight-control-autonomy/TO-VERIFY.md).
 - [ ] If the Module 4 first flights were deferred, Module 5 sets the order: M4-A is flown with TC-05, and M4-B waits until TC-10 has passed. See [the test card list](module-5-build-quality-test/test-cards/README.md).
-- [ ] Module 4 Lesson 4 runs the detector on `/dev/serial0`, and the Module 2 payload logger uses the same port. Only one program can read a serial port at a time. Settle how the two share the link in SITL before you enable the detector on the aircraft. See [Module 4 Lesson 4](module-4-flight-control-autonomy/lesson-4-onboard-autonomy.md).
+- [ ] The payload logger and the Module 4 detector share the autopilot link through a MAVLink router ([mavlink-share.service](module-4-flight-control-autonomy/code/deploy/mavlink-share.service)). That was tested on a laptop against a stand-in autopilot only. Prove it on the Pi with props off before you enable the detector in flight: both services running, the logger still writing rows, and the detector reporting mode switch changes. See [Module 4 Lesson 4](module-4-flight-control-autonomy/lesson-4-onboard-autonomy.md).
 
 ## Before the survey
 

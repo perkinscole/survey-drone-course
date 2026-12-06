@@ -81,3 +81,7 @@ One row per mark. `count_table.py` needs:
 - The transect splitter needs lines that are straight and longer than their spacing. A site flown as a spiral or as one line will not split usefully.
 - `geotag.py` with piexif inserts metadata without re-compressing the photo. Without piexif it falls back to Pillow, which re-saves the JPEG at quality 95.
 - The coverage check cannot tell whether a photo is sharp, correctly exposed or actually shows the ground. Look at the photos.
+
+## Burst photos
+
+If the Module 4 detector ran during the flight, the log has a `burst_event` column, and burst photos have a value in it. `check_coverage.py` sets those rows aside, because they were taken while stopped and are not part of the transect pattern. It reports how many it set aside. `geotag.py` still stamps them like any other photo.

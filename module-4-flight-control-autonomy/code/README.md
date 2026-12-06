@@ -100,10 +100,16 @@ python3 -m detector.companion --connect tcp:127.0.0.1:5763 --sim-tarp LAT LON --
 
 Honest limits of the detector: it reports anything brown, compact and between 2 and 7 square meters. `samples/hard_brown_mound_tarp_sized.jpg` is such a thing and a test asserts the detector reports it, so the weakness stays visible. It misses a tarp in shadow or glare, and it is wrong whenever the logged height is wrong. The synthetic images are drawings. They exercise the code and say nothing about real photos.
 
-Two `TODO(learner)` items:
+One `TODO(learner)` item, and one hand-off that is already built:
 
 1. `tarp_detector.py`, `Thresholds`: tune on 20 photos of your tarp and 20 of empty ground. Done: found in at least 18 of 20, false candidates counted and explained.
-2. `companion.py`, `LoggerFrames`: the Module 2 logger owns the camera, so a burst is a request file (`burst_request.json`) that your logger must honor. Done: 5 new rows in `photos.csv` within 15 seconds, same position within 2 m.
+2. `companion.py`, `LoggerFrames`: the Module 2 logger owns the camera, so a burst is a request file (`burst_request.json`) that the logger serves. The logger takes the photos, marks their rows in the `burst_event` column and deletes the file. `test_companion.py` runs the two against each other. `LoggerFrames` skips burst rows, so the detector never pauses on its own burst photos.
+
+## deploy/
+
+`mavlink-share.service` runs MAVProxy on the Pi as a MAVLink router. Only one program can open `/dev/serial0`, so from Lesson 4 on the router owns it and gives the payload logger UDP port 14551 and the detector UDP port 14552. The install steps are at the top of the file.
+
+What was tested: on a laptop, with the fake autopilot in place of the Pixhawk, MAVProxy 1.8.75 fed the logger and the detector at the same time, a burst request was served, and a mode command sent on port 14552 reached the autopilot. What was not tested: the service file itself, MAVProxy on a Pi, and the real serial port. Your props-off bench run in Lesson 4 is that test.
 
 What the companion may command: `set mode BRAKE` and `set mode AUTO`. Nothing else. It stands down for the rest of the flight if the pilot changes mode, if the enable switch on RC channel 8 is below 1800 microseconds, or if the autopilot's heartbeat stops.
 

@@ -1,5 +1,6 @@
 """End to end: companion.py against the fake autopilot (not ArduPilot)."""
 import csv
+import sys
 import json
 import os
 import threading
@@ -122,3 +123,74 @@ def test_logger_frames_reads_new_rows_and_requests_burst(tmp_path):
         w.writerow([2, "t", 42.2, -71.4, 60.0, "IMG_00002.jpg"])
         w.writerow([3, "t", 42.2, -71.4, 60.0, "IMG_00003.jpg"])
     assert frames.burst_done()
+
+
+def test_logger_frames_follows_the_newest_run_folder_and_skips_burst_rows(tmp_path):
+    from PIL import Image
+    from detector import make_synthetic_images as synth
+    base = tmp_path / "survey-data"
+    old = base / "run_001"
+    old.mkdir(parents=True)
+    header = ["seq", "time_utc", "lat", "lon", "alt_m", "filename", "burst_event"]
+    with open(old / "photos.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(header)
+        w.writerow([1, "t", 42.2, -71.4, 60.0, "IMG_00001.jpg", ""])
+    frames = companion.LoggerFrames(str(base))
+    assert frames.dir == str(old) and frames.poll(None) == []      # old photos are ignored
+    new = base / "run_002"                                          # the logger starts a new run
+    new.mkdir()
+    img = Image.fromarray(synth.build()["pos_grass.jpg"])
+    img.save(new / "IMG_00001.jpg")
+    img.save(new / "IMG_00002.jpg")
+    with open(new / "photos.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(header)
+        w.writerow([1, "t", 42.2, -71.4, 60.0, "IMG_00001.jpg", ""])
+        w.writerow([2, "t", 42.2, -71.4, 60.0, "IMG_00002.jpg", "4"])
+    got = frames.poll(None)
+    assert frames.dir == str(new)
+    assert [g[3] for g in got] == ["IMG_00001.jpg"]                 # the burst row is not fed to the detector
+    frames.start_burst(1, 5, None)
+    assert (new / "burst_request.json").exists()
+
+
+def test_burst_request_is_served_by_the_real_module_2_logger(tmp_path):
+    """The two halves of the burst hand-off, run against each other."""
+    import pytest
+    logger_root = os.path.join(os.path.dirname(os.path.abspath(companion.__file__)), "..", "..", "..",
+                               "module-2-sensing-payloads", "code", "payload_logger")
+    if not os.path.isdir(logger_root):
+        pytest.skip("Module 2 payload logger not found next to this module")
+    sys.path.insert(0, logger_root)
+    from payload_logger.app import PayloadLogger
+    from payload_logger.camera import FakeCamera
+    from payload_logger.clock import SimClock
+    from payload_logger.messages import GpsStatus, Position, SystemTime
+    from payload_logger.trigger import DistanceTrigger
+
+    out = tmp_path / "out"
+    out.mkdir()
+    clock = SimClock(wall_s=1804341600.0)
+    logger = PayloadLogger(None, FakeCamera(), DistanceTrigger(11.5), str(out), clock=clock)
+
+    def hover(seconds):
+        for i in range(int(seconds * 10)):
+            clock.advance(0.1)
+            t = clock.monotonic()
+            logger.handle(GpsStatus(mono_s=t, fix_type=3, satellites=12, hdop=0.8))
+            logger.handle(SystemTime(mono_s=t, unix_usec=int(clock.time() * 1e6)))
+            logger.handle(Position(mono_s=t, lat=42.2, lon=-71.4, alt_rel_m=60.0, alt_msl_m=110.0))
+
+    hover(1.0)
+    frames = companion.LoggerFrames(str(out))
+    frames.start_burst(5, 2, None)
+    assert not frames.burst_done()
+    hover(4.0)
+    assert frames.burst_done()
+    assert not (out / "burst_request.json").exists()
+    with open(out / "photos.csv", newline="") as f:
+        rows = list(csv.DictReader(f))
+    assert [r["burst_event"] for r in rows] == [""] + ["2"] * 5
+    assert frames.poll(None) == []                                  # burst photos are not detector input
+    logger.log.close()

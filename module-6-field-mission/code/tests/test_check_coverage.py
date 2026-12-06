@@ -124,3 +124,30 @@ def test_optional_logger_columns_are_checked(dataset, tmp_path):
     import geotag
     photos, _ = sl.read_logger_csv(str(path))
     assert geotag.geo_txt_lines(photos[:1])[1].endswith(" 150.00")
+
+
+def test_burst_photos_are_set_aside(dataset, tmp_path):
+    """Burst rows from the Module 4 detector must not split a transect."""
+    from datetime import timedelta
+    with open(os.path.join(dataset, "flight.csv"), newline="") as f:
+        reader = csv.DictReader(f)
+        fields, rows = list(reader.fieldnames) + ["burst_event"], list(reader)
+    out = []
+    for i, r in enumerate(rows):
+        out.append(dict(r, burst_event=""))
+        if i == 20:
+            t = sl.parse_time(r["time_utc"])
+            for k in range(5):
+                stamp = (t + timedelta(milliseconds=300 * (k + 1))).isoformat(timespec="milliseconds")
+                out.append(dict(r, burst_event="1", filename=f"IMG_BURST_{k}.jpg",
+                                time_utc=stamp.replace("+00:00", "Z")))
+    path = tmp_path / "flight.csv"
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(out)
+    report = cc.run_checks(str(path), bbox=SITE_BBOX, expected_lines=8)
+    assert report.passed, report.text()
+    assert report.numbers["burst_rows"] == 5
+    assert report.numbers["transects"] == 8
+    assert "burst photo(s) set aside" in report.text()
