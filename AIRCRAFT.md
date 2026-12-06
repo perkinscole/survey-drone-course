@@ -46,6 +46,8 @@ Module 1 draws these and builds W2, W3 and W8. Later modules refer to them by ID
 | W8 | Pixhawk TELEM3 (JST-GH 6 pin, SERIAL5 in ArduPilot): pin 1 5 V, pin 2 TX, pin 3 RX, pin 6 ground. Pins 4 and 5 stay empty | ExpressLRS receiver | Pilot commands and radio link data (CRSF protocol) | You (short cable) |
 | W9 | Pixhawk main outputs 1 to 4 | ESC signal leads | Motor commands | Kit |
 
+Wire sizes for the harness you build, as set in Module 1: W2 is 20 AWG from the power board to the BEC and 22 AWG from the BEC to the Pi. W3 and W8 are 28 AWG, the size of the pre-crimped JST-GH leads. Read the size printed on your own wire before you pick a pull-test row.
+
 W3 never carries power. The Pi's 5 V pin and the Pixhawk's 5 V pin are not connected to each other.
 
 ## Learner-built parts
