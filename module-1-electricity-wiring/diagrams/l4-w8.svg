@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>W8: radio control, Pixhawk TELEM3 to ExpressLRS receiver</title>
+  <desc>W8 pin to pin. TELEM3 pin 1 VCC 5 V, red 28 AWG, to the receiver 5V pad. Pin 2 TX, yellow, to the receiver RX pad. Pin 3 RX, green, to the receiver TX pad. Pin 6 GND, black, to the receiver GND pad. Pins 4 and 5 are empty.</desc>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">W8: radio control, Pixhawk TELEM3 to ExpressLRS receiver</text>
+  <text x="110" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W8-P1: JST-GH 6 position</text>
+  <text x="110" y="88" font-size="14" text-anchor="middle" fill="#1a1a1a">to Pixhawk TELEM3</text>
+  <text x="650" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ExpressLRS receiver</text>
+  <text x="650" y="88" font-size="14" text-anchor="middle" fill="#1a1a1a">solder pads</text>
+  <rect x="170" y="106" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="125" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <text x="160" y="125" font-size="14" text-anchor="end" fill="#1a1a1a">VCC 5 V</text>
+  <rect x="170" y="146" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="165" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="160" y="165" font-size="14" text-anchor="end" fill="#1a1a1a">TX out, 3.3 V</text>
+  <rect x="170" y="186" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="205" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <text x="160" y="205" font-size="14" text-anchor="end" fill="#1a1a1a">RX in, 3.3 V</text>
+  <rect x="170" y="226" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="245" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <text x="160" y="245" font-size="14" text-anchor="end" fill="#1a1a1a">CTS (empty)</text>
+  <rect x="170" y="266" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="285" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <text x="160" y="285" font-size="14" text-anchor="end" fill="#1a1a1a">RTS (empty)</text>
+  <rect x="170" y="306" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="325" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="160" y="325" font-size="14" text-anchor="end" fill="#1a1a1a">GND</text>
+  <rect x="560" y="100" width="180" height="240" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="560" y="108" width="50" height="24" rx="0" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="620" y="125" font-size="14" text-anchor="start" fill="#1a1a1a">pad 5V</text>
+  <rect x="560" y="148" width="50" height="24" rx="0" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="620" y="165" font-size="14" text-anchor="start" fill="#1a1a1a">pad RX</text>
+  <rect x="560" y="188" width="50" height="24" rx="0" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="620" y="205" font-size="14" text-anchor="start" fill="#1a1a1a">pad TX</text>
+  <rect x="560" y="308" width="50" height="24" rx="0" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="620" y="325" font-size="14" text-anchor="start" fill="#1a1a1a">pad GND</text>
+  <line x1="206" y1="120" x2="560" y2="120" stroke="#c62828" stroke-width="3"/>
+  <text x="383" y="112" font-size="14" text-anchor="middle" fill="#c62828">red 28 AWG</text>
+  <line x1="206" y1="160" x2="560" y2="160" stroke="#d4a000" stroke-width="3"/>
+  <text x="383" y="152" font-size="14" text-anchor="middle" fill="#1a1a1a">yellow 28 AWG</text>
+  <line x1="206" y1="200" x2="560" y2="200" stroke="#2e7d32" stroke-width="3"/>
+  <text x="383" y="192" font-size="14" text-anchor="middle" fill="#1a1a1a">green 28 AWG</text>
+  <line x1="206" y1="320" x2="560" y2="320" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="383" y="312" font-size="14" text-anchor="middle" fill="#1a1a1a">black 28 AWG</text>
+  <rect x="215" y="262" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="270" y="280" font-size="14" text-anchor="middle" fill="#1a1a1a">W8 TELEM3</text>
+  <rect x="430" y="262" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="485" y="280" font-size="14" text-anchor="middle" fill="#1a1a1a">W8 RX</text>
+  <rect x="20" y="365" width="760" height="100" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="389" font-size="14" text-anchor="start" fill="#1a1a1a">Pixhawk TX (yellow) lands on the receiver pad marked RX. Pixhawk RX (green) lands on the pad marked TX.</text>
+  <text x="35" y="410" font-size="14" text-anchor="start" fill="#1a1a1a">Read the pad names off your own receiver and its manufacturer page. Pad order differs between models.</text>
+  <text x="35" y="431" font-size="14" text-anchor="start" fill="#1a1a1a">Check the receiver accepts a 5 V supply before you solder the red wire.</text>
+  <text x="35" y="452" font-size="14" text-anchor="start" fill="#1a1a1a">Length 10 to 15 cm. Heat shrink over the receiver and the first 1 cm of wire is the strain relief.</text>
+</svg>

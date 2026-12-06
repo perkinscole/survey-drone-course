@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="380" viewBox="0 0 800 380">
+<title>Stage 2: the double-count rule merges marks of one type within 10 m and flags close pairs</title>
+<rect width="800" height="380" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Stage 2: when are two marks one lodge?</text>
+<circle cx="170" cy="170" r="70" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="150" cy="165" r="7" fill="#111"/><circle cx="190" cy="180" r="7" fill="#111"/>
+<text x="95" y="270" fill="#2e7d32">6 m apart: MERGE</text><text x="95" y="290" font-size="14">one lodge at the average position</text>
+<circle cx="420" cy="170" r="70" fill="none" stroke="#2e7d32" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="420" cy="170" r="7" fill="#111"/><circle cx="530" cy="170" r="7" fill="#111"/>
+<line x1="427" y1="170" x2="523" y2="170" stroke="#b85c00" stroke-width="2"/>
+<text x="380" y="270" fill="#b85c00">16 m apart: TWO, but FLAGGED</text><text x="380" y="290" font-size="14">look at the map before you count</text>
+<circle cx="690" cy="120" r="7" fill="#111"/><rect x="683" y="203" width="14" height="14" fill="#111"/>
+<text x="640" y="270">lodge and dam:</text><text x="640" y="290" font-size="14">never merged</text>
+<text x="20" y="330" font-size="14">Merge distance 10 m = 2 x the MR-6 position error of 5 m. Each mark can be 5 m off, in opposite directions.</text>
+<text x="20" y="352" font-size="14">Cost of the rule: two real lodges closer than 10 m count as one. That limit goes in the report.</text>
+</svg>

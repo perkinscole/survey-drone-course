@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif">
+<title>Parts of a test card, with what is written before and after the test</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Parts of a test card</text>
+<text x="215" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Written before the test</text>
+<text x="600" y="60" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Written during and after</text>
+<rect x="20" y="75" width="390" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="215" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Objective</text>
+<text x="215" y="122" text-anchor="middle" font-size="14" fill="#222222">the one question this card answers</text>
+<rect x="20" y="153" width="390" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="215" y="182" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Configuration</text>
+<text x="215" y="200" text-anchor="middle" font-size="14" fill="#222222">aircraft, firmware, parameter file, weight</text>
+<rect x="20" y="231" width="390" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="215" y="260" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Preconditions</text>
+<text x="215" y="278" text-anchor="middle" font-size="14" fill="#222222">earlier cards passed, weather, site</text>
+<rect x="20" y="309" width="390" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="215" y="338" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Steps</text>
+<text x="215" y="356" text-anchor="middle" font-size="14" fill="#222222">numbered, one action each</text>
+<rect x="20" y="387" width="390" height="66" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="215" y="416" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Expected result</text>
+<text x="215" y="434" text-anchor="middle" font-size="14" fill="#222222">a number or behavior, with a range</text>
+<rect x="20" y="465" width="390" height="66" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="215" y="494" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Limits and knock-it-off</text>
+<text x="215" y="512" text-anchor="middle" font-size="14" fill="#222222">what makes you stop at once, and how</text>
+<rect x="440" y="75" width="340" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="610" y="104" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Actual result</text>
+<text x="610" y="122" text-anchor="middle" font-size="14" fill="#222222">what happened, with the log file name</text>
+<rect x="440" y="153" width="340" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="610" y="182" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Deviations</text>
+<text x="610" y="200" text-anchor="middle" font-size="14" fill="#222222">anything not done as written</text>
+<rect x="440" y="231" width="340" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="610" y="260" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Go or no-go</text>
+<text x="610" y="278" text-anchor="middle" font-size="14" fill="#222222">for the next card, with the reason</text>
+<rect x="440" y="309" width="340" height="66" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="610" y="338" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Sign-off</text>
+<text x="610" y="356" text-anchor="middle" font-size="14" fill="#222222">name, date, and reviewer if you have one</text>
+<rect x="440" y="400" width="340" height="131" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="610" y="434" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Why expected comes first</text>
+<text x="610" y="452" text-anchor="middle" font-size="14" fill="#222222">A result written after the test</text>
+<text x="610" y="470" text-anchor="middle" font-size="14" fill="#222222">bends to fit what you saw.</text>
+<text x="610" y="488" text-anchor="middle" font-size="14" fill="#222222">A number written before it</text>
+<text x="610" y="506" text-anchor="middle" font-size="14" fill="#222222">can be wrong, and that is the point.</text>
+</svg>

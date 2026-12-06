@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="535" viewBox="0 0 800 535" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Height profile of a first simulated flight with the MAVProxy commands used</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="535" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">First simulated flight: take off, hover, return to launch</text>
+  <line x1="60" y1="330" x2="760" y2="330" stroke="#111" stroke-width="3"/>
+  <text x="60" y="352" text-anchor="start" font-size="14" fill="#111">ground, home position</text>
+  <polyline points="120,330 120,150 430,150 430,150 520,150 520,330" fill="none" stroke="#111" stroke-width="3"/>
+  <line x1="120" y1="260" x2="120" y2="200" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="250" y1="150" x2="330" y2="150" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="520" y1="200" x2="520" y2="270" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="135" y="245" text-anchor="start" font-size="14" fill="#111">takeoff 10</text>
+  <text x="135" y="265" text-anchor="start" font-size="14" fill="#111">GUIDED mode</text>
+  <text x="275" y="135" text-anchor="middle" font-size="14" fill="#111">hover at 10 m</text>
+  <text x="535" y="225" text-anchor="start" font-size="14" fill="#111">mode rtl</text>
+  <text x="535" y="245" text-anchor="start" font-size="14" fill="#111">lands at home,</text>
+  <text x="535" y="265" text-anchor="start" font-size="14" fill="#111">disarms itself</text>
+  <line x1="90" y1="150" x2="110" y2="150" stroke="#111" stroke-width="2"/>
+  <text x="84" y="155" text-anchor="end" font-size="14" fill="#111">10 m</text>
+  <rect x="40" y="390" width="720" height="90" rx="6" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
+  <text x="400.0" y="422.0" text-anchor="middle" font-size="14" font-weight="bold">Typed at the MAVProxy prompt, in order</text>
+  <text x="400.0" y="440.0" text-anchor="middle" font-size="14">mode guided   |   arm throttle   |   takeoff 10   |   mode rtl</text>
+  <text x="400.0" y="458.0" text-anchor="middle" font-size="14">Watch the console: mode, height, and every message the autopilot prints</text>
+  <text x="20" y="515" text-anchor="start" font-size="14" fill="#111">Nothing here is a real aircraft. No battery, no props, no gate. This is design rule 3 in practice.</text>
+</svg>

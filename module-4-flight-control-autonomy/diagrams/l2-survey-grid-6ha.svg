@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Lawnmower survey pattern of nine parallel lines over a 300 m by 200 m rectangle with home point</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">The 6 hectare survey grid: 300 m x 200 m, 9 lines, 60 m high</text>
+  <rect x="150" y="70" width="400" height="400" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
+  <polyline points="150,470 150,70 200,70 200,470 250,470 250,70 300,70 300,470 350,470 350,70 400,70 400,470 450,470 450,70 500,70 500,470 550,470 550,70" fill="none" stroke="#111" stroke-width="2.5"/>
+  <circle cx="150" cy="540" r="8" fill="#111"/>
+  <text x="165" y="545" text-anchor="start" font-size="14" fill="#111">Home: takeoff and landing, 100 m or more from any lodge (MR-10)</text>
+  <line x1="150" y1="532" x2="150" y2="470" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="550.0" y1="70" x2="156" y2="536" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="140" y="465" text-anchor="end" font-size="14" fill="#111">start</text>
+  <text x="560" y="85" text-anchor="start" font-size="14" fill="#111">end of line 9</text>
+  <text x="350.0" y="62" text-anchor="middle" font-size="14" fill="#111">200 m across the lines, lines 25 m apart</text>
+  <text x="110" y="270.0" text-anchor="middle" transform="rotate(-90 110 270.0)">300 m along the lines</text>
+  <text x="580" y="150" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Flight lines</text>
+  <text x="580" y="172" text-anchor="start" font-size="14" fill="#111">9 x 300 m = 2,700 m</text>
+  <text x="580" y="202" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Crossovers</text>
+  <text x="580" y="224" text-anchor="start" font-size="14" fill="#111">8 x 25 m = 200 m</text>
+  <text x="580" y="254" text-anchor="start" font-size="14" font-weight="bold" fill="#111">At 5 m/s</text>
+  <text x="580" y="276" text-anchor="start" font-size="14" fill="#111">2,900 m = 9.7 min</text>
+  <text x="580" y="298" text-anchor="start" font-size="14" fill="#111">before climb, transit,</text>
+  <text x="580" y="320" text-anchor="start" font-size="14" fill="#111">turns and landing</text>
+  <text x="580" y="360" text-anchor="start" font-size="14" font-weight="bold" fill="#111">MR-7 limit: 12 min</text>
+  <text x="580" y="382" text-anchor="start" font-size="14" fill="#111">Fly it in SITL and</text>
+  <text x="580" y="404" text-anchor="start" font-size="14" fill="#111">time it. See Lesson 2.</text>
+  <text x="20" y="580" text-anchor="start" font-size="14" fill="#111">Not to scale. Dashed lines: transit from home and return to launch.</text>
+</svg>

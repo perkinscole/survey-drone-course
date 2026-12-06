@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Stage 2: pulling a sample crimp along its axis against the thrust stand load cell and reading the peak force</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Stage 2. Pull test of a SAMPLE crimp on the thrust stand load cell</text>
+<rect x="30" y="150" width="60" height="90" rx="2" fill="#bbbbbb" stroke="#222" stroke-width="2"/>
+<text x="60.0" y="200" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="60" y="140" text-anchor="middle" font-size="14" fill="#111">Bench clamp</text>
+<rect x="90" y="175" width="220" height="40" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="200.0" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">5 kg bar load cell</text>
+<rect x="310" y="180" width="70" height="30" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="345.0" y="200" text-anchor="middle" font-size="14" fill="#111">Vise grip</text>
+<rect x="380" y="188" width="50" height="14" rx="2" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="405.0" y="200" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="405" y="176" text-anchor="middle" font-size="14" fill="#111">terminal</text>
+<polyline points="430,195 640,195" fill="none" stroke="#222" stroke-width="3"/>
+<text x="535" y="185" text-anchor="middle" font-size="14" fill="#111">wire, 150 mm</text>
+<rect x="640" y="170" width="130" height="50" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="705.0" y="191" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Hand, or a</text>
+<text x="705.0" y="209" text-anchor="middle" font-size="14" fill="#111">screw puller</text>
+<line x1="700" y1="245" x2="770" y2="245" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="690" y="250" text-anchor="end" font-size="14" fill="#111">pull slowly, in line</text>
+<rect x="120" y="270" width="170" height="50" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="205.0" y="291" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">HX711 + Pico</text>
+<text x="205.0" y="309" text-anchor="middle" font-size="14" fill="#111">from Module 3</text>
+<polyline points="200,215 200,270" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="350" y="270" width="180" height="50" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="440.0" y="291" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Laptop: peak force</text>
+<text x="440.0" y="309" text-anchor="middle" font-size="14" fill="#111">in newtons</text>
+<line x1="290" y1="295" x2="348" y2="295" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="20" y="350" text-anchor="start" font-size="14" fill="#111">The load cell limit is 5 kg, about 49 N. Stop at 45 N even if nothing has failed, and record "did not fail".</text>
+<text x="20" y="372" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Safety glasses on. A sample that lets go whips the wire back.</text>
+</svg>

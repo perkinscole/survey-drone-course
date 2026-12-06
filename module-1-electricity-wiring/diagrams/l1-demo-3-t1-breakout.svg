@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 3: test lead T1, a JST-GH 6 pin breakout</title>
+  <desc>Six pre-crimped JST-GH leads in a 6 position housing, each far end clamped in its own numbered screw terminal. Table of the TELEM2 signals to confirm by measurement.</desc>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 3: test lead T1, a JST-GH 6 pin breakout</text>
+  <rect x="30" y="90" width="110" height="230" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="85.0" y="181.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">GH housing</text>
+  <text x="85.0" y="200.4" font-size="14" text-anchor="middle" fill="#1a1a1a">6 position</text>
+  <text x="85.0" y="219.4" font-size="14" text-anchor="middle" fill="#1a1a1a">plugs into</text>
+  <text x="85.0" y="238.4" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM2</text>
+  <line x1="140" y1="110" x2="330" y2="110" stroke="#c62828" stroke-width="3"/>
+  <rect x="330" y="99" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="115" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-1</text>
+  <text x="150" y="104" font-size="14" text-anchor="start" fill="#777777">28 AWG</text>
+  <text x="400" y="115" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 1</text>
+  <text x="460" y="115" font-size="14" text-anchor="start" fill="#1a1a1a">VCC</text>
+  <text x="560" y="115" font-size="14" text-anchor="start" fill="#1a1a1a">+5 V</text>
+  <line x1="140" y1="148" x2="330" y2="148" stroke="#d4a000" stroke-width="3"/>
+  <rect x="330" y="137" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="153" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-2</text>
+  <text x="400" y="153" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 2</text>
+  <text x="460" y="153" font-size="14" text-anchor="start" fill="#1a1a1a">TX (out)</text>
+  <text x="560" y="153" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <line x1="140" y1="186" x2="330" y2="186" stroke="#2e7d32" stroke-width="3"/>
+  <rect x="330" y="175" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="191" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-3</text>
+  <text x="400" y="191" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 3</text>
+  <text x="460" y="191" font-size="14" text-anchor="start" fill="#1a1a1a">RX (in)</text>
+  <text x="560" y="191" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <line x1="140" y1="224" x2="330" y2="224" stroke="#777777" stroke-width="3"/>
+  <rect x="330" y="213" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="229" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-4</text>
+  <text x="400" y="229" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 4</text>
+  <text x="460" y="229" font-size="14" text-anchor="start" fill="#1a1a1a">CTS (in)</text>
+  <text x="560" y="229" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <line x1="140" y1="262" x2="330" y2="262" stroke="#777777" stroke-width="3"/>
+  <rect x="330" y="251" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="267" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-5</text>
+  <text x="400" y="267" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 5</text>
+  <text x="460" y="267" font-size="14" text-anchor="start" fill="#1a1a1a">RTS (out)</text>
+  <text x="560" y="267" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <line x1="140" y1="300" x2="330" y2="300" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="330" y="289" width="46" height="22" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="353" y="305" font-size="14" text-anchor="middle" fill="#1a1a1a">T1-6</text>
+  <text x="400" y="305" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">pin 6</text>
+  <text x="460" y="305" font-size="14" text-anchor="start" fill="#1a1a1a">GND</text>
+  <text x="560" y="305" font-size="14" text-anchor="start" fill="#1a1a1a">0 V</text>
+  <text x="400" y="82" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Pin</text>
+  <text x="460" y="82" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Signal</text>
+  <text x="560" y="82" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Level</text>
+  <circle cx="710" cy="180" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="710" y="187" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <polyline points="696,164 670,140" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="696,196 670,215" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="668" y="132" font-size="14" text-anchor="middle" fill="#c62828">red probe on T1-2</text>
+  <text x="700" y="236" font-size="14" text-anchor="middle" fill="#1a1a1a">black probe on T1-6</text>
+  <text x="700" y="262" font-size="14" text-anchor="middle" fill="#1a1a1a">pin 2 to pin 6:</text>
+  <text x="700" y="282" font-size="14" text-anchor="middle" fill="#1a1a1a">about 3.3 V idle</text>
+  <rect x="30" y="345" width="740" height="110" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="45" y="369" font-size="14" text-anchor="start" fill="#1a1a1a">Pin order is from the Pixhawk Connector Standard (DS-009). Confirm it on the Holybro pinout page.</text>
+  <text x="45" y="390" font-size="14" text-anchor="start" fill="#1a1a1a">Find pin 1 on a kit cable: it is the red wire. Copy its position. Then prove it: pin 1 to pin 6 reads about 5 V.</text>
+  <text x="45" y="411" font-size="14" text-anchor="start" fill="#1a1a1a">Each far end is clamped in its own screw terminal, so two probes cannot bridge neighbors.</text>
+  <text x="45" y="432" font-size="14" text-anchor="start" fill="#1a1a1a">Never let lead 1 (5 V) touch leads 2 to 5. They are 3.3 V pins.</text>
+</svg>

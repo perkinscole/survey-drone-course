@@ -1,0 +1,36 @@
+# systemd unit for the payload logger.
+#
+# Install on the Pi:
+#   sudo mkdir -p /etc/payload-logger
+#   sudo cp deploy/payload-logger.env /etc/payload-logger/
+#   sudo cp deploy/payload-logger.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now payload-logger
+#
+# Watch it:
+#   systemctl status payload-logger
+#   journalctl -u payload-logger -f
+#
+# Change "pi" below (four places across this file and the .env file) if your user name is different.
+
+[Unit]
+Description=Survey payload logger (photos with position stamps)
+After=local-fs.target
+
+[Service]
+Type=simple
+User=pi
+SupplementaryGroups=dialout video
+WorkingDirectory=/home/pi/survey-drone-course/module-2-sensing-payloads/code/payload_logger
+EnvironmentFile=/etc/payload-logger/payload-logger.env
+ExecStart=/home/pi/payload-venv/bin/python -m payload_logger
+# The logger exits when the autopilot is not there yet or the link drops.
+# Try again every 5 seconds, for as long as the Pi has power.
+Restart=always
+RestartSec=5
+# Do not restart after a settings error (exit 2) or a nearly full card (exit 5).
+# Those need a person. Read the reason with: journalctl -u payload-logger -n 20
+RestartPreventExitStatus=2 5
+
+[Install]
+WantedBy=multi-user.target

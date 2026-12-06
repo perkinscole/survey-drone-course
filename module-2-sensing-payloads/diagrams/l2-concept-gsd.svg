@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Ground sample distance: the camera as two similar triangles</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One pixel on the sensor covers one patch of ground</text>
+  <rect x="330" y="60" width="140" height="14" class="tint"/>
+  <text x="480" y="72" class="small">sensor: 4608 x 2592 pixels, each 1.4 micrometers wide</text>
+  <path d="M330,74 L400,120 L470,74" class="line"/>
+  <circle cx="400" cy="120" r="5" fill="#222"/>
+  <text x="412" y="124" class="small">lens</text>
+  <path d="M300,74 L300,120" class="line"/>
+  <path d="M294,74 L306,74 M294,120 L306,120" class="line"/>
+  <text x="150" y="102" class="small">focal length f</text>
+  <text x="150" y="120" class="small">4.74 mm</text>
+  <path d="M400,120 L110,380 M400,120 L690,380" class="line"/>
+  <path d="M60,380 L740,380" class="line" stroke-width="3"/>
+  <text x="330" y="405">ground footprint</text>
+  <path d="M110,392 L690,392" class="line"/>
+  <path d="M110,386 L110,398 M690,386 L690,398" class="line"/>
+  <path d="M720,120 L720,380" class="line"/>
+  <path d="M714,120 L726,120 M714,380 L726,380" class="line"/>
+  <text x="620" y="240">height H</text>
+  <text x="620" y="260" class="small">60 m (MR-3)</text>
+  <rect x="30" y="170" width="250" height="92" class="box"/>
+  <text x="42" y="195">Same shape, two sizes:</text>
+  <text x="42" y="220" class="small">ground per pixel / H</text>
+  <text x="42" y="238" class="small">= pixel width / f</text>
+  <text x="42" y="256" class="small">so GSD = H x pixel width / f</text>
+  <text x="60" y="428" class="small">The long side of the image (4608 pixels) is mounted across the flight line, the short side (2592) along it.</text>
+</svg>

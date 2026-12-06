@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <title>Bench stage 2: tilt and turn the aircraft by hand and watch the sensor axes</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Stage 2: move it by hand, watch one number at a time</text>
+  <rect x="250" y="150" width="180" height="90" class="tint"/>
+  <text x="280" y="190">aircraft, seen</text>
+  <text x="280" y="212">from above</text>
+  <path d="M430,195 L560,195" class="flow"/>
+  <text x="570" y="190" class="h">x: nose</text>
+  <text x="570" y="212" class="small">roll is rotation about x</text>
+  <path d="M340,240 L340,330" class="flow"/>
+  <text x="352" y="330" class="h">y: right side</text>
+  <text x="352" y="350" class="small">pitch is rotation about y</text>
+  <circle cx="340" cy="195" r="9" class="line"/>
+  <circle cx="340" cy="195" r="2.5" fill="#222"/>
+  <text x="60" y="140" class="h">z: down</text>
+  <text x="60" y="162" class="small">(into the page)</text>
+  <text x="60" y="180" class="small">yaw is rotation about z</text>
+  <path d="M180,172 L328,192" class="dash"/>
+  <rect x="20" y="50" width="760" height="56" class="box"/>
+  <text x="32" y="73" class="small">Accelerometer (ax, ay, az): reads gravity even when still. Level on the bench, one axis shows about 1 g.</text>
+  <text x="32" y="94" class="small">Gyroscope (gx, gy, gz): reads how fast it is turning. Still on the bench, all three show about zero.</text>
+</svg>

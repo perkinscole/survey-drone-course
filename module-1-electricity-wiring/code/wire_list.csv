@@ -1,0 +1,17 @@
+# Wire list for the learner-built harness. One row per conductor.
+# Lines that start with # are skipped. Copy this file to build-record/drawings/wire-list.csv and edit the copy.
+# TODO(learner): replace every TODO below with what you read off your own parts and their manufacturer pages.
+# Done looks like: "python3 check_sheet.py your.csv" exits with code 0 and prints no warnings.
+wire_id,conductor,from_conn,from_pin,to_conn,to_pin,color,awg,net
+W2,source plus A,W2-P1,TODO,F1,1,red,20,VBAT
+W2,source plus B,F1,2,BEC,VIN,red,20,VBAT
+W2,source minus,W2-P1,TODO,BEC,GND-IN,black,20,GND
+W2,load plus,BEC,VOUT,P-PI,1,red,22,PI_5V
+W2,load minus,BEC,GND-OUT,P-PI,2,black,22,GND
+W3,pixhawk tx,W3-P1,2,P-PI,4,yellow,28,PI_RXD
+W3,pixhawk rx,W3-P1,3,P-PI,3,green,28,PI_TXD
+W3,ground,W3-P1,6,P-PI,6,black,28,GND
+W8,power,W8-P1,1,RX,TODO,red,28,RC_5V
+W8,pixhawk tx,W8-P1,2,RX,TODO,yellow,28,RC_RXD
+W8,pixhawk rx,W8-P1,3,RX,TODO,green,28,RC_TXD
+W8,ground,W8-P1,6,RX,TODO,black,28,GND

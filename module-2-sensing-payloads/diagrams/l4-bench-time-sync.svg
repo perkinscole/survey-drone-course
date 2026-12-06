@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <title>Bench stage 2: the Pi clock against GPS time, and how the logger gets the right time</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Stage 2: two clocks, one of them wrong</text>
+  <path d="M40,120 L760,120" class="flow"/>
+  <text x="40" y="100">GPS time (UTC), from satellites, through the autopilot in SYSTEM_TIME</text>
+  <g class="line"><path d="M120,112 L120,128"/><path d="M320,112 L320,128"/><path d="M520,112 L520,128"/><path d="M720,112 L720,128"/></g>
+  <g class="small"><text x="92" y="148">14:00:00</text><text x="292" y="148">14:00:01</text><text x="492" y="148">14:00:02</text><text x="692" y="148">14:00:03</text></g>
+  <path d="M40,240 L760,240" class="flow"/>
+  <text x="40" y="220">Pi clock: no battery, starts from the last time it saved</text>
+  <g class="line"><path d="M180,232 L180,248"/><path d="M380,232 L380,248"/><path d="M580,232 L580,248"/></g>
+  <g class="small"><text x="152" y="268">09:12:40</text><text x="352" y="268">09:12:41</text><text x="552" y="268">09:12:42</text></g>
+  <path d="M320,128 L320,232" class="dash"/>
+  <text x="330" y="185" class="small">SYSTEM_TIME arrives: the logger notes GPS time and its own</text>
+  <text x="330" y="203" class="small">stopwatch reading together. The difference is clock_offset_s.</text>
+  <rect x="40" y="290" width="720" height="50" class="box"/>
+  <text x="54" y="312" class="small">Later: time of a photo = GPS time noted + stopwatch seconds since then.</text>
+  <text x="54" y="330" class="small">The Pi clock is never used for the stamp and is never changed.</text>
+</svg>

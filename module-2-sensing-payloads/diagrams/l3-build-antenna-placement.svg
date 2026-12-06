@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+  <title>Build task: antenna placement on the aircraft, top view</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Antenna placement, top view. Mark your measured distances on your drawing.</text>
+  <path d="M250,110 L550,410 M550,110 L250,410" class="line" stroke-width="8" stroke="#999999"/>
+  <circle cx="250" cy="110" r="34" class="box"/><circle cx="550" cy="110" r="34" class="box"/>
+  <circle cx="250" cy="410" r="34" class="box"/><circle cx="550" cy="410" r="34" class="box"/>
+  <rect x="340" y="200" width="120" height="120" class="tint"/>
+  <text x="352" y="252" class="small">frame plates</text>
+  <text x="352" y="270" class="small">(carbon fiber)</text>
+  <path d="M400,150 L400,60" class="flow"/>
+  <text x="410" y="70" class="small">nose</text>
+  <circle cx="400" cy="235" r="16" class="box" stroke-width="3"/>
+  <path d="M416,230 L600,200" class="line"/>
+  <text x="606" y="190">GPS on its mast: highest point,</text>
+  <text x="606" y="208" class="small">clear view of the whole sky</text>
+  <rect x="330" y="322" width="26" height="14" class="box" stroke-width="3"/>
+  <path d="M330,330 L190,300" class="line"/>
+  <text x="20" y="282">SiK antenna: rear, hanging</text>
+  <text x="20" y="300" class="small">straight down below the plates,</text>
+  <text x="20" y="318" class="small">clear of the landing legs</text>
+  <rect x="445" y="322" width="26" height="14" class="box" stroke-width="3"/>
+  <path d="M471,330 L600,330" class="line"/>
+  <text x="606" y="325">ExpressLRS antenna: other rear</text>
+  <text x="606" y="343" class="small">corner, below the plates, not</text>
+  <text x="606" y="361" class="small">parallel and close to the SiK one</text>
+  <rect x="352" y="170" width="30" height="20" class="box" stroke-width="3"/>
+  <path d="M352,180 L190,170" class="line"/>
+  <text x="20" y="160">Remote ID module: on top,</text>
+  <text x="20" y="178" class="small">sky view for its own GPS,</text>
+  <text x="20" y="196" class="small">not touching the M10 GPS mast</text>
+  <rect x="372" y="262" width="56" height="40" class="dash"/>
+  <path d="M428,290 L600,420" class="line"/>
+  <text x="606" y="415">Pi, camera and ribbon W4:</text>
+  <text x="606" y="433" class="small">underneath (dashed), with the</text>
+  <text x="606" y="451" class="small">plates between them and the GPS</text>
+  <text x="20" y="455" class="small">Record: GPS to camera, GPS to Remote ID, SiK to ExpressLRS (mm).</text>
+</svg>

@@ -1,0 +1,5 @@
+synthetic-data/
+fault-hunt/
+out/
+__pycache__/
+.pytest_cache/

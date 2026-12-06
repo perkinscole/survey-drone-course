@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="420" viewBox="0 0 800 420">
+<title>Each sentence in the field report points to the file that supports it and states what cannot be concluded</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
+<rect width="800" height="420" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">A report sentence, the file behind it, and its limit</text>
+<g font-weight="bold"><text x="30" y="68">Report says</text><text x="320" y="68">Evidence file</text><text x="570" y="68">What it does not show</text></g>
+<line x1="20" y1="78" x2="780" y2="78" stroke="#111" stroke-width="2"/>
+<g font-size="14">
+<text x="30" y="110">"3 lodges, 1 to 2 dams"</text><text x="320" y="110">features.csv,</text><text x="320" y="128">count_summary.md</text><text x="570" y="110">Lodges under canopy or</text><text x="570" y="128">outside the box</text>
+<text x="30" y="180">"2 lodges show signs</text><text x="30" y="198">of current use"</text><text x="320" y="180">annotations.csv,</text><text x="320" y="198">photo file names</text><text x="570" y="180">How many beavers.</text><text x="570" y="198">Use on other dates</text>
+<text x="30" y="250">"Whole box covered at</text><text x="30" y="268">75% and 65% overlap"</text><text x="320" y="250">coverage report from</text><text x="320" y="268">check_coverage.py</text><text x="570" y="250">That every photo is</text><text x="570" y="268">sharp. Look at them</text>
+<text x="30" y="320">"No animal reacted"</text><text x="320" y="320">observer's disturbance</text><text x="320" y="338">log, with times</text><text x="570" y="320">Reactions nobody could</text><text x="570" y="338">see, such as in the lodge</text></g>
+<g stroke="#111" stroke-width="1.5" fill="none"><path d="M225,115 H312" marker-end="url(#a)"/><path d="M225,185 H312" marker-end="url(#a)"/><path d="M225,255 H312" marker-end="url(#a)"/><path d="M225,325 H312" marker-end="url(#a)"/></g>
+<text x="20" y="385" font-size="14">A sentence with no file behind it comes out of the report.</text>
+<text x="20" y="405" font-size="14">The right-hand column becomes the report's Limits section.</text>
+</svg>

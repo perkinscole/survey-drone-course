@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="549" viewBox="0 0 800 549" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Timeline of a single failsafe test in SITL and a table of how to inject each failure</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="549" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">One failsafe test in SITL: what to do and what to write down</text>
+  <line x1="60" y1="150" x2="760" y2="150" stroke="#111" stroke-width="3"/>
+  <circle cx="100" cy="150" r="8" fill="#111"/>
+  <text x="100" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">mission flying</text>
+  <text x="100" y="180" text-anchor="middle" font-size="14" fill="#111">AUTO, 60 m</text>
+  <circle cx="280" cy="150" r="8" fill="#111"/>
+  <text x="280" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">inject</text>
+  <text x="280" y="180" text-anchor="middle" font-size="14" fill="#111">note the time</text>
+  <circle cx="440" cy="150" r="8" fill="#111"/>
+  <text x="440" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">message</text>
+  <text x="440" y="180" text-anchor="middle" font-size="14" fill="#111">copy the text</text>
+  <circle cx="600" cy="150" r="8" fill="#111"/>
+  <text x="600" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">mode change</text>
+  <text x="600" y="180" text-anchor="middle" font-size="14" fill="#111">note the new mode</text>
+  <circle cx="730" cy="150" r="8" fill="#111"/>
+  <text x="730" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">end state</text>
+  <text x="730" y="180" text-anchor="middle" font-size="14" fill="#111">landed where?</text>
+  <line x1="280" y1="200" x2="280" y2="230" stroke="#111" stroke-width="2"/>
+  <line x1="600" y1="200" x2="600" y2="230" stroke="#111" stroke-width="2"/>
+  <line x1="280" y1="230" x2="600" y2="230" stroke="#111" stroke-width="2"/>
+  <text x="440" y="252" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">seconds from injection to action</text>
+  <rect x="20" y="290" width="760" height="34" fill="#dddddd" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="313" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Test</text>
+  <text x="200" y="313" text-anchor="start" font-size="14" font-weight="bold" fill="#111">How to inject in SITL</text>
+  <text x="590" y="313" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Clear it with</text>
+  <rect x="20" y="324" width="760" height="34" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="347" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Radio loss</text>
+  <text x="200" y="347" text-anchor="start" font-size="14" fill="#111">inject_failure.py rc_loss</text>
+  <text x="590" y="347" text-anchor="start" font-size="14" fill="#111">inject_failure.py clear</text>
+  <rect x="20" y="358" width="760" height="34" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="381" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Ground station loss</text>
+  <text x="200" y="381" text-anchor="start" font-size="14" fill="#111">MAVProxy: set heartbeat 0</text>
+  <text x="590" y="381" text-anchor="start" font-size="14" fill="#111">set heartbeat 1</text>
+  <rect x="20" y="392" width="760" height="34" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="415" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Low battery</text>
+  <text x="200" y="415" text-anchor="start" font-size="14" fill="#111">inject_failure.py low_battery --volts 14.3</text>
+  <text x="590" y="415" text-anchor="start" font-size="14" fill="#111">restart SITL</text>
+  <rect x="20" y="426" width="760" height="34" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="449" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Fence, height</text>
+  <text x="200" y="449" text-anchor="start" font-size="14" fill="#111">mission with a waypoint above the fence ceiling</text>
+  <text x="590" y="449" text-anchor="start" font-size="14" fill="#111">reload the mission</text>
+  <rect x="20" y="460" width="760" height="34" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="483" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Fence, radius</text>
+  <text x="200" y="483" text-anchor="start" font-size="14" fill="#111">set the radius smaller than the grid</text>
+  <text x="590" y="483" text-anchor="start" font-size="14" fill="#111">set it back</text>
+  <line x1="190" y1="290" x2="190" y2="494" stroke="#111" stroke-width="1.5"/>
+  <line x1="580" y1="290" x2="580" y2="494" stroke="#111" stroke-width="1.5"/>
+  <text x="20" y="529" text-anchor="start" font-size="14" fill="#111">One injected failure per run. Start each run from a fresh SITL so one test cannot hide another.</text>
+</svg>

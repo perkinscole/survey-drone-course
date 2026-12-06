@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="400" viewBox="0 0 800 400">
+<title>Stage 1: the five site numbers that go into the Module 4 survey grid script</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
+<rect width="800" height="400" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Stage 1: five numbers describe the box</text>
+<g transform="translate(330,120) rotate(-20)">
+<rect x="0" y="0" width="330" height="170" fill="#eef4f8" stroke="#111" stroke-width="2"/>
+<circle cx="0" cy="0" r="7" fill="#a00"/>
+<line x1="0" y1="-18" x2="330" y2="-18" stroke="#111" marker-end="url(#a)"/>
+<text x="110" y="-26">length (m), along the lines</text>
+<line x1="350" y1="0" x2="350" y2="170" stroke="#111" marker-end="url(#a)"/>
+<text x="360" y="90">width (m)</text>
+<path d="M10,20 H320" stroke="#1f4e79" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="110" y="42" fill="#1f4e79">first line, flown on "heading"</text>
+</g>
+<text x="225" y="120" fill="#a00">corner (lat, lon)</text>
+<line x1="330" y1="120" x2="330" y2="60" stroke="#111" marker-end="url(#a)"/><text x="322" y="54">N</text>
+<path d="M330,85 A35,35 0 0 1 362,107" fill="none" stroke="#111"/><text x="366" y="88" font-size="14">heading, degrees true</text>
+<rect x="60" y="300" width="20" height="20" fill="#111"/><text x="90" y="316">home (lat, lon): the takeoff point, 100 m or more from any lodge</text>
+<text x="20" y="370" font-size="14">Width is measured to the right of the first line. Height (60 m), speed (5 m/s) and overlaps (75% and 65%) are the script defaults.</text>
+</svg>

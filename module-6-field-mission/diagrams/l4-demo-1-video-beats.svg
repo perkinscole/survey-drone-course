@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="330" viewBox="0 0 800 330">
+<title>Stage 1: a four minute case study video laid out as six beats on a timeline</title>
+<rect width="800" height="330" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Stage 1: four minutes as six beats</text>
+<g stroke="#111" stroke-width="2">
+<rect x="20" y="80" width="60" height="70" fill="#dbe9f4"/><rect x="80" y="80" width="95" height="70" fill="#f4f4f4"/><rect x="175" y="80" width="220" height="70" fill="#dbe9f4"/>
+<rect x="395" y="80" width="190" height="70" fill="#f8dcdc"/><rect x="585" y="80" width="130" height="70" fill="#dbe9f4"/><rect x="715" y="80" width="65" height="70" fill="#f4f4f4"/></g>
+<g font-size="14"><text x="26" y="120">Result</text><text x="88" y="120">Question</text><text x="235" y="120">How it was done</text><text x="415" y="110">What went wrong</text><text x="415" y="130">and how you found it</text><text x="596" y="120">The measurement</text><text x="722" y="120">Limits</text></g>
+<g font-size="14"><text x="20" y="172">0:00</text><text x="74" y="172">0:15</text><text x="165" y="172">0:40</text><text x="385" y="172">1:40</text><text x="575" y="172">2:30</text><text x="705" y="172">3:35</text><text x="752" y="172">4:00</text></g>
+<text x="20" y="215" font-size="14">Open on the finished thing: the map, the hover, the pass. A viewer who leaves at 0:15 still knows what you did.</text>
+<text x="20" y="240" font-size="14">The red beat is the reason an engineer watches. Show the wrong reading, then the fix, then the right reading.</text>
+<text x="20" y="265" font-size="14">Each beat lists its shots by file name from the PHOTOS-NEEDED.md lists. A beat with no shot gets cut or reshot.</text>
+<text x="20" y="300" font-size="14">Three to five minutes is 180 to 300 seconds. At about 2.5 spoken words a second, that is 450 to 750 words.</text>
+</svg>

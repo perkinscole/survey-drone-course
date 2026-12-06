@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <title>Build task: motion blur is the ground distance the aircraft covers while the shutter is open</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Blur: how far the ground moves under one pixel while the shutter is open</text>
+  <rect x="90" y="70" width="120" height="40" class="tint"/><text x="100" y="95" class="small">shutter opens</text>
+  <rect x="330" y="70" width="120" height="40" class="tint"/><text x="340" y="95" class="small">shutter closes</text>
+  <path d="M210,90 L330,90" class="flow"/>
+  <text x="225" y="80" class="small">5 m/s (survey)</text>
+  <path d="M150,110 L150,250" class="dash"/>
+  <path d="M390,110 L390,250" class="dash"/>
+  <path d="M40,250 L760,250" class="line" stroke-width="3"/>
+  <g class="line" stroke-width="1">
+    <path d="M150,250 L150,275"/><path d="M270,250 L270,275"/><path d="M390,250 L390,275"/><path d="M510,250 L510,275"/><path d="M630,250 L630,275"/>
+  </g>
+  <text x="165" y="270" class="small">one pixel</text>
+  <text x="285" y="270" class="small">one pixel</text>
+  <text x="405" y="270" class="small">one pixel</text>
+  <path d="M150,300 L390,300" class="line"/>
+  <path d="M150,293 L150,307 M390,293 L390,307" class="line"/>
+  <text x="150" y="325" class="small">ground covered = speed x exposure time. Here: 2 pixels of blur.</text>
+  <rect x="480" y="60" width="300" height="110" class="box"/>
+  <text x="492" y="84">Your limit:</text>
+  <text x="492" y="108" class="small">blur under 1 pixel means</text>
+  <text x="492" y="127" class="small">speed x exposure time is less than</text>
+  <text x="492" y="146" class="small">one ground sample distance.</text>
+  <text x="492" y="163" class="small">Solve for exposure time.</text>
+</svg>

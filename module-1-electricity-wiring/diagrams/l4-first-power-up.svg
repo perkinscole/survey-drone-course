@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>First power-up of W2 through the smoke stopper</title>
+  <desc>Battery, smoke stopper, PM02, power distribution board, W2 with fuse and BEC, then P-PI. First the 10 ohm resistor is the load. Then the Pi is the load and the meter reads between Pi header pin 2 and pin 9.</desc>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">First power-up of W2 through the smoke stopper</text>
+  <rect x="20" y="90" width="105" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="72.5" y="124.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4S pack</text>
+  <rect x="150" y="90" width="105" height="60" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="202.5" y="115.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Smoke</text>
+  <text x="202.5" y="134.4" font-size="14" text-anchor="middle" fill="#1a1a1a">stopper</text>
+  <rect x="280" y="90" width="105" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="332.5" y="124.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PM02</text>
+  <rect x="410" y="90" width="105" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="462.5" y="124.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB</text>
+  <rect x="540" y="90" width="100" height="60" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="590.0" y="124.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">F1 3 A</text>
+  <rect x="665" y="90" width="115" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="722.5" y="124.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <line x1="125" y1="120" x2="150" y2="120" stroke="#c62828" stroke-width="4"/>
+  <line x1="255" y1="120" x2="280" y2="120" stroke="#c62828" stroke-width="4"/>
+  <line x1="385" y1="120" x2="410" y2="120" stroke="#c62828" stroke-width="4"/>
+  <line x1="515" y1="120" x2="540" y2="120" stroke="#c62828" stroke-width="4"/>
+  <line x1="640" y1="120" x2="665" y2="120" stroke="#c62828" stroke-width="4"/>
+  <text x="590" y="80" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W2 source leg</text>
+  <polyline points="722,150 722,200 480,200" fill="none" stroke="#c62828" stroke-width="3"/>
+  <text x="600" y="192" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W2 load leg</text>
+  <rect x="400" y="180" width="80" height="40" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="440.0" y="204.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">P-PI</text>
+  <text x="60" y="215" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">Step A: resistor first</text>
+  <rect x="60" y="235" width="200" height="50" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="160.0" y="264.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">R-LOAD 10 ohm</text>
+  <polyline points="400,195 330,195 330,250 260,250" fill="none" stroke="#c62828" stroke-width="2"/>
+  <polyline points="400,210 350,210 350,270 260,270" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="275" y="240" font-size="14" text-anchor="start" fill="#1a1a1a">pos 1</text>
+  <text x="275" y="290" font-size="14" text-anchor="start" fill="#1a1a1a">pos 2</text>
+  <text x="60" y="320" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">Step B: then the Pi</text>
+  <rect x="60" y="340" width="200" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="160.0" y="370.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Raspberry Pi 4</text>
+  <text x="160.0" y="389.4" font-size="14" text-anchor="middle" fill="#1a1a1a">P-PI on pins 4 to 14</text>
+  <circle cx="400" cy="375" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="400" y="382" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <polyline points="376,368 260,360" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="376,382 260,392" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="318" y="352" font-size="14" text-anchor="middle" fill="#c62828">pin 2 (T2)</text>
+  <text x="318" y="412" font-size="14" text-anchor="middle" fill="#1a1a1a">pin 9 (T2)</text>
+  <rect x="450" y="240" width="330" height="142" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="465" y="264" font-size="14" text-anchor="start" fill="#1a1a1a">A: expect 4.8 to 5.2 V across R-LOAD,</text>
+  <text x="465" y="285" font-size="14" text-anchor="start" fill="#1a1a1a">about 0.5 A, stopper not tripped.</text>
+  <text x="465" y="306" font-size="14" text-anchor="start" fill="#1a1a1a">B: Pi pin 2 is the same 5 V net as</text>
+  <text x="465" y="327" font-size="14" text-anchor="start" fill="#1a1a1a">pin 4. Pin 9 is ground. Read at the</text>
+  <text x="465" y="348" font-size="14" text-anchor="start" fill="#1a1a1a">far ends of test lead T2, Pi loaded.</text>
+  <text x="465" y="369" font-size="14" text-anchor="start" fill="#1a1a1a">Done: 4.75 V or more at the header.</text>
+  <text x="20" y="455" font-size="14" text-anchor="start" fill="#1a1a1a">Black return wires are left out of the top row to keep it readable. Every box also has a return to battery minus.</text>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>W2: payload power, tap to fuse to BEC to Pi</title>
+  <desc>W2 pin to pin. Source leg: 20 AWG red from the PDB tap through fuse F1 3 A to BEC VIN, 20 AWG black from the tap to BEC GND. Load leg: 22 AWG red from BEC VOUT to P-PI position 1, Pi pin 4. 22 AWG black from BEC GND to P-PI position 2, Pi pin 6.</desc>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">W2: payload power, tap to fuse to BEC to Pi</text>
+  <rect x="20" y="90" width="110" height="110" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="75.0" y="121.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB tap</text>
+  <text x="75.0" y="140.4" font-size="14" text-anchor="middle" fill="#1a1a1a">W2-P1</text>
+  <text x="75.0" y="159.4" font-size="14" text-anchor="middle" fill="#1a1a1a">(you record</text>
+  <text x="75.0" y="178.4" font-size="14" text-anchor="middle" fill="#1a1a1a">which tap)</text>
+  <text x="75" y="222" font-size="14" text-anchor="middle" fill="#c62828">+ battery</text>
+  <text x="75" y="242" font-size="14" text-anchor="middle" fill="#1a1a1a">- battery</text>
+  <line x1="130" y1="115" x2="170" y2="115" stroke="#c62828" stroke-width="4"/>
+  <rect x="170" y="95" width="80" height="40" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="210.0" y="119.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">F1 3 A</text>
+  <line x1="250" y1="115" x2="340" y2="115" stroke="#c62828" stroke-width="4"/>
+  <line x1="130" y1="175" x2="340" y2="175" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="150" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a">10 cm or less</text>
+  <text x="295" y="105" font-size="14" text-anchor="middle" fill="#c62828">20 AWG red</text>
+  <text x="235" y="195" font-size="14" text-anchor="middle" fill="#1a1a1a">20 AWG black</text>
+  <rect x="340" y="90" width="130" height="110" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="405.0" y="140.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <text x="405.0" y="159.4" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V, 3 A max</text>
+  <text x="346" y="120" font-size="14" text-anchor="start" fill="#1a1a1a">VIN</text>
+  <text x="346" y="180" font-size="14" text-anchor="start" fill="#1a1a1a">GND</text>
+  <text x="464" y="120" font-size="14" text-anchor="end" fill="#1a1a1a">VOUT</text>
+  <text x="464" y="180" font-size="14" text-anchor="end" fill="#1a1a1a">GND</text>
+  <line x1="470" y1="115" x2="620" y2="115" stroke="#c62828" stroke-width="3"/>
+  <line x1="470" y1="175" x2="620" y2="175" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="545" y="105" font-size="14" text-anchor="middle" fill="#c62828">22 AWG red</text>
+  <text x="545" y="195" font-size="14" text-anchor="middle" fill="#1a1a1a">22 AWG black</text>
+  <rect x="620" y="95" width="60" height="40" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="650" y="120" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <rect x="620" y="155" width="60" height="40" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="650" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="650" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">P-PI</text>
+  <text x="690" y="120" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 4, 5V</text>
+  <text x="690" y="180" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 6, GND</text>
+  <text x="240" y="150" font-size="14" text-anchor="middle" fill="#1a1a1a" font-style="italic">source leg, 16.8 V max</text>
+  <text x="545" y="150" font-size="14" text-anchor="middle" fill="#1a1a1a" font-style="italic">load leg, 5 V</text>
+  <rect x="140" y="255" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="195" y="273" font-size="14" text-anchor="middle" fill="#1a1a1a">W2 PDB</text>
+  <line x1="160" y1="255" x2="150" y2="180" stroke="#777777" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="500" y="255" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="555" y="273" font-size="14" text-anchor="middle" fill="#1a1a1a">W2 PI</text>
+  <line x1="580" y1="255" x2="590" y2="180" stroke="#777777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="375" y="273" font-size="14" text-anchor="middle" fill="#1a1a1a">labels at both ends</text>
+  <rect x="20" y="305" width="760" height="184" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="329" font-size="14" text-anchor="start" fill="#1a1a1a">Joints: soldered lap splices under heat shrink at the fuse holder leads. Wires soldered to the BEC pads.</text>
+  <text x="35" y="350" font-size="14" text-anchor="start" fill="#1a1a1a">Ends: W2-P1 suits the tap you recorded (XT30 plug, or soldered to the pads). P-PI is a 0.1 inch 1 x 6 housing.</text>
+  <text x="35" y="371" font-size="14" text-anchor="start" fill="#1a1a1a">P-PI positions 3 to 6 belong to W3. One housing, so the plug cannot be shifted by one pin between the two cables.</text>
+  <text x="35" y="392" font-size="14" text-anchor="start" fill="#1a1a1a">Polarity check before any load: plus on position 1, minus on position 2, 4.8 to 5.2 V.</text>
+  <text x="35" y="413" font-size="14" text-anchor="start" fill="#1a1a1a">Strain relief: tie within 3 cm of the BEC and of P-PI. Cover the BEC in heat shrink. No bare metal.</text>
+  <text x="35" y="434" font-size="14" text-anchor="start" fill="#1a1a1a">Load leg length: 15 cm or less. If you have no 22 AWG, 28 AWG is allowed only if the Lesson 4 voltage passes.</text>
+  <text x="35" y="455" font-size="14" text-anchor="start" fill="#1a1a1a">Pin names on the Pi come from the Raspberry Pi GPIO documentation. BEC pad names: read them off your board.</text>
+  <text x="35" y="476" font-size="14" text-anchor="start" fill="#1a1a1a">Fuse: mini blade, 3 A, 32 V DC rated, in the red wire only.</text>
+</svg>

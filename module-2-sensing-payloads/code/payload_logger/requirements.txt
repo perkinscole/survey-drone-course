@@ -1,0 +1,5 @@
+# On the laptop and on the Pi.
+pymavlink
+# Tests only.
+pytest
+# picamera2 is NOT installed with pip. On the Pi: sudo apt install python3-picamera2

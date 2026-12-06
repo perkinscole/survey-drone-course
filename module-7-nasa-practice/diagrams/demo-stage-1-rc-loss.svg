@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Stage 1: radio control link loss on the bench with props off, showing which links are involved</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Stage 1. FMEA row F-02 on the bench: pilot link lost. PROPS OFF</text>
+<rect x="20" y="90" width="150" height="70" rx="6" fill="#fde4e1" stroke="#222" stroke-width="2"/>
+<text x="95.0" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Transmitter</text>
+<text x="95.0" y="139" text-anchor="middle" font-size="14" fill="#111">switch OFF here</text>
+<rect x="250" y="90" width="140" height="70" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="320.0" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">ExpressLRS</text>
+<text x="320.0" y="139" text-anchor="middle" font-size="14" fill="#111">receiver</text>
+<rect x="470" y="70" width="160" height="110" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="550.0" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Pixhawk 6C</text>
+<text x="550.0" y="121" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="550.0" y="139" text-anchor="middle" font-size="14" fill="#111">TELEM3</text>
+<text x="550.0" y="157" text-anchor="middle" font-size="14" fill="#111">TELEM1</text>
+<rect x="250" y="250" width="140" height="60" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="320.0" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">SiK radio</text>
+<text x="320.0" y="294" text-anchor="middle" font-size="14" fill="#111">(aircraft)</text>
+<rect x="20" y="250" width="150" height="60" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="95.0" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">SiK radio</text>
+<text x="95.0" y="294" text-anchor="middle" font-size="14" fill="#111">(laptop, USB)</text>
+<rect x="640" y="250" width="150" height="60" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="715.0" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Laptop</text>
+<text x="715.0" y="294" text-anchor="middle" font-size="14" fill="#111">ground station</text>
+<polyline points="170,125 250,125" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="210" y="115" text-anchor="middle" font-size="14" fill="#111">2.4 GHz</text>
+<line x1="390" y1="125" x2="468" y2="125" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="430" y="115" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">W8</text>
+<polyline points="550,180 550,225 320,225 320,250" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="440" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">W7</text>
+<polyline points="250,280 170,280" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="210" y="270" text-anchor="middle" font-size="14" fill="#111">915 MHz</text>
+<polyline points="95,310 95,340 715,340 715,310" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="333" text-anchor="middle" font-size="14" fill="#111">USB</text>
+<text x="650" y="90" text-anchor="start" font-size="14" fill="#111">No battery wire is</text>
+<text x="650" y="110" text-anchor="start" font-size="14" fill="#111">touched. W8 stays</text>
+<text x="650" y="130" text-anchor="start" font-size="14" fill="#111">plugged in.</text>
+<text x="20" y="368" text-anchor="start" font-size="14" fill="#111">Predict first: which message appears on the laptop, and how many seconds after the switch?</text>
+</svg>

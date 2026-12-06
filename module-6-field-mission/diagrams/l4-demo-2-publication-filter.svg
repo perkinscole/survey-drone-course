@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="420" viewBox="0 0 800 420">
+<title>Stage 2: what is published, what is published after cleaning, and what stays private</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
+<rect width="800" height="420" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Stage 2: three bins before anything is public</text>
+<g stroke="#111" stroke-width="2"><rect x="20" y="60" width="240" height="280" rx="6" fill="#e8f5e9"/><rect x="280" y="60" width="240" height="280" rx="6" fill="#fff6dc"/><rect x="540" y="60" width="240" height="280" rx="6" fill="#f8dcdc"/></g>
+<g font-weight="bold"><text x="35" y="88">Publish as is</text><text x="295" y="88">Publish after cleaning</text><text x="555" y="88">Keep private</text></g>
+<g font-size="14">
+<text x="35" y="118">payload logger code</text><text x="35" y="140">Module 6 scripts, tests</text><text x="35" y="162">synthetic data</text><text x="35" y="184">drawings, wire list</text><text x="35" y="206">test cards and results</text><text x="35" y="228">improvement study</text><text x="35" y="250">coverage report</text>
+<text x="295" y="118">autopilot parameter file:</text><text x="295" y="138">check for home position</text><text x="295" y="160">mission files: shift or</text><text x="295" y="180">drop real coordinates</text><text x="295" y="202">photos: strip GPS EXIF,</text><text x="295" y="222">no faces, no plates</text><text x="295" y="244">feature table: rounded</text><text x="295" y="264">(count_table.py --public)</text><text x="295" y="286">flight log: no names</text>
+<text x="555" y="118">exact lodge coordinates,</text><text x="555" y="138">if the biologist asks</text><text x="555" y="160">raw photos and flight.csv</text><text x="555" y="180">of the real site</text><text x="555" y="202">certificate, registration</text><text x="555" y="222">paperwork, permission</text><text x="555" y="242">letters with addresses</text><text x="555" y="264">Remote ID serial number</text><text x="555" y="286">keys, passwords, Wi-Fi</text></g>
+<path d="M520,200 H537" stroke="#111" stroke-width="2" marker-end="url(#a)" fill="none"/>
+<text x="20" y="372" font-size="14">In doubt, an item moves right. The biologist decides where site locations go.</text>
+<text x="20" y="394" font-size="14">Git keeps old versions: a file removed today is still in the history. Clean before the first public push.</text>
+</svg>

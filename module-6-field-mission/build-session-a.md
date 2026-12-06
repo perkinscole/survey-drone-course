@@ -1,0 +1,124 @@
+# Build Session A: the survey flight (flight session)
+
+**Goal:** fly the survey at the real site, by the signed protocol, and bring home a dataset that passes the coverage check.
+
+**Serves:** MR-1 to MR-12. This is the flight the whole course was built for.
+
+**You need:**
+
+- Everything on the kit list in [templates/go-no-go.md](templates/go-no-go.md), packed the night before
+- The **signed** survey protocol, the written site permission, your remote pilot certificate and the registration
+- `site.waypoints` from Lesson 1, flown in SITL, and its expected numbers on the go or no-go sheet
+- A passed rehearsal from Lesson 2
+- Your observer. If the biologist can come, they are the observer for wildlife
+
+> **Safety check.** Do the power check and the flight check in [SAFETY.md](../SAFETY.md). Props on for the flight. Props go on last and come off first.
+
+**Four gates. If any one is open, this session does not fly at the site:**
+
+1. FAA remote pilot certificate held, aircraft registered and marked, Remote ID module working (MR-11).
+2. Written site permission in `build-record/mission/` (MR-11).
+3. Protocol signed by the biologist contact, with their values for MR-3 and MR-10.
+4. Rehearsal passed its definition of done.
+
+With a gate open, use the fallback at the end of this file.
+
+## 1. On the job (3 min)
+
+On survey day the engineering is finished and the job is restraint. The crews that biologists invite back are the ones that packed up without flying when the wind was 9 m/s, or landed on line 3 when a bird left its perch. The limit is part of the result.
+
+## 2. Build task (about 70 min)
+
+Times are from arrival. The flight itself is about 12 minutes of the 70.
+
+**Arrival and survey on foot (0 to 15 min)**
+
+1. Park and unload at the planned takeoff point. Do not walk toward the lodges. The 100 m limit in MR-10 applies to you as well as to the aircraft.
+2. The observer scans the site with binoculars for 5 minutes and starts the disturbance log on the back of the go or no-go sheet: time, what animals are visible, what they are doing. This is the baseline. Without it, "no reaction" means nothing.
+3. Confirm with the biologist's latest word: any nesting birds reported within 200 m means no flight today (MR-10).
+4. Check the airspace in an FAA-approved app. Note the result and the time. Measure wind at head height for one minute and write the highest reading. Read the thermometer.
+5. Look along every flight line for people, cars and anything new since your map: a crane, a wire, a tent.
+
+**Layout and kit (15 to 25 min)**
+
+6. Set the pad, cones, battery cooler and laptop as in the Lesson 2 site layout diagram. Place the observer.
+7. Lay out the kit in its four groups and tick the sheet. Switch on the Remote ID module and confirm on the phone app that it is broadcasting.
+8. Power check from SAFETY.md, aloud. Cell-check both packs and write the voltages. Keep the second pack in the cooler.
+
+**Brief and go or no-go (25 to 35 min)**
+
+9. Read the crew brief aloud from the card. Each person says their stop rule back in their own words.
+10. The observer reads the go or no-go sheet line by line. You answer each line. Any "no" is a no-go for the day. There is no partial go.
+11. Flight check from SAFETY.md, aloud, touching each item. Say what you will do if it flies away, drops or loses link.
+12. Write the test card header: expected flight time, lines and landing battery, from the SITL run.
+13. Start the payload logger. Confirm rows are being written. Fit the props.
+
+**The flight (35 to 50 min)**
+
+14. Connect the pack. Wait for GPS lock and a home position. Observer calls "clear".
+15. Take off into the wind in the manual mode you used in the rehearsal. Climb to 5 m. Hover 30 to 60 seconds. Read pack voltage aloud. If it has sagged more than it did at the rehearsal, land and swap to the warm pack.
+16. Climb to 60 m **over the takeoff point**, before crossing toward the wetland.
+17. Switch to AUTO. Call each line as it starts. The observer watches animals first and the aircraft second, and logs the time of anything they see.
+18. Fly the decision rules exactly as briefed. If any animal reacts: RTL, land, pack up, leave. No discussion in the air and no second attempt today.
+19. The aircraft returns after the last line. If the battery reaches the return level you set from the rehearsal (the level that still lands with 30% left) before the last line, command RTL then. Land at the pad.
+
+**Make safe and secure the data (50 to 60 min)**
+
+20. Disarm. Unplug the pack. Props off. Used pack into the metal box, connector capped.
+21. Cell-check the used pack. Write voltages and percent remaining.
+22. Stop the logger cleanly. Copy `flight.csv` and the photo folder to the laptop, into a folder named with the date. Count the files: rows in the CSV and photos in the folder must match. Make a second copy on a separate drive before you leave the site.
+23. Run the quick look:
+
+    ```
+    python3 check_coverage.py PATH/flight.csv --expected-lines N --bbox LAT_MIN LAT_MAX LON_MIN LON_MAX --photos PATH/photos
+    ```
+
+24. Decide about a second flight **by the protocol only**: a missing line or a second block is a reason, if the wind, the animals, the time window and the second pack all still pass the go or no-go sheet from the top. "The photos might be sharper" is not a reason.
+
+**Pack up and close out (60 to 70 min)**
+
+25. The observer scans for 5 more minutes and writes the closing entry in the disturbance log.
+26. Fill in the row in `build-record/flight-log.csv` on site, while you remember: times, wind, voltages, wildlife observations, anomalies, and the `reportable_event_107_9` column.
+27. Pack everything out, including cones and any tape. Photograph the takeoff point as you leave it.
+28. At home: packs to storage voltage if they will sit more than two days (SAFETY.md). Send the biologist one paragraph today: flown or not, anything seen.
+
+**Definition of done**
+
+- The survey grid was flown at the real site, and `check_coverage.py` on the real `flight.csv` reports mean along-track overlap **75% or more**, cross-track overlap **65% or more**, no photo below **50 m** (or the biologist's floor), and the planned number of lines.
+- Landed with **30% or more** battery after **12 minutes or less** in the air (MR-7).
+- The disturbance log has an opening entry, a closing entry, and a time for every observation between.
+- Two copies of the raw data exist and the flight log row is complete.
+
+**A scrubbed or stopped flight also completes this session** if the go or no-go sheet or the disturbance log shows why, the stop was made by the rule, and the fallback below was done. Write "no-go" or "stopped on line N" in PROGRESS.md with the reason. That is a correct outcome.
+
+## Fallback: weather scrub, open gate or stopped flight
+
+Decide by 7 pm the evening before if the forecast is clearly out of limits, and on site if it is marginal. Then use the session this way:
+
+1. If conditions allow flight at the **test field** but not at the site (for example the site is unavailable or the biologist reports nesting birds), fly the rehearsal grid over the tarp again with the full protocol and treat that dataset as the working dataset for Lessons 3 and 4.
+2. If nothing can fly, use the Lesson 2 rehearsal dataset. Spend the session on it: run the coverage check, geotag, start the stitch, and write the conditions section of the field report with the scrub decision and the measured wind or the open gate.
+3. Book the next survey window with your observer and the biologist before the session ends. The season window in the protocol still applies. If it closes, the survey moves to the next season and the capstone lists the rehearsal as its dataset, stated plainly.
+
+The report and the videos can be finished on rehearsal data. They must then say on the first line that the data is from a rehearsal over a tarp, not from a wildlife site.
+
+## 3. Predict and explain (10 min)
+
+Before takeoff, on the test card: predicted flight time, predicted voltage after the hover, predicted percent remaining at landing, and predicted number of photo rows. After landing, fill in the measured values beside them.
+
+That evening, explain aloud to an assistant using [tutor/lesson-2.md](tutor/lesson-2.md) what you would have done at the moment of greatest doubt in the flight, and what information you had at that moment.
+
+## 4. Industry note (5 min)
+
+Field teams separate the **decision to fly** from the **wish to fly** by fixing the criteria in advance and giving the call to someone other than the pilot. Many also record every no-go with its reason, because a log with no scrubbed days is a sign that limits are not being applied.
+
+One improvement: go or no-go sheets usually record only pass or fail. Recording the measured value beside each limit (wind 6.5 against 8, temperature, voltage) costs seconds and lets you see, over a season, how close to the edge you are routinely flying.
+
+## 5. Log entry (5 min)
+
+- BUILD_LOG.md: one line on what happened at the site that the rehearsal did not prepare you for. One photo of the site layout that shows no person's face and, if the biologist asked, no recognizable landmark.
+- PROGRESS.md: the row for this session with the four numbers from the definition of done, or the no-go reason.
+
+### Sources
+
+- [SAFETY.md](../SAFETY.md), [MISSION.md](../MISSION.md) and the signed protocol are the governing documents for this session.
+- 14 CFR 107.9, Safety event reporting (not opened from the authoring environment, see [TO-VERIFY.md](TO-VERIFY.md)): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9

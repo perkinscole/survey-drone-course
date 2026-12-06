@@ -1,0 +1,12 @@
+# SYNTHETIC EXAMPLE DATA. Made by a script, not measured on any motor.
+throttle_pct,volts,amps
+0,16.40,0.18
+10,16.39,0.26
+20,16.36,0.48
+30,16.30,0.86
+40,16.22,1.44
+50,16.12,2.26
+60,16.00,3.39
+70,15.86,4.90
+85,15.61,8.17
+100,15.30,13.21

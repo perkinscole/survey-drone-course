@@ -1,0 +1,18 @@
+# SYNTHETIC EXAMPLE DATA. Invented numbers to show the file format. Not a measurement of any tool, wire or contact.
+sample_id,group,value,unit,note
+A01,ratchet crimp tool,61.2,N pull force,synthetic
+A02,ratchet crimp tool,58.4,N pull force,synthetic
+A03,ratchet crimp tool,63.9,N pull force,synthetic
+A04,ratchet crimp tool,60.1,N pull force,synthetic
+A05,ratchet crimp tool,57.3,N pull force,synthetic
+A06,ratchet crimp tool,62.5,N pull force,synthetic
+A07,ratchet crimp tool,59.8,N pull force,synthetic
+A08,ratchet crimp tool,64.0,N pull force,synthetic
+B01,pliers,41.0,N pull force,synthetic
+B02,pliers,55.2,N pull force,synthetic
+B03,pliers,29.7,N pull force,synthetic
+B04,pliers,48.3,N pull force,synthetic
+B05,pliers,58.9,N pull force,synthetic
+B06,pliers,36.4,N pull force,synthetic
+B07,pliers,44.8,N pull force,synthetic
+B08,pliers,51.1,N pull force,synthetic

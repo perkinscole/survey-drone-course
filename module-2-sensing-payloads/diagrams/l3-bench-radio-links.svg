@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Bench stage 1: every radio on the aircraft with its frequency</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Stage 1: every radio on the aircraft</text>
+  <rect x="290" y="170" width="220" height="110" class="tint"/>
+  <text x="330" y="215" class="h">Aircraft</text>
+  <text x="310" y="240" class="small">Pixhawk 6C, Pi 4, camera</text>
+  <rect x="20" y="60" width="250" height="84" class="box"/>
+  <text x="32" y="84">SiK telemetry radio (W7)</text>
+  <text x="32" y="104" class="small">915 MHz, sends and receives</text>
+  <text x="32" y="122" class="small">to the laptop: MAVLink</text>
+  <text x="32" y="139" class="small">wavelength 33 cm</text>
+  <path d="M270,120 L320,170" class="line"/>
+  <rect x="530" y="60" width="250" height="84" class="box"/>
+  <text x="542" y="84">ExpressLRS receiver (W8)</text>
+  <text x="542" y="104" class="small">2.4 GHz, sends and receives</text>
+  <text x="542" y="122" class="small">to the pilot's transmitter</text>
+  <text x="542" y="139" class="small">wavelength 12.5 cm</text>
+  <path d="M530,120 L480,170" class="line"/>
+  <rect x="20" y="300" width="250" height="100" class="box"/>
+  <text x="32" y="324">M10 GPS on the mast (W6)</text>
+  <text x="32" y="344" class="small">about 1575 MHz, receive only</text>
+  <text x="32" y="362" class="small">the weakest signal on board:</text>
+  <text x="32" y="380" class="small">it arrives from satellites far above</text>
+  <path d="M270,330 L320,280" class="line"/>
+  <rect x="530" y="300" width="250" height="100" class="box"/>
+  <text x="542" y="324">Remote ID module (no wire)</text>
+  <text x="542" y="344" class="small">Bluetooth or Wi-Fi band, 2.4 GHz</text>
+  <text x="542" y="362" class="small">broadcast only, own GPS inside</text>
+  <text x="542" y="380" class="small">own battery</text>
+  <path d="M530,330 L480,280" class="line"/>
+  <rect x="290" y="330" width="220" height="80" class="box"/>
+  <text x="302" y="354">Not meant to be radios:</text>
+  <text x="302" y="374" class="small">Pi Wi-Fi and Bluetooth, camera</text>
+  <text x="302" y="392" class="small">cable, speed controllers (noise)</text>
+  <path d="M400,330 L400,280" class="dash"/>
+</svg>

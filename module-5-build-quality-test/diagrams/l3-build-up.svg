@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif">
+<title>Build-up test sequence: each card is a gate to the next</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Build-up: one new thing per card, each card a gate</text>
+<rect x="15" y="470" width="195" height="28" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="1.5"/>
+<text x="112" y="489" text-anchor="middle" font-size="14" fill="#222222">TC-01 Ground power</text>
+<rect x="73" y="437" width="195" height="28" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="1.5"/>
+<text x="170" y="456" text-anchor="middle" font-size="14" fill="#222222">TC-02 Motors, props off</text>
+<rect x="131" y="404" width="195" height="28" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="1.5"/>
+<text x="228" y="423" text-anchor="middle" font-size="14" fill="#222222">TC-03 Failsafes, ground</text>
+<rect x="189" y="371" width="195" height="28" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="1.5"/>
+<text x="286" y="390" text-anchor="middle" font-size="14" fill="#222222">TC-04 SITL rehearsal</text>
+<rect x="247" y="338" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="344" y="357" text-anchor="middle" font-size="14" fill="#222222">TC-05 First low hover</text>
+<rect x="305" y="305" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="402" y="324" text-anchor="middle" font-size="14" fill="#222222">TC-06 Hover endurance</text>
+<rect x="363" y="272" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="460" y="291" text-anchor="middle" font-size="14" fill="#222222">TC-07 Slow translation</text>
+<rect x="421" y="239" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="518" y="258" text-anchor="middle" font-size="14" fill="#222222">TC-08 Altitude steps</text>
+<rect x="479" y="206" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="576" y="225" text-anchor="middle" font-size="14" fill="#222222">TC-09 RTL on switch</text>
+<rect x="537" y="173" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="634" y="192" text-anchor="middle" font-size="14" fill="#222222">TC-10 Geofence</text>
+<rect x="595" y="140" width="195" height="28" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="692" y="159" text-anchor="middle" font-size="14" fill="#222222">TC-11 Small survey</text>
+<text x="20" y="70" text-anchor="start" font-size="14" fill="#222222">Grey: on the ground or in the simulator. Can be done before the legal gate is met.</text>
+<text x="20" y="92" text-anchor="start" font-size="14" fill="#222222">White: outdoor flight. Needs certificate, registration, Remote ID and site permission.</text>
+<rect x="15" y="115" width="330" height="120" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="180" y="144" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">After every card</text>
+<text x="180" y="162" text-anchor="middle" font-size="14" fill="#222222">1. Download the log and review it.</text>
+<text x="180" y="180" text-anchor="middle" font-size="14" fill="#222222">2. Write the actual result on the card.</text>
+<text x="180" y="198" text-anchor="middle" font-size="14" fill="#222222">3. Decide go or no-go for the next card.</text>
+<text x="180" y="216" text-anchor="middle" font-size="14" fill="#222222">No-go: fix, raise an NCR, repeat the card.</text>
+<line x1="560" y1="410" x2="560" y2="480" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="570" y="440" text-anchor="start" font-size="14" fill="#222222">a failed card sends you</text>
+<text x="570" y="458" text-anchor="start" font-size="14" fill="#222222">back down, never up</text>
+</svg>

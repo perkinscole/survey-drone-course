@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Bench layout: work bench with three zones, separate battery station, and a clear path to an outside door</title>
+  <desc>Plan view of a room. The bench runs along the wall under a window and is split into a clean zone, an assembly zone and a soldering zone. The battery station sits on a surface that does not burn, 1 m clear of anything that burns, with the sand bucket beside it and an unblocked path to the outside door.</desc>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+
+  <!-- room walls -->
+  <rect x="30" y="50" width="740" height="500" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="30" y="32" font-size="18" font-weight="bold">Bench layout (plan view, not to scale)</text>
+
+  <!-- window in top wall -->
+  <rect x="470" y="44" width="180" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="560" y="36" text-anchor="middle">Window (opens)</text>
+
+  <!-- outside door in right wall -->
+  <rect x="764" y="400" width="12" height="100" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <path d="M 770 400 A 100 100 0 0 0 670 500" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="770" y1="400" x2="670" y2="400" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="752" y="388" text-anchor="end" font-weight="bold">Outside door</text>
+
+  <!-- bench -->
+  <rect x="150" y="70" width="560" height="130" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="330" y1="70" x2="330" y2="200" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="530" y1="70" x2="530" y2="200" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <text x="240" y="95" text-anchor="middle" font-weight="bold">A. Clean zone</text>
+  <text x="240" y="118" text-anchor="middle">Laptop</text>
+  <text x="240" y="138" text-anchor="middle">Drawings</text>
+  <text x="240" y="158" text-anchor="middle">Build record</text>
+
+  <text x="430" y="95" text-anchor="middle" font-weight="bold">B. Assembly zone</text>
+  <rect x="350" y="106" width="160" height="80" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="430" y="140" text-anchor="middle">Work mat</text>
+  <text x="430" y="160" text-anchor="middle">Aircraft goes here</text>
+
+  <text x="620" y="95" text-anchor="middle" font-weight="bold">C. Soldering zone</text>
+  <text x="620" y="118" text-anchor="middle">Iron in its stand</text>
+  <text x="620" y="138" text-anchor="middle">Heat-proof surface</text>
+  <circle cx="620" cy="170" r="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="620" y="175" text-anchor="middle">Fan</text>
+  <!-- fume arrow to window -->
+  <line x1="620" y1="152" x2="590" y2="64" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="700" y="64" text-anchor="middle" font-size="14">Fumes go out</text>
+
+  <text x="430" y="222" text-anchor="middle">Bench: 120 cm x 60 cm or more of clear top</text>
+
+  <!-- parts shelf -->
+  <rect x="40" y="70" width="80" height="170" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80" y="140" text-anchor="middle">Parts</text>
+  <text x="80" y="160" text-anchor="middle">bins</text>
+  <text x="80" y="180" text-anchor="middle">Tools</text>
+
+  <!-- smoke alarm -->
+  <circle cx="400" cy="300" r="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="422" y="296">Smoke alarm on the ceiling,</text>
+  <text x="422" y="314">tested today</text>
+
+  <!-- battery station -->
+  <circle cx="170" cy="440" r="100" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <rect x="110" y="390" width="120" height="100" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="135" y="412" width="70" height="46" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="170" y="432" text-anchor="middle">Metal</text>
+  <text x="170" y="450" text-anchor="middle">box</text>
+  <text x="170" y="480" text-anchor="middle">Tile or concrete</text>
+  <text x="170" y="366" text-anchor="middle" font-weight="bold">D. Battery station</text>
+  <text x="170" y="530" text-anchor="middle">1 m clear of anything that burns</text>
+
+  <!-- sand bucket -->
+  <circle cx="290" cy="470" r="24" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="290" y="466" text-anchor="middle">Dry</text>
+  <text x="290" y="482" text-anchor="middle">sand</text>
+
+  <!-- charger position -->
+  <rect x="246" y="396" width="70" height="32" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="281" y="417" text-anchor="middle">Charger</text>
+
+  <!-- clear path -->
+  <line x1="330" y1="450" x2="750" y2="450" stroke="#1a1a1a" stroke-width="3" stroke-dasharray="12 6" marker-end="url(#arrow)"/>
+  <text x="540" y="440" text-anchor="middle" font-weight="bold">Clear path, 80 cm wide or more, nothing stored on it</text>
+  <text x="540" y="474" text-anchor="middle">Walk it carrying the box: no object to move on the way</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 1: balance charge setup at the battery station</title>
+  <desc>The pack sits in the metal box with the lid resting on top. The main lead and the balance lead both go to the charger. Sand bucket within one step.</desc>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 1: balance charge setup at the battery station</text>
+  <rect x="60" y="110" width="260" height="170" rx="4" fill="#e8e8e8" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="190" y="100" font-size="14" text-anchor="middle" fill="#1a1a1a">Metal box, lid resting, not latched</text>
+  <rect x="100" y="150" width="180" height="90" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="190.0" y="180.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pack A, 4S 5000 mAh</text>
+  <text x="190.0" y="199.9" font-size="14" text-anchor="middle" fill="#1a1a1a">on a surface that</text>
+  <text x="190.0" y="218.9" font-size="14" text-anchor="middle" fill="#1a1a1a">does not burn</text>
+  <rect x="500" y="130" width="240" height="130" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="620.0" y="171.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Balance charger</text>
+  <text x="620.0" y="190.4" font-size="14" text-anchor="middle" fill="#1a1a1a">LiPo   4S   5.0 A</text>
+  <text x="620.0" y="209.4" font-size="14" text-anchor="middle" fill="#1a1a1a">mode: Balance charge</text>
+  <text x="620.0" y="228.4" font-size="14" text-anchor="middle" fill="#1a1a1a">ends at 16.8 V</text>
+  <polyline points="280,175 500,175" fill="none" stroke="#c62828" stroke-width="4"/>
+  <polyline points="280,190 500,190" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="390" y="165" font-size="14" text-anchor="middle" fill="#1a1a1a">main lead, XT60</text>
+  <polyline points="280,220 500,220" fill="none" stroke="#777777" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="390" y="242" font-size="14" text-anchor="middle" fill="#1a1a1a">balance lead, 5 pin</text>
+  <circle cx="120" cy="350" r="34" fill="#f2e6c8" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="120" y="355" font-size="14" text-anchor="middle" fill="#1a1a1a">Sand</text>
+  <text x="170" y="355" font-size="14" text-anchor="start" fill="#1a1a1a">bucket within one step</text>
+  <rect x="400" y="300" width="380" height="100" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="415" y="324" font-size="14" text-anchor="start" fill="#1a1a1a">Connect order: balance lead, then main lead.</text>
+  <text x="415" y="345" font-size="14" text-anchor="start" fill="#1a1a1a">Check the charger shows 4 cells before you start.</text>
+  <text x="415" y="366" font-size="14" text-anchor="start" fill="#1a1a1a">Stay in the room. Stop if warm, swollen or smelling.</text>
+  <text x="415" y="387" font-size="14" text-anchor="start" fill="#1a1a1a">Log every cell at start, every 15 min, and at end.</text>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 2: W3 drawn as a schematic</title>
+  <desc>Connector J-TELEM2 with six pins on the left and connector P-PI with six positions on the right. Pin 2 TX goes to position 4, Pi pin 10 RXD. Pin 3 RX goes to position 3, Pi pin 8 TXD. Pin 6 GND goes to position 6, Pi pin 14. Pins 1, 4 and 5 are marked no connect.</desc>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 2: W3 drawn as a schematic</text>
+  <text x="120" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W3-P1 (to Pixhawk TELEM2)</text>
+  <text x="640" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">P-PI (to Pi header)</text>
+  <rect x="150" y="85" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="105" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <text x="140" y="105" font-size="14" text-anchor="end" fill="#1a1a1a">VCC 5 V</text>
+  <rect x="150" y="131" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="151" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="140" y="151" font-size="14" text-anchor="end" fill="#1a1a1a">TX out</text>
+  <rect x="150" y="177" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="197" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <text x="140" y="197" font-size="14" text-anchor="end" fill="#1a1a1a">RX in</text>
+  <rect x="150" y="223" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="243" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <text x="140" y="243" font-size="14" text-anchor="end" fill="#1a1a1a">CTS</text>
+  <rect x="150" y="269" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="289" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <text x="140" y="289" font-size="14" text-anchor="end" fill="#1a1a1a">RTS</text>
+  <rect x="150" y="315" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="170" y="335" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="140" y="335" font-size="14" text-anchor="end" fill="#1a1a1a">GND</text>
+  <rect x="560" y="85" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="105" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <text x="610" y="105" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 4, 5 V (W2)</text>
+  <rect x="560" y="131" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="151" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="610" y="151" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 6, GND (W2)</text>
+  <rect x="560" y="177" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="197" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <text x="610" y="197" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 8, TXD</text>
+  <rect x="560" y="223" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="243" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <text x="610" y="243" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 10, RXD</text>
+  <rect x="560" y="269" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="289" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <text x="610" y="289" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 12, empty</text>
+  <rect x="560" y="315" width="40" height="30" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="580" y="335" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="610" y="335" font-size="14" text-anchor="start" fill="#1a1a1a">Pi pin 14, GND</text>
+  <polyline points="190,146 330,146 420,238 560,238" fill="none" stroke="#d4a000" stroke-width="3"/>
+  <text x="260" y="138" font-size="14" text-anchor="middle" fill="#1a1a1a">W3 yellow 28 AWG</text>
+  <polyline points="190,192 330,192 420,192 560,192" fill="none" stroke="#2e7d32" stroke-width="3"/>
+  <text x="260" y="184" font-size="14" text-anchor="middle" fill="#1a1a1a">W3 green 28 AWG</text>
+  <polyline points="190,330 560,330" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="375" y="322" font-size="14" text-anchor="middle" fill="#1a1a1a">W3 black 28 AWG</text>
+  <line x1="190" y1="100" x2="225" y2="100" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="93" x2="232" y2="107" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="107" x2="232" y2="93" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="190" y1="238" x2="225" y2="238" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="231" x2="232" y2="245" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="245" x2="232" y2="231" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="190" y1="284" x2="225" y2="284" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="277" x2="232" y2="291" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="218" y1="291" x2="232" y2="277" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="560" y1="284" x2="525" y2="284" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="518" y1="277" x2="532" y2="291" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="518" y1="291" x2="532" y2="277" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="560" y1="100" x2="500" y2="100" stroke="#c62828" stroke-width="3"/>
+  <line x1="560" y1="146" x2="500" y2="146" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="490" y="105" font-size="14" text-anchor="end" fill="#1a1a1a" font-weight="bold">W2</text>
+  <text x="490" y="151" font-size="14" text-anchor="end" fill="#1a1a1a" font-weight="bold">W2</text>
+  <rect x="20" y="385" width="760" height="70" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="409" font-size="14" text-anchor="start" fill="#1a1a1a">TX on one side goes to RX on the other. The crossing is drawn once, here, and nowhere else.</text>
+  <text x="35" y="431" font-size="14" text-anchor="start" fill="#1a1a1a">X marks a pin left empty on purpose. W3 pin 1 (5 V) is never connected to the Pi.</text>
+</svg>

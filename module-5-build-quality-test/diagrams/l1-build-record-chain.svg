@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif">
+<title>From drawing to build record: how one step of an aircraft build is controlled</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">How one build step is controlled</text>
+<rect x="15" y="60" width="142" height="90" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="86" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Drawing and</text>
+<text x="86" y="110" text-anchor="middle" font-size="14" fill="#222222">wire list</text>
+<text x="86" y="128" text-anchor="middle" font-size="14" fill="#222222">what it must be</text>
+<rect x="172" y="60" width="142" height="90" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="243" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Work</text>
+<text x="243" y="110" text-anchor="middle" font-size="14" fill="#222222">instruction</text>
+<text x="243" y="128" text-anchor="middle" font-size="14" fill="#222222">how to do one step</text>
+<rect x="329" y="60" width="142" height="90" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="400" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Traveler</text>
+<text x="400" y="110" text-anchor="middle" font-size="14" fill="#222222">every step, in order,</text>
+<text x="400" y="128" text-anchor="middle" font-size="14" fill="#222222">follows the part</text>
+<rect x="486" y="60" width="142" height="90" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="557" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Inspection</text>
+<text x="557" y="110" text-anchor="middle" font-size="14" fill="#222222">buy-off</text>
+<text x="557" y="128" text-anchor="middle" font-size="14" fill="#222222">second look, signed</text>
+<rect x="643" y="60" width="142" height="90" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="714" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Build record</text>
+<text x="714" y="110" text-anchor="middle" font-size="14" fill="#222222">kept for the life</text>
+<text x="714" y="128" text-anchor="middle" font-size="14" fill="#222222">of the aircraft</text>
+<line x1="157" y1="105" x2="172" y2="105" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="314" y1="105" x2="329" y2="105" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="471" y1="105" x2="486" y2="105" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="628" y1="105" x2="643" y2="105" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="557" y1="150" x2="557" y2="205" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="567" y="182" text-anchor="start" font-size="14" fill="#222222">mismatch found</text>
+<rect x="410" y="205" width="300" height="80" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="560" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Nonconformance report (NCR)</text>
+<text x="560" y="250" text-anchor="middle" font-size="14" fill="#222222">describe it, decide: rework, repair,</text>
+<text x="560" y="268" text-anchor="middle" font-size="14" fill="#222222">use as is, or scrap. Then re-inspect</text>
+<line x1="410" y1="245" x2="243" y2="245" stroke="#222222" stroke-width="2"/>
+<line x1="243" y1="245" x2="243" y2="152" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="252" y="225" text-anchor="start" font-size="14" fill="#222222">rework goes back</text>
+<text x="252" y="243" text-anchor="start" font-size="14" fill="#222222">through the step</text>
+<rect x="15" y="320" width="375" height="120" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="202" y="358" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Traceability</text>
+<text x="202" y="376" text-anchor="middle" font-size="14" fill="#222222">Each serial or lot number is written in the record.</text>
+<text x="202" y="394" text-anchor="middle" font-size="14" fill="#222222">From a failed part you can find every aircraft</text>
+<text x="202" y="412" text-anchor="middle" font-size="14" fill="#222222">that holds one from the same lot.</text>
+<rect x="410" y="320" width="375" height="120" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="598" y="358" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Configuration control</text>
+<text x="598" y="376" text-anchor="middle" font-size="14" fill="#222222">The drawing changes first, with a new revision.</text>
+<text x="598" y="394" text-anchor="middle" font-size="14" fill="#222222">Then the aircraft changes. The aircraft always</text>
+<text x="598" y="412" text-anchor="middle" font-size="14" fill="#222222">matches one known revision of its drawings.</text>
+</svg>
