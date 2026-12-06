@@ -53,6 +53,8 @@ The network was opened and each item below was checked again by opening the real
 | "Unit unverified" removed from the consumed capacity line and comment. The unit is mAh | `code/log_summary.py`, `code/README.md` | [Onboard Message Log Messages](https://ardupilot.org/copter/docs/logmessages.html) |
 | Source lists now say what was opened and when | Lessons 1 to 4, Build Sessions A and B | As linked in each |
 
+Note added in the final alignment pass, 2026-12-06: the Module 4 check found that the unversioned page `parameters.html` shows the development release, and that the list for the stable release is `parameters-Copter-stable-V4.7.3.html`. The parameter names and values confirmed above (`FENCE_`, `BATT_`, `MOT_`, `RTL_ALT_M`) were also read by the Module 4 check on the 4.7.3 list and in the 4.7.3 source, and they agree. Lesson 3 now links the versioned list.
+
 One thing to know that needed no change: the Cylindrical Fence page says the radius "should normally be at least 50 m" and must be greater than 30 m. TC-10 uses 40 m on purpose, to keep the test close. It is inside the allowed range.
 
 ### Still unverified

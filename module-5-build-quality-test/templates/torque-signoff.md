@@ -10,10 +10,10 @@ Date: ________ Done by: ________
 
 | | |
 | --- | --- |
-| Method | Lever arm with load cell / torque driver (model ________) |
+| Method | Lever arm with load cell. Or, if you own one, torque driver (model ________) |
 | Arm length, screw axis to load cell hook | ______ mm |
 | Load cell check: known mass ______ g, reading ______ g | Error ______ % |
-| If torque driver: checked against the lever on a spare joint | Driver ______ N m, lever ______ N m |
+| If you used a torque driver: checked against the lever on a spare joint | Driver ______ N m, lever ______ N m |
 
 Torque in N m = reading in grams x 0.0098 x arm length in meters.
 

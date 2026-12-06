@@ -115,6 +115,7 @@ Put the tested settings on the real aircraft and prove the one failsafe you can 
    | Fence ceiling | `FENCE_ALT_MAX` | 100 | 20 m under the 120 m limit in MR-3 |
    | Fence radius | `FENCE_RADIUS` | Site value | Furthest grid corner from home, plus 50 m |
    | Fence action | `FENCE_ACTION` | 1 (RTL or Land) | |
+   | Fence options | `FENCE_OPTIONS` | 0 (the default) | Bit 0 must be clear. If it is set, the autopilot refuses your mode changes during a fence recovery, and the Loiter fallback on test card TC-10 would not work |
    | Hover learning | `MOT_HOVER_LEARN` | 2 | Learn and save |
    | Thrust scaling, top | `MOT_BAT_VOLT_MAX` | 16.8 | 4.2 V x 4 cells, ArduPilot's tuning setup page |
    | Thrust scaling, bottom | `MOT_BAT_VOLT_MIN` | 13.2 | 3.3 V x 4 cells |
@@ -128,7 +129,7 @@ Put the tested settings on the real aircraft and prove the one failsafe you can 
 
    ![RC failsafe ground test](diagrams/l3-rc-failsafe-ground-test.svg)
 
-   Props off. Arm the aircraft (outdoors or by a window if it needs a GPS fix to arm). With the motors idling, switch the transmitter off and start the stopwatch. Record the seconds until the failsafe message, the exact text, and what the motors and mode do. Switch the transmitter on again and confirm control returns.
+   Props off. Arm the aircraft outdoors or by a window: with the fence enabled, ArduPilot refuses to arm until the GPS has a position. With the motors idling, switch the transmitter off and start the stopwatch. Record the seconds until the failsafe message, the exact text, and what the motors and mode do. Switch the transmitter on again and confirm control returns.
 6. The test in step 5 is your proof that the receiver tells the autopilot the link is lost. ArduPilot calls this the "no signal" method and prefers it. If the RC values froze at their last positions and no failsafe message came within `RC_FS_TIMEOUT` (1 second by default) plus a second or two, the receiver is hiding the loss. Do not fly. Find the receiver's failsafe setting in the ExpressLRS configuration and repeat step 5 until the message appears.
 7. Save the parameters as `build-record/parameters/m4-l3-failsafes.param`. Diff it against the Lesson 1 baseline with `python3 -m fault_hunt.plant_fault --diff old new` and check that only the parameters in the table changed.
 8. Write the SITL results and the ground test result into `build-record/test-cards/m4-failsafe-results.md`.

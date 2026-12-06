@@ -8,7 +8,7 @@ One sheet per flight day. The observer reads each line and the pilot answers. Wr
 
 | Gate | Yes or no | Reference |
 | --- | --- | --- |
-| FAA remote pilot certificate held and carried (MR-11) |  |  |
+| FAA remote pilot certificate held, and carried with photo identification (MR-11, 14 CFR 107.7) |  |  |
 | Aircraft registered, number marked on the aircraft (MR-11) |  |  |
 | Written site permission for this date (MR-11) |  |  |
 | Survey protocol signed by the biologist contact |  | version date: |
@@ -21,7 +21,7 @@ One sheet per flight day. The observer reads each line and the pilot answers. Wr
 
 | Group | Items | Packed |
 | --- | --- | --- |
-| Papers | Certificate, registration, site permission, signed protocol, this sheet, crew brief card, test card, pen |  |
+| Papers | Certificate, photo identification, registration, site permission, signed protocol, this sheet, crew brief card, test card, pen |  |
 | Aircraft | Aircraft, props, spare props, tools, transmitter, laptop, SiK ground radio, payload SD card with free space, phone with a Remote ID app |  |
 | Remote ID | Stand-alone Remote ID module, charged, mounted on the aircraft |  |
 | Power | Two packs in the metal box, insulated cooler, hand warmers (never touching a pack), cell checker, thermometer, laptop and transmitter charged |  |

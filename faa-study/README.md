@@ -12,7 +12,7 @@ Study runs alongside Modules 1 to 4. Take the exam before Module 6. Read the tim
 
 This folder was first written without access to the FAA and eCFR websites. On 2026-12-06 every rule section, number and step below was checked against the rule text (eCFR, Title 14 as amended through 2026-11-23) and the FAA's own pages. [TO-VERIFY.md](TO-VERIFY.md) lists each item with the page it was read on, the corrections that were made, and what is still unchecked.
 
-Two things are still unchecked because their sites could not be opened: the **test fee** (it is set by the testing vendor, not the FAA) and the inside of the login-only sites (IACRA, FAADroneZone, FAASafety.gov, the vendor's booking site). For those, the step below tells you what to read on the screen before you pay or submit.
+Two things are still unchecked because their sites could not be opened: the **exact test fee** (the FAA says approximately $175, and the testing vendor sets the real figure) and the inside of the login-only sites (IACRA, FAADroneZone, FAASafety.gov, the vendor's booking site). For those, the step below tells you what to read on the screen before you pay or submit.
 
 Fees, test format and rules change. If a screen at the FAA or the testing vendor shows a different number from this file, the screen is right.
 
@@ -27,7 +27,7 @@ Follow the FAA's own page as the master list: [Become a Certificated Remote Pilo
 3. **Study.** Follow [study-plan.md](study-plan.md). The test is built from the [Airman Certification Standards for Unmanned Aircraft Systems](https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf) (the ACS), which lists five topic areas: Regulations, Airspace Classification and Operating Requirements, Weather, Loading and Performance, and Operations.
 
 4. **Book the knowledge test.** The test is called **Unmanned Aircraft General - Small (UAG)**. It is taken in person at an FAA-approved knowledge testing center, booked through the FAA's testing vendor at [faa.psiexams.com](https://faa.psiexams.com/). Bring government photo identification that meets the testing center's rules. The format, from the FAA's testing matrix and the ACS:
-   - Fee: not published by the FAA. It is charged by the testing vendor. About $175 was the figure reported when this was written, and it was not confirmed. Read the price on the booking screen before you pay, and write it in your budget.
+   - Fee: charged by the testing center, not the FAA. The FAA's own [cost page](https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate) says testing centers charge "approximately $175" (read 2026-12-06 for PARTS.md). The exact fee could not be read, because the vendor's booking site could not be opened. Read the price on the booking screen before you pay, and write it in your budget.
    - 60 scored multiple-choice questions. The test may include extra unscored validation questions. They do not count for or against you, and the 2 hours includes them.
    - 2 hours.
    - Passing score: 70%.

@@ -58,8 +58,8 @@ Active components need a queue size, stack size and priority in `instances.fpp`.
 
 ### Step 4. Fly it (15 min)
 
-1. Start SITL with your survey mission. Read the SITL start-up text for its serial port numbers. A stock ArduPilot SITL offers the first serial port on TCP 5760 (confirmed in the ArduPilot documentation) and usually further ones on 5762 and 5763 (not confirmed). Use the numbers yours prints at start-up.
-2. Connect the ground station to the first port, the Module 2 Python logger to the second, and set your `mavDriver` to the third.
+1. Start SITL with your survey mission. Read the SITL start-up text for its serial port numbers. ArduPilot's SITL serial mapping page gives TCP 5760 for SERIAL0, 5762 for SERIAL1 and 5763 for SERIAL2 (read by the Module 4 check on 2026-12-06). Each TCP port takes one client. A second program on a busy port gets no heartbeat. If you start SITL with `sim_vehicle.py`, MAVProxy already holds 5760 and passes it on to your ground station on UDP 14550.
+2. Connect the ground station to the first port (through MAVProxy on UDP 14550 if you used `sim_vehicle.py`), the Module 2 Python logger to 5762, and set your `mavDriver` to 5763. A third program goes through a MAVProxy output (`output add 127.0.0.1:14551`), not onto a port that is in use. Neither the logger (system 1) nor your F Prime deployment may send heartbeats as MAVLink system 255: that is the ground station's ID, and it would hide a lost ground station link from the failsafe.
 3. If no position messages arrive on a port, the autopilot is not streaming them there. Set that serial port's position stream rate to 10 Hz, using the same parameter or request your Module 2 logger uses for TELEM2.
 4. Start the deployment with `fprime-gds`. Watch `MessagesParsed` climb and `LastPositionAge` stay at 0 or 1.
 5. **Predict** the photo count for the mission: total length of the survey lines divided by your trigger distance, plus one per line start. Write it down.

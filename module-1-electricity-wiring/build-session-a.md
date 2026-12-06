@@ -9,7 +9,7 @@
 - 4S pack, cell checker, smoke stopper, multimeter, T1, R-LOAD, jumper wires
 - PM02 with its 6 pin cable, PDB, the four arms with motors and ESCs, Pixhawk 6C
 - BEC, inline fuse holder, 3 A fuse, 20 AWG red and black wire, 22 AWG red and black wire, XT30 connectors
-- Soldering iron, solder, flux, heat shrink, strippers, side cutters, safety glasses, wire labels
+- Soldering iron, solder, heat shrink, strippers, side cutters, safety glasses, a fine marker for labels (written on yellow heat shrink or masking tape)
 - Your Lesson 2 power budget. Paper and pen
 
 > **Safety check.** Do the power check in [SAFETY.md](../SAFETY.md) before connecting a battery. Props off.

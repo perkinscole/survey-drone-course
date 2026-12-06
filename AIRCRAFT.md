@@ -54,14 +54,14 @@ W3 never carries power. The Pi's 5 V pin and the Pixhawk's 5 V pin are not conne
 
 - **Harness**: W2, W3 and W8, with labels at both ends, from your own schematic.
 - **Payload pod**: holds the Pi, camera and BEC under the frame. Made twice in Module 3, once 3D printed and once as a fiberglass layup, then compared.
-- **Thrust stand**: a 5 kg bar load cell with an HX711 amplifier read by a Raspberry Pi Pico, plus an inline watt meter for volts and amps. Built in Module 3.
+- **Thrust stand**: a 5 kg bar load cell (Adafruit product 4541) with an HX711 amplifier read by a Raspberry Pi Pico, plus an inline watt meter for volts and amps. Built in Module 3.
 - **Test coupons**: small sample parts loaded to failure in Module 3 and again in the Module 5 improvement study.
 
 ## Software
 
 | Piece | Choice |
 | --- | --- |
-| Autopilot firmware | ArduPilot Copter, current stable release |
+| Autopilot firmware | ArduPilot Copter, current stable release (4.7.3 on 2026-12-06) |
 | Autopilot to Pi protocol | MAVLink (the standard message format between autopilots, ground stations and companion computers) |
 | Pi language and library | Python 3 with pymavlink and picamera2 |
 | Stitching | OpenDroneMap (ODM), run with Docker on the laptop |
@@ -72,6 +72,30 @@ Starter code lives in each module's `code/` folder. Code that later modules reus
 - `module-2-sensing-payloads/code/payload_logger/`: takes photos and writes one CSV row per photo with time, latitude, longitude, height and file name.
 - `module-4-flight-control-autonomy/code/`: SITL mission scripts and the onboard detector.
 - `module-6-field-mission/code/`: turns logs and photos into counts and a map.
+
+## Autopilot settings the lessons rely on
+
+Read on the ArduPilot and Holybro pages and in the Copter 4.7.3 source on 2026-12-06. The current stable release that day was **Copter 4.7.3**. If your firmware is not 4.7.x, check each name in your own parameter list before you type a value. Site values (fence radius) and your corrected battery multiplier go in `build-record/parameters/`.
+
+| What | Parameter and value | Set in |
+| --- | --- | --- |
+| Firmware | ArduPilot Copter, loaded over the PX4 the Pixhawk ships with | Module 2 Lesson 1 |
+| Frame | `FRAME_CLASS` 1 (quad), `FRAME_TYPE` 1 (X) | Module 4 Lesson 1 |
+| Serial ports | TELEM1 is SERIAL1, TELEM2 is SERIAL2, GPS1 is SERIAL3, TELEM3 is SERIAL5 | Fixed by the board |
+| Pi link on TELEM2 (W3) | `SERIAL2_PROTOCOL` 2, `SERIAL2_BAUD` 921 | Module 2 Lesson 1 |
+| Receiver on TELEM3 (W8) | `SERIAL5_PROTOCOL` 23, `SERIAL5_OPTIONS` 0, `RSSI_TYPE` 3, `RC_OPTIONS` bit 13 set | Module 4 Lesson 1 |
+| Battery monitor (PM02 on POWER1) | `BATT_MONITOR` 4, `BATT_VOLT_PIN` 8, `BATT_CURR_PIN` 4, `BATT_VOLT_MULT` 18.182 (then corrected against your multimeter), `BATT_AMP_PERVLT` 36.364, `BATT_CAPACITY` 5000 | Module 4 Lesson 1 |
+| Arming checks | `ARMING_SKIPCHK` 0 on 4.7 and later (`ARMING_CHECK` 1 before). With the fence enabled, arming needs a GPS position | Module 4 Lesson 1 |
+| Radio failsafe | `FS_THR_ENABLE` 1 (RTL) | Module 4 Lesson 3 |
+| Ground station failsafe | `FS_GCS_ENABLE` 1 (RTL), `FS_GCS_TIMEOUT` 5, `MAV_GCS_SYSID` 255 | Module 4 Lesson 3 |
+| Battery failsafe | `BATT_LOW_VOLT` 14.4, `BATT_LOW_MAH` 1500, `BATT_FS_LOW_ACT` 2 (RTL), `BATT_CRT_VOLT` 14.0, `BATT_FS_CRT_ACT` 1 (Land) | Module 4 Lesson 3 |
+| Fence | `FENCE_ENABLE` 1, `FENCE_TYPE` 3, `FENCE_ALT_MAX` 100, `FENCE_RADIUS` for the site, `FENCE_ACTION` 1, `FENCE_OPTIONS` bit 0 clear so the pilot's Loiter fallback works | Module 4 Lesson 3, checked on TC-10 |
+| Return height | `RTL_ALT_M` 60, in meters, on Copter 4.7 and later. On 4.6 and earlier it is `RTL_ALT` 6000, in centimeters | Module 4 Lesson 3 |
+| Survey speed | `WP_SPD` 5 (m/s), so the aircraft resumes at survey speed after a Brake pause. The default is 10 | Module 4 Lesson 3 |
+| Motor thrust scaling | `MOT_BAT_VOLT_MAX` 16.8, `MOT_BAT_VOLT_MIN` 13.2, `MOT_HOVER_LEARN` 2 | Module 4 Lesson 3 |
+| MAVLink system IDs on the Pi | The MAVProxy router runs with `--source-system=250`, the payload logger is system 1, the detector is system 2. **No program on the Pi sends heartbeats as system 255.** That is the ground station's ID, and it would hide a lost ground station link from the failsafe | Module 4 Lesson 4 |
+
+In the simulator, each SITL TCP port (5760, 5762, 5763) takes one client. Extra programs connect through a MAVProxy output.
 
 ## Numbers the lessons use
 

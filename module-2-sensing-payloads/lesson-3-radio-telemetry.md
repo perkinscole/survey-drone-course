@@ -180,4 +180,4 @@ One way it could be better: the formal test comes late, in a chamber, on finishe
 - [FAA: Remote ID](https://www.faa.gov/uas/getting_started/remote_id)
 - RTCA DO-160, Environmental Conditions and Test Procedures for Airborne Equipment (sold by [RTCA](https://www.rtca.org/))
 
-Items not checked against the maker's page are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The facts in this session were checked at their sources on 2026-12-06. What was confirmed and the few items still open are in [TO-VERIFY.md](TO-VERIFY.md).

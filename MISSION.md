@@ -21,7 +21,7 @@ Signs of current use that show in photos: a food cache (a pile of cut branches i
 
 ## Budget
 
-**Ceiling: $1,800** for parts, tools and fees, the top of the estimate in the spec. PARTS.md is priced against it.
+**Ceiling: $1,800** for parts, tools and fees, the top of the estimate in the spec. PARTS.md is priced against it. On 2026-12-06 its expected total was **$1,839.19, which is $39.19 over**, and most prices in it are estimates. Whether to cut, borrow or raise the ceiling is your decision. See the top of [PARTS.md](PARTS.md).
 
 ## Mission requirements
 

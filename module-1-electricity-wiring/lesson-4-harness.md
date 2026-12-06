@@ -7,7 +7,7 @@
 **You need**
 
 - Your schematic, wire list and printed `m1-harness-check-sheet.md`
-- Crimp tool, strippers, side cutters, soldering iron, solder, flux, heat shrink, labels, cable ties, glasses
+- Ratcheting crimp tool, strippers, side cutters, soldering iron, solder, heat shrink, a fine marker for labels (written on yellow heat shrink or masking tape), cable ties, glasses
 - 0.1 inch housings (one 1 x 6, three 1 x 1) and female contacts. JST-GH pre-crimped leads and two 6 position housings
 - 22 AWG and 28 AWG wire. The BEC assembly from Build Session A. ExpressLRS receiver. Raspberry Pi
 - Multimeter, T1, R-LOAD, R-TEST (10 kilohm), jumper wires, 2 positions of terminal strip for T2
@@ -68,7 +68,7 @@ The JST-GH contact is tiny, is listed for 30 to 26 AWG wire and is made for mach
 3. Then add water until it fails. Weigh the bag. Write the mass and where it failed.
 4. Test two samples of each gauge. Keep the third as your reference sample in a labeled bag.
 
-These hold values are this course's working numbers for hobby contacts and a pliers-style tool. NASA-STD-8739.4A table 12-1 sets the aerospace minimum at 22 newtons (about 2.2 kg) for 28 AWG and 57 newtons (about 5.8 kg) for 22 AWG. Write beside each failure mass whether it reached the NASA figure. If a sample fails the hold test, change one thing (die, strip length, squeeze) and make three more before you touch a flight wire.
+These hold values are this course's working numbers for hobby contacts crimped with the hobby ratcheting tool in PARTS.md. NASA-STD-8739.4A table 12-1 sets the aerospace minimum at 22 newtons (about 2.2 kg) for 28 AWG and 57 newtons (about 5.8 kg) for 22 AWG. Write beside each failure mass whether it reached the NASA figure. If a sample fails the hold test, change one thing (die, strip length, squeeze) and make three more before you touch a flight wire.
 
 ## 4. Build task (35 min)
 
@@ -147,7 +147,7 @@ Paste [tutor/lesson-4.md](tutor/lesson-4.md) into an AI assistant with photos of
 
 ## 6. Industry note (5 min)
 
-NASA-STD-8739.4A is NASA's workmanship standard for crimping, cables and harnesses. It calls for full-cycle ratcheting crimp tools, which cannot be released until the squeeze is complete, and for pull tests on sample crimps to verify the tool and contact combination. It asks for three samples when a crimp tool setting is being chosen. FAA AC 43.13-1B chapter 11 gives the aircraft maintenance view of routing, clamping and protecting wire. Your pliers-style crimp tool is not full-cycle. The inspection and the pull test are how you make up for that.
+NASA-STD-8739.4A is NASA's workmanship standard for crimping, cables and harnesses. It calls for full-cycle ratcheting crimp tools, which cannot be released until the squeeze is complete, and for pull tests on sample crimps to verify the tool and contact combination. It asks for three samples when a crimp tool setting is being chosen. FAA AC 43.13-1B chapter 11 gives the aircraft maintenance view of routing, clamping and protecting wire. Your crimp tool ratchets, but it is a hobby tool with no calibration record, and open-barrel hobby contacts are outside what the standard covers. The inspection and the pull test are how you make up for that.
 
 **Could be better:** a pull test destroys a few samples and says nothing direct about the crimps that fly. Production lines fit crimp force monitors that record the force curve of every single crimp and reject one that departs from a good reference. That is a check on each flight part with no damage. For hand tools the gap is still open. A bench-scale version, a load cell under the tool, is within reach of the thrust stand parts you build in Module 3.
 

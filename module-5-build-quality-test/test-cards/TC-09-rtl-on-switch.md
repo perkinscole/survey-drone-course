@@ -19,7 +19,7 @@ When the pilot selects return to launch (RTL), does the aircraft climb, come hom
 | --- | --- |
 | Takeoff weight (from weight and balance sheet) | ______ g |
 | Firmware | ArduPilot Copter ______ |
-| Parameter file | Baseline ______ . Changes for this card: none. Write down the RTL altitude from your parameters: ______ m |
+| Parameter file | Baseline ______ . Changes for this card: none. Write down the RTL altitude from your parameters (`RTL_ALT_M`, in meters, on Copter 4.7 and later. `RTL_ALT`, in centimeters, on 4.6 and earlier): ______ m |
 | Battery ID and starting voltage | ______ , ______ V |
 | Payload | ______ |
 

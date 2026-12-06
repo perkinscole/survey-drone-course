@@ -10,16 +10,18 @@ This repository was built from the course spec "Building Machines That Sense, De
 2. Read [AIRCRAFT.md](AIRCRAFT.md). It defines the aircraft, the names of its parts and wires, and the numbers the lessons use.
 3. Approve [PARTS.md](PARTS.md) before you order anything.
 4. Read [SAFETY.md](SAFETY.md). Every lesson with power or flight starts with its short check.
-5. Read [VERIFY-FIRST.md](VERIFY-FIRST.md). It lists what to confirm before you order, wire, power up and fly.
+5. Read [VERIFY-FIRST.md](VERIFY-FIRST.md). It says what was checked against official sources, what was not, and which lesson steps cover the gaps.
 6. Do [Module 0](module-0-setup/README.md).
 
 ## Before you trust this course
 
-The writers of this course could not open official FAA, NASA, ArduPilot or manufacturer web pages. They worked from web search summaries, source files on GitHub and memory. So rules, parameter names, prices and pinouts in the lessons may be wrong or out of date.
+On 2026-12-06 the course was checked against official sources and corrected: the regulations in the eCFR and FAA pages, the ArduPilot documentation and Copter 4.7.3 source code, Holybro and Raspberry Pi documentation, NASA standards, and the seller pages that could be opened.
 
-- Each module has a `TO-VERIFY.md` that lists what was not checked and where to check it. [faa-study/](faa-study/TO-VERIFY.md) has one too. [PARTS.md](PARTS.md) says the same about every price.
-- [VERIFY-FIRST.md](VERIFY-FIRST.md) is the short list: the items that could damage parts, break a rule, hurt someone or waste money, in the order you meet them.
-- **Confirm every pinout on the manufacturer's own page before you connect anything.** A wrong pinout destroys parts.
+Not everything could be checked. 40 of the 59 prices in [PARTS.md](PARTS.md) are estimates, Massachusetts land rules were not read at the source, and no code has run on the real aircraft, a Raspberry Pi or the ArduPilot simulator.
+
+- [VERIFY-FIRST.md](VERIFY-FIRST.md) gives the counts by area, the open items that matter for safety or money, and the lesson step that covers each one by a measurement, a label read or a ground test.
+- Each module has a `TO-VERIFY.md` with the full record. [faa-study/](faa-study/TO-VERIFY.md) has one too.
+- **Do the measurement steps before you connect anything.** A pinout in a lesson is confirmed for the part the course names. The part in your hand may differ.
 
 ## Schedule
 

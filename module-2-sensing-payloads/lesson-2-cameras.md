@@ -173,4 +173,4 @@ One way it could be better: the chart test is usually done on the bare camera, o
 - [A drone thermal survey study of forest wildlife in the journal Biodiversity and Conservation](https://link.springer.com/article/10.1007/s10531-022-02483-w) (animals stood out at night and early morning when the canopy was cool, and were hard to detect by midday)
 - ISO 12233, Photography: electronic still picture imaging, resolution and spatial frequency responses (find the current edition at [iso.org](https://www.iso.org/))
 
-Items not checked against the maker's page, including the thermal prices, are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The facts in this session were checked at their sources on 2026-12-06. What was confirmed and the few items still open are in [TO-VERIFY.md](TO-VERIFY.md). The thermal prices are among the open items.

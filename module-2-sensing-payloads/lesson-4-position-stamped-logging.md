@@ -181,7 +181,7 @@ One way it could be better: an ICD is a document, and documents drift from the c
 
 - [ArduPilot: Communicating with Raspberry Pi via MAVLink](https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html) (TELEM2 to the Pi's ground, TX and RX pins. `SERIAL2_PROTOCOL` 2, `SERIAL2_BAUD` 921. `/dev/serial0`. Not powering the Pi from the TELEM port)
 - [ArduPilot: Requesting data from the autopilot](https://ardupilot.org/dev/docs/mavlink-requesting-data.html) (`MAV_CMD_SET_MESSAGE_INTERVAL`, command 511, interval in microseconds. Stream rate parameters renamed from `SRn_` to `MAVn_` in ArduPilot 4.7)
-- [ArduPilot Copter: complete parameter list](https://ardupilot.org/copter/docs/parameters.html) (`SERIAL2_PROTOCOL`, `SERIAL2_BAUD`)
+- [ArduPilot Copter 4.7.3: complete parameter list](https://ardupilot.org/copter/docs/parameters-Copter-stable-V4.7.3.html) (`SERIAL2_PROTOCOL`, `SERIAL2_BAUD`)
 - [Raspberry Pi: Configuration, serial port and UARTs](https://www.raspberrypi.com/documentation/computers/configuration.html) (`raspi-config` Interface Options, I6 Serial Port. Primary UART on GPIO 14, pin 8, and GPIO 15, pin 10. Mini UART on the Pi 4. `/dev/serial0`. 3.3 V only)
 - [Raspberry Pi: GPIO and the 40 pin header](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) (pin functions, 5 V power pins, 3.3 V logic warning, power supply requirements)
 - [Raspberry Pi: Using Python, virtual environments](https://www.raspberrypi.com/documentation/computers/os.html) (`venv`, `--system-site-packages`)

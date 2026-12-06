@@ -57,23 +57,22 @@ From [PARTS.md](../PARTS.md):
 - Multimeter with DC volts, ohms, continuity and a 10 A DC range. Cell checker. Smoke stopper. Balance charger, metal box, sand bucket.
 - Holybro X500 V2 ARF kit: PDB and the four ESCs. Pixhawk 6C set: Pixhawk, PM02, cables.
 - One 4S 5000 mAh pack (two if you have them). 5 V BEC. Raspberry Pi 4. ExpressLRS receiver.
-- Wire: 20 AWG red and black, 28 AWG in four colors. JST-GH pre-crimped leads and 6 position housings. 0.1 inch housings and female contacts.
-- Inline mini blade fuse holders (2) and 3 A fuses. XT30 connectors. Heat shrink. Wire labels.
-- Crimp tool, wire strippers, side cutters, soldering iron, solder, flux, safety glasses. A heat source for heat shrink (a heat gun, or the side of the iron barrel).
-- Breadboard jumper wires (male to male). PARTS.md orders these for Module 3. Bring them forward.
+- Wire: 20 AWG red and black, 22 AWG red and black, and the 28 AWG ribbon (ten black wires that peel apart). JST-GH pre-crimped leads and 6 position housings. 0.1 inch housings and female contacts. Where a lesson names a wire color you do not have, shrink a colored band from the heat shrink kit on both ends.
+- Inline mini blade fuse holders (2) and 3 A fuses. XT30 connectors. Heat shrink. For wire labels, write on a yellow heat shrink sleeve with a fine marker before you shrink it, or use masking tape and a pen.
+- The 10 ohm 10 W resistor (R-LOAD), the 10 kilohm resistors (R-TEST) and three 4 position screw terminal blocks. Together the blocks give the 10 positions that T1 (6), T2 (2) and R-LOAD (2) need.
+- The ratcheting crimp tool, wire strippers, the soldering iron with its stand, rosin core solder, safety glasses. PARTS.md buys no separate flux: the solder carries its own. Side cutters and small pliers are on the "assumed owned" list. A heat source for heat shrink (a heat gun, or the side of the iron barrel).
+- Jumper wires (male to male). They are in the first order.
 
-**Not in PARTS.md when this module was written. Add them, about $15 in total:**
+**Not bought. Use what you own** (PARTS.md lists these under "Use what you own"):
 
 | Item | Used for |
 | --- | --- |
-| Resistor, 10 ohm, 10 W, wirewound | R-LOAD |
-| Screw terminal strip, 12 position, the kind you cut to length | T1 (6 positions), T2 (2), R-LOAD (2) |
-| Wire, 22 AWG stranded, red and black, 1 m each | W2 load leg |
-| Small cable ties or lacing cord | Strain relief |
+| Small cable ties (zip ties, 100 mm) | Strain relief |
 | Two 1 liter bottles and a carrier bag | Pull test weights |
-| Resistor, 10 kilohm, any wattage | Telling a driven signal pin from a pulled-up one (Lesson 4, Build Session B) |
+| A kitchen scale or measuring jug | Weighing the pull test bag |
+| A magnifier or your phone camera | Reading pad names and inspecting crimps |
 
-The 22 AWG wire is the thickest that common 0.1 inch contacts accept. Confirm the range on your contact's datasheet. If you skip it, 28 AWG is allowed for the W2 load leg only if the Lesson 4 voltage measurement passes.
+The 22 AWG wire is the thickest that common 0.1 inch contacts accept, and it is inside the crimp tool's 18 to 28 AWG range. If a 22 AWG wire will not sit in your contact, 28 AWG is allowed for the W2 load leg only if the Lesson 4 voltage measurement passes.
 
 ## Before the first session
 

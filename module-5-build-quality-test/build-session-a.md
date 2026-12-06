@@ -10,7 +10,7 @@
 - Props fitted for the inspection (the checklist inspects them). **No battery connected at any time in this session**
 - Laptop, USB cable, the saved parameter baseline from Module 4
 - [templates/inspection-checklist.md](templates/inspection-checklist.md) Part A, copied to `build-record/inspections/YYYY-MM-DD-preflight-fault-hunt.md`
-- Two red tags, an envelope, a die or `python3`, hex drivers, torque arm, stripe paint, phone camera
+- Two red tags, an envelope, a die or `python3`, hex keys or drivers, the torque arm (hex key, ruler and load cell from Lesson 2), stripe paint, phone camera
 
 > **Safety check.** Do the power check in [SAFETY.md](../SAFETY.md) before connecting a battery. Props off.
 

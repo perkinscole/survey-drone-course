@@ -7,7 +7,7 @@
 **You need:**
 
 - Everything on the kit list in [templates/go-no-go.md](templates/go-no-go.md), packed the night before
-- The **signed** survey protocol, the written site permission, your remote pilot certificate and the registration
+- The **signed** survey protocol, the written site permission, your remote pilot certificate, photo identification and the registration
 - `site.waypoints` from Lesson 1, flown in SITL, and its expected numbers on the go or no-go sheet
 - A passed rehearsal from Lesson 2
 - Your observer. If the biologist can come, they are the observer for wildlife

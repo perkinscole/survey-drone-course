@@ -71,7 +71,7 @@ scp ../build-artifacts/aarch64-clang-linux/PayloadDeployment/bin/PayloadDeployme
 ### Step 3. Run on the aircraft, on the bench (15 min)
 
 1. On the Pi, connect your Module 2 `PiCamera` in `camera_helper.py` (the `TODO(learner)`).
-2. **Stop the Python logger service.** Only one program can read the serial port. Check with the service command from Module 2.
+2. **Stop the Python logger service.** Only one program can read the serial port. Check with the service command from Module 2. If you installed the MAVLink router in Module 4 Lesson 4, it is the program holding `/dev/serial0`: stop it too with `sudo systemctl stop mavlink-share`.
 3. Power check. Props off. Battery on, through the smoke stopper if anything was unplugged since last time.
 4. On the laptop, start the ground system without a local program, using the dictionary from the Pi build:
 
@@ -88,7 +88,7 @@ fprime-gds -n --dictionary ../build-artifacts/aarch64-clang-linux/PayloadDeploym
 1. Outdoors, lay the 50 m tape straight. Stakes at 0 m and 50 m.
 2. **Predict** the photo count for 50 m at your trigger distance, counting the first one.
 3. Pass 1, F Prime: `START_SURVEY` at the 0 m stake, carry the aircraft at a steady walk along the tape, camera down, `STOP_SURVEY` at 50 m. Copy the CSV off the Pi.
-4. Battery stays on. Stop the deployment, start the Python logger. Pass 2: the same walk, same direction, same pace.
+4. Battery stays on. Stop the deployment, start the Python logger (and `mavlink-share` first, if the logger reads the link through the router). Pass 2: the same walk, same direction, same pace.
 5. Battery off. Copy the Python CSV off the Pi.
 6. Compare:
 
@@ -98,7 +98,7 @@ python3 module-7-nasa-practice/code/tools/compare_logs.py python_walk.csv fprime
 
 These are two walks, not one, so compare counts and spacing only. Then look at three photos from each pass to confirm the tape is in them and they are sharp.
 
-7. Restart the Python logger service if it is what flies the next survey. Decide that deliberately and write it down: which logger is the flight configuration.
+7. Restart the Python logger service, and the `mavlink-share` router if you use it, if that is what flies the next survey. Your F Prime deployment must not send heartbeats as MAVLink system 255, the ground station's ID: that would hide a lost ground station link from the failsafe. Decide that deliberately and write it down: which logger is the flight configuration.
 
 ### Close the matrix (5 min)
 

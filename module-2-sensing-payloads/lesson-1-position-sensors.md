@@ -88,7 +88,7 @@ Two things go into the build record today: the autopilot port settings for the p
 
 ### Step 1: firmware and the TELEM2 port (10 min)
 
-1. If the autopilot is not running ArduPilot Copter, load the current stable release. In Mission Planner: **Setup**, **Install Firmware**, pick the quadcopter icon, and follow the prompts until it says the upload is done. Frame setup and calibration are Module 4. Do not do them now.
+1. Holybro ships the Pixhawk 6C with PX4 firmware, so unless you have already loaded ArduPilot Copter, load the current stable release now (Copter 4.7.3 on 2026-12-06). In Mission Planner: **Setup**, **Install Firmware**, pick the quadcopter icon, and follow the prompts until it says the upload is done. Frame setup and calibration are Module 4. Do not do them now.
 2. Connect, and open the full parameter list.
 3. Set these two parameters, then write them to the autopilot:
 
@@ -159,7 +159,7 @@ One way it could be better: many records hold only "pass" and a date. The raw da
 
 - [ArduPilot: Extended Kalman Filter overview](https://ardupilot.org/copter/docs/common-apm-navigation-extended-kalman-filter-overview.html) (EKF3 is the default estimator and what it fuses)
 - [ArduPilot: Communicating with Raspberry Pi via MAVLink](https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html) (`SERIAL2_PROTOCOL` = 2, `SERIAL2_BAUD` = 921)
-- [ArduPilot Copter: complete parameter list](https://ardupilot.org/copter/docs/parameters.html) (`SERIAL2_PROTOCOL`, `SERIAL2_BAUD` values)
+- [ArduPilot Copter 4.7.3: complete parameter list](https://ardupilot.org/copter/docs/parameters-Copter-stable-V4.7.3.html) (`SERIAL2_PROTOCOL`, `SERIAL2_BAUD` values)
 - [ArduPilot: Pixhawk 6C](https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html) (SERIAL2 is TELEM2)
 - [ArduPilot: Loading firmware](https://ardupilot.org/copter/docs/common-loading-firmware-onto-pixhawk.html)
 - [Mission Planner: Flight Data screen](https://ardupilot.org/planner/docs/mission-planner-flight-data.html) (Status tab)
@@ -167,4 +167,4 @@ One way it could be better: many records hold only "pass" and a date. The raw da
 - [GPS.gov: GPS accuracy](https://www.gps.gov/systems/gps/performance/accuracy/)
 - [ISO/IEC 17025, General requirements for the competence of testing and calibration laboratories](https://www.iso.org/standard/66912.html)
 
-Items not checked against the maker's page are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The facts in this session were checked at their sources on 2026-12-06. What was confirmed and the few items still open are in [TO-VERIFY.md](TO-VERIFY.md).

@@ -145,4 +145,4 @@ One way it could be better: fault reports usually record the cause and the fix, 
 - [Raspberry Pi: Configuration, serial port and UARTs](https://www.raspberrypi.com/documentation/computers/configuration.html)
 - [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
 
-Items not checked against the maker's page are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The facts in this session were checked at their sources on 2026-12-06. What was confirmed and the few items still open are in [TO-VERIFY.md](TO-VERIFY.md).

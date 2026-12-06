@@ -67,4 +67,4 @@ The mission stays a placeholder until a biologist, land trust or agency answers.
 - [tutor/setup.md](tutor/setup.md): tutor prompt for the diagnostic conversation
 - [diagrams/bench-layout.svg](diagrams/bench-layout.svg): bench plan
 - [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md): photos to take
-- [TO-VERIFY.md](TO-VERIFY.md): claims in this module that were not checked against a source
+- [TO-VERIFY.md](TO-VERIFY.md): what was checked at its source on 2026-12-06, what was corrected, and what is still open, with the lesson step that covers each open item

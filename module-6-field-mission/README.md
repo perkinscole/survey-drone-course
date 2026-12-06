@@ -35,12 +35,10 @@ Weather decides the calendar. Lessons 3 and 4 can run before Build Session A on 
 
 ## Tools and parts
 
-Nothing new is added to the aircraft. Field items beyond what you already have:
+Nothing new is added to the aircraft. Field items:
 
-- Insulated cooler that holds the metal battery box, hand warmers, thermometer
-- Wind meter (handheld anemometer)
-- Binoculars
-- Takeoff pad, four cones or stakes
+- Bought in [PARTS.md](../PARTS.md), order 4: the wind meter (handheld anemometer), the brown tarp and stakes, pack B. The spare propellers come from order 3.
+- Not bought. PARTS.md lists these under "Use what you own", with a price if you have to buy one: an insulated cooler that holds the metal battery box, a thermometer, hand warmers, a first aid kit, four cones or stakes, a takeoff pad (a doormat or a square of plywood), binoculars (borrow).
 - Two phones or radios for pilot and observer
 - A phone app that displays Remote ID broadcasts
 - First aid kit
@@ -63,7 +61,7 @@ Check [PARTS.md](../PARTS.md) for which of these are already on the list. Anythi
 | `tutor/` | One tutor prompt per lesson |
 | `diagrams/` | SVG diagrams used by the lessons |
 | `PHOTOS-NEEDED.md` | Shot list |
-| `TO-VERIFY.md` | Claims the author could not check against the source page |
+| `TO-VERIFY.md` | What was checked at its source on 2026-12-06, what was corrected, and what is still open |
 
 ## Definition of done for the module
 

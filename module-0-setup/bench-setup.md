@@ -14,7 +14,7 @@ Nothing is powered in this session.
 | --- | --- | --- |
 | A. Clean zone | Laptop, drawings, the build record, reading | Soldering, cutting, resin, drinks next to the laptop |
 | B. Assembly zone | The aircraft sits here on a work mat. Wiring, fitting, measuring | Charging a battery |
-| C. Soldering zone | Soldering iron in its stand on a heat-proof surface, fan, solder, flux | Anything that burns within reach of the iron. Loose parts bags |
+| C. Soldering zone | Soldering iron in its stand on a heat-proof surface, fan, solder | Anything that burns within reach of the iron. Loose parts bags |
 | D. Battery station | Charging and storing the lithium packs, in the metal box | Anything else. Nothing is stored on or around it |
 
 Keep the zones in this order so that fumes and hot tools are farthest from the laptop and nearest the window.

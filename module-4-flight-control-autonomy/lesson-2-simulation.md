@@ -143,7 +143,7 @@ Fly the survey in simulation with the payload attached.
    | `inject_failure`: `none of [...] exist` | That `SIM_` name is not in your build | `param show SIM_*`, add the name to `CANDIDATES` |
    | `detector.companion` (Lesson 4) never pauses | Channel 8 is low, or it stood down | `rc 8 2000` before takeoff. Read `events.csv` for STAND DOWN |
 
-   Write every failure and its fix in [TO-VERIFY.md](TO-VERIFY.md) under "Not done at all". When a script and SITL disagree, SITL is right.
+   Write every failure and its fix in [TO-VERIFY.md](TO-VERIFY.md) under "Still unverified". When a script and SITL disagree, SITL is right.
 
 2. **Compare with MR-7.** MR-7 allows 12 minutes. The flight lines alone are 2,700 m, which is 9 minutes at 5 m/s before any climb, transit, turn or landing. Your SITL time will be over the limit. This is why MR-4 is set at 3 hectares per flight: a 6 hectare box, MR-5, MR-7 and the 5 m/s survey speed do not all fit in one flight. You do not get to relax a requirement on your own. Record the 6 hectare time in `build-record/mission/` as the evidence, and plan a 6 hectare site as **two flights of 3 hectares each**. The speed option (faster flight, shorter photo interval) needs Module 2's measured camera cycle time and Module 3's measured endurance, and goes to the Module 5 requirements review.
 

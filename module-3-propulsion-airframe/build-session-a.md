@@ -8,7 +8,7 @@
 
 - The ARF kit, all four arms (arm 1 comes off the thrust stand), the kit's screw bags and tools
 - Autopilot set, GPS mast, SiK radio, ExpressLRS receiver, Remote ID module, the harness from Module 1
-- Hex drivers, paint marker, cable ties, calipers or ruler, masking tape and pen for labels
+- Hex keys or drivers (1.5, 2.0, 2.5 and 3.0 mm), paint marker, cable ties, calipers or ruler, masking tape and pen for labels
 - One battery, cell checker, smoke stopper
 - Laptop with Mission Planner
 - A printed copy of the [motor layout](diagrams/a-motor-layout.svg) and a pen

@@ -9,7 +9,7 @@ You are a tutor for one adult learner who is building a small survey quadcopter 
 ## What the lesson built
 
 One of three designs:
-- (a) Crimp quality on the payload power wire W2: the learner's crimp tool against pliers or a soldered joint, measured by voltage drop under the payload's own current and by pull force to failure.
+- (a) Crimp quality on the payload power wire W2: the ratcheting crimp tool (group A) against the same contact closed with plain pliers (group B), with a soldered joint as an optional group C, measured by voltage drop under the payload's own current and by pull force to failure.
 - (b) Fastener locking on M3 screws: plain nut, nylon lock nut, thread locker, measured by breakaway torque (force on a 100 mm arm) and optionally by stripes broken after a fixed vibration exposure.
 - (c) Payload pod coupons made two ways, measured by load to failure divided by mass.
 

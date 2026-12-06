@@ -1,73 +1,64 @@
-# Verify first
+# What was checked and what was not
 
-The writers of this course could not open official FAA, NASA, ArduPilot or manufacturer pages. This is the short list of unchecked items that could damage parts, break a rule, hurt someone or waste money. It is ordered by when you need each one.
+This page is a status report, not a task list. On 2026-12-06 the course was checked against official sources, module by module, and the lessons were corrected. You are not expected to repeat that research. Where something could not be checked, the lessons cover it with a measurement, a label you read, or a ground test. This page tells you which steps those are, so you know not to skip them.
 
-Tick a box only after you have read the official page or taken the measurement yourself. If what you find differs from the course, fix the lesson and note it in [BUILD_LOG.md](BUILD_LOG.md). The full lists are in [PARTS.md](PARTS.md) and in each module's `TO-VERIFY.md`.
+The full record is in each module's `TO-VERIFY.md`, in [faa-study/TO-VERIFY.md](faa-study/TO-VERIFY.md) and in [PARTS.md](PARTS.md).
 
-## Before ordering parts
+## Counts by area
 
-- [ ] No price, stock level or part number in the parts list was checked on a product page. Open every link first. The list is already over the $1,800 ceiling. See [PARTS.md](PARTS.md).
-- [ ] Buy the Holybro X500 V2 **ARF Kit**, not the bare Frame Kit. The Frame Kit has no motors or ESCs. Read the motor label when it arrives: it should say 920 KV. See [PARTS.md](PARTS.md) and [module-3-propulsion-airframe/TO-VERIFY.md](module-3-propulsion-airframe/TO-VERIFY.md).
-- [ ] Check that the Pixhawk 6C set with the PM02 power module and M10 GPS can still be bought. If it cannot, AIRCRAFT.md needs a new autopilot before Module 1. See [PARTS.md](PARTS.md).
-- [ ] Look up the Remote ID module on the FAA Declaration of Compliance list by maker and model, before you buy and again before you register. A module that is not on the list does not make the aircraft legal. See [PARTS.md](PARTS.md) and [module-0-setup/TO-VERIFY.md](module-0-setup/TO-VERIFY.md).
-- [ ] Confirm the PM02 input range covers a 4S pack (16.8 V full), and that its connector is XT60. See [PARTS.md](PARTS.md).
-- [ ] Confirm the 5 V regulator (BEC) accepts 16.8 V in and gives 3 A continuous out. Check any substitute for both. See [PARTS.md](PARTS.md).
-- [ ] If you cannot find a 4S 5000 mAh XT60 pack and buy a different capacity, the 1C charge current in SAFETY.md and the 1,500 mAh reserve in Module 4 change with it. See [PARTS.md](PARTS.md).
-- [ ] Stay with the Raspberry Pi 4. A Pi 5 needs a different camera cable and more current than W2 is sized for. See [PARTS.md](PARTS.md).
-- [ ] Confirm the JST-GH housing part numbers, and that your 28 AWG wire fits the contact. The course uses factory-crimped leads to avoid this. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] The torque driver range in the parts list is a guess, and no maker's torque value was found. Do not buy it until you have read Module 5 Lesson 2. See [module-5-build-quality-test/TO-VERIFY.md](module-5-build-quality-test/TO-VERIFY.md).
-- [ ] The FAA test fee (about $175) and registration fee ($5) come from training sites, not the FAA. See [faa-study/TO-VERIFY.md](faa-study/TO-VERIFY.md).
-- [ ] Do not order mission-specific parts until a biologist or land manager has confirmed the mission and you know you can get permission to fly a site. See [MISSION.md](MISSION.md) and [module-0-setup/mission-brief.md](module-0-setup/mission-brief.md).
+Counts are rows in the `TO-VERIFY.md` files. One row can cover several facts.
 
-## Before Module 1 wiring
+| Area | Confirmed | Corrected | Still unverified | Sources read | Record |
+| --- | --- | --- | --- | --- | --- |
+| Parts and prices | 19 prices | Whole list rebuilt | 40 prices are estimates | Adafruit and PiShop product pages, Holybro documentation, the FAA Remote ID compliance list. Most other sellers refuse automated requests | [PARTS.md](PARTS.md) |
+| Wiring and pinouts | 50 | 16 | 43 | Holybro documentation, Raspberry Pi documentation files, ArduPilot hardware pages | Modules [1](module-1-electricity-wiring/TO-VERIFY.md), [2](module-2-sensing-payloads/TO-VERIFY.md), [3](module-3-propulsion-airframe/TO-VERIFY.md) |
+| Autopilot settings | 48 | 25 | 19 | ArduPilot documentation, the Copter 4.7.3 source code, the MAVProxy source code, the MAVLink documentation | Modules [4](module-4-flight-control-autonomy/TO-VERIFY.md), [5](module-5-build-quality-test/TO-VERIFY.md) |
+| Flight rules | 39 | 12 | 6 | The regulations as published in the eCFR, FAA pages and FAA documents | [faa-study](faa-study/TO-VERIFY.md) |
+| Field permissions and field work | 21 | 12 | 32 | FAA pages, the eCFR, OpenDroneMap documentation. The Massachusetts state website could not be opened | Modules [0](module-0-setup/TO-VERIFY.md), [6](module-6-field-mission/TO-VERIFY.md) |
+| NASA references | 33 | 19 | 12 | NASA standards and reports, the F Prime repository | Module [7](module-7-nasa-practice/TO-VERIFY.md) |
+| Code | 223 tests pass, 5 skipped | | Never run on the real hardware | Tests on a laptop only, on 2026-12-06 | See "What has never been run" below |
 
-- [ ] **Pixhawk 6C TELEM2 and TELEM3 pinouts**, and which end of the socket is pin 1, on Holybro's pinout page. The course assumes pin 1 is 5 V, pin 2 TX, pin 3 RX, pin 6 ground, and that TELEM3 matches TELEM2. Nobody opened the page. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md) and [Lesson 3](module-1-electricity-wiring/lesson-3-schematics.md).
-- [ ] **Raspberry Pi header**: pins 2 and 4 are 5 V, pins 6 and 14 are ground, pin 8 is TXD, pin 10 is RXD, and no GPIO pin tolerates 5 V. Check the diagram on raspberrypi.com with the board in your hand. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] **W3 carries no 5 V wire.** The Pi's 5 V pin and the Pixhawk's 5 V pin must never be joined. See [AIRCRAFT.md](AIRCRAFT.md) and [Module 2 Lesson 4](module-2-sensing-payloads/lesson-4-position-stamped-logging.md).
-- [ ] **ExpressLRS receiver pads**: names, order, that it runs from 5 V and that its serial pins are 3.3 V. Pad order differs between models. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] **BEC pads and output voltage** on the maker's page. Measure the output before the Pi is ever connected to it. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] **Where W2 taps the power distribution board.** AIRCRAFT.md leaves it open. You find it on the board in [Build Session A](module-1-electricity-wiring/build-session-a.md) and record it.
-- [ ] The fuse and its holder are rated 32 V DC or more, and the fuse is 3 A. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] The 0.1 inch contacts on the Pi plug are rated for the current W2 puts through one contact (about 1.3 A in the course sums). See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] The crimp pull-test values in Lesson 4 are course numbers, not from a standard. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
+The settings the lessons rely on are in one table in [AIRCRAFT.md](AIRCRAFT.md), with the firmware version they were read for (ArduPilot Copter 4.7.3).
 
-## Before first power-up
+## Could not be checked, and matters for safety or money
 
-- [ ] Charger set to LiPo, 4S, 1C or less, balance lead connected, pack in the metal box. See [SAFETY.md](SAFETY.md).
-- [ ] The smoke stopper is in line, and you know how it behaves with your loads. Its behavior was not checked on a product page. See [module-1-electricity-wiring/TO-VERIFY.md](module-1-electricity-wiring/TO-VERIFY.md).
-- [ ] The power module settings in Module 4 Lesson 1 (`BATT_VOLT_MULT` 18.182, `BATT_AMP_PERVLT` 36.364) are sample values. Confirm them for the PM02, then compare the reading with your multimeter. Every battery failsafe depends on this reading. See [module-4-flight-control-autonomy/TO-VERIFY.md](module-4-flight-control-autonomy/TO-VERIFY.md).
-- [ ] On the ArduPilot Pixhawk 6C page: TELEM3 is SERIAL5, and `SERIAL5_PROTOCOL` 23 is the setting for the receiver. Forum posts disagree on the port. See [PARTS.md](PARTS.md) and [module-4-flight-control-autonomy/TO-VERIFY.md](module-4-flight-control-autonomy/TO-VERIFY.md).
-- [ ] Thrust stand: the Pico pin numbers were written from memory, and the code was never run on a Pico. Check the official pinout before wiring. See [module-3-propulsion-airframe/TO-VERIFY.md](module-3-propulsion-airframe/TO-VERIFY.md) and [the code README](module-3-propulsion-airframe/code/README.md).
-- [ ] Thrust stand: the 2 m distance and the 12 mm plywood shield are course choices, not from a standard. A propeller at full throttle can injure you. Treat them as a minimum. See [module-3-propulsion-airframe/TO-VERIFY.md](module-3-propulsion-airframe/TO-VERIFY.md).
-- [ ] Whether the kit ESCs need calibration before motor test percentages mean the same on all four motors. See [module-3-propulsion-airframe/TO-VERIFY.md](module-3-propulsion-airframe/TO-VERIFY.md).
-- [ ] No published torque value was found for the frame or motor screws, and how the kit propellers lock on was not confirmed. See [module-5-build-quality-test/TO-VERIFY.md](module-5-build-quality-test/TO-VERIFY.md).
+Each row names the step that covers it. Do that step with care and write the result in your build record.
 
-## Before first flight
+| What could not be checked | Why it matters | The step that covers it |
+| --- | --- | --- |
+| Prices of the two Holybro boxes (frame kit, Pixhawk 6C set). The seller pages refuse automated requests | They are over a third of the budget | Order 1 in [PARTS.md](PARTS.md): price these two first. The reserve list there says when to stop (the two together above $505) |
+| Pad names, pad order and supply voltage of your ExpressLRS receiver | Pad order differs between models. A wrong wire can destroy the receiver | [Module 1 Lesson 3](module-1-electricity-wiring/lesson-3-schematics.md), bench demo step 7: read the pads with a magnifier before you draw W8 |
+| BEC pad names and its real output voltage | The BEC feeds the Pi. Too many volts destroys it | [Module 1 Build Session A](module-1-electricity-wiring/build-session-a.md): measure node N7 before the Pi is ever connected |
+| Which contact of the spare XT30 socket is plus | Reversed power destroys the BEC | [Module 1 Build Session A](module-1-electricity-wiring/build-session-a.md): the continuity check before you solder W2-P1 |
+| Voltage rating of the fuse and holder you receive | A fuse rated too low can fail to open safely | [Module 1 Lesson 2](module-1-electricity-wiring/lesson-2-power-and-batteries.md): read the rating on the fuse or its packet (32 V DC or more) |
+| How the smoke stopper behaves with your loads | It is your protection at every first power-up | [Module 1 Build Session A](module-1-electricity-wiring/build-session-a.md): the N1 and N2 readings |
+| That plug P-PI sits on the right Pi header pins | One pin off puts 5 V on a signal pin | [Module 2 Build Session A](module-2-sensing-payloads/build-session-a.md), step 1: the continuity check with the battery off |
+| Motor KV and ESC type of the kit you receive | Thrust, current and flight time sums all assume 920 KV | [Module 3 Lesson 2](module-3-propulsion-airframe/lesson-2-thrust-stand.md): read the motor label. [Module 4 Lesson 1](module-4-flight-control-autonomy/lesson-1-autopilot-setup.md): read the ESC label |
+| Load cell hole and thread sizes | Wrong bolts cost a second order | [Module 3 Lesson 2](module-3-propulsion-airframe/lesson-2-thrust-stand.md): measure the holes before you buy bolts |
+| The 2 m distance and 12 mm plywood shield at the thrust stand | A propeller at full throttle can injure you. These are course choices, not from a standard | [Module 3 Lesson 2](module-3-propulsion-airframe/lesson-2-thrust-stand.md): treat both as a minimum |
+| Thrust stand code on a real Pico | A dead readout wastes a session | [Module 3 Lesson 2](module-3-propulsion-airframe/lesson-2-thrust-stand.md): the bench check and calibration, before any propeller is fitted |
+| Rail spacing, camera hole spacing and pod fit | A pod that does not fit wastes a print, and a loose pod can fall | [Module 3 Lesson 3](module-3-propulsion-airframe/lesson-3-structures.md): caliper measurements and the printed drill template, then a test fit |
+| The battery monitor multiplier for your PM02 | Every battery failsafe depends on this reading | [Module 4 Lesson 1](module-4-flight-control-autonomy/lesson-1-autopilot-setup.md), step 5: compare with the multimeter and correct it |
+| Whether the ground station failsafe still works with the MAVLink router on the Pi | If it does not, losing the laptop link does nothing | [Module 4 Lesson 4](module-4-flight-control-autonomy/lesson-4-onboard-autonomy.md), step 7: the timed props-off test |
+| What your receiver sends when the radio link drops | The radio failsafe depends on it | [TC-03](module-5-build-quality-test/test-cards/TC-03-failsafes-ground.md): props off, on the ground |
+| Torque for the frame and motor screws. Holybro publishes none | Loose screws shed parts. Overtight screws crush carbon | [Module 5 Lesson 2](module-5-build-quality-test/lesson-2-torque-weight-balance.md): the lever arm measurement on a spare joint |
+| Cold weather battery limits. Vendor pages could not be opened | A cold pack sags and can trigger a failsafe early | [Go or no-go sheet](module-6-field-mission/templates/go-no-go.md): pack voltage after the first hover |
+| State, town and land trust rules for the site | Flying without permission can bring a fine and loses the site | [Module 6 Lesson 1](module-6-field-mission/lesson-1-mission-planning.md): the written permission names the rule that applies |
+| The exact FAA test fee. The FAA says "approximately $175" | Small budget risk | The test center's booking screen shows it before you pay |
 
-- [ ] Every Part 107, Part 48 and Part 89 rule in the course is a paraphrase from memory or search results. Read each one on eCFR before you rely on it. See [faa-study/TO-VERIFY.md](faa-study/TO-VERIFY.md) and [faa-study/rules-for-this-mission.md](faa-study/rules-for-this-mission.md).
-- [ ] Certificate held, aircraft registered and marked, Remote ID module serial number on the registration and seen broadcasting, written permission for the field. See [SAFETY.md](SAFETY.md).
-- [ ] Failsafe parameter names and values on ardupilot.org for your firmware version: `FS_THR_ENABLE`, `FS_GCS_ENABLE`, `BATT_LOW_VOLT`, `BATT_CRT_VOLT`, `BATT_LOW_MAH`, `BATT_FS_LOW_ACT`, `BATT_FS_CRT_ACT` and the `FENCE_` set. See [module-4-flight-control-autonomy/TO-VERIFY.md](module-4-flight-control-autonomy/TO-VERIFY.md).
-- [ ] The return height parameter changed name and unit between releases (`RTL_ALT` in centimeters, `RTL_ALT_M` in meters). A wrong unit gives a return height 100 times off. See [module-5-build-quality-test/TO-VERIFY.md](module-5-build-quality-test/TO-VERIFY.md).
-- [ ] The ExpressLRS receiver's own failsafe setting: what it sends when the link drops. Prove it with the props-off ground test in [TC-03](module-5-build-quality-test/test-cards/TC-03-failsafes-ground.md).
-- [ ] The 14.4 V low battery level is a course starting value. Check it against your Module 3 thrust stand data and your first hover logs. See [Module 4 Lesson 3](module-4-flight-control-autonomy/lesson-3-tuning-failsafes.md).
-- [ ] How the fence behaves in Loiter and in AltHold on your firmware was not confirmed. See [module-5-build-quality-test/TO-VERIFY.md](module-5-build-quality-test/TO-VERIFY.md).
-- [ ] The writers never ran ArduPilot SITL. The Module 4 scripts were tested only against a stand-in autopilot. Your first SITL runs are the real test of them. See [module-4-flight-control-autonomy/TO-VERIFY.md](module-4-flight-control-autonomy/TO-VERIFY.md).
-- [ ] If the Module 4 first flights were deferred, Module 5 sets the order: M4-A is flown with TC-05, and M4-B waits until TC-10 has passed. See [the test card list](module-5-build-quality-test/test-cards/README.md).
-- [ ] The payload logger and the Module 4 detector share the autopilot link through a MAVLink router ([mavlink-share.service](module-4-flight-control-autonomy/code/deploy/mavlink-share.service)). That was tested on a laptop against a stand-in autopilot only. Prove it on the Pi with props off before you enable the detector in flight: both services running, the logger still writing rows, and the detector reporting mode switch changes. See [Module 4 Lesson 4](module-4-flight-control-autonomy/lesson-4-onboard-autonomy.md).
+## What has never been run
 
-## Before the survey
+The tests pass on a laptop. None of the following has happened yet. Your first run is the real test, so plan time for it.
 
-- [ ] The wildlife limits in MR-3 and MR-10 are placeholders written without a biologist. Get them confirmed or replaced in writing. See [MISSION.md](MISSION.md) and [Module 6 Lesson 1](module-6-field-mission/lesson-1-mission-planning.md).
-- [ ] Land rules for the site. State, town, land trust and federal rules were not looked up. The Massachusetts notes are from secondary sites that disagree. Ask the office that manages the land. See [module-6-field-mission/TO-VERIFY.md](module-6-field-mission/TO-VERIFY.md) and [module-0-setup/TO-VERIFY.md](module-0-setup/TO-VERIFY.md).
-- [ ] The safety event reporting rule (14 CFR 107.9: 10 days, and what counts) and the separate NTSB duty were not read at the source. See [module-6-field-mission/TO-VERIFY.md](module-6-field-mission/TO-VERIFY.md).
-- [ ] Airspace authorization for the site, if it is controlled airspace, through LAANC or FAADroneZone. Lead times can be long. See [faa-study/TO-VERIFY.md](faa-study/TO-VERIFY.md).
-- [ ] The cold weather battery rules come from vendor summaries. The pack limits on the go or no-go sheet (16.6 V, cells within 0.05 V) are starting values. Replace them with your Module 5 numbers. See [the go or no-go sheet](module-6-field-mission/templates/go-no-go.md).
-- [ ] The photo footprint is about 82 m x 46 m. The Module 4 grid tool plans with 81 m, rounded down, and Module 6 uses 28 m line spacing. Check the real overlap with `check_coverage.py` on the rehearsal flight before the survey. See [Module 6 Lesson 2](module-6-field-mission/lesson-2-flying-the-survey.md).
-- [ ] The payload logger writes `photos.csv`. The Module 6 scripts expect a copy named `flight.csv` with the photos in a `photos` folder. Try the copy step on the rehearsal data first. See [the Module 6 code README](module-6-field-mission/code/README.md).
+- **Module 4 scripts on ArduPilot SITL.** They were tested against a stand-in autopilot only. [Module 4 Lesson 2](module-4-flight-control-autonomy/lesson-2-simulation.md) is the first real run. The Module 2 payload logger was not run against SITL either.
+- **Anything on a Raspberry Pi, a Pixhawk or a camera.** That includes the camera code in Module 2 and the thrust stand code on the Pico.
+- **The MAVLink router service** ([mavlink-share.service](module-4-flight-control-autonomy/code/deploy/mavlink-share.service)). Its options were tried on a laptop, never on a Pi.
+- **A real flight log through `log_summary.py`.** It was tested with a made-up log. [Module 5 Lesson 3](module-5-build-quality-test/lesson-3-test-cards.md) has you compare its numbers with a log viewer on your first real log.
+- **The payload pod.** [payload_pod.scad](module-3-propulsion-airframe/cad/payload_pod.scad) has never been printed.
+- **Module 7 on the Pi.** The F Prime cross-compile was not run, and three components are designs only. Do not fly this software.
 
-## Stretch module
+## Decisions that are still yours
 
-- [ ] Which revision of NASA-STD-8739.4 is current, and its crimp pull-force and tie spacing tables. The lessons cite no clause numbers. Take acceptance numbers from the standard itself. See [module-7-nasa-practice/TO-VERIFY.md](module-7-nasa-practice/TO-VERIFY.md).
-- [ ] Never pull-test a cable that will fly. Use sample crimps only. See [Build Session 3A](module-7-nasa-practice/build-session-3a.md).
-- [ ] Nothing in Module 7 was run on a Raspberry Pi, against SITL or against a Pixhawk. Three F Prime components are designs only. Plan extra sessions and do not fly this software. See [module-7-nasa-practice/TO-VERIFY.md](module-7-nasa-practice/TO-VERIFY.md).
-- [ ] Stop the Python logger service before starting F Prime on the Pi. Start it again and run the Module 2 link check before the aircraft flies another survey. See [Build Session 4B](module-7-nasa-practice/build-session-4b.md).
+- **The research question and the wildlife limits.** MR-3 and MR-10 in [MISSION.md](MISSION.md) are placeholders written without a biologist. [The mission brief](module-0-setup/mission-brief.md) is how you get them confirmed or replaced.
+- **The site and its written permission.** That includes state and local rules, which only the office that manages the land can settle.
+- **The budget margin.** The expected total is $1,839.19, which is $39.19 over the $1,800 ceiling. The range is $1,568.76 to $2,211.13, because 40 of 59 prices are estimates. The reserve list in [PARTS.md](PARTS.md) says where to save first. It never saves on the safety rows.

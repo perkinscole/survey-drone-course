@@ -24,8 +24,8 @@ Before a survey season, an operator updates the autopilot firmware. A failsafe p
 ### Step 1. Make the simulator match the aircraft (10 min)
 
 1. Start SITL for a quadcopter at a location of your choice, the way Module 4 did.
-2. Load the failsafe and fence parameters from the real aircraft's saved parameter file. The point is to test your settings, not the defaults.
-3. Read back and write down the settings that matter today: the radio failsafe action, the battery failsafe voltages and actions, the fence type, ceiling, radius or polygon and action, and the ground station failsafe. Use the names as your Module 4 lesson gave them.
+2. Load the failsafe and fence parameters from the real aircraft's saved parameter file. The point is to test your settings, not the defaults. Then type `param set SIM_BATT_VOLTAGE 16.8` at the MAVProxy prompt. SITL's default pack is 12.6 V, which is already below your 14.4 V low level, and ArduPilot will not arm with a battery failsafe active (Module 4 Lesson 3). Repeat that line after every SITL restart.
+3. Read back and write down the settings that matter today: the radio failsafe action, the battery failsafe voltages and actions, the fence type, ceiling, radius or polygon and action, the ground station failsafe, the return height (`RTL_ALT_M`, in meters, on Copter 4.7 and later) and `WP_SPD` (5 m/s). Use the names as your Module 4 lesson gave them.
 4. In MAVProxy, list the simulation parameters you will use and confirm each exists in your version:
 
 ```

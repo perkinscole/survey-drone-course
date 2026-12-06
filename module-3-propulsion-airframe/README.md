@@ -45,9 +45,9 @@ These take clock time, not bench time. Do them between sessions.
 
 ## Tools and parts
 
-From [PARTS.md](../PARTS.md): the X500 V2 ARF kit, one battery, the digital scale (1 g steps), calipers if you have them (a steel ruler works but is slower), the thrust stand group (load cell, HX711, Pico, inline watt meter, stand hardware), filament, the fiberglass and epoxy kit, thread locker, hex drivers.
+From [PARTS.md](../PARTS.md): the X500 V2 ARF kit, one battery, the spare propellers, the thrust stand group (load cell, HX711, Pico, breadboard, inline watt meter, stand hardware), filament, the fiberglass and epoxy kit, nitrile gloves, thread locker, the hex key set, paint marker, dust mask. From the "Use what you own" list there: a digital kitchen scale with 1 g steps, and calipers if you can borrow them (a steel ruler works but is slower).
 
-Also needed, mostly household: two bench clamps, a 12 mm or thicker plywood offcut about 600 x 400 mm for the shield, a bucket of about 12 litres with a handle, a measuring jug, string, a 10 mm rod or dowel, paint marker for witness marks, cable ties, a dust mask rated N95 or FFP2 for cutting cured fiberglass.
+Also needed, mostly household: two bench clamps, a 12 mm or thicker plywood offcut about 600 x 400 mm for the shield, a bucket of about 12 litres with a handle, a measuring jug, string, a 10 mm rod or dowel, cable ties, a hand drill with bits and a fine-tooth saw.
 
 ## Code and CAD
 
@@ -67,4 +67,4 @@ All of these are in the build record, each with its number:
 7. Static load test at 2 x takeoff weight: no cracks, no joint movement, plate height back to within 1 mm.
 8. Center of gravity within 10 mm of the point where the motor diagonals cross.
 
-Things this module could not check are in [TO-VERIFY.md](TO-VERIFY.md). Photos to take are in [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md).
+[TO-VERIFY.md](TO-VERIFY.md) lists what was checked at its source on 2026-12-06, what was corrected, and what is still open, with the lesson step that covers each open item. Photos to take are in [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md).

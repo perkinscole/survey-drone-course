@@ -89,7 +89,7 @@ eCFR path check: Part 48 is in Subchapter C and Parts 89 and 107 are in Subchapt
 
 | Claim | Why | What the lesson does about it |
 | --- | --- | --- |
-| Knowledge test fee, about $175 | The FAA pages do not state a fee. The vendor's site (faa.psiexams.com) could not be opened | README step 4: read the price on the booking screen before paying |
+| The exact knowledge test fee | The FAA pages read for this folder do not state a fee. The parts check found one FAA page that does: https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate says testing centers charge "approximately $175" (read 2026-12-06). The vendor's site (faa.psiexams.com), which sets the exact figure, could not be opened | README step 4: read the price on the booking screen before paying |
 | Whether FAASafety.gov lets someone without a certificate enroll in ALC-451 or ALC-677 as a review | FAASafety.gov could not be opened | study-plan: skip the review if enrollment is refused |
 | The screens inside IACRA and FAADroneZone | Login-only sites that could not be opened. The steps are as the FAA's public pages describe them | Follow the on-screen prompts. The FAA page is linked beside each step |
 | Whether a final Part 108 rule has been published with a later effective date | federalregister.gov could not be opened | rules file: the survey does not depend on it |

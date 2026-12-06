@@ -89,4 +89,4 @@ All of these, each with its evidence in `build-record/`:
 ## Other files
 
 - [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md): the photos to take for the build record and videos.
-- [TO-VERIFY.md](TO-VERIFY.md): facts in this module that were not checked against the maker's own page. Check them before you rely on them.
+- [TO-VERIFY.md](TO-VERIFY.md): what was checked at its source on 2026-12-06, what was corrected, and what is still open, with the lesson step that covers each open item.

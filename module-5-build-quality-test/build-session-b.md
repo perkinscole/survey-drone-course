@@ -11,8 +11,8 @@
 - Transmitter, laptop with ground station and telemetry radio, USB cable or SD card reader for logs
 - Remote ID module, charged
 - The 2 m x 2 m brown tarp and four weights or stakes
-- Certificate, registration, written site permission
-- Your copies of TC-05 to TC-11, a pen, a watch, a wind meter if you have one
+- Certificate, photo identification, registration, written site permission
+- Your copies of TC-05 to TC-11, a pen, a watch, the wind meter
 - A second person as visual observer if you can get one
 
 > **Safety check.** Do the power check and the flight check in [SAFETY.md](../SAFETY.md). Props are **on** for this session. They go on at the site, after the preflight inspection, with the battery disconnected.

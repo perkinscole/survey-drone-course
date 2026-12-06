@@ -9,7 +9,7 @@
 - The lever fixture: stiff bar about 250 mm, pivot bolt, two clamps, the 5 kg load cell with its Pico readout from the Module 3 thrust stand
 - Safety glasses
 - [templates/improvement-study.md](templates/improvement-study.md) and [code/study_summary.py](code/study_summary.py)
-- For (a): 16 to 20 lengths of the W2 wire, 150 mm each, the same contacts W2 uses, your crimp tool and the alternative (pliers, or a soldering iron), multimeter, inline watt meter, the Pi as a load
+- For (a): 16 to 24 lengths of the W2 load leg wire (22 AWG), 150 mm each, the same 0.1 inch contacts W2 uses, the ratcheting crimp tool, plain pliers, the soldering iron if you add the third group, multimeter, inline watt meter, the Pi as a load
 - For (b): scrap plate, 16 to 24 M3 screws of one kind, plain nuts, nylon lock nuts, thread locker (applied a day ahead), hex key, paint marker
 - For (c): 16 to 20 printed or laid-up coupons made a day ahead, scale reading to 0.1 g if you can borrow one
 
@@ -85,8 +85,9 @@ Choose one design. Fill in the question, method and expected result in [template
 
 **Design (a): crimp quality on W2 wire.**
 
-- Groups: A is your crimp tool as used on the aircraft. B is one alternative: plain pliers, or a soldered joint with no crimp, or a ratcheting tool if yours is not one. Pick one.
-- Samples: 8 per group. Same wire, same contact lot, 150 mm long, tagged A01 to A08 and B01 to B08, made in the drawn order.
+- Groups: A is the ratcheting crimp tool, used as on the aircraft. B is the same contact closed with plain pliers. C is optional: the wire soldered to the contact with no crimp. Every tool is already on your bench. Nothing is bought for this study.
+- Samples: 8 per group. Same wire, same contact lot, 150 mm long, tagged A01 to A08 and B01 to B08 (and C01 to C08), made in the drawn order. If three groups will not fit in the session, drop C. Do not cut the group size.
+- Reference line: Table 12-1 of NASA-STD-8739.4A Change 4 gives a minimum of 57 N for a crimp on 22 AWG wire (22 N for 28 AWG, 92 N for 20 AWG). Write beside each group how many samples reached the figure for your wire. The standard's test uses a tensile machine and closed-barrel contacts, so record this as a comparison. It is not a pass against the standard.
 - Measurement 1, resistance under load: put each sample in series between the BEC and the running Pi. Read the current on the inline watt meter. Read the voltage drop from the wire, 10 mm back from the contact, to the contact body, with the multimeter on its millivolt range. Resistance = volts / amps. If your meter cannot tell samples apart at this current, write that down: it is a finding about the measurement.
 - Measurement 2, pull force: pull each sample to failure on the lever. Record the peak force and how it failed: wire pulled out, wire broke at the crimp, wire broke elsewhere, contact tore.
 - Do resistance first. Pulling destroys the sample.
@@ -130,7 +131,7 @@ After the summary, compare. Then explain aloud to the tutor prompt in [tutor/les
 
 ## 6. Industry note (5 min)
 
-Aerospace shops do not adopt a new process on one bench test. Publicly documented practice includes process qualification with defined sample sizes, workmanship standards that fix the tool and the acceptance test, and first article inspection when a process changes. NASA's workmanship standard for crimping and harnesses, NASA-STD-8739.4, is a public example: it specifies the type of crimp tool and requires pull testing of sample crimps against stated minimum values. Sample sizes are often small there too, three pulls per tool setting in one clause, which works because the tool, contact and wire are tightly controlled.
+Aerospace shops do not adopt a new process on one bench test. Publicly documented practice includes process qualification with defined sample sizes, workmanship standards that fix the tool and the acceptance test, and first article inspection when a process changes. NASA's workmanship standard for crimping and harnesses, NASA-STD-8739.4 (Revision A with Change 4), is a public example: it specifies the type of crimp tool and requires pull testing of sample crimps against stated minimum values. Sample sizes are often small there too, three pulls per tool setting in one clause, which works because the tool, contact and wire are tightly controlled.
 
 **One way it could be better:** keep every pull test value, not only pass or fail, and trend it by tool and lot. A pass or fail record cannot show a tool drifting toward the limit. A stored number can. A NASA paper on crimp pull test data makes the case for analyzing the measured values.
 

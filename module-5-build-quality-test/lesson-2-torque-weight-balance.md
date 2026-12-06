@@ -7,8 +7,8 @@
 **You need**
 
 - The aircraft, props off, both batteries (not connected)
-- Hex drivers, M3 nut driver, medium strength thread locker, torque stripe paint or paint marker
-- The lever arm kit: thrust stand load cell with its Pico readout, a hex key, tape, ruler. Optional: torque driver
+- Hex keys or drivers, an M3 nut driver or small pliers, medium strength thread locker, torque stripe paint or paint marker
+- The lever arm kit: thrust stand load cell with its Pico readout, a hex key, tape, ruler. PARTS.md buys no torque driver. If you already own one, bring it
 - A spare M3 screw, flange locknut and a scrap of plate close to the frame plate thickness (an offcut or a failed Module 3 coupon)
 - Digital scale, dowel about 300 mm long, string, masking tape, ruler in millimeters
 - Templates: [torque-signoff.md](templates/torque-signoff.md), [weight-and-balance.md](templates/weight-and-balance.md)
@@ -66,7 +66,7 @@ The ARF kit's motors arrive installed. The factory's tightness is the best evide
 2. Repeat on two more screws on other motors. Use the **lowest** of the three as your motor screw reference torque. Do not go above half the damage torque.
 3. Do the same on three arm clamp screws (hold the nut with the nut driver). Lowest of three is your arm screw reference.
 4. Write both references on the torque sign-off sheet with the condition: "as received, thread locker present yes or no".
-5. If you own the torque driver, set it to the reference and check it against the lever on the spare joint. If they disagree by more than about 10%, trust neither until you find out why.
+5. Optional, only if you already own a torque driver: set it to the reference and check it against the lever on the spare joint. If they disagree by more than about 10%, trust neither until you find out why.
 
 ## 4. Build task (35 min)
 

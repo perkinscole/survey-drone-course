@@ -143,4 +143,4 @@ One way it could be better: a card with only "pass" ticked tells the next engine
 - [Pololu D36V28F5 5 V step-down regulator](https://www.pololu.com/product/3782) (the BEC in PARTS.md)
 - SAE AS9102, Aerospace First Article Inspection Requirement (sold by [SAE](https://www.sae.org/))
 
-Items not checked against the maker's page, including the meaning of each `get_throttled` bit, are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The facts in this session were checked at their sources on 2026-12-06. What was confirmed and the few items still open are in [TO-VERIFY.md](TO-VERIFY.md). The `get_throttled` bits are confirmed.

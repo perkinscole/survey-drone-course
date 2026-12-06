@@ -10,8 +10,8 @@
 - Laptop, ground station, the module's `code/` folder
 - `build-record/parameters/m4-l3-failsafes.param` (your latest good parameter file)
 - ExpressLRS transmitter, the Pi powered through W2
-- One 4S pack for the bench. For flight: both packs charged, props, prop tool
-- For flight only: certificate, registration, written site permission, Remote ID module charged, the tarp and stakes, test cards M4-A and M4-B, a second person as visual observer if you can get one
+- One 4S pack for the bench. For flight: both packs charged, the four props with their clip-on retainers, and the spare props
+- For flight only: certificate, photo identification, registration, written site permission, Remote ID module charged, the wind meter, the tarp and stakes, test cards M4-A and M4-B, a second person as visual observer if you can get one
 
 > **Safety check.** Do the power check in [SAFETY.md](../SAFETY.md) before connecting a battery. Props off.
 

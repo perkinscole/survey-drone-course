@@ -42,7 +42,7 @@ Each of these is covered by a step where you measure or look at the part.
 | Whether the ESC to motor wires can be swapped, and whether a wrong-direction propeller can be fitted | Not stated by Holybro | Look at your kit. The fault picker skips cards your kit cannot do |
 | Camera Module 3 hole spacing 21 x 12.5 mm and lens position | The drawing is on a site that could not be opened | Lesson 3 step 4: the printed drill template |
 | Pi 4 board length 85 mm, BEC size 45 x 20 mm | Not on the HAT drawing | Lesson 3 step 2: calipers |
-| Load cell lead colors and bolt sizes for the SparkFun TAL220B | sparkfun.com is blocked. Adafruit states the same usual colors | Lesson 2 Stage 1 step 5: press the bar and watch `raw` change. A wrong pair does no damage at 3.3 V |
+| Load cell lead colors and bolt sizes for the Adafruit 5 kg load cell (product 4541), which PARTS.md now buys in place of the SparkFun TAL220B | The Adafruit page gives no hole or thread sizes. The HX711 page states the usual colors | Lesson 2 "You need": measure the holes before buying bolts. Stage 1 step 5: press the bar and watch `raw` change. A wrong pair does no damage at 3.3 V |
 | HX711 sleep time and the 25 pulse rule | Data sheet not opened. Matches the robert-hh driver | The bench check and calibration in Lesson 2 |
 | `select.poll` on `sys.stdin` on the Pico | Not run on a Pico | Run it. The bench check shows at once if commands are ignored |
 | ESC calibration need before Motor Test | ArduPilot says most ESCs need calibration and that it varies by brand | Module 4 owns this. Repeat the top sweep steps if the range changes |

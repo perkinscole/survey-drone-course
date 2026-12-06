@@ -8,9 +8,9 @@
 
 - The aircraft, props off, and one battery
 - Your Module 1 drawings and wire list from `build-record/drawings/`
-- Crimp tool, strippers, spare contacts and wire of the kind used on W2, heat shrink, multimeter, smoke stopper, cell checker
+- Ratcheting crimp tool, strippers, spare contacts and wire of the kind used on W2, heat shrink, multimeter, smoke stopper, cell checker
 - Templates: [work-instruction.md](templates/work-instruction.md), [nonconformance-report.md](templates/nonconformance-report.md), [inspection-checklist.md](templates/inspection-checklist.md)
-- Phone camera, fine marker, small labels
+- Phone camera, fine marker, and yellow heat shrink or masking tape for labels
 
 > **Safety check.** Do the power check in [SAFETY.md](../SAFETY.md) before connecting a battery. Props off.
 

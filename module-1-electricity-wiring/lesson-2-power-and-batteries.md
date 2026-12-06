@@ -6,7 +6,7 @@
 
 **You need**
 
-- Balance charger, charge lead, metal box, sand bucket, cell checker, pack A (and pack B if you have it)
+- Balance charger with its XT60 charge lead, metal box, sand bucket, cell checker, pack A (and pack B if you have it)
 - Multimeter, smoke stopper, PM02, PDB, Pixhawk, T1, R-LOAD, two jumper wires
 - 2 m of 28 AWG wire and 2 m of 20 AWG wire, each cut into two 1 m pieces, ends stripped
 - One inline fuse holder and one 3 A fuse

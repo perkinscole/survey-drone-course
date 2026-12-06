@@ -47,7 +47,7 @@ Test flights are over open ground away from wildlife, with the 2 m x 2 m brown t
 | [tutor/](tutor/) | One tutor prompt per lesson |
 | [diagrams/](diagrams/) | SVG diagrams used by the lessons |
 | [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md) | Photos to take for the build record |
-| [TO-VERIFY.md](TO-VERIFY.md) | Claims the author could not check at the source. Read it before Lesson 2 |
+| [TO-VERIFY.md](TO-VERIFY.md) | What was checked at its source on 2026-12-06, what was corrected, and what is still open |
 
 Copy each template into `build-record/` when you use it, named `YYYY-MM-DD-short-name.md`. Copy the test cards into `build-record/test-cards/` before you write on them.
 
@@ -55,10 +55,10 @@ Copy each template into `build-record/` when you use it, named `YYYY-MM-DD-short
 
 Already on your bench from earlier modules:
 
-- Hex drivers 1.5, 2.0, 2.5 and 3.0 mm. Nut driver or small wrench for M3 nuts.
+- Hex keys or drivers, 1.5, 2.0, 2.5 and 3.0 mm (the hex key set in PARTS.md, plus the tools in the frame kit). A nut driver or small wrench for M3 nuts. Small pliers will do.
 - Medium strength (blue) thread locker.
-- Digital scale, 5 kg, 1 g steps.
-- Multimeter, crimp tool, wire strippers, spare wire and contacts of the kind used on W2.
+- Digital kitchen scale, 5 kg, 1 g steps (your own. PARTS.md lists it under "Use what you own").
+- Multimeter, the ratcheting crimp tool, wire strippers, spare wire and contacts of the kind used on W2.
 - Thrust stand load cell (5 kg) with its HX711 amplifier and Pico. In this module it becomes a force gauge.
 - Inline watt meter, smoke stopper, cell checker.
 - Laptop with Mission Planner or QGroundControl, SITL, Python 3 with pymavlink.
@@ -69,7 +69,7 @@ New for this module:
 - **A stiff bar about 250 mm long** (wood or aluminum), a bolt for a pivot, and two clamps, for the lever fixture in Lessons 2 and 4.
 - **A round dowel or pencil** about 300 mm long, a ruler in millimeters, string and masking tape, for the balance.
 - **Red tags** (paper and string will do) for "DEFECTS PLANTED, DO NOT POWER".
-- **Optional: the torque driver listed in PARTS.md.** Read Lesson 2 before buying it. No torque value from the frame maker was found, so the lesson gives a method that works with or without the driver.
+- **No torque driver.** PARTS.md does not buy one. Holybro publishes no torque value for the frame, so Lesson 2 measures a reference torque with the load cell and a hex key as the lever. If you already own a torque driver, Lesson 2 has one optional step that checks it against the lever.
 
 ## Definition of done for the module
 

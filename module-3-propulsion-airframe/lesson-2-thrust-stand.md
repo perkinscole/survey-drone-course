@@ -8,10 +8,10 @@
 
 - One arm from the ARF kit with its motor and ESC, and the propeller that matches that motor
 - The center of the aircraft as Module 1 left it: power distribution board, PM02, Pixhawk 6C, SiK radio. The other three ESCs unplugged or not fitted
-- 5 kg bar load cell, HX711 amplifier board, Raspberry Pi Pico with MicroPython, 4 jumper wires, USB cable of 2 m or more (or a USB extension)
+- 5 kg bar load cell (Adafruit product 4541, the 75 mm long one), HX711 amplifier board (Adafruit product 5974), Raspberry Pi Pico H with MicroPython, the breadboard, 4 jumper wires, USB cable of 2 m or more (or a USB extension)
 - Inline watt meter, one battery, cell checker, smoke stopper
 - Wood: a base about 300 x 200 x 18 mm, an upright about 250 x 60 x 18 mm, a block about 60 x 40 x 30 mm, screws or two angle brackets
-- Bolts to fit your load cell (often M5 at one end and M4 at the other: measure yours), a 16 mm drill bit, a saw
+- Bolts to fit your load cell. The Adafruit page gives no hole or thread sizes, so measure the holes on your part before you buy bolts or drill the upright (bars of this kind often take M5 at one end and M4 at the other). A 16 mm drill bit, a saw
 - Two bench clamps, a plywood shield board 12 mm or thicker and about 600 x 400 mm, string, your weighed calibration weights
 - Safety glasses, a phone on a stand to film the watt meter
 - Laptop with Mission Planner and this module's [`code/thrust_stand/`](code/README.md)
@@ -147,5 +147,5 @@ One way to do it better: published tables rarely state how the voltage was held,
 - [Raspberry Pi Pico pinout drawing](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/microcontrollers/pico-series/images/pico-pinout.svg): GP16 is pin 21, GP17 is pin 22, 3V3(OUT) is pin 36, GND is pin 38. Read 2026-12-06.
 - [Holybro propeller retainer installation guide](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2/propeller-retainer-installation-guide): how the kit propellers attach. Read 2026-12-06.
 - [Adafruit HX711 breakout](https://www.adafruit.com/product/5974): the usual load cell colors (red E+, black E-, white and green on A- and A+) and the split analog and digital supply copied from the SparkFun board. Read 2026-12-06.
-- [SparkFun TAL220B load cell](https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html): not opened. Its wire colors and bolt sizes are in [TO-VERIFY.md](TO-VERIFY.md).
+- [Adafruit 5 kg strain gauge load cell, product 4541](https://www.adafruit.com/product/4541): the load cell PARTS.md buys. The page was read on 2026-12-06 for price and stock. It gives no hole or thread sizes, so the bolt sizes are measured on the part. See [TO-VERIFY.md](TO-VERIFY.md).
 - [UIUC Propeller Data Site](https://m-selig.ae.illinois.edu/props/propDB.html): cited from memory, see TO-VERIFY.md.

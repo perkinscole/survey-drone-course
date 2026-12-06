@@ -72,7 +72,7 @@ See [code/README.md](code/README.md). In short:
 
 ## Tools and parts needed
 
-Nothing new to buy if Modules 1 to 6 are complete.
+Nothing new to buy if Modules 1 to 6 are complete, except a loupe and locking pliers if you cannot borrow them (about $20, listed in PARTS.md under "Use what you own").
 
 - The aircraft, both batteries, the smoke stopper, transmitter, laptop with ground station and SITL
 - Bench scale, tape measure (30 m or longer), steel ruler, two stakes
@@ -83,7 +83,7 @@ Nothing new to buy if Modules 1 to 6 are complete.
 - Laptop with about 5 GB free for F Prime. For Session 4B: clang and lld
 - A helper for 70 minutes in Session 2B, if you can get one
 
-Downloads, all free: NASA-STD-8739.4, the NASA Systems Engineering Handbook, F Prime, the MAVLink C headers.
+Downloads, all free: NASA-STD-8739.4 (Revision A with Change 4), the NASA Systems Engineering Handbook, F Prime, the MAVLink C headers.
 
 ## About the sources
 
