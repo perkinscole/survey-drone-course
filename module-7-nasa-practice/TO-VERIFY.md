@@ -1,73 +1,102 @@
 # To verify: Module 7
 
-Written 2026-12-06. The authoring sandbox could reach GitHub and the Python package index. It could **not** open any page on nasa.gov (including standards.nasa.gov, ntrs.nasa.gov, sma.nasa.gov, workmanship.nasa.gov, nepp.nasa.gov, swehb.nasa.gov, fprime.jpl.nasa.gov), ardupilot.org, mavlink.io, ipc.org or everyspec.com. Web search worked and returned titles, links and short excerpts.
+First written 2026-12-06 in a sandbox that could not open nasa.gov, ardupilot.org or mavlink.io. Later the same day the network was opened and every item below was checked against its source. Documents were downloaded and their text read. Nothing in "Confirmed" or "Corrected" rests on memory or on a search result.
 
-So there are three levels of confidence below. Nothing in the second or third group should be treated as checked.
+Hosts that still could not be reached: workmanship.nasa.gov, sma.nasa.gov, swehb.nasa.gov, fprime.jpl.nasa.gov, www.jpl.nasa.gov, extapps.ksc.nasa.gov, explorers.larc.nasa.gov, the NASA NODIS directives library, ipc.org. Items that depend on them are under "Still unverified".
 
-## 1. Checked directly
+## Confirmed
 
-| Claim | How it was checked |
+All checked on 2026-12-06.
+
+| Claim | Source read |
 | --- | --- |
-| F Prime current release is v4.4.2 | `git ls-remote --tags https://github.com/nasa/fprime` on 2026-12-06, and the cloned repository |
-| Install path is `pip install fprime-bootstrap` then `fprime-bootstrap project` | `docs/getting-started/installing-fprime.md` in the v4.4.2 repository, and run |
-| Tool versions installed: fprime-tools 4.4.0, fprime-gds 4.4.0, fprime-fpp 3.4.0 | `pip list` in the generated project environment |
-| The starter `DistanceTrigger` builds and passes 7 unit tests | `fprime-util generate --ut`, `fprime-util check`, on Ubuntu 24.04 x86_64, g++ 13.3, CMake 3.28, Python 3.13 |
-| The Lesson 4 exercise (MIN_HEIGHT parameter, PhotoSkippedLow event, 8 tests) is achievable as described | Done once in a scratch copy, 8 tests passed, then discarded |
-| `fprime-util new --deployment` prompts and the two topology edits in `code/README.md` | Run. The deployment built, ran under `fprime-gds`, accepted `START_SURVEY`, `STOP_SURVEY` and `TRIGGER_DISTANCE_PRM_SET`, and returned the expected events and telemetry |
-| Raspberry Pi with Linux is on F Prime's supported platforms list, with `fprime-workshop-led-blinker` as its reference project | `docs/user-manual/framework/supported-platforms.md`, v4.4.2 |
-| Cross-compilation uses the `aarch64-clang-linux` toolchain and a sysroot from `fprime-community/fprime-rpi-5-sysroot` | `docs/tutorials/cross-compilation.md`, v4.4.2. Read, **not run** |
-| The UART driver component is `Drv.PosixUartDriver`. The byte stream client interface is `Drv.ByteStreamDriverClient` | Source files in v4.4.2 |
-| Module 2 logger's required CSV columns are `time_utc, lat, lon, alt_m, filename` | Read from `module-2-sensing-payloads/code/payload_logger/payload_logger/csvlog.py` while Module 2 was still being written. Its README did not exist yet. Re-check when Module 2 is finished |
-| Python tools: 25 tests pass | `python3 -m unittest discover` in `code/tools/` |
+| F Prime current release is v4.4.2 | `git ls-remote --tags https://github.com/nasa/fprime`: v4.4.2 is the highest tag |
+| Install path is `pip install fprime-bootstrap` then `fprime-bootstrap project`. Needs Linux, macOS or WSL, git, a C and C++ compiler, Python 3.10 or newer | `docs/getting-started/installing-fprime.md` at tag v4.4.2, <https://github.com/nasa/fprime>, and run again |
+| Tool versions installed: fprime-tools 4.4.0, fprime-gds 4.4.0, fprime-fpp 3.4.0 | `pip list` in a fresh project made with `fprime-bootstrap project --tag v4.4.2` |
+| The starter `DistanceTrigger` builds and passes 7 unit tests | `fprime-util generate --ut`, `fprime-util check`, re-run in a fresh project: `[  PASSED  ] 7 tests.` and `100% tests passed` |
+| The Lesson 4 exercise (8 tests) and the deployment steps in `code/README.md` | Done by the author when the module was written. Not repeated in the re-check |
+| Raspberry Pi with Linux (ARMv8) is on F Prime's supported platforms list, reference project `fprime-workshop-led-blinker` | `docs/user-manual/framework/supported-platforms.md`, v4.4.2 |
+| Cross-compilation uses the `aarch64-clang-linux` toolchain, `AARCH64_SYSROOT`, and a sysroot from `fprime-community/fprime-rpi-5-sysroot`. Section names "Cross-Compilation Setup" and "Obtaining a Sysroot". Output path `build-artifacts/aarch64-clang-linux/<deployment>/bin/<deployment>` | `docs/tutorials/cross-compilation.md`, v4.4.2. Read, **not run** |
+| The UART driver component is `Drv.PosixUartDriver`, with `open` declared in `PosixUartDriver.hpp`. The client interface `Drv.ByteStreamDriverClient` has ports `drvConnected`, `drvReceiveIn`, `drvReceiveReturnOut`, `drvSendOut` | `Drv/PosixUartDriver/PosixUartDriver.hpp` and `Drv/Interfaces/ByteStreamDriver.fpp`, v4.4.2 |
+| Component kinds passive and active as described in Lesson 4 (there is also a third kind, queued) | `docs/user-manual/overview/03-port-comp-top.md`, v4.4.2 |
+| F Prime's documentation says unit tests should cover component requirements and a record of that coverage should be kept | `docs/user-manual/overview/unit-testing.md`, v4.4.2 |
+| F Prime flew on the Ingenuity Mars Helicopter, on ISS-RapidScat (from 2014) and on the ASTERIA CubeSat (2017) | <https://www.nasa.gov/solar-system/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/> |
+| cFS is NASA's C framework, maintained from Goddard, in which apps use a software bus | README at <https://github.com/nasa/cFS> (team and website links are on gsfc.nasa.gov), the cFE Application Developer's Guide, and the language column of the table at <https://www.nasa.gov/smallsat-institute/sst-soa/small-spacecraft-avionics/> |
+| The handbook is "NASA Systems Engineering Handbook", NASA/SP-2016-6105 Rev 2, superseding SP-2007-6105 Rev 1 | NTRS record <https://ntrs.nasa.gov/citations/20170001761> and the PDF's own front matter. The NASA web edition at <https://www.nasa.gov/reference/systems-engineering-handbook/> shows no later revision |
+| Appendix C is "How to Write a Good Requirement - Checklist": shall for a requirement, will for a fact, should for a goal. One thought per statement. Verifiable | Appendix C of the PDF, sections C.1 to C.4. Also <https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/> |
+| Appendix D is "Requirements Verification Matrix", with Table D-1 | Appendix D of the PDF |
+| Test and demonstration as paraphrased in Lesson 1 | Section 5.3, box "Methods of Verification", page 107 of the PDF. Also <https://www.nasa.gov/reference/5-3-product-verification/> |
+| The handbook describes technical reviews with entrance and success criteria, and points to NPR 7123.1 for them. It defines a Standing Review Board as the board that conducts independent reviews. It names a Request for Action process | Sections 3.11.4.3 and 6.7 (Table 6.7-1) and the Appendix B glossary of the PDF. Also <https://www.nasa.gov/reference/6-7-technical-assessment/> |
+| GSFC-HDBK-8004 exists, is a Goddard handbook for failure mode, effects and criticality analysis, baseline approved 2024-08-20, active | <https://standards.nasa.gov/standard/GSFC/GSFC-HDBK-8004> and the PDF's cover and foreword |
+| NASA-STD-8739.4 title is "Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring". Version A, Change 4, document date 2016-06-30, change date 2022-04-13, active | <https://standards.nasa.gov/standard/nasa/nasa-std-87394> and the cover of the PDF, <https://standards.nasa.gov/sites/default/files/standards/NASA/A/4/nasa-std-87394a_w_change_4_0.pdf> |
+| NASA-STD-8739.6 is "Implementation Requirements for NASA Workmanship Standards", Version B, 2021-02-04, active. It carries the training requirements (chapter 5) | <https://standards.nasa.gov/standard/nasa/nasa-std-87396> and the PDF. Section 5 of NASA-STD-8739.4A points to it |
+| NASA accepts the IPC/WHMA-A-620 space addendum in place of NASA-STD-8739.4, and 8739.4 has not been cancelled | NASA-STD-8739.6B section 10.1.1: a supplier uses either one. <https://nepp.nasa.gov/pages/workmanship.cfm> calls it "an equivalent alternative standard" |
+| Solder joints are under a different standard than crimps | NASA-STD-8739.6B Table 1 and section 10.4: IPC J-STD-001GS |
+| The standard has a tie spacing table and a crimp pull table | Table 9-1 and Table 12-1 of NASA-STD-8739.4A Change 4 |
+| Pull testing proves the crimp process on samples. Finished crimps are inspected, not pulled | Clauses 12.1.1 and 12.3.5 |
+| Rework returns an item to its requirements. Repair makes it usable but nonconforming and needs approval | Definitions in section 3.2 of NASA-STD-8739.4A. Section 6.8 of NASA-STD-8739.6B |
+| "Analysis of Pull Force Test Results for Crimped Connections" exists on NTRS and reviews 780 pull results | <https://ntrs.nasa.gov/citations/20210025663>, abstract read |
+| `SIM_RC_FAIL` set to 1 simulates complete loss of RC input. `SIM_GPS1_ENABLE` set to 0 removes the first GPS. `SIM_WIND_SPD` sets wind speed | <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html> |
+| `SIM_BATT_VOLTAGE` exists | `libraries/SITL/SITL.cpp` on the ArduPilot master branch, <https://github.com/ArduPilot/ardupilot> |
+| SITL's first serial port is on TCP 5760 | <https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html> |
+| MAVLink `GLOBAL_POSITION_INT` (33): `lat` and `lon` in degE7, `relative_alt` in mm | <https://mavlink.io/en/messages/common.html#GLOBAL_POSITION_INT> |
+| The MAVLink C headers at `github.com/mavlink/c_library_v2` provide `mavlink_parse_char` | `mavlink_helpers.h` in that repository |
+| ArduPilot keeps an automated SITL test suite in its repository | `Tools/autotest/arducopter.py` on the master branch |
+| Python tools: 25 tests pass | `python3 -m pytest -q` in `code/tools/` |
 
-## 2. Seen only as web search results (title, link, excerpt). Open the document before citing
+## Corrected
 
-| Claim in the module | What the search showed | Where to check |
+All on 2026-12-06. Each row says what the module said before and what it says now.
+
+| Was | Now | Source |
 | --- | --- | --- |
-| The handbook is "NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2" and is the current edition | NTRS record 20170001761 carries that number, dated February 2017, superseding SP-2007-6105 Rev 1. No result showed a Rev 3. Not confirmed that none exists | <https://ntrs.nasa.gov/citations/20170001761> and <https://www.nasa.gov/reference/systems-engineering-handbook/> |
-| The handbook defines verification by test, analysis, inspection and demonstration, as paraphrased in Lesson 1 | Excerpts of the four definitions appeared in results for the product verification section (5.3). The Lesson 1 wording is a paraphrase of those excerpts | Section 5.3 of the handbook |
-| The handbook has an appendix on how to write a good requirement and one with a requirements verification matrix | Appendix C, "How to Write a Good Requirement", appeared in results. The verification matrix appendix (recalled as Appendix D) did **not** appear. Lesson 1 says "an appendix" without a letter for that reason | Handbook table of contents |
-| Review entrance and success criteria are published in NPR 7123.1, in an appendix of tables, and revision D is the newest | Results showed per-review tables in Appendix G of revision C, and a file named for revision D on a NASA Langley server. Whether D is current, and whether its appendix letter is still G, is not confirmed. The lessons name no appendix letter | NASA NODIS library, NPR 7123.1 |
-| GSFC-HDBK-8004 is Goddard's FMECA handbook | A result on standards.nasa.gov with that number, described as a 2024 baseline, active, a Goddard-level guide and not a NASA-wide requirement | <https://standards.nasa.gov/> search for GSFC-HDBK-8004 |
-| "Fault Tree Handbook with Aerospace Applications", Version 1.1, August 2002 | A copy on a Kennedy Space Center server and index listings with that title, version and date | The link in Lesson 2 |
-| NASA-STD-8739.4 is at Revision A, with Change 4, and is active | The NASA standards page excerpt read "Version A, Change 4, ACTIVE". Revision A is dated 2016-06-30. A third-party index dates Change 4 to 2022-04-13. A NASA-hosted file name refers to "A with Change 3". Another excerpt mentioned a copy "with Change 6", which may be an older revision. **Current change number is not confirmed** | <https://standards.nasa.gov/standard/nasa/nasa-std-87394> |
-| NASA accepts IPC/WHMA-A-620 with its Space addendum as an equivalent to NASA-STD-8739.4. It has not replaced it | A June 2023 NASA Safety and Mission Assurance news item excerpt says NASA adopted the A-620 Space standard as an equivalent "several years ago". No result said 8739.4 was cancelled or superseded | The SMA link in Lesson 3, and NASA-STD-8739.6 |
-| NASA-STD-8739.6 is the implementation requirements document for workmanship standards, at Revision B | An SMA news excerpt says 8739.6B took effect 2021-02-04 and the standards site lists Version B | <https://standards.nasa.gov/node/285> |
-| The current IPC/WHMA-A-620 is revision F with an F-S space addendum | Seller listings only. Earlier addenda seen: B-S, C-S, D-S (2020), E-S (2023). Which revision NASA currently calls out is **not known**. The lessons name no revision letter | ipc.org, and the applicable documents list in NASA-STD-8739.6 |
-| The NASA workmanship pictorial reference exists at workmanship.nasa.gov with crimp and cable sections | Result links to section pages (crimp sections numbered 2.xx, cable and harness 4.xx), dated 2000 to 2002. Their clause references may predate Revision A | <https://workmanship.nasa.gov/> |
-| The standard has a tie spacing table and a crimp pull force table | Excerpts mention "Table 9-1" for spot tie, strap and stitch spacing and "Table 12-1" (paragraph 12.3.5.a) for crimp pull force in Revision A. **No clause number is given in the lessons.** The learner reads and writes them | The standard |
-| In Revision A, pull testing is for proving the crimp process on samples | One excerpt of a NASA summary of the Revision A changes. Paraphrased in Session 3A | The standard, crimping chapter |
-| Solder joints are covered by a different standard than crimps | Excerpts indicate NASA uses J-STD-001 with its Space addendum for soldering, through NASA-STD-8739.6 | NASA-STD-8739.6 |
-| F Prime flew on the Ingenuity Mars Helicopter, ISS-RapidScat and ASTERIA | JPL news article title and excerpts, and the F Prime projects page excerpt. Only these three are named in Lesson 4 | <https://fprime.jpl.nasa.gov/overview/projects> |
-| `SIM_RC_FAIL` set to 1 simulates loss of RC input. `SIM_GPS1_ENABLE` set to 0 removes the first GPS | Excerpt of the ArduPilot simulation parameters page | <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html> |
+| Lesson 1 said analysis is "used when testing the real thing is not possible or not needed" | The handbook says analysis is generally used when a prototype, engineering model or the built product "is not available". Lesson 1 now says that | Handbook section 5.3, "Methods of Verification" |
+| Lesson 1 said inspection is looking at "the built product or its documents" | The handbook defines it as "visual examination" of the built product, which can include drawings and records. Lesson 1 reworded | Same |
+| Lesson 1 said "an appendix" for the requirement checklist and the matrix example | Appendix C and Appendix D (Table D-1) | Handbook table of contents and appendices |
+| Lesson 1 told the learner to write TBD for unknown numbers, with no mention of TBR, and to start rows with "The pilot shall" with no caveat | Added the handbook's preference for a best estimate marked TBR (C.3), and its warning that "The operator shall" sentences are usually operations and not product requirements (C.2) | Handbook Appendix C |
+| Lesson 1 linked the handbook PDF at an old nasa.gov path and the web section at `/seh/5-3-product-verification` | Links now go to the NTRS PDF and to `/reference/5-3-product-verification/`, where the old addresses redirect | The pages |
+| Session 1B said NASA reviews "take days" and named no appendix | Now cites the handbook: appendix G of NPR 7123.1 for criteria, a formal RFA process over several weeks on large projects, a tabletop review of a few hours on small ones | Handbook sections 3.11.4.3 and 6.7 |
+| Lesson 2 described GSFC-HDBK-8004 without its title | Title added: "Guideline for Failure Modes and Effects Analysis and Risk Assessment", approved 2024-08-20 | The document cover |
+| Lesson 3 said "the revision to look for is A ... with later numbered changes" and told the learner to check the status himself | Revision A with Change 4, changed 2022-04-13, active | standards.nasa.gov record and PDF cover |
+| Lesson 3 linked a copy of the standard on nepp.nasa.gov | That copy is Revision A with **Change 1**, out of date. The link now goes to the Change 4 PDF on standards.nasa.gov | Cover of each PDF |
+| Lesson 3 named no revision of the IPC standard and cited a news item for "equivalent" | NASA-STD-8739.6B names IPC/WHMA-A-620C-S and says a supplier uses either standard (section 10.1.1). Lesson 3 now says this and cites it | NASA-STD-8739.6B |
+| Lesson 3 said only that hobby connectors are outside the standard's coverage | Added the reason: the crimp criteria assume a closed barrel with an inspection hole, and NASA-STD-8739.6B Table 4 lists "Stamped and Formed, Open Barrel" crimps as a nonstandard type | NASA-STD-8739.4A section 20.5.1.c, NASA-STD-8739.6B Table 4 |
+| Lesson 3, Session 3A, the findings template and the tutor prompt gave no clause numbers and no pull force numbers. The learner was told to find them | Clause and table numbers are now in the template for C1 to C9, and in the tutor prompt. C4 (insulation grip) has no clause in the standard and now points to the terminal maker's guide. Table 12-1 minimum pull forces are in Lesson 3 Stage 2 and the template: 28 AWG 22 N, 26 AWG 36 N, 24 AWG 36 N, 22 AWG 57 N, 20 AWG 92 N, 18 AWG 142 N. Sizes not listed: 60 percent of wire tensile strength, clause 12.3.5.c(4) | NASA-STD-8739.4A Change 4: 6.4.2, 7.2.19, 7.2.20, 7.2.28, 7.2.30, 7.2.31, 9.6, 10.1.4.b, 12.1, 12.3.5, 14.1.1, 20.5, Tables 7-1, 9-1, 9-2, 12-1 |
+| Lesson 3 Stage 2 presented the hand pull as if comparable with the standard's number | Added that the standard's method is a tensile tester at 25.4 mm per minute (12.3.5.c), so the hand pull must be recorded as a hand pull | Same |
+| Lesson 3 industry note said each tool and contact combination is "proven on pull-tested samples" | Now gives the rule: three samples at the start and end of each shift or production run, zero failures (12.3.5.b) | Same |
+| Session 3B paraphrased rework and repair from memory | Now uses the standard's definitions and cites the approval rule | NASA-STD-8739.4A section 3.2, NASA-STD-8739.6B section 6.8 |
+| Lesson 3 presented the pictorial reference as the fastest way to learn the criteria | Removed from the concept section, because the site could not be opened. It is now an optional second reference | See below |
+| Session 2A said the battery and wind simulation parameter names "were not checked" | Both confirmed. Text updated | ArduPilot pages above |
+| Lesson 4 cited "JPL's public project pages" for the missions | Now cites the NASA article that was actually read, with the dates it gives | The NASA article above |
+| README "About the sources" and every lesson's "Not opened by the author" heading | Rewritten to say what was opened and what was not | This file |
 
-## 3. Not checked at all (author's recall). Check before relying on them
+## Still unverified
 
-| Claim | Where to check |
-| --- | --- |
-| SITL parameter names `SIM_BATT_VOLTAGE` and `SIM_WIND_SPD` | `param show SIM_*` in MAVProxy. Session 2A tells the learner to do this first |
-| SITL offers serial ports on TCP 5760, 5762 and 5763 | SITL start-up text, and the ArduPilot "Using SITL" page. The URL given in Session 4A for that page was not opened |
-| How to set the position stream rate on a serial port (parameter family name differs between ArduPilot releases) | Module 2's lesson for TELEM2, and the current Copter parameter list |
-| MAVLink `GLOBAL_POSITION_INT` units: latitude and longitude in degrees times 10 million, relative altitude in millimeters | <https://mavlink.io/en/messages/common.html#GLOBAL_POSITION_INT> |
-| The MAVLink C headers are at `github.com/mavlink/c_library_v2` and provide `mavlink_parse_char` | That repository |
-| cFS is NASA Goddard's C framework in which apps exchange messages on a software bus | <https://github.com/nasa/cFS> (returned HTTP 403 through the sandbox proxy) |
-| ArduPilot keeps an automated SITL test suite in its repository | The ArduPilot repository, `Tools/autotest` |
-| General statements in industry notes about spaceflight testbeds, fault-injection rehearsals, certified operators and inspectors, crimp force monitoring in production shops, and the rework against repair distinction | These describe common practice from the author's knowledge. Each note says so or cites a document from group 2. None names a company |
-| The published URL of the F Prime cross-compilation tutorial, `https://fprime.jpl.nasa.gov/latest/docs/tutorials/cross-compilation/` | The file is `docs/tutorials/cross-compilation.md` in the repository. The web address was inferred from the install page's address |
-| What the ground station shows when RC is lost while disarmed | Deliberately not stated. The learner records the exact text in Lesson 2 |
-| Module 5 test card names and file paths | Module 5 was being written at the same time and its `test-cards/` folder was empty. Lesson 1 says "a Module 5 test card" without naming one. Add names to the matrix template once Module 5 is final |
-| Whether the learner crimped the JST-GH terminals or used pre-crimped leads in Module 1 | Module 1 was not yet written. Lesson 3 says "the terminal type you crimped in Module 1" and tells the learner not to extract JST-GH terminals |
+| Item | Why | What the lessons do about it |
+| --- | --- | --- |
+| NPR 7123.1 current revision letter (a search result shows revision D, effective 2023-07-05), and whether its criteria tables are still in appendix G | NODIS and the Langley copy could not be reached. Appendix G comes from the handbook, which was written against an earlier revision | No lesson step depends on it. Session 1B's success criteria are the course's own. The sources lists say the NPR was not opened |
+| "Fault Tree Handbook with Aerospace Applications", Version 1.1, August 2002 | The only copy found is on extapps.ksc.nasa.gov, which could not be reached. No NTRS record was found. Title, version and date are from search results | Cited in the Lesson 2 industry note only. The fault tree method in the lesson does not depend on it |
+| NASA Software Engineering Handbook links (swehb.nasa.gov) | Host could not be reached | Named in two industry notes as general guidance, marked not opened |
+| NASA workmanship pictorial reference at workmanship.nasa.gov, and its section numbers | Host could not be reached. Search results show it exists, that its crimp pages date from 2001, and that it says it is not to be applied as requirements | Removed from the Lesson 3 concept. No limit comes from it. Listed as an optional second reference |
+| Current IPC/WHMA-A-620 revision sold by IPC | ipc.org could not be reached. The revision NASA calls out is C-S, confirmed above | The lessons name only C-S, with its source |
+| F Prime website addresses: the projects page and the published address of the cross-compilation tutorial | fprime.jpl.nasa.gov could not be reached | Lessons point to the same files in the repository, which were read |
+| SITL offers further serial ports on TCP 5762 and 5763 | The ArduPilot page read confirms only 5760 | Session 4A tells the learner to use the port numbers SITL prints at start-up |
+| How to set the position stream rate on a serial port | Session 4A names no parameter and sends the learner to the method used in Module 2. Note for whoever owns Modules 2 and 4: the newest ArduPilot parameter list (4.8 development) shows the per-port stream rates as `MAV2_POSITION` and similar, where older releases use `SR2_POSITION` | Use the name your ground station's parameter list shows for your firmware version |
+| The wire gauge of W2, W3 and W8 | AIRCRAFT.md does not give it | Lesson 3 and Session 3A tell the learner to read the gauge printed on the wire or reel before picking the Table 12-1 row |
+| What the ground station shows when RC is lost while disarmed | Deliberately not stated | The learner records the exact text in Lesson 2 |
+| Module 5 test card names, Module 2 CSV columns, and whether the JST-GH leads were hand-crimped in Module 1 | Other modules' files, not re-read here | Lesson 1 says "a Module 5 test card" without a name. `code/README.md` says where the column list came from. Lesson 3 says "the terminal type you crimped in Module 1" |
+| General statements in industry notes about spaceflight testbeds, fault-injection rehearsals and crimp force monitoring in production shops | Common practice from the author's knowledge, with no single public source | Each note says so. None names a company |
 
 ## Not built or tested
 
 - **Nothing was run on a Raspberry Pi.** Session 4B's cross-compile, the PosixUartDriver swap, the native-build fallback and the `-j 1` advice are untested.
-- **Nothing was run against ArduPilot SITL or a Pixhawk.** Sessions 1A, 2A, 2B and 4A's simulator steps are written from documentation excerpts and recall.
+- **Nothing was run against ArduPilot SITL or a Pixhawk.** Sessions 1A, 2A, 2B and 4A's simulator steps are written from documentation.
 - **`MavlinkPositionSource`, `LogWriter` and `CameraManager` do not exist as code.** The designs in Sessions 4A and 4B come from reading F Prime v4.4.2 source. They are the learner's work, and the instructions for them have not been proven by building them.
 - `camera_helper.py` was tested only with its fake camera.
 
 ## Where the course spec's NASA references were wrong or out of date
 
-1. **NASA-STD-8739.4** was cited without a revision. Search results indicate the current document is Revision A (2016) with later changes, and that NASA also accepts IPC/WHMA-A-620 with its Space addendum as an equivalent. It was adopted alongside, not in its place.
+1. **NASA-STD-8739.4** was cited without a revision. The current document is Revision A with Change 4 (2022-04-13). NASA also accepts IPC/WHMA-A-620C-S in its place. Neither covers open-barrel hobby crimps as a standard type.
 2. **"fprime-tools" as the install step.** In v4.4.2 the documented entry point is `fprime-bootstrap`, which installs fprime-tools into a per-project environment.
 3. **Raspberry Pi build.** Older F Prime material uses a `raspberrypi` toolchain and a Linux UART driver. v4.4.2's tutorial uses `aarch64-clang-linux` with a sysroot, and the driver is `PosixUartDriver`. (`fprime-util --help` in 4.4.0 still shows a `raspberrypi` example.)
-4. **NASA/SP-2016-6105 Rev 2** appears to be right as recalled. No newer revision was found, and none was ruled out.
+4. **NASA/SP-2016-6105 Rev 2** is right. No newer revision is listed on NTRS or on the NASA web edition.

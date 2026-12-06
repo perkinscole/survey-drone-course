@@ -38,7 +38,7 @@ Sound answer: takeoff and landing are when the aircraft is lowest, loudest relat
 
 **3. "The airspace app shows your site inside controlled airspace with a grid ceiling of 100 ft. What are your options, and which ones are closed to you?"**
 
-Sound answer: the survey height of 60 m is about 197 ft, above the 100 ft ceiling, so the automated LAANC route will not authorize it. Flying lower is closed by MR-3 (never below 50 m over the wetland). Open options: a different site, or a further coordination request to the FAA well in advance, with no promise of approval. Common wrong model: "fly at 30 m to get under the ceiling", which trades the wildlife limit for data, or believing the app's map is itself a permission.
+Sound answer: the survey height of 60 m is about 197 ft, above the 100 ft ceiling, so the automated LAANC route will not authorize it. Flying lower is closed by MR-3 (never below 50 m over the wetland). Open options: a different site, or a further coordination request through the LAANC app at least 72 hours ahead (up to 90 days), with no promise of approval. Common wrong model: "fly at 30 m to get under the ceiling", which trades the wildlife limit for data, or believing the app's map is itself a permission.
 
 ## Review checklist for what the learner shows you
 

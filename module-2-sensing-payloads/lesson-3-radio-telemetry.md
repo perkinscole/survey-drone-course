@@ -62,7 +62,7 @@ Copy this table into `build-record/parts/radio-inventory.md` and fill in the emp
 ![Range and orientation test](diagrams/l3-bench-rssi-range.svg)
 
 1. Outdoors, put the aircraft on a box about half a meter high. Lay the tape from it and mark 1, 2, 4, 8, 16 and 32 m.
-2. Power check. Connect the battery. Plug the ground radio into the laptop and connect the ground station through it (the kit pair is set to 57600 baud).
+2. Power check. Connect the battery. Plug the ground radio into the laptop and connect the ground station through it (the kit pair is set to 57600 baud). Look at the green light on each radio first: Holybro's page says solid green means the two radios are linked, and blinking green means still searching.
 3. In the list of live values find `rssi`, `remrssi`, `noise` and `remnoise`. `rssi` is what the laptop's radio hears. `remrssi` is what the aircraft's radio hears. They are in the radio's own units, not decibels.
 4. **Predict** the reading at 2, 4, 8, 16 and 32 m from your 1 m reading (part 5 tells you how). Write the predictions in the table before you walk.
 5. Hold the laptop radio at the same height as the aircraft's, antenna upright. At each mark, wait 10 seconds and write down all four values.
@@ -170,6 +170,7 @@ One way it could be better: the formal test comes late, in a chamber, on finishe
 
 - [ArduPilot: SiK Telemetry Radio](https://ardupilot.org/copter/docs/common-sik-telemetry-radio.html) (one meter test, over 190, do not run without an antenna, transmit power up to 20 dBm, typical range)
 - [ArduPilot: SiK Radio advanced configuration](https://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html) (`rssi`, `remrssi`, `noise`, `remnoise`, the dBm formula, fade margin, noise sources)
+- [Holybro: SiK Telemetry Radio V3](https://docs.holybro.com/radio/sik-telemetry-radio-v3) and its [LED and connection page](https://docs.holybro.com/radio/sik-telemetry-radio-v3/led-and-connection) (57.6 kbps serial rate by default, 20 dBm for the 100 mW version, what the lights mean)
 - [ArduPilot: Antenna design overview](https://ardupilot.org/copter/docs/common-antenna-design.html) (antenna patterns, Yagi)
 - [ArduPilot: Pixhawk 6C](https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html) (CRSF and ExpressLRS receivers need a full serial port)
 - [ArduPilot: Remote ID](https://ardupilot.org/copter/docs/common-remoteid.html) (Bluetooth and Wi-Fi broadcast)

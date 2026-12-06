@@ -121,4 +121,4 @@ One improvement: go or no-go sheets usually record only pass or fail. Recording 
 ### Sources
 
 - [SAFETY.md](../SAFETY.md), [MISSION.md](../MISSION.md) and the signed protocol are the governing documents for this session.
-- 14 CFR 107.9, Safety event reporting (not opened from the authoring environment, see [TO-VERIFY.md](TO-VERIFY.md)): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9
+- 14 CFR 107.9, Safety event reporting (rule text read 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md)): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9. How to file a report is in the Sources of [Lesson 2](lesson-2-flying-the-survey.md).

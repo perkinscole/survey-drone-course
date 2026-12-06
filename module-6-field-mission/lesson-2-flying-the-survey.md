@@ -48,7 +48,7 @@ A field flight is a test card with more ways to go wrong, so you prepare three t
 - Plan on less flight time than your Module 5 flights gave, and measure how much.
 - Never charge a cold pack. Let it reach room temperature first.
 
-**After a failsafe or a crash.** Make the aircraft safe (disarm, unplug, pack in the box if damaged), check people, then write what happened before you touch a log. As summarized in search results for 14 CFR 107.9 (the rule page itself could not be opened), the remote pilot in command reports to the FAA within 10 calendar days if the flight caused serious injury or loss of consciousness to any person, or damage to property other than the aircraft that costs more than $500 to repair or replace. Read the rule text itself before your first flight. The link is under Sources.
+**After a failsafe or a crash.** Make the aircraft safe (disarm, unplug, pack in the box if damaged), check people, then write what happened before you touch a log. Under 14 CFR 107.9 the remote pilot in command reports to the FAA within 10 calendar days if the flight caused serious injury or loss of consciousness to any person, or damage to property other than the aircraft, unless the repair cost or the property's market value is $500 or less. A death, serious injury or midair collision must also be reported to the NTSB, a separate duty. How to file is under Sources.
 
 ## 3. Bench demo (20 min)
 
@@ -116,7 +116,7 @@ Tutor prompt: [tutor/lesson-2.md](tutor/lesson-2.md).
 
 ## 6. Industry note (5 min)
 
-Airline and flight test crews train **crew resource management**: standard briefings, standard callouts, and an explicit rule that any crew member can call a stop. The FAA's Advisory Circular 120-51E describes the training. Small survey teams borrow the callouts and the brief.
+Airline and flight test crews train **crew resource management**: standard briefings, standard callouts, and an explicit rule that any crew member can call a stop. The FAA's Advisory Circular 120-51E, Crew Resource Management Training, is the active guidance for it. Small survey teams borrow the callouts and the brief.
 
 One improvement: a brief is usually a one-way reading by the pilot. It works better if each person says their own stop rule back in their own words, and the observer, not the pilot, holds the go or no-go sheet and reads it. The person who wants to fly should not be the one deciding that it is fine to fly.
 
@@ -127,10 +127,11 @@ One improvement: a brief is usually a one-way reading by the pilot. It works bet
 
 ### Sources
 
-Pages on these sites could not be opened from the authoring environment. The content below is known from search summaries only and each item is in [TO-VERIFY.md](TO-VERIFY.md).
+The FAA and eCFR items below were opened and read on 2026-12-06. The two vendor battery pages could not be opened and are known from search summaries only. See [TO-VERIFY.md](TO-VERIFY.md).
 
 - 14 CFR 107.9, Safety event reporting: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9
-- FAA DroneZone, where Part 107 safety event reports are filed: https://faadronezone-access.faa.gov/
+- How to file a 107.9 report: FAA Advisory Circular 107-2A, paragraph 4.4.1. Within 10 calendar days, electronically starting from https://www.faa.gov/uas/, or by phone to the FAA Regional Operations Center or the responsible Flight Standards office. The report gives your name and contact details, certificate number, the aircraft registration number, place, date and local time, any injury, the property damaged, and what happened. https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1038977
+- NTSB reporting is separate from 107.9 (49 CFR 830.5): FAA Aeronautical Information Manual, paragraph 11-8-4: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap11_section_8.html
 - FAA Advisory Circular 120-51E, Crew Resource Management Training: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/22879
 - DJI, safety tips for flying in cold weather (vendor guidance for its own smart batteries): https://www.dji.com/media-center/announcements/safety-tips-for-flying-in-cold-weather
 - HobbyKing, LiPo battery low temperature performance analysis (vendor article): https://hobbyking.com/blog/LiPoBatteryLowTemperaturePerformanceAnalysis

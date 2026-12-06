@@ -107,17 +107,17 @@ Now the real site.
 6. **Permissions (5 min).** Work down the list below and write the status of each on the go or no-go sheet.
 7. **Draft the protocol and send it (5 min).** Fill in [templates/survey-protocol.md](templates/survey-protocol.md). Send it to your contact with three direct questions: are the height floor and the takeoff distance right for this site and season, which species near the site change the plan, and what counts as a sign of current use in a photo.
 
-**Permissions, with Massachusetts as the default location.** Confirm every line for your actual site. This list was built from web search results, not from the regulations themselves, and each item is in [TO-VERIFY.md](TO-VERIFY.md).
+**Permissions, with Massachusetts as the default location.** The FAA and federal rows were checked against FAA pages and the regulations on 2026-12-06. The Massachusetts rows could not be checked, because the state's website could not be opened. For those rows the rule is simple: the land manager's written permission must name the drone rule that applies on that land, or say there is none. If the email does not say it, write back and ask for that one sentence before you plan a flight. See [TO-VERIFY.md](TO-VERIFY.md).
 
 | Permission | Who gives it | Notes |
 | --- | --- | --- |
 | Written permission to take off, land and fly over the site | Landowner or land manager | Required by MR-11. A dated email is enough. Save it in `build-record/mission/` |
-| Airspace | FAA | Check the site in an FAA-approved app on the day. In controlled airspace near an airport you need an authorization through LAANC (the FAA's automated system, reached through approved apps) before you fly. The grid ceiling shown for the site must be at or above your 60 m (197 ft) survey height. If it is lower, the automated route will not approve the flight, and MR-3 does not let you go lower over the wetland. Pick another site or ask the FAA through DroneZone, well ahead |
-| State park, forest or reservation land | Massachusetts Department of Conservation and Recreation (DCR) | Conduct on DCR land is governed by 302 CMR 12.00. Secondary guides say drone use there needs a special use permit, and they disagree on details. Ask DCR in writing |
-| Wildlife management area | MassWildlife | Rules are in 321 CMR 3.01. This lesson could not confirm what they say about uncrewed aircraft. Ask MassWildlife |
-| Town conservation land | The town's conservation commission or agent | Rules vary by town |
-| Land trust or sanctuary land | The trust | Many have their own drone policy. Ask for it |
-| Federal land (refuge, park, forest) | The unit's manager | Federal land units have their own aircraft rules. Ask before planning anything |
+| Airspace | FAA | Check the site in an FAA-approved app on the day. In controlled airspace near an airport you need an authorization through LAANC (the FAA's automated system, reached through approved apps) before you fly. If the grid ceiling shown for the site is at or above your 60 m (197 ft) survey height, approval comes in near real time. If it is lower, the automated route will not approve the flight, and MR-3 does not let you go lower over the wetland. Pick another site, or file a "further coordination" request through the LAANC app, at least 72 hours and up to 90 days ahead. It is reviewed by a person and may be refused. Where an airport has no LAANC, the request goes through FAADroneZone, which the FAA says has taken up to eight weeks |
+| State park, forest or reservation land | Massachusetts Department of Conservation and Recreation (DCR) | Not verified. Secondary guides say conduct on DCR land is governed by 302 CMR 12.00 and that drone use there needs a special use permit, and they disagree on details. Do not rely on this row. Get DCR's answer in writing, with the regulation or permit named |
+| Wildlife management area | MassWildlife | Not verified. The rules are reported to be in 321 CMR 3.01. What they say about uncrewed aircraft is not known to this course. Get MassWildlife's answer in writing, with the rule named |
+| Town conservation land | The town's conservation commission or agent | Not verified. Rules vary by town. Get the answer in writing, with the bylaw or policy named |
+| Land trust or sanctuary land | The trust | Many have their own drone policy. Ask for a copy, and for permission that refers to it |
+| Federal land (refuge, park, forest) | The unit's manager | Landing an aircraft on National Park Service, Fish and Wildlife Service or Forest Service land is prohibited without the agency's authorization (FAA Aeronautical Information Manual 7-5-6). On a national wildlife refuge, 50 CFR 27.34 bans unauthorized takeoff and landing and 27.51 bans disturbing any animal without a special permit. Treat federal land as closed unless the manager authorizes the survey in writing |
 | Wildlife research permit or animal care review | The biologist or agency decides | This survey photographs structures and handles no animals. Whether any permit or review applies to your site, species and partner organization is their call. Record their answer in the protocol either way |
 
 **Definition of done**
@@ -148,7 +148,7 @@ One improvement: readiness reviews usually check the aircraft and crew, and pre-
 
 ### Sources
 
-Pages on these sites could not be opened from the authoring environment. The items below were found by web search and their content is known only from search summaries. Each is listed in [TO-VERIFY.md](TO-VERIFY.md).
+The FAA, eCFR, ArduPilot and NASA items below were opened and read on 2026-12-06. The journal papers and the Massachusetts pages could not be opened, so what this lesson says about them comes only from abstracts and search summaries. Each is listed in [TO-VERIFY.md](TO-VERIFY.md).
 
 - Hodgson, J. C. and Koh, L. P. (2016). Best practice for minimising unmanned aerial vehicle disturbance to wildlife in biological field research. Current Biology 26(10). https://doi.org/10.1016/j.cub.2016.04.001
 - Mulero-Pázmány, M. and others (2017). Unmanned aircraft systems as a new source of disturbance for wildlife: A systematic review. PLOS ONE 12(6): e0178448. https://doi.org/10.1371/journal.pone.0178448 (open access copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC5479521)
@@ -157,8 +157,10 @@ Pages on these sites could not be opened from the authoring environment. The ite
 - FAA, UAS Data Exchange (LAANC): https://www.faa.gov/uas/getting_started/laanc
 - FAA, Part 107 Airspace Authorizations: https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations
 - FAA, UAS Facility Maps: https://www.faa.gov/uas/commercial_operators/uas_facility_maps
-- 302 CMR 12.00, Parks and Recreation Rules: https://www.mass.gov/regulations/302-CMR-12-parks-and-recreation
-- MassWildlife, Wildlife Management Area regulations: https://www.mass.gov/info-details/wildlife-management-area-regulations
+- FAA, Aeronautical Information Manual, paragraph 7-5-6 (refuges, parks and forests): https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html
+- 50 CFR 27.34 and 27.51 (national wildlife refuges): https://www.ecfr.gov/current/title-50/chapter-I/subchapter-C/part-27
+- 302 CMR 12.00, Parks and Recreation Rules (not opened): https://www.mass.gov/regulations/302-CMR-12-parks-and-recreation
+- MassWildlife, Wildlife Management Area regulations (not opened): https://www.mass.gov/info-details/wildlife-management-area-regulations
 - ArduPilot, Using SITL (start location options): https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html
 - NASA Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2), technical reviews: https://www.nasa.gov/reference/systems-engineering-handbook/
 - SORTEE, Ecologists and evolutionary biologists can and should pre-register their research: https://sortee.org/blog/2017/10/26/2017_ee_preregister_research/
