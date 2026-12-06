@@ -101,4 +101,4 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): the planted fault, how long it took
 - [FAA: Recreational flyers and community-based organizations](https://www.faa.gov/uas/recreational_flyers) (why the recreational exception does not apply, see the module README)
 - [14 CFR 43.13, Performance rules (general)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43/section-43.13)
 
-See [TO-VERIFY.md](TO-VERIFY.md) for what could not be checked at the source.
+The ArduPilot and FAA pages were read on 2026-12-06, and the text of 14 CFR 43.13 through the eCFR API. See [TO-VERIFY.md](TO-VERIFY.md) for what was confirmed and what is still open.

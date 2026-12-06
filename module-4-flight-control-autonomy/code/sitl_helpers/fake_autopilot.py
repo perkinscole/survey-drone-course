@@ -8,6 +8,26 @@ simplified copy of what the ArduPilot documentation describes, and its status
 text strings are its own. Real behavior is whatever SITL shows you: record that
 in your test cards, not this.
 
+Where real ArduPilot differs from this fake (read from the Copter 4.7.3 source
+and documentation on 2026-12-06, not from a SITL run):
+  - Arming. The fake arms at once. ArduPilot refuses until its pre-arm checks
+    pass, which in SITL takes about half a minute after start, and it refuses
+    GUIDED until it has a position estimate.
+  - Message rates. The fake streams everything at 20 Hz. Copter sends only the
+    heartbeat on a port until rates are requested (Link.request_streams).
+  - Mission upload. The fake asks with MISSION_REQUEST_INT. ArduPilot 4.7.3
+    asks with MISSION_REQUEST and asks again if an item is late.
+  - Mode changes. The fake accepts any mode. ArduPilot answers FAILED when a
+    mode's conditions are not met (no position, no mission, landed and armed
+    with no takeoff item).
+  - Ground station failsafe. The fake counts any heartbeat of type GCS.
+    ArduPilot counts any heartbeat whose source system ID equals MAV_GCS_SYSID
+    (default 255), whatever its type.
+  - Battery. The fake's pack is 16.8 V. SITL's default is 12.6 V (3 cells).
+  - Speed after a pause. The fake keeps the mission speed. Copter falls back
+    to the WP_SPD parameter (default 10 m/s) when AUTO is entered again.
+  - Failsafe timing, message texts, RTL height, landing and wind: all its own.
+
 Run it by hand:   python3 -m sitl_helpers.fake_autopilot --port 14560 --speedup 10
 Connect with:     udpout:127.0.0.1:14560
 """

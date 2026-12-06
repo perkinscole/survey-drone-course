@@ -13,7 +13,8 @@ goes into a second file, scrambled so you do not read it by accident.
 Parameter file formats read: Mission Planner ("NAME,VALUE" per line) and
 MAVProxy ("NAME VALUE" per line). Lines starting with # are kept.
 
-The parameter names below came from ArduPilot documentation search results.
+The parameter names below were checked against the Copter 4.7.3 parameter
+list (https://ardupilot.org/copter/docs/parameters.html) on 2026-12-06.
 A fault is only offered if its parameter exists in YOUR baseline file, so a
 renamed parameter can never be written to the aircraft by this script.
 

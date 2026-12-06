@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
 """Inject one failure into a running SITL flight and record what the autopilot does.
 
-    python3 -m sitl_helpers.inject_failure rc_loss      --connect tcp:127.0.0.1:5762
+    python3 -m sitl_helpers.inject_failure rc_loss      --connect udpin:127.0.0.1:14551
     python3 -m sitl_helpers.inject_failure low_battery  --volts 14.3
     python3 -m sitl_helpers.inject_failure wind         --speed 8 --direction 270
     python3 -m sitl_helpers.inject_failure gps_glitch
     python3 -m sitl_helpers.inject_failure gps_loss
     python3 -m sitl_helpers.inject_failure clear
+
+How it connects. A SITL TCP port takes one client at a time (the SITL source
+says "we only want 1 connection at a time"), and fly_mission.py is already on
+5762 while a mission flies. So this script listens on a spare MAVProxy output
+instead. Once per SITL start, type at the MAVProxy prompt:
+
+    output add 127.0.0.1:14551
 
 Failures are made by setting SITL's SIM_ parameters, which exist only in the
 simulator. Names are documented at
@@ -14,6 +21,19 @@ https://ardupilot.org/dev/docs/SITL_simulation_parameters.html
 Some SIM_ names changed between releases, so each failure lists candidate names
 and the script uses the first one your SITL build has. If none exist it stops
 and tells you to run `param show SIM_*` in MAVProxy.
+
+The first name in each list was read in the Copter 4.7.3 source
+(libraries/SITL/SITL.cpp and SIM_GPS.cpp) on 2026-12-06:
+  SIM_RC_FAIL       0 off, 1 no RC pulses, 2 all channels neutral and throttle 950
+  SIM_BATT_VOLTAGE  volts. The default is 12.6 (a 3 cell pack), so set it to
+                    16.8 before you set 4S failsafe levels, or SITL will not arm
+  SIM_WIND_SPD      m/s
+  SIM_WIND_DIR      degrees true, the direction the wind comes from
+  SIM_GPS1_ENABLE   1 on, 0 off
+  SIM_GPS1_GLTCH_X  degrees added to latitude (Y is longitude, Z is meters of height)
+
+This script sends a ground station heartbeat while it watches. Do not have it
+running during a ground station failsafe test.
 
 Ground station link loss is not done here. With MAVProxy running, MAVProxy is
 the ground station. Type `set heartbeat 0` at the MAVProxy prompt to stop its
@@ -105,7 +125,8 @@ def observe(link: Link, seconds: float) -> list[tuple[float, str, str]]:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("failure", choices=["rc_loss", "low_battery", "wind", "gps_glitch", "gps_loss", "clear"])
-    ap.add_argument("--connect", default="tcp:127.0.0.1:5762")
+    ap.add_argument("--connect", default="udpin:127.0.0.1:14551",
+                    help="default: a MAVProxy output added with `output add 127.0.0.1:14551`")
     ap.add_argument("--volts", type=float, default=14.3)
     ap.add_argument("--speed", type=float, default=8.0, help="wind speed m/s (MR-9 limit is 8)")
     ap.add_argument("--direction", type=float, default=270.0, help="direction the wind comes from")
@@ -113,8 +134,10 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     link = Link(a.connect)
     if not link.wait_heartbeat(30):
-        print("no heartbeat", file=sys.stderr)
+        print("no heartbeat. Did you type `output add 127.0.0.1:14551` at the MAVProxy prompt?",
+              file=sys.stderr)
         return 2
+    link.request_streams()
     link.pump(1.0)
     before = (link.state.mode, link.state.rel_alt_m)
     changes = inject(link, a.failure, a.volts, a.speed, a.direction)

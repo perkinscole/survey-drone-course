@@ -18,7 +18,11 @@ File format: plain text "QGC WPL 110", one mission item per row, tab separated:
     index current frame command p1 p2 p3 p4 lat lon alt autocontinue
 
 Reference: https://mavlink.io/en/file_formats/ (section on the plain-text
-format). Row 0 is the home position. The tests load the output with pymavlink's
+format, read 2026-12-06). The field list on that page is the one above, with
+latitude before longitude. Its example rows show 8.548 then 47.376, which is
+longitude first and does not match its own field list. This script follows the
+field list, which is also what pymavlink and ArduPilot read. Row 0 is the home
+position. The tests load the output with pymavlink's
 own reader (pymavlink.mavwp.MAVWPLoader) to check the format.
 
 Standard library only. pymavlink is needed only by the tests.
@@ -150,6 +154,8 @@ def build_mission(home_lat: float, home_lon: float, corner_lat: float, corner_lo
                          0, 0, 0, 0, home_lat, home_lon, 0.0)]
     items.append(MissionItem(1, 0, rel, MAV_CMD_NAV_TAKEOFF, 0, 0, 0, 0, 0.0, 0.0, height_m))
     # DO_CHANGE_SPEED: p1 = 1 means ground speed, p2 = speed in m/s, p3 = -1 no throttle change
+    # (MAVLink common.xml). Copter drops this speed when it leaves AUTO, so a pause in BRAKE
+    # followed by AUTO flies on at the WP_SPD parameter. Set WP_SPD to the survey speed too.
     items.append(MissionItem(2, 0, rel, MAV_CMD_DO_CHANGE_SPEED, 1, speed_ms, -1, 0, 0.0, 0.0, 0.0))
     for lat, lon in grid_points(corner_lat, corner_lon, heading_deg, length_m, width_m, spacing):
         items.append(MissionItem(len(items), 0, rel, MAV_CMD_NAV_WAYPOINT,

@@ -17,7 +17,7 @@
 
 The motors will run at idle in the build task. Props off, aircraft held down or on its landing gear with nothing near the motors.
 
-Parameter names here are to be confirmed in your ground station's full parameter list before you set them. See the [module README](README.md#a-warning-about-parameter-names).
+Parameter names here were checked against the Copter 4.7.3 parameter list on 2026-12-06. On a different version, find each name in your ground station's full parameter list first. See the [module README](README.md#a-warning-about-parameter-names).
 
 ## 1. On the job (3 min)
 
@@ -40,7 +40,7 @@ You will not change gains in this module. You will set up hover learning and rea
 ![Failsafes and fence](diagrams/l3-failsafe-layers.svg)
 
 - **Radio failsafe.** The receiver reports that it has lost the transmitter. Action: RTL.
-- **Ground station failsafe.** MAVLink heartbeats from the laptop stop for a set time. Action: RTL.
+- **Ground station failsafe.** Heartbeat messages from the ground station's MAVLink system ID stop for a set time. Action: RTL.
 - **Battery failsafe.** Two levels. Low: go home. Critical: land now. A third trigger counts charge used.
 - **Geofence.** A cylinder around home: a ceiling and a radius. Crossing it triggers RTL.
 
@@ -50,7 +50,14 @@ A failsafe you have not triggered is a guess. Trigger each one in SITL, then the
 
 ## 3. Bench demo (20 min)
 
-In SITL. Start from a fresh `sim_vehicle.py -v copter --console --map -w` for each stage.
+In SITL. Start from a fresh `sim_vehicle.py -v copter --console --map -w` for each stage. After each start, type these two lines at the MAVProxy prompt:
+
+```
+param set SIM_BATT_VOLTAGE 16.8
+output add 127.0.0.1:14551
+```
+
+The first gives the simulated aircraft a full 4S pack. SITL's default is 12.6 V, which is under your 14.4 V low level, and ArduPilot will not arm with a battery failsafe active. The second gives `inject_failure.py` its own connection, because `fly_mission.py` holds port 5762 and a SITL port serves one client.
 
 ### Stage 1: battery failsafe
 
@@ -67,7 +74,7 @@ In SITL. Start from a fresh `sim_vehicle.py -v copter --console --map -w` for ea
 
    Action 2 is RTL and 1 is Land. 14.0 V is the land-now level in AIRCRAFT.md. 14.4 V is this module's starting value for the low level.
 2. Start the 3 hectare mission with `fly_mission.py` as in Lesson 2.
-3. Write down your prediction: after you drop the simulated voltage to 14.3 V, how many seconds until the mode changes, and to what?
+3. Write down your prediction: after you drop the simulated voltage to 14.3 V, how many seconds until the mode changes, and to what? The wait is the `BATT_LOW_TIMER` parameter. Read its value with `param show BATT_LOW_TIMER` first.
 4. When the aircraft is on line two, in another terminal run `python3 -m sitl_helpers.inject_failure low_battery --volts 14.3`. Record the message text, the delay and the mode.
 5. Then run it again with `--volts 13.9`. Record what happens to an aircraft that is already in RTL.
 
@@ -78,7 +85,7 @@ In SITL. Start from a fresh `sim_vehicle.py -v copter --console --map -w` for ea
 One failure per run:
 
 1. **Radio.** `param set FS_THR_ENABLE 1`. Fly the mission. Inject with `python3 -m sitl_helpers.inject_failure rc_loss`.
-2. **Ground station.** `param set FS_GCS_ENABLE 1`. Fly the mission. At the MAVProxy prompt type `set heartbeat 0`. Time it. Type `set heartbeat 1` afterwards. Stop `fly_mission.py` first, because it sends heartbeats too.
+2. **Ground station.** `param set FS_GCS_ENABLE 1`. Fly the mission. ArduPilot counts every heartbeat that arrives from MAVLink system 255 as the ground station, on any port. MAVProxy, Mission Planner, QGroundControl, `fly_mission.py` and `inject_failure.py` all send as system 255. So once the aircraft is on line two, stop `fly_mission.py` with Ctrl-C (the mission keeps flying), close the ground station window, and only then type `set heartbeat 0` at the MAVProxy prompt. Time it against `FS_GCS_TIMEOUT` (5 seconds by default). Type `set heartbeat 1` afterwards. If nothing happens, something is still sending a system 255 heartbeat.
 3. **Fence, height.** `param set FENCE_ENABLE 1`, `param set FENCE_TYPE 3` (ceiling plus circle), `param set FENCE_ALT_MAX 100`, `param set FENCE_RADIUS 500`, `param set FENCE_ACTION 1`. Generate a mission at 110 m with `survey_grid.py --height 110` and fly it. Record the height at which the fence acts.
 4. **Fence, radius.** Set `FENCE_RADIUS 150` and fly the normal 3 hectare mission. Record where it turns back.
 
@@ -95,6 +102,8 @@ Put the tested settings on the real aircraft and prove the one failsafe you can 
    | --- | --- | --- | --- |
    | Radio failsafe | `FS_THR_ENABLE` | 1 (RTL) | Lost transmitter: come home |
    | Ground station failsafe | `FS_GCS_ENABLE` | 1 (RTL) | Lost laptop link: come home |
+   | Ground station timeout | `FS_GCS_TIMEOUT` | 5 (seconds, the default) | |
+   | Ground station ID | `MAV_GCS_SYSID` | 255 (the default). `MAV_GCS_SYSID_HI` stays 0 | Only system 255 heartbeats count. See the note under this table |
    | Failsafe options | `FS_OPTIONS` | 0 | No "continue the mission" exceptions |
    | Battery low | `BATT_LOW_VOLT` | 14.4 | Starting value, refine in Module 5 |
    | Battery critical | `BATT_CRT_VOLT` | 14.0 | Land-now level, AIRCRAFT.md |
@@ -107,15 +116,20 @@ Put the tested settings on the real aircraft and prove the one failsafe you can 
    | Fence radius | `FENCE_RADIUS` | Site value | Furthest grid corner from home, plus 50 m |
    | Fence action | `FENCE_ACTION` | 1 (RTL or Land) | |
    | Hover learning | `MOT_HOVER_LEARN` | 2 | Learn and save |
+   | Thrust scaling, top | `MOT_BAT_VOLT_MAX` | 16.8 | 4.2 V x 4 cells, ArduPilot's tuning setup page |
+   | Thrust scaling, bottom | `MOT_BAT_VOLT_MIN` | 13.2 | 3.3 V x 4 cells |
+   | Mission speed | `WP_SPD` | 5 (m/s) | Survey speed. The default is 10. Lesson 4 depends on this |
 
-3. Set the RTL return height to 60 m. The parameter is `RTL_ALT` in releases before 4.7 and was in centimeters there. Find the current name and unit in your list and write both in TO-VERIFY.md.
+   **Which heartbeats count as the ground station.** ArduPilot does not look at who sent a heartbeat, only at its MAVLink system ID. The ID it accepts is `MAV_GCS_SYSID`, 255 by default (named `SYSID_MYGCS` before Copter 4.7). Mission Planner, QGroundControl and MAVProxy all send as 255 by default. From Lesson 4 on, the Pi runs MAVProxy as a router on TELEM2. Left at its default it would send a system 255 heartbeat from on board for the whole flight, the autopilot would never see the ground station go quiet, and this failsafe would never act. The service file in `code/deploy/` starts MAVProxy with `--source-system=250` to prevent that, and Lesson 4 has you test it. The failsafe also stays asleep until the autopilot has heard a ground station at least once, so connect the laptop before takeoff. The payload logger (system 1) and the detector (system 2) do not count.
+
+3. Set the RTL return height to 60 m. On Copter 4.7 the parameter is `RTL_ALT_M`, in meters: set it to 60. Before 4.7 it was `RTL_ALT`, in centimeters: 6000. Read the unit beside the name in your parameter list before you type the number. A 60 typed into a centimeter field is a return at 0.6 m.
 4. Set the fence radius for the tarp test field: pace out the field, pick the home point, and choose a radius that keeps the aircraft over the field.
 5. **RC failsafe ground test.**
 
    ![RC failsafe ground test](diagrams/l3-rc-failsafe-ground-test.svg)
 
    Props off. Arm the aircraft (outdoors or by a window if it needs a GPS fix to arm). With the motors idling, switch the transmitter off and start the stopwatch. Record the seconds until the failsafe message, the exact text, and what the motors and mode do. Switch the transmitter on again and confirm control returns.
-6. In the ExpressLRS receiver settings, confirm the failsafe behavior is "no pulses" or its equivalent, so the autopilot is told the link is lost. A receiver set to hold the last stick positions hides the loss from the autopilot.
+6. The test in step 5 is your proof that the receiver tells the autopilot the link is lost. ArduPilot calls this the "no signal" method and prefers it. If the RC values froze at their last positions and no failsafe message came within `RC_FS_TIMEOUT` (1 second by default) plus a second or two, the receiver is hiding the loss. Do not fly. Find the receiver's failsafe setting in the ExpressLRS configuration and repeat step 5 until the message appears.
 7. Save the parameters as `build-record/parameters/m4-l3-failsafes.param`. Diff it against the Lesson 1 baseline with `python3 -m fault_hunt.plant_fault --diff old new` and check that only the parameters in the table changed.
 8. Write the SITL results and the ground test result into `build-record/test-cards/m4-failsafe-results.md`.
 
@@ -149,9 +163,12 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): which failsafe surprised you and wh
 - [ArduPilot: Battery failsafe](https://ardupilot.org/copter/docs/failsafe-battery.html)
 - [ArduPilot: Fences](https://ardupilot.org/copter/docs/common-geofencing-landing-page.html) and [Cylindrical fence](https://ardupilot.org/copter/docs/common-ac2_simple_geofence.html)
 - [ArduPilot: Using simulation parameters to control the simulation](https://ardupilot.org/dev/docs/SITL_simulation_parameters.html)
+- [ArduPilot source: heartbeat handling and the ground station ID](https://github.com/ArduPilot/ardupilot/blob/Copter-4.7.3/libraries/GCS_MAVLink/GCS.cpp) (`GCS::sysid_is_gcs`)
+- [ArduPilot: Parameter name changes](https://ardupilot.org/copter/docs/common-param-name-changes.html) (`RTL_ALT` to `RTL_ALT_M`, `SYSID_MYGCS` to `MAV_GCS_SYSID`, `WPNAV_SPEED` to `WP_SPD`)
+- [ArduPilot: Setting the aircraft up for tuning](https://ardupilot.org/copter/docs/setting-up-for-tuning.html) (`MOT_BAT_VOLT_MAX`, `MOT_BAT_VOLT_MIN`)
 - [ArduPilot: AutoTune](https://ardupilot.org/copter/docs/autotune.html)
 - [ArduPilot: Initial tuning flight](https://ardupilot.org/copter/docs/initial-tuning-flight.html)
-- [ArduPilot: Copter complete parameter list](https://ardupilot.org/copter/docs/parameters.html)
+- [ArduPilot: Copter 4.7.3 complete parameter list](https://ardupilot.org/copter/docs/parameters-Copter-stable-V4.7.3.html)
 - [FAA: 14 CFR 107.51, operating limitations](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-B/section-107.51) (400 feet above ground)
 
-These pages were found by web search and could not be opened from the authoring machine. Parameter names and values taken from them are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The ardupilot.org pages above were opened and read on 2026-12-06, together with the Copter 4.7.3 source on GitHub. What was confirmed and corrected is in [TO-VERIFY.md](TO-VERIFY.md).

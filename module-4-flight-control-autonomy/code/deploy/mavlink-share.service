@@ -12,6 +12,31 @@
 # autopilot. Nothing here is in the flight path: the autopilot and the pilot's
 # radio do not depend on the Pi.
 #
+# GROUND STATION FAILSAFE. READ THIS.
+# MAVProxy is a ground station program and sends its own heartbeat to the
+# autopilot once a second. By default it sends it as MAVLink system 255.
+# ArduPilot's ground station failsafe (FS_GCS_ENABLE) watches for heartbeats
+# from the system ID in the MAV_GCS_SYSID parameter, and that default is also
+# 255. Mission Planner and QGroundControl use 255 too. So with MAVProxy's
+# defaults the autopilot would take the Pi for the ground station, and losing
+# the laptop link would never trigger the failsafe, because the Pi keeps
+# sending heartbeats from on board.
+#
+# The fix is --source-system=250 in ExecStart below. MAVProxy's heartbeats then
+# come from system 250, which the autopilot does not count. Do not remove it.
+# On the autopilot leave MAV_GCS_SYSID at 255 and MAV_GCS_SYSID_HI at 0 (if
+# MAV_GCS_SYSID_HI is 250 or more, system 250 counts as a ground station
+# again). On releases before Copter 4.7 the parameter is SYSID_MYGCS.
+# The payload logger (system 1) and the detector (system 2) are not counted.
+#
+# Checked 2026-12-06: Copter 4.7.3 parameter list and GCS failsafe page on
+# ardupilot.org, Copter-4.7.3 source (GCS_MAVLINK::handle_heartbeat,
+# GCS::sysid_is_gcs), and MAVProxy 1.8.75 run on a laptop (heartbeats seen
+# from system 255 by default and from system 250 with the option, with
+# commands from system 2 still forwarded). Not checked on the Pi or against
+# the real autopilot: Lesson 4 build task step 7 has you prove it on the
+# ground with props off, by cutting the laptop link while armed.
+#
 # Install on the Pi (once):
 #   /home/pi/payload-venv/bin/pip install MAVProxy
 #   sudo cp deploy/mavlink-share.service /etc/systemd/system/
@@ -38,7 +63,7 @@ Type=simple
 User=pi
 SupplementaryGroups=dialout
 WorkingDirectory=/home/pi
-ExecStart=/home/pi/payload-venv/bin/mavproxy.py --master=/dev/serial0 --baudrate=921600 --out=udp:127.0.0.1:14551 --out=udp:127.0.0.1:14552 --non-interactive --daemon
+ExecStart=/home/pi/payload-venv/bin/mavproxy.py --master=/dev/serial0 --baudrate=921600 --out=udp:127.0.0.1:14551 --out=udp:127.0.0.1:14552 --source-system=250 --non-interactive --daemon
 Restart=always
 RestartSec=5
 

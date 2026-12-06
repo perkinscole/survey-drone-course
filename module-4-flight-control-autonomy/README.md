@@ -25,7 +25,9 @@ You may not hold the certificate yet. The exam plan in [faa-study/](../faa-study
 
 Nothing in the module's definition of done needs a flight. If the gate is not met you finish the module and lose nothing but the calendar order.
 
-**The recreational exception is not a way around the gate.** The FAA lets people fly without a remote pilot certificate under the exception for limited recreational operations (49 U.S.C. 44809). To use it you must, among other things, fly strictly for recreational purposes, pass the free TRUST test and carry proof, follow the safety guidelines of an FAA-recognized community-based organization, keep the aircraft in sight, stay at or below 400 feet in uncontrolled airspace, register an aircraft over 250 g, and broadcast Remote ID. The FAA judges "recreational" case by case and the pilot carries the burden. These test flights exist to qualify an aircraft for a wildlife survey whose results go to a land trust or agency. That is not flying strictly for recreation, and one flight cannot mix purposes. This course does not use the exception. Sources: [FAA recreational flyers page](https://www.faa.gov/uas/recreational_flyers) and [Advisory Circular 91-57D](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-57D.pdf).
+**The recreational exception is not a way around the gate.** The FAA lets people fly without a remote pilot certificate under the Exception for Limited Recreational Operations of Unmanned Aircraft (49 U.S.C. 44809). The FAA's list of its rules: fly only for recreational purposes (personal enjoyment), follow the safety guidelines of an FAA-recognized community-based organization, keep the aircraft in visual line of sight, give way to other aircraft, get authorization before flying in controlled airspace, stay at or below 400 feet in uncontrolled airspace, pass the free TRUST test and carry proof, register an aircraft of 250 g or more and mark it, broadcast Remote ID, and do not endanger the airspace. The FAA says payment is not what decides whether a flight is recreational, and gives this as an example of a flight that is not: "volunteering to use your drone to survey coastlines on behalf of a non-profit organization." Its advice is "When in doubt, assume Part 107." These test flights exist to qualify an aircraft for a wildlife survey whose results go to a land trust or agency. That is the FAA's own example in all but the coastline, so they are Part 107 flights.
+
+Research and education can count under 44809, but only for qualifying educational organizations: institutions of higher education, JROTC programs, and educational programs chartered by an FAA-recognized community-based organization. A private course of self-study is none of those. This course does not use the exception. This is a reading of the FAA's pages, not legal advice. Sources, read 2026-12-06: [FAA recreational flyers page](https://www.faa.gov/uas/recreational_flyers), [FAA educational users page](https://www.faa.gov/uas/educational_users) and [Advisory Circular 91-57D](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-57D.pdf) (dated 6/24/25).
 
 **Where test flights happen.** In an open field, away from wildlife, over the 2 m x 2 m brown tarp. Never at the survey site. The survey site is Module 6.
 
@@ -58,7 +60,9 @@ Nothing in the module's definition of done needs a flight. If the gate is not me
 
 ## A warning about parameter names
 
-ArduPilot renames parameters between releases. Copter 4.7 renamed a batch of them. The pages on ardupilot.org could not be opened from the machine this module was written on, so every parameter name here comes from search results of those pages and is listed in [TO-VERIFY.md](TO-VERIFY.md). **Before you set any parameter, find it in your ground station's full parameter list and read its description there.** The list in the ground station comes from the firmware on your Pixhawk, so it is the authority. If a name in a lesson is not in your list, do not guess. Search the list for the last word of the name, and note what you found in TO-VERIFY.md.
+ArduPilot renames parameters between releases. Copter 4.7 renamed a batch of them and changed some units from centimeters to meters (for example `RTL_ALT` in cm became `RTL_ALT_M` in m, and `ARMING_CHECK` became `ARMING_SKIPCHK` with the meaning inverted). On 2026-12-06 every parameter name, value and unit in this module was checked against the [Copter 4.7.3 parameter list](https://ardupilot.org/copter/docs/parameters-Copter-stable-V4.7.3.html), which was the stable release that day, and against ArduPilot's [parameter name changes](https://ardupilot.org/copter/docs/common-param-name-changes.html) page. [TO-VERIFY.md](TO-VERIFY.md) lists what was confirmed, what was corrected and what is still open.
+
+The lessons are written for Copter 4.7.3. Write down the version your Pixhawk reports in Lesson 1. If it is 4.7.x, use the names as written. If it is older or newer, the list in your ground station comes from the firmware on your Pixhawk and is the authority: find each name there and read its unit before you type a number. If a name in a lesson is not in your list, do not guess. Search the list for the last word of the name, or look it up on the name changes page.
 
 ## Definition of done for the module
 
@@ -73,5 +77,5 @@ ArduPilot renames parameters between releases. Copter 4.7 renamed a batch of the
 ## Other files
 
 - [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md): the shot list.
-- [TO-VERIFY.md](TO-VERIFY.md): every claim that could not be checked at the source.
+- [TO-VERIFY.md](TO-VERIFY.md): what was checked at the source on 2026-12-06, what was corrected, and what is still open.
 - [tutor/](tutor/): one tutor prompt per lesson.

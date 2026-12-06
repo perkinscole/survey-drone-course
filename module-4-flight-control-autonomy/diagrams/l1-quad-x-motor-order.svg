@@ -38,5 +38,5 @@
   <text x="620" y="410" text-anchor="start" font-size="14" fill="#111">clockwise</text>
   <text x="20" y="480" text-anchor="start" font-size="14" fill="#111">Motor test order is A, B, C, D, clockwise from front right: motors 1, 4, 2, 3.</text>
   <text x="20" y="505" text-anchor="start" font-size="14" fill="#111">Props off for this check. Feel the spin direction with a strip of tape on the motor bell.</text>
-  <text x="20" y="530" text-anchor="start" font-size="14" fill="#111">Confirm this layout against the ArduPilot page linked in the lesson before you trust it.</text>
+  <text x="20" y="530" text-anchor="start" font-size="14" fill="#111">Checked against the ArduPilot QUAD X diagram and the Copter 4.7.3 source on 2026-12-06.</text>
 </svg>

@@ -14,7 +14,7 @@
 
 No battery, no props and no aircraft in this lesson. It is all on the laptop, so there is no safety block. The 60 minutes of hands-on time is the simulated flying in parts 3, 4 and 5.
 
-Parameter and command names here are to be confirmed as described in the [module README](README.md#a-warning-about-parameter-names).
+The install steps, commands, ports and parameter names here were checked against ardupilot.org and the Copter 4.7.3 and MAVProxy source on 2026-12-06. Nobody has yet run this module's scripts against real SITL. You are the first, and build task step 1 tells you what a failure looks like.
 
 ## 1. On the job (3 min)
 
@@ -45,7 +45,7 @@ Missions are saved in a plain text format, headed `QGC WPL 110`, one tab-separat
 
 ### Stage 1: install SITL and make one flight
 
-Install by the path ArduPilot documents for your system. Use the linked page as the authority. The commands below are what those pages gave when this was written.
+Install by the path ArduPilot documents for your system. The commands below are what those pages gave on 2026-12-06.
 
 **Linux (Ubuntu), and Windows after installing WSL2 with Ubuntu:**
 
@@ -58,11 +58,11 @@ Tools/environment_install/install-prereqs-ubuntu.sh -y
 . ~/.profile
 ```
 
-Log out and back in so the path change sticks. On Windows, first follow ArduPilot's WSL page for your Windows version (links in Sources). It tells you how to install WSL2 and Ubuntu. ArduPilot recommends WSL for Windows.
+Log out and back in so the path change sticks. The script does not support Ubuntu releases that are past standard support. On Windows, first follow ArduPilot's WSL page for your Windows version (links in Sources). It tells you how to install WSL2 and Ubuntu. Clone inside the WSL file system, not under `/mnt/c`, or the build is very slow.
 
-**macOS:** clone the same way, then run `Tools/environment_install/install-prereqs-mac.sh` from the `ardupilot` folder, not with sudo.
+**macOS:** run `xcode-select --install` first. On an Apple Silicon Mac install Homebrew before the next step. Clone the same way, then run `Tools/environment_install/install-prereqs-mac.sh -y` from the `ardupilot` folder, not with sudo, and reopen the terminal. ArduPilot's page says the script works on an Intel Mac only if Homebrew is already installed.
 
-Check out the same stable Copter release as the firmware on your Pixhawk, so parameter names match. The tag names are listed by `git tag -l "Copter-*"`. After `git checkout` of a tag, run `git submodule update --init --recursive`.
+Check out the same stable Copter release as the firmware on your Pixhawk, so parameter names match. The tag names are listed by `git tag -l "Copter-*"`. For Copter 4.7.3 that is `git checkout Copter-4.7.3`. After `git checkout` of a tag, run `git submodule update --init --recursive`.
 
 Start the simulator:
 
@@ -70,7 +70,7 @@ Start the simulator:
 sim_vehicle.py -v copter --console --map -w
 ```
 
-The first run compiles the code and takes several minutes. `-w` wipes parameters to defaults. A console and a map open, and you get a MAVProxy prompt (MAVProxy is ArduPilot's command line ground station).
+The first run compiles the code and takes several minutes. `-w` wipes parameters to defaults. A console and a map open, and you get a MAVProxy prompt (MAVProxy is ArduPilot's command line ground station). SITL's defaults are not your aircraft's: its frame is a quad in plus layout and its simulated pack is 12.6 V (3 cells).
 
 ![First simulated flight](diagrams/l2-first-sim-flight.svg)
 
@@ -104,13 +104,13 @@ python3 survey_grid.py --home -35.363261 149.165230 --corner -35.362361 149.1652
     --heading 0 --length 300 --width 200 -o missions/my_6ha.waypoints
 ```
 
-The coordinates are SITL's default start location. Read the real ones off your SITL map if yours differs. Open [code/survey_grid.py](code/survey_grid.py) and find `line_spacing`, `line_count` and `grid_points`. The whole grid is about 30 lines of arithmetic.
+The coordinates are SITL's default start location (confirmed in the SITL source). Open [code/survey_grid.py](code/survey_grid.py) and find `line_spacing`, `line_count` and `grid_points`. The whole grid is about 30 lines of arithmetic.
 
 ### Stage 3: the same grid from the ground station's survey tool
 
 ![The 6 hectare grid](diagrams/l2-survey-grid-6ha.svg)
 
-Connect your ground station to SITL (UDP port 14550). In Mission Planner: Plan screen, right-click, Draw Polygon, add the four corners, then right-click, Auto WP, Survey (Grid). In QGroundControl: Plan view, Pattern, Survey. Enter the camera (4608 x 2592 pixels, 4.74 mm lens, 1.4 micrometer pixels, or sensor size 6.45 mm x 3.63 mm), height 60 m, 75% front and 65% side overlap, and set the camera's long side across the lines.
+Connect your ground station to SITL (UDP port 14550. Under WSL2, `sim_vehicle.py` sends this output to the Windows side, so a ground station on Windows hears it). In Mission Planner: Plan screen, right-click, Draw Polygon, add the four corners, then right-click, Auto WP, Survey (Grid). In QGroundControl: Plan view, Pattern, Survey. Enter the camera (4608 x 2592 pixels, 4.74 mm lens, 1.4 micrometer pixels, or sensor size 6.45 mm x 3.63 mm), height 60 m, 75% front and 65% side overlap, and set the camera's long side across the lines.
 
 Compare the tool's line spacing and line count with yours. If they differ, find out why before going on. Different tools place the first line at the edge or half a spacing in.
 
@@ -125,13 +125,31 @@ Fly the survey in simulation with the payload attached.
        missions/sitl_survey_6ha.waypoints --log run-6ha.csv
    ```
 
-   The script uploads the mission, arms in Guided, switches to Auto and starts. Watch the map. Write down the flight time it prints.
+   The script uploads the mission, arms in Guided, switches to Auto and starts. Watch the map. Write down the flight time it prints. SITL runs in real time, so this takes as long as the flight.
+
+   This is the first time this script meets real ArduPilot. It was tested only against the stand-in in `code/sitl_helpers/fake_autopilot.py`, which arms at once, accepts every mode and streams every message unasked. Real ArduPilot does none of those. If a script fails, find the line it prints in this table:
+
+   | Script says or does | What it means on real ArduPilot | Fix |
+   | --- | --- | --- |
+   | `no heartbeat` | Nothing answered on that port. A SITL TCP port serves one client at a time | Check SITL is running. Stop any other script on the same port |
+   | `mission upload was not accepted` | ArduPilot refused or timed out on an item | Run it again. If it repeats, load the file in the ground station and read the console message |
+   | `could not enter GUIDED` | No position estimate yet. Guided needs one | Wait until `mode guided` works at the MAVProxy prompt, then rerun. About half a minute after start |
+   | `would not arm. Last messages: ...` | A pre-arm check failed. The message names it | Fix what the message names. Most likely a battery level set above the simulated 12.6 V, or still no position |
+   | `could not enter AUTO` | No mission stored, or the aircraft disarmed itself while waiting on the ground | Rerun from a fresh SITL. Read the console message |
+   | `MAV_CMD_MISSION_START was refused` | Auto could not start | Read the console message. Type `mode auto` then `long MAV_CMD_MISSION_START 0 0 0 0 0 0 0` by hand to see ArduPilot's answer |
+   | Flies, but prints `highest 0 m` and no `mission_item` lines | Position messages are not arriving. Copter sends only heartbeats until rates are requested | Check `link.request_streams()` is still called in `fly_mission.py` |
+   | `position_logger` writes 0 rows | Same cause, or the aircraft never passed `--min-height` in Auto | Same check. Then check the height in the console |
+   | `inject_failure` (Build Session A): `no heartbeat` | It listens on a MAVProxy output that does not exist yet | Type `output add 127.0.0.1:14551` at the MAVProxy prompt |
+   | `inject_failure`: `none of [...] exist` | That `SIM_` name is not in your build | `param show SIM_*`, add the name to `CANDIDATES` |
+   | `detector.companion` (Lesson 4) never pauses | Channel 8 is low, or it stood down | `rc 8 2000` before takeoff. Read `events.csv` for STAND DOWN |
+
+   Write every failure and its fix in [TO-VERIFY.md](TO-VERIFY.md) under "Not done at all". When a script and SITL disagree, SITL is right.
 
 2. **Compare with MR-7.** MR-7 allows 12 minutes. The flight lines alone are 2,700 m, which is 9 minutes at 5 m/s before any climb, transit, turn or landing. Your SITL time will be over the limit. This is why MR-4 is set at 3 hectares per flight: a 6 hectare box, MR-5, MR-7 and the 5 m/s survey speed do not all fit in one flight. You do not get to relax a requirement on your own. Record the 6 hectare time in `build-record/mission/` as the evidence, and plan a 6 hectare site as **two flights of 3 hectares each**. The speed option (faster flight, shorter photo interval) needs Module 2's measured camera cycle time and Module 3's measured endurance, and goes to the Module 5 requirements review.
 
 3. **Fly the 3 hectare mission** (`missions/sitl_survey_3ha.waypoints`) and record its time.
 
-4. **Attach the payload logger.** SITL's SERIAL2 on TCP port 5763 plays the part of TELEM2. Start a fresh SITL, then in a second terminal:
+4. **Attach the payload logger.** SITL's SERIAL2 on TCP port 5763 plays the part of TELEM2. Only one program can use port 5763 at a time. Start a fresh SITL, then in a second terminal:
 
    ```
    cd module-2-sensing-payloads/code/payload_logger
@@ -176,7 +194,9 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): what would not install or connect, 
 - [ArduPilot: Setting up the build environment on Windows 11 using WSL](https://ardupilot.org/dev/docs/building-setup-windows11.html) and [Windows 10](https://ardupilot.org/dev/docs/building-setup-windows10_new.html)
 - [ArduPilot: Setting up the build environment (MacOSX)](https://ardupilot.org/dev/docs/building-setup-mac.html)
 - [ArduPilot: Setting up SITL on Linux](https://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html)
-- [ArduPilot: Using SITL](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html) and [SITL simulator overview](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html) (ports 5760, 5762, 5763 and 14550)
+- [ArduPilot: Using SITL](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html), [SITL simulator overview](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html) and [SITL serial mapping](https://ardupilot.org/dev/docs/sitl-serial-mapping.html) (ports 5760, 5762, 5763 and 14550)
+- [ArduPilot: Requesting data from the autopilot](https://ardupilot.org/dev/docs/mavlink-requesting-data.html) (message rates must be requested)
+- [MAVProxy source](https://github.com/ArduPilot/MAVProxy/tree/master/MAVProxy) (the `mode`, `arm throttle`, `takeoff`, `rc`, `param`, `output` and `set heartbeat` commands)
 - [ArduPilot: Copter SITL/MAVProxy tutorial](https://ardupilot.org/dev/docs/copter-sitl-mavproxy-tutorial.html)
 - [ArduPilot: Auto mode](https://ardupilot.org/copter/docs/auto-mode.html)
 - [MAVLink: File formats](https://mavlink.io/en/file_formats/) (the QGC WPL 110 text format)
@@ -185,4 +205,4 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): what would not install or connect, 
 - [QGroundControl: Survey pattern](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/plan_view/pattern_survey.html)
 - [NASA NPR 7150.2, Software Engineering Requirements](https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPR&c=7150&s=2D)
 
-These pages were found by web search and could not be opened from the authoring machine. Commands and port numbers taken from them are listed in [TO-VERIFY.md](TO-VERIFY.md).
+The ardupilot.org and mavlink.io pages above were opened and read on 2026-12-06, together with the Copter 4.7.3 and MAVProxy source on GitHub. The QGroundControl and NASA pages were not reachable. What was confirmed and corrected is in [TO-VERIFY.md](TO-VERIFY.md).

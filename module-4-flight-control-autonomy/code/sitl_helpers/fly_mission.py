@@ -6,6 +6,17 @@
 Sequence used: GUIDED mode, arm, AUTO mode, MAV_CMD_MISSION_START. Arming in
 GUIDED avoids needing a throttle stick. For SITL only. On the real aircraft you
 arm with the transmitter in your hands.
+
+Checked against the Copter 4.7.3 source, not against a running SITL:
+  - GUIDED needs a position estimate, so the mode request is refused for the
+    first 30 seconds or so after SITL starts. This script keeps asking.
+  - Arming is refused until the pre-arm checks pass. This script keeps asking
+    and prints the last messages if it gives up.
+  - ArduPilot asks for mission items with MISSION_REQUEST and accepts
+    MISSION_ITEM_INT in reply. link.upload_mission answers both request types.
+  - MAV_CMD_MISSION_START is accepted with param1 = param2 = 0 only.
+  - Nothing but the heartbeat arrives on this port until message rates are
+    requested, so this script requests them.
 """
 from __future__ import annotations
 
@@ -21,12 +32,18 @@ from .mission_file import read_wpl
 def upload_and_start(link: Link, rows, arm_timeout: float = 60.0) -> None:
     if not link.wait_heartbeat(30):
         raise RuntimeError("no heartbeat from the autopilot")
+    link.request_streams()
     if not link.upload_mission(rows):
         raise RuntimeError("mission upload was not accepted")
-    if not (link.set_mode("GUIDED") and link.wait_mode("GUIDED", 5)):
-        raise RuntimeError("could not enter GUIDED")
-    # SITL needs time for its position estimate before it will arm. Keep trying
-    # and print the pre-arm messages so you can read why.
+    # SITL needs time for its position estimate before it will enter GUIDED or
+    # arm. Keep trying and print the autopilot's messages so you can read why.
+    end = time.monotonic() + arm_timeout
+    while not (link.set_mode("GUIDED") and link.wait_mode("GUIDED", 5)):
+        if time.monotonic() > end:
+            texts = [t for _, _, t in link.state.statustexts[-5:]]
+            raise RuntimeError(f"could not enter GUIDED. Last messages: {texts}")
+        link.pump(1.0)
+    link.request_streams()
     end = time.monotonic() + arm_timeout
     while not link.state.armed:
         link.arm()

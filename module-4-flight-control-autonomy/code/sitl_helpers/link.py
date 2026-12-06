@@ -4,10 +4,19 @@ Single threaded. Call pump() often. It reads whatever has arrived, keeps the
 latest vehicle state in self.state and sends this script's own heartbeat once
 a second, so the autopilot sees a ground station.
 
+That heartbeat matters for the ground station failsafe. ArduPilot counts a
+heartbeat as "the ground station" when its MAVLink source system ID equals the
+MAV_GCS_SYSID parameter (default 255, Copter 4.7.3 parameter list). This class
+uses 255 by default, the same as Mission Planner, QGroundControl and MAVProxy.
+So a script built on Link with send_heartbeat=True keeps FS_GCS_ENABLE from
+triggering for as long as it runs. Scripts that stand in for the Pi pass a
+different source_system and send_heartbeat=False.
+
 Connection strings (pymavlink format):
     tcp:127.0.0.1:5762     SITL SERIAL1, free when MAVProxy holds 5760
     tcp:127.0.0.1:5763     SITL SERIAL2, the stand-in for the Pi on TELEM2
-    udpin:0.0.0.0:14551    an extra MAVProxy output (--out udp:127.0.0.1:14551)
+                           (each SITL TCP port serves ONE client at a time)
+    udpin:127.0.0.1:14551  an extra MAVProxy output (`output add 127.0.0.1:14551`)
     udpout:127.0.0.1:14560 the fake autopilot in fake_autopilot.py
     /dev/serial0,921600    the real TELEM2 link on the Pi (W3)
 """
@@ -148,6 +157,22 @@ class Link:
         self.mav.mav.command_long_send(self.target_system, self.target_component,
                                        mavlink.MAV_CMD_SET_MESSAGE_INTERVAL, 0,
                                        message_id, 1e6 / hz, 0, 0, 0, 0, 0)
+
+    # Message IDs from https://mavlink.io/en/messages/common.html
+    STREAM_IDS = {"SYS_STATUS": 1, "GLOBAL_POSITION_INT": 33, "MISSION_CURRENT": 42, "RC_CHANNELS": 65}
+
+    def request_streams(self, hz: float = 5.0, names=("SYS_STATUS", "GLOBAL_POSITION_INT",
+                                                      "MISSION_CURRENT")) -> None:
+        """Ask for the messages this folder's scripts read.
+
+        ArduPilot Copter sends only the heartbeat on a MAVLink port until a
+        rate is set or requested: its default stream rates are all 0 (Copter
+        4.7.3 source, GCS_MAVLink_Parameters.cpp). MAVProxy asks for its own
+        streams on TCP 5760, but that does nothing for TCP 5762 or 5763. A
+        script that skips this call sees the mode and the armed flag and
+        nothing else: height 0, no mission item numbers, no voltage."""
+        for name in names:
+            self.request_message(self.STREAM_IDS[name], hz)
 
     def arm(self) -> bool:
         return self.command_long(mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 1) == mavlink.MAV_RESULT_ACCEPTED

@@ -19,10 +19,10 @@
   <text x="700.0" y="86.0" text-anchor="middle" font-size="14" font-weight="bold">Ground station</text>
   <text x="700.0" y="104.0" text-anchor="middle" font-size="14">Mission Planner or QGC</text>
   <line x1="580" y1="90" x2="613" y2="90" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
-  <text x="710" y="140" text-anchor="middle" font-size="14" fill="#111">UDP 14550</text>
+  <text x="780" y="140" text-anchor="end" font-size="14" fill="#111">UDP 14550. inject_failure.py: UDP 14551</text>
   <rect x="430" y="150" width="350" height="60" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
-  <text x="605.0" y="176.0" text-anchor="middle" font-size="14" font-weight="bold">fly_mission.py, inject_failure.py</text>
-  <text x="605.0" y="194.0" text-anchor="middle" font-size="14">stand in for a second ground station</text>
+  <text x="605.0" y="176.0" text-anchor="middle" font-size="14" font-weight="bold">fly_mission.py</text>
+  <text x="605.0" y="194.0" text-anchor="middle" font-size="14">a second ground station. One client per TCP port</text>
   <line x1="250" y1="160" x2="428" y2="175" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
   <text x="340" y="152" text-anchor="middle">TCP 5762 (SERIAL1)</text>
   <rect x="430" y="250" width="350" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>

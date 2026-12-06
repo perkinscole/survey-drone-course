@@ -10,11 +10,11 @@ Run everything from this `code/` folder.
 
 ## How this code was tested. Read this first
 
-**It was not run against ArduPilot SITL.** The machine this module was written on could not reach GitHub, ardupilot.org or the ArduPilot firmware server, so SITL could not be built or downloaded there. The MAVLink scripts were tested against `sitl_helpers/fake_autopilot.py`, a small stand-in written for this course that answers the same MAVLink messages (heartbeat, parameters, mission upload, mode change, arm, mission start) and moves a point along the mission.
+**It was not run against ArduPilot SITL.** No simulator was built or run while this module was written or checked. The MAVLink scripts were tested against `sitl_helpers/fake_autopilot.py`, a small stand-in written for this course that answers the same MAVLink messages (heartbeat, parameters, mission upload, mode change, arm, mission start) and moves a point along the mission.
 
 What that proves: the scripts encode and decode MAVLink correctly with the real `pymavlink` library, the mission upload handshake is right, and the pause logic drives a mode-change interface end to end.
 
-What it does not prove: anything about how ArduPilot behaves. Arming delays, pre-arm messages, failsafe timing, whether `MAV_CMD_MISSION_START` is accepted on the ground in Auto, how Brake then Auto resumes a mission, and every `SIM_` parameter name are unverified until you run them in SITL in Lesson 2. Where SITL disagrees with these scripts, SITL is right. Fix the script and note it in [../TO-VERIFY.md](../TO-VERIFY.md).
+What it does not prove: that the scripts work against ArduPilot. On 2026-12-06 the scripts were compared line by line with the ArduPilot Copter 4.7.3 source and the MAVLink definitions. That reading confirmed the message fields, the command numbers, the `SIM_` parameter names, that `MAV_CMD_MISSION_START` is accepted in Auto on the ground when the first item is a takeoff, and that Brake then Auto resumes at the same waypoint. It also found four places where real ArduPilot differs from the fake, and the scripts were changed for each: ArduPilot sends no telemetry until asked (`Link.request_streams`), it refuses Guided until it has a position estimate (`fly_mission.py` retries), SITL takes one client per TCP port (`inject_failure.py` now connects through MAVProxy), and the speed after a pause comes from `WP_SPD`. Reading is not running. Arming delays, pre-arm messages and failsafe timing are unproven until you run them in SITL in Lesson 2, and Lesson 2 has a table of what each script's failure looks like. Where SITL disagrees with these scripts, SITL is right. Fix the script and note it in [../TO-VERIFY.md](../TO-VERIFY.md).
 
 The fake's failsafe rules and status texts (all prefixed `FAKE:`) are its own. Never copy them onto a test card.
 
@@ -46,7 +46,9 @@ python3 survey_grid.py --home LAT LON --corner LAT LON --heading 0 \
 
 `--corner` is where the first line starts. `--heading` is the direction of the first line in degrees true. `--width` extends to the right of that heading. Defaults are the AIRCRAFT.md numbers: 60 m, 81 m footprint across (about 82 m in AIRCRAFT.md, rounded down), 65% side overlap, 5 m/s. Heights outside 50 to 120 m are refused (MR-3) unless you lower `--min-height`, which is for the tarp test field only.
 
-File format: one header line, then one tab-separated row per mission item: `index current frame command p1 p2 p3 p4 lat lon alt autocontinue`. Row 0 is home. Reference: [MAVLink file formats](https://mavlink.io/en/file_formats/). Note that the example on that page appears to list longitude before latitude. This script writes latitude then longitude, which is what pymavlink's reader expects (its `x` is latitude), and the test checks that.
+File format: one header line, then one tab-separated row per mission item: `index current frame command p1 p2 p3 p4 lat lon alt autocontinue`. Row 0 is home. Reference: [MAVLink file formats](https://mavlink.io/en/file_formats/). The field list on that page puts latitude before longitude, and this script does the same. The example row on the same page has a longitude-sized number first, so do not copy the example. pymavlink's reader takes latitude first (its `x` is latitude), and the test checks that.
+
+The file carries a `MAV_CMD_DO_CHANGE_SPEED` item, but Copter forgets that speed when it leaves Auto. After a Brake pause it flies at `WP_SPD` (default 10 m/s). Set `WP_SPD` to the survey speed, as Lesson 4 says.
 
 `TODO(learner)` in `estimate_flight_time_s`: replace the guessed climb, descent and turn numbers with your SITL measurements. Done: the estimate is within 10% of the SITL flight time.
 
@@ -56,10 +58,10 @@ File format: one header line, then one tab-separated row per mission item: `inde
 
 | File | Use |
 | --- | --- |
-| `link.py` | One small MAVLink client: heartbeat, parameters, mode, arm, mission upload |
+| `link.py` | One small MAVLink client: heartbeat, parameters, mode, arm, mission upload, telemetry requests. It sends a heartbeat as system 255, which ArduPilot counts as a ground station |
 | `mission_file.py` | Reads a QGC WPL 110 file |
 | `fly_mission.py` | Upload, arm in Guided, switch to Auto, start, watch to landing, write an event CSV |
-| `inject_failure.py` | `rc_loss`, `low_battery`, `wind`, `gps_glitch`, `gps_loss`, `clear`, by setting SITL's `SIM_` parameters. Tries candidate names because they changed between releases |
+| `inject_failure.py` | `rc_loss`, `low_battery`, `wind`, `gps_glitch`, `gps_loss`, `clear`, by setting SITL's `SIM_` parameters. The names were checked against the 4.7.3 source. It still tries older names second |
 | `position_logger.py` | Stand-in for the Module 2 payload logger: one CSV row per simulated photo |
 | `fake_autopilot.py` | The test stand-in described above. Not ArduPilot |
 
@@ -67,10 +69,15 @@ With SITL running (`sim_vehicle.py -v copter --console --map -w`):
 
 ```
 python3 -m sitl_helpers.fly_mission --connect tcp:127.0.0.1:5762 missions/sitl_survey_3ha.waypoints
-python3 -m sitl_helpers.inject_failure rc_loss --connect tcp:127.0.0.1:5762
 ```
 
-Ports: MAVProxy holds TCP 5760. TCP 5762 and 5763 are SITL's SERIAL1 and SERIAL2. Use 5762 for these scripts and 5763 for anything that stands in for the Pi.
+Then, to inject a failure while that mission flies, type `output add 127.0.0.1:14551` at the MAVProxy prompt once and run:
+
+```
+python3 -m sitl_helpers.inject_failure rc_loss
+```
+
+Ports: MAVProxy holds TCP 5760. TCP 5762 and 5763 are SITL's SERIAL1 and SERIAL2. Each TCP port takes one client at a time. A second program that connects to a busy port gets no heartbeat. So `fly_mission.py` uses 5762, anything that stands in for the Pi uses 5763, and `inject_failure.py` goes through MAVProxy's extra UDP output on 14551 (its default is `udpin:127.0.0.1:14551`).
 
 ### The Module 2 payload logger
 
@@ -109,7 +116,9 @@ One `TODO(learner)` item, and one hand-off that is already built:
 
 `mavlink-share.service` runs MAVProxy on the Pi as a MAVLink router. Only one program can open `/dev/serial0`, so from Lesson 4 on the router owns it and gives the payload logger UDP port 14551 and the detector UDP port 14552. The install steps are at the top of the file.
 
-What was tested: on a laptop, with the fake autopilot in place of the Pixhawk, MAVProxy 1.8.75 fed the logger and the detector at the same time, a burst request was served, and a mode command sent on port 14552 reached the autopilot. What was not tested: the service file itself, MAVProxy on a Pi, and the real serial port. Your props-off bench run in Lesson 4 is that test.
+The service starts MAVProxy with `--source-system=250`. Do not remove that option. MAVProxy sends a heartbeat once a second, by default as system 255. ArduPilot's ground station failsafe counts any heartbeat from system `MAV_GCS_SYSID` (default 255), so a router on 255 would keep that failsafe from ever triggering when the laptop link drops. With 250 the router's heartbeat does not count. Lesson 4 has a props-off ground test that proves it on your aircraft. Sources: [GCS.cpp](https://github.com/ArduPilot/ardupilot/blob/Copter-4.7.3/libraries/GCS_MAVLink/GCS.cpp) and [GCS_Common.cpp](https://github.com/ArduPilot/ardupilot/blob/Copter-4.7.3/libraries/GCS_MAVLink/GCS_Common.cpp), read 2026-12-06.
+
+What was tested: on a laptop, with the fake autopilot in place of the Pixhawk, MAVProxy 1.8.75 fed the logger and the detector at the same time, a burst request was served, and a mode command sent on port 14552 reached the autopilot, and with `--source-system=250` the router's heartbeat left as system 250. What was not tested: the service file itself, MAVProxy on a Pi, and the real serial port. Your props-off bench run in Lesson 4 is that test.
 
 What the companion may command: `set mode BRAKE` and `set mode AUTO`. Nothing else. It stands down for the rest of the flight if the pilot changes mode, if the enable switch on RC channel 8 is below 1800 microseconds, or if the autopilot's heartbeat stops.
 

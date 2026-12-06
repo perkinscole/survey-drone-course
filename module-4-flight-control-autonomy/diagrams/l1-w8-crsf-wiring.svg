@@ -31,7 +31,7 @@
   <text x="250" y="254" text-anchor="end" font-size="14" font-weight="bold" fill="#111">GND</text>
   <text x="570" y="254" text-anchor="start" font-size="14" font-weight="bold" fill="#111">GND</text>
   <text x="410" y="252" text-anchor="middle" font-size="14" fill="#111">W8-4  ground</text>
-  <text x="410" y="300" text-anchor="middle" font-size="14" fill="#111">CTS and RTS pins of TELEM3: not connected</text>
+  <text x="410" y="300" text-anchor="middle" font-size="14" fill="#111">Pins 4 and 5 of TELEM3: leave empty</text>
   <text x="20" y="345" text-anchor="start" font-size="14" fill="#111">TX and RX cross over: each side's transmit pin goes to the other side's receive pin.</text>
   <text x="20" y="370" text-anchor="start" font-size="14" fill="#111">Wire colors, gauge and the pin numbers are on your Module 1 drawing, taken from Holybro's pinout page.</text>
   <text x="20" y="395" text-anchor="start" font-size="14" fill="#111">This diagram shows signal names only. Check the 5 V pad label on your receiver before first power.</text>

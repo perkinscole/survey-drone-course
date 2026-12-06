@@ -88,6 +88,8 @@ def main(argv=None) -> int:
     if not link.wait_heartbeat(30):
         print("no heartbeat", file=sys.stderr)
         return 2
+    # Copter sends no position on this port until it is asked (see Link.request_streams).
+    link.request_streams(10.0, names=("GLOBAL_POSITION_INT",))
     n = run(link, a.out, a.interval, a.min_height, a.timeout)
     print(f"wrote {n} rows to {a.out}")
     return 0

@@ -21,7 +21,7 @@ Before a first flight, a test team sits in a room and flies the whole card in th
 
 ### Set up (10 min)
 
-1. Start a fresh SITL: `sim_vehicle.py -v copter --console --map -w`.
+1. Start a fresh SITL: `sim_vehicle.py -v copter --console --map -w`. At the MAVProxy prompt type `param set SIM_BATT_VOLTAGE 16.8` (SITL's default pack is 12.6 V), `param set WP_SPD 5` and `output add 127.0.0.1:14551` (the connection `inject_failure.py` uses). Repeat these three lines after every restart.
 2. Load the failsafe settings from Lesson 3 if you have done it. If this session comes before Lesson 3 in your calendar, run with defaults and note that on the run sheet. You repeat runs 2 and 3 in Lesson 3 with your own settings.
 3. Start the payload logger on TCP 5763 as in Lesson 2.
 4. Draw a run sheet with these columns: run, injected failure, when injected, message text, seconds to action, new mode, highest height, where it landed, flight time, rows in photos.csv, anything unexpected.
@@ -41,7 +41,7 @@ Restart SITL before each run. One failure per run. Inject on the third survey li
 | 3 | Link loss | `python3 -m sitl_helpers.inject_failure rc_loss` |
 | 4 | Wind | Before takeoff: `python3 -m sitl_helpers.inject_failure wind --speed 8 --direction 270` |
 
-If `inject_failure.py` says a `SIM_` parameter does not exist, type `param show SIM_*` at the MAVProxy prompt, find the current name, add it to `CANDIDATES` in the script, and note it in TO-VERIFY.md.
+The `SIM_` names in `inject_failure.py` were read in the Copter 4.7.3 SITL source. If the script still says a `SIM_` parameter does not exist, type `param show SIM_*` at the MAVProxy prompt, find the current name, add it to `CANDIDATES` in the script, and note it in TO-VERIFY.md. If it says `no heartbeat`, you have not typed the `output add` line. The failure table in Lesson 2 build task step 1 covers the rest.
 
 For each run look for:
 
@@ -56,7 +56,7 @@ For each run look for:
 
     **M4-A: first hover.** Props on. Stabilize or Loiter takeoff by hand to 1 to 2 m, hold 30 seconds, land. Expected: hover throttle 50% or less, no visible oscillation, height held within 0.5 m in Loiter. Abort: any oscillation, any drift you cannot stop with small stick input, any message. Limits: wind 4 m/s or less for a first hover, people 10 m back.
 
-    **M4-B: short mission over the tarp.** `sitl_tarp_test_15m.waypoints` rebuilt for the real field coordinates, 15 m high, 3 m/s, fence radius set for the field, companion enabled with `--min-height 10`. Expected: takeoff, lines over the tarp, one pause with 5 burst photos at 15 m plus or minus 2 m, resume, RTL, landing within 3 m of home, flight time from your SITL run plus or minus 20%. Abort: any mode you did not expect, height off by more than 3 m, pause longer than 30 seconds.
+    **M4-B: short mission over the tarp.** `sitl_tarp_test_15m.waypoints` rebuilt for the real field coordinates, 15 m high, 3 m/s, fence radius set for the field, companion enabled with `--min-height 10`. Expected: takeoff, lines over the tarp, one pause with 5 burst photos at 15 m plus or minus 2 m, resume at the `WP_SPD` speed (5 m/s, not the 3 m/s before the pause), RTL, landing within 3 m of home, flight time from your SITL run plus or minus 20%. Abort: any mode you did not expect, height off by more than 3 m, pause longer than 30 seconds.
 
 11. On each card write the SITL result you are basing the expected numbers on, and this line: **"Do not fly until certificate, registration, Remote ID and site permission are in the bag (design rule 4). If not held, this card is flown in the Module 5 flight session."**
 
@@ -87,6 +87,6 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): the failure run that behaved least 
 
 - [ArduPilot: Using simulation parameters to control the simulation](https://ardupilot.org/dev/docs/SITL_simulation_parameters.html)
 - [ArduPilot: Using SITL](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html)
-- [FAA Advisory Circular 90-89, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/regulations_policies/advisory_circulars)
+- [FAA Advisory Circular 90-89, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf) (current revision 90-89C, 2/14/23)
 
-See [TO-VERIFY.md](TO-VERIFY.md) for what could not be checked at the source.
+The ArduPilot pages were read on 2026-12-06. See [TO-VERIFY.md](TO-VERIFY.md) for what was confirmed and what is still open.
