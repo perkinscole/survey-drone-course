@@ -1,319 +1,365 @@
 # Parts list
 
-**Total: $1,874.91 against the $1,800 ceiling (parts, tools and fees). That is $74.91 over. With the four swaps in "Getting under the ceiling" the total is $1,743.91.** Prices as of 2026-12-06. Sales tax and shipping are not included.
+One list, in buying order. Prices read or searched on 2026-12-06. Ceiling: **$1,800.00** for parts, tools and fees.
 
-**Read this before you trust a number.** The session that wrote this file could search the web but could not open any product page. Every supplier site was blocked (holybro.com, getfpv.com, racedayquads.com, adafruit.com, sparkfun.com, digikey.com, pishop.us, ardupilot.org, faa.gov and others). So **no price in this file is marked "checked"**. Each price is one of two kinds:
+| Total | Amount |
+| --- | --- |
+| 1. Checked prices only (18 rows, read on the seller or FAA page) | **$370.20** |
+| 2. Estimates (38 rows, page could not be opened or a local store item) | **$1,024.90 to $1,611.48**, expected $1,270.42 |
+| 3. Expected total: $1,640.62 of goods and fees, plus Massachusetts 6.25% sales tax on the $1,460.62 of goods ($91.29), plus a $60.00 shipping allowance | **$1,791.91** |
 
-- **estimate (search)**: the figure, or a range around it, appeared in a web search result on 2026-12-06. The page itself was not opened. 12 lines.
-- **estimate (memory)**: no figure was found. The price is a guess from general knowledge. 46 lines.
+**The expected total is $8.09 under the ceiling. That margin is thin.** With every estimate at its low figure the total is $1,531.04. With every estimate at its high figure it is $2,154.28, which is over. Two rows decide it: the X500 V2 ARF kit and the Pixhawk 6C set are 31% of the money and neither price could be read. Order those two first. If they come to more than $505.00 together, use the reserve list under "What was cut" before ordering anything else.
 
-Open each link, confirm the price, stock and part number, and correct this file before you order. Supplier links go to the product page only where a search returned that page. Otherwise they go to the store's front page and you search for the part by name.
+How the prices were found:
 
-Massachusetts sales tax of 6.25% on the $1,694.91 of goods would add about $105.93 if every seller collects it, plus shipping. Neither fits under the ceiling as the list stands. Decide in Module 0 whether the ceiling includes them.
+- **checked 2026-12-06**: the product page at Adafruit or PiShop, or the fee page at faa.gov, was opened and the price, stock and part number were read from it.
+- **estimate, page could not be opened**: the seller's site refuses automated requests (holybro.com, getfpv.com, racedayquads.com, Amazon, DigiKey, Pololu and others). The figure comes from web search results where one showed a price, otherwise from general knowledge, and is given as a range. Expect the real price to differ.
+- **estimate, local store**: an ordinary hardware store item with no fixed product.
 
-Assumed owned and not priced: a laptop, access to a 3D printer, a USB cable for the Pixhawk, basic hand tools (side cutters, small pliers, scissors, a hobby knife).
+The shipping allowance covers about seven orders: Adafruit, PiShop, the aircraft seller, a hobby seller for batteries and radio, the Remote ID seller, Pololu and DigiKey. Sales tax is charged on goods, not on the two FAA fees.
 
-## How to use this list
+Assumed owned and not priced: a laptop, access to a 3D printer, a USB cable for the Pixhawk, side cutters, small pliers, scissors, a hobby knife, a flat screwdriver, masking tape and a marker. See also "Use what you own".
 
-1. Tick the "Own?" box on every line you already have and strike the line total.
-2. Read "Corrections needed in AIRCRAFT.md" at the bottom. Most are already applied. Three are still open and can change what you buy.
-3. Open each link and confirm the price.
-4. Order in the stages under "Order timing" so that money is not spent before the mission is confirmed.
+## Buy in this order
 
-## Totals
+Tick the "Own?" box on any row you already have and skip it. Then place the orders in this order. The "Buy" column in the tables carries the same numbers.
+
+| Order | When | What | Expected cost before tax |
+| --- | --- | --- | --- |
+| 1 | Before Module 1 | The two Holybro boxes first (ARF kit, Pixhawk 6C set). Then pack A, charger, cell checker, smoke stopper, metal box, sand, glasses, multimeter, soldering and crimp tools, all harness materials, BEC, receiver, Raspberry Pi. The thrust stand electronics ride along on the same Adafruit and PiShop orders to save shipping | $998.03 |
+| 2 | Before Module 2 | Camera, camera cable, microSD card, standoffs, telemetry radio pair, Remote ID module. Put the PiShop and Adafruit rows on the order 1 carts and the radio pair on the Holybro order | $200.59 |
+| 3 | Can wait until Module 3 | Transmitter and its cells, watt meter, stand hardware, fiberglass and epoxy, gloves, dust mask, thread locker, paint marker | $170.00 |
+| 4 | Can wait until the certificate is held | Pack B, tarp and stakes, wind meter, FAA registration. The knowledge test fee is paid when you book the test, which is what earns the certificate | $272.00 |
+
+## Totals by group
 
 | Group | Subtotal |
 | --- | --- |
-| Aircraft | $492.00 |
-| Radio and ground | $164.47 |
-| Power and batteries | $149.95 |
-| Payload | $113.50 |
-| Remote ID | $99.00 |
-| Harness materials | $105.00 |
-| Bench tools | $410.99 |
-| Thrust stand | $68.00 |
-| Structures | $80.00 |
-| Test target | $12.00 |
+| Aircraft | $505.00 |
+| Radio and ground | $157.98 |
+| Power and batteries | $133.95 |
+| Payload | $114.10 |
+| Remote ID | $95.00 |
+| Harness materials | $82.30 |
+| Bench tools and safety | $238.44 |
+| Thrust stand | $51.85 |
+| Structures | $45.00 |
+| Field and test target | $37.00 |
 | Fees | $180.00 |
-| **Grand total** | **$1,874.91** |
+| **Goods and fees** | **$1,640.62** |
+| Sales tax, 6.25% of $1,460.62 | $91.29 |
+| Shipping allowance | $60.00 |
+| **Expected total** | **$1,791.91** |
 
 ## Parts by group
 
-Price status is "estimate (search)" or "estimate (memory)" as defined at the top. "0 on" means Module 0 and every module after it.
+"0 on" means Module 0 and every module after it. For an estimate row, the unit price is the expected figure and the range is in the status column.
 
 ### Aircraft
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Frame, motors, ESCs, props | Holybro X500 V2 ARF Kit. SKU not confirmed (one reseller shows SKU30125 for the ARF kit and SKU30120 for the bare frame kit) | [GetFPV](https://www.getfpv.com/holybro-x500-v2-arf-kit.html) | 1 | $230.00 | $230.00 | estimate (search) | 3 | Buy the ARF Kit, not the Frame Kit. Search showed US listings at $199.00 (sold out) and $329.99 (sold out), so $230 is a midpoint guess. Reseller listings say it holds four Holybro 2216 KV920 motors with XT30 plugs, four BLHeli S 20 A ESCs, six 1045 propellers and a power distribution board. |
-| [ ] | Autopilot, power module, GPS | Holybro Pixhawk 6C set with PM02 V3 power module and M10 GPS. One reseller shows SKU 20230-C1 for the aluminum case version. SKU not confirmed | [Holybro store](https://holybro.com/) | 1 | $250.00 | $250.00 | estimate (search) | 1, 4 | No current US price found for this exact set. Search showed the bare 6C at $150.99 to $189.99 and a PM06 plus M10 set at $245.99. Several US listings were out of stock. Comes with a JST-GH cable set. |
-| [ ] | Spare propellers | 1045 propellers for X500 V2, one clockwise pair and one counterclockwise pair. SKU not confirmed | [Holybro store](https://holybro.com/) | 1 | $12.00 | $12.00 | estimate (memory) | 3, 4 | The ARF kit is reported to hold six props, so this is one more spare set. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Frame, motors, ESCs, props, power distribution board | Holybro X500 V2 ARF Kit. Resellers show SKU30125 (not confirmed). The bare frame kit is SKU30120 on docs.holybro.com: do not buy that one | [GetFPV](https://www.getfpv.com/holybro-x500-v2-arf-kit.html) or [Holybro store](https://holybro.com/products/x500-v2-kits) | 1 | $265.00 | $265.00 | estimate, page could not be opened. Range $199.00 to $330.00 | 1, 3 | Search on 2026-12-06 showed $329.99 at one US seller, an older $199.00 listing, and UK prices near 230 to 240 pounds. $265 is the midpoint. Holds four 2216 KV920 motors and four BLHeli S 20 A ESCs already fitted, six 1045 propellers, the power distribution board (XT60 in, XT30 out) and hand tools. No soldering. See "What each Holybro box contains". |
+| [ ] | 1 | Autopilot, power module, GPS | Holybro Pixhawk 6C set with PM02 V3 power module and M10 GPS, GPS connector option JST-GH 10 pin. SKU not confirmed | [Holybro store](https://holybro.com/) or [GetFPV](https://www.getfpv.com/) | 1 | $240.00 | $240.00 | estimate, page could not be opened. Range $210.00 to $270.00 | 1, 2, 4 | No US listing of this exact set showed a price in search. Nearby sets: 6C with PM02 and M9N GPS $212, 6C with PM06 and M10 GPS $245.99, bare 6C $150.99 to $189.99. Several were out of stock. The set includes the cable set. The Pixhawk arrives with PX4 firmware: Module 2 loads ArduPilot. The M10 GPS needs ArduPilot 4.3 or newer (docs.holybro.com). |
 
-**Subtotal, Aircraft: $492.00**
+**Subtotal, Aircraft: $505.00**
 
 ### Radio and ground
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Radio control transmitter | RadioMaster Pocket, ExpressLRS 2.4 GHz version. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/products/radiomaster-pocket-edgetx-rc-transmitter-choose-version) | 1 | $71.49 | $71.49 | estimate (search) | 4 | Search showed $54.99 to $84.49 across listings. Pick the ELRS version, not CC2500. |
-| [ ] | Transmitter cells | 18650 lithium-ion cells, flat top, unprotected, as the Pocket manual asks. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 2 | $7.00 | $14.00 | estimate (memory) | 4 | The Pocket is normally sold without cells. Check the manual for the cell type before buying. |
-| [ ] | Radio control receiver | RadioMaster RP3 V2 ExpressLRS 2.4 GHz nano receiver. SKU not confirmed | [AMain Hobbies](https://amainhobbies.com/radiomaster-rp3-v2-expresslrs-elrs-2.4ghz-receiver-rm-hp0157.rx-rp3-v2/p1587085) | 1 | $19.99 | $19.99 | estimate (search) | 1, 4 | Search showed $19.99 to $22.99. Solder pads, no connector. Wire W8 goes to TELEM3, see the compatibility checks. |
-| [ ] | Telemetry radio pair | Holybro SiK Telemetry Radio V3, 915 MHz, 100 mW, pair. Search showed SKU 17012 on the Holybro page, variant not confirmed | [Holybro store](https://holybro.com/products/sik-telemetry-radio-v3) | 1 | $58.99 | $58.99 | estimate (search) | 4 | Search result showed $58.99 on the Holybro page and two radios with antennas in the package. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Radio control receiver | RadioMaster RP3 V2 ExpressLRS 2.4 GHz nano receiver. SKU not confirmed | [AMain Hobbies](https://amainhobbies.com/radiomaster-rp3-v2-expresslrs-elrs-2.4ghz-receiver-rm-hp0157.rx-rp3-v2/p1587085) | 1 | $19.99 | $19.99 | estimate, page could not be opened. Range $19.99 to $22.99 | 1, 4 | Earlier search showed $19.99 to $22.99. Solder pads, no connector. W8 feeds it 5 V from TELEM3. Its 5 V rating could not be confirmed on a page, so read the supply voltage printed on the board or its paper insert before W8 is plugged in (Module 1 Lesson 3 has you read the pads). |
+| [ ] | 2 | Telemetry radio pair | Holybro SiK Telemetry Radio V3, 915 MHz, 100 mW, pair. Holybro page shows SKU 17012, variant not confirmed | [Holybro store](https://holybro.com/products/sik-telemetry-radio-v3) | 1 | $58.99 | $58.99 | estimate, page could not be opened. Range $58.99 to $90.00 | 2, 3, 4 | Search showed $58.99 on the Holybro page. SparkFun lists the same pair at $149.95: do not pay that. Order it with the Pixhawk set to share shipping. |
+| [ ] | 3 | Radio control transmitter | RadioMaster Pocket, ExpressLRS 2.4 GHz version (not CC2500). SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/products/radiomaster-pocket-edgetx-rc-transmitter-choose-version) | 1 | $65.00 | $65.00 | estimate, page could not be opened. Range $54.99 to $84.49 | 3, 4 | Search showed $54.99 to $84.49 across US sellers. ArduPilot will not run a motor test until the radio is calibrated, so this is needed before Module 3 Lesson 2. |
+| [ ] | 3 | Transmitter cells | 18650 lithium-ion cells, the type the Pocket manual names. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 2 | $7.00 | $14.00 | estimate, page could not be opened. Range $5.00 to $10.00 each | 3, 4 | The Pocket is normally sold without cells. Read the cell type in its manual before buying. No price found in search. |
 
-**Subtotal, Radio and ground: $164.47**
+**Subtotal, Radio and ground: $157.98**
 
 ### Power and batteries
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Flight battery | 4S 5000 mAh LiPo soft pack with XT60, 50C or lower. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 2 | $60.00 | $120.00 | estimate (memory) | 1, 3, 4 | No 4S 5000 mAh XT60 LiPo turned up at GetFPV or RaceDayQuads in search. RaceDayQuads lists an RDQ Series 4S 5500 mAh XT60 pack ($57.99 in search). Amazon is the fallback for a 5000 mAh pack. Weigh the pack: reseller listings for this size ran from 437 g to 589 g. |
-| [ ] | Payload regulator (BEC) | Pololu 5V, 3.2A Step-Down Voltage Regulator D36V28F5, Pololu item 3782 | [Pololu](https://www.pololu.com/product/3782) | 1 | $23.95 | $23.95 | estimate (search) | 1, 2 | Search result showed $23.95 and stock status Rationed. Input range 5.3 V to 50 V. Bare board: needs heat shrink or a printed cover. |
-| [ ] | Charge lead | XT60 charge lead to suit the charger output. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $6.00 | $6.00 | estimate (memory) | 0 | Check what the charger ships with first. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Flight battery, pack A | 4S 5000 mAh LiPo soft pack with XT60. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $55.00 | $55.00 | estimate, page could not be opened. Range $44.00 to $65.00 | 1, 3, 4 | Search showed 4S 5000 mAh XT60 packs from $44 to about $64, and an RDQ 4S 5500 mAh XT60 pack at $57.99. Check the listing says XT60, not XT90 or EC5. If you buy 5500 mAh, see Corrections. |
+| [ ] | 4 | Flight battery, pack B | Same pack as A | Same seller as pack A | 1 | $55.00 | $55.00 | estimate, page could not be opened. Range $44.00 to $65.00 | 5, 6 | First used in the Module 5 flight cards. Buy it with pack A if the first order is running at or under the expected prices. |
+| [ ] | 1 | Payload regulator (BEC) | Pololu 5V, 3.2A Step-Down Voltage Regulator D36V28F5, Pololu item 3782 | [Pololu](https://www.pololu.com/product/3782) | 1 | $23.95 | $23.95 | estimate, page could not be opened. Range $23.95 to $28.00 | 1, 2 | Search showed $23.95. Its page gives 5.3 V to 50 V in, so a full 4S pack (16.8 V) is inside the range. Bare board. Before it feeds the Pi, measure its output with no load: 4.8 V to 5.2 V (Module 1 Build Session A, node N7). Adafruit and PiShop were checked for a substitute: see compatibility check 5. |
 
-**Subtotal, Power and batteries: $149.95**
+**Subtotal, Power and batteries: $133.95**
 
 ### Payload
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Companion computer | Raspberry Pi 4 Model B, 2 GB. SKU not confirmed | [PiShop.us](https://www.pishop.us/) | 1 | $67.50 | $67.50 | estimate (search) | 2 | A news report from October 2026 gives $67.50 for the 2 GB board after the memory price rises. Search showed the 4 GB board at $88.99 to $124.99, so this list picks 2 GB. |
-| [ ] | Camera | Raspberry Pi Camera Module 3, standard lens (not Wide, not NoIR). SKU not confirmed | [PiShop.us](https://www.pishop.us/) | 1 | $25.00 | $25.00 | estimate (memory) | 2 | Only a UK price (24 pounds) turned up in search. $25 is the launch price from memory. |
-| [ ] | Camera cable, longer (W4) | 15-pin to 15-pin flat camera cable for Pi 4, 300 mm. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $3.00 | $3.00 | estimate (memory) | 2, 3 | The camera ships with a short 15-pin cable. Buy this only if the pod needs the length. |
-| [ ] | microSD card | 32 GB microSD, A1 class or better. SKU not confirmed | [Micro Center](https://www.microcenter.com/) | 1 | $10.00 | $10.00 | estimate (memory) | 2 |  |
-| [ ] | Standoffs | M2.5 nylon standoff and screw assortment. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $8.00 | $8.00 | estimate (memory) | 2, 3 | Mounts the Pi in the pod. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Companion computer | Raspberry Pi 4 Model B, 2 GB. PiShop SKU 2GB-9003, maker part SC0193 | [PiShop.us](https://www.pishop.us/product/raspberry-pi-4-model-b-2gb/) | 1 | $67.50 | $67.50 | checked 2026-12-06, in stock (781) | 1, 2 | Module 1 powers it through the 5 V header pins, so it is needed early. Adafruit lists the same board at $80.00, out of stock. |
+| [ ] | 2 | Camera | Raspberry Pi Camera Module 3, standard lens. PiShop SKU 46-1, maker part SC1223 | [PiShop.us](https://www.pishop.us/product/raspberry-pi-camera-module-3/) | 1 | $29.25 | $29.25 | checked 2026-12-06, in stock (605) | 2 | Not Wide, not NoIR. Adafruit product 5657 is the same camera at the same price. |
+| [ ] | 2 | Camera cable, 300 mm (W4) | Flex Cable for Raspberry Pi Camera or Display, 300 mm. Adafruit product 1648 | [Adafruit](https://www.adafruit.com/product/1648) | 1 | $1.95 | $1.95 | checked 2026-12-06, in stock | 2, 3 | The camera ships with a short cable. This one lets the pod sit under the frame. |
+| [ ] | 2 | microSD card | SanDisk Ultra microSDHC 32 GB, Class 10, blank. PiShop SKU 964, maker part SDSQUNR-032G-GN3MN | [PiShop.us](https://www.pishop.us/product/microsd-card-32-gb-class-10-blank/) | 1 | $13.95 | $13.95 | checked 2026-12-06, in stock (1519) | 2 |  |
+| [ ] | 2 | Standoffs | Nylon M2.5 standoff set, pack of 4 with screws and nuts. PiShop SKU 1149 | [PiShop.us](https://www.pishop.us/product/nylon-11mm-m2-5-standoff-set-pack-of-4/) | 1 | $1.45 | $1.45 | checked 2026-12-06, in stock (30) | 2, 3 | The page title says 12 mm and its specification says 11 mm. Either mounts the Pi. |
 
-**Subtotal, Payload: $113.50**
+**Subtotal, Payload: $114.10**
 
 ### Remote ID
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Remote ID broadcast module | BlueMark DroneBeacon db120, with battery. SKU not confirmed | [DSLRPros](https://www.dslrpros.com/products/dronebeacon-db120-remoteid-broadcast-module-with-battery) | 1 | $99.00 | $99.00 | estimate (search) | 1, 4, 6 | Search showed $59.99 on sale at this seller and $94 to $129 elsewhere. Stand-alone unit with its own GPS and battery, so it has no data wire to the Pixhawk. The seller quotes FAA ID RID000000058. Look that up in the FAA declaration of compliance list before buying. See Corrections. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 2 | Remote ID broadcast module | BlueMark DroneBeacon db120, with battery. FAA declaration of compliance RID000000058 | [DSLRPros](https://www.dslrpros.com/products/dronebeacon-db120-remoteid-broadcast-module-with-battery) or a US seller on [BlueMark where to buy](https://bluemark.io/where-to-buy/) | 1 | $95.00 | $95.00 | estimate, page could not be opened. Range $59.99 to $130.00 | 2, 4, 5, 6 | Search showed $59.99 (sale, sold out), $89, $94, $119 and $130. **On the FAA accepted list, checked 2026-12-06** (see "Remote ID check"). Stand-alone, no wire to the Pixhawk. Module 2 Lesson 3 places it and Module 4 Lesson 1 tests it with a phone app. If money is short it can wait until Module 4. |
 
-**Subtotal, Remote ID: $99.00**
+**Subtotal, Remote ID: $95.00**
 
 ### Harness materials
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Wire, 20 AWG | Silicone stranded wire, 20 AWG, red and black, about 3 m each. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $9.00 | $9.00 | estimate (memory) | 1 | W2 payload power. |
-| [ ] | Wire, 28 AWG | Silicone stranded wire, 28 AWG, at least four colors. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $10.00 | $10.00 | estimate (memory) | 1 | W3, W8 signal wires. Match the gauge to the JST-GH contact range on the JST datasheet. |
-| [ ] | Wire, 14 AWG | Silicone stranded wire, 14 AWG, red and black, about 1 m each. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $9.00 | $9.00 | estimate (memory) | 1, 3 | Battery-current leads for the thrust stand and watt meter. |
-| [ ] | JST-GH pre-crimped leads | JST GH series pre-crimped leads, 28 AWG, socket contact on both ends. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 20 | $0.75 | $15.00 | estimate (memory) | 1 | Cut in half for 40 single-ended leads. Avoids crimping the very small GH contact by hand. |
-| [ ] | JST-GH housings | JST GHR-06V-S (6 position) and GHR-04V-S (4 position), five of each. Confirm part numbers on the DigiKey page | [DigiKey](https://www.digikey.com/) | 10 | $0.30 | $3.00 | estimate (memory) | 1 | TELEM2 and TELEM3 are 6 position on the Pixhawk 6C. Confirm against the Holybro pinout page. |
-| [ ] | 0.1 inch housings and contacts | 0.1 inch (2.54 mm) crimp housing and female contact kit, the type often sold as Dupont. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $10.00 | $10.00 | estimate (memory) | 1, 2 | Pi GPIO end of W3. These are the contacts you crimp yourself. |
-| [ ] | XT60 connectors | XT60 male and female pairs, pack of 5 pairs. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $8.00 | $8.00 | estimate (memory) | 1, 3 |  |
-| [ ] | XT30 connectors | XT30 male and female pairs, pack of 5 pairs. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $6.00 | $6.00 | estimate (memory) | 1 | The kit motors and power distribution board are reported to use XT30. |
-| [ ] | Inline fuse holder | Inline mini blade (ATM) fuse holder with wire leads, rated 32 V DC or higher. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 2 | $3.00 | $6.00 | estimate (memory) | 1 | One for W2, one spare. |
-| [ ] | Fuses, 3 A | Mini blade (ATM) fuses, 3 A, 32 V DC, pack of 10. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 1 | $5.00 | $5.00 | estimate (memory) | 1 | Must fit the holder above. |
-| [ ] | Heat shrink | Heat shrink tubing assortment, 2 to 1 ratio, 1.5 mm to 10 mm. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $9.00 | $9.00 | estimate (memory) | 1 |  |
-| [ ] | Wire labels | Self-laminating wire marker labels, or heat shrink labels for a label printer you own. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 1 | $10.00 | $10.00 | estimate (memory) | 1, 5 | A label at both ends of every wire you build. |
-| [ ] | Zip ties | Nylon zip ties, 100 mm, pack of 100. SKU not confirmed | local hardware store | 1 | $5.00 | $5.00 | estimate (memory) | 1, 5 | Waxed lacing tape is the other option, roughly $15 to $30 a spool, not in the total. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Wire, 20 AWG (W2 source leg) | Silicone stranded wire, 20 AWG, red and black, 1 m of each or more. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $6.00 | $6.00 | estimate, page could not be opened. Range $4.00 to $9.00 | 1 | No price found in search. Adafruit has 20 AWG silicone wire in stock (product 6179, $5.50, checked) but only in black, and W2 is a power wire where red and black must be told apart. Order this with the battery. |
+| [ ] | 1 | Wire, 22 AWG (W2 load leg) | Silicone stranded wire, 22 AWG, red and black, 1 m of each or more. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $5.00 | $5.00 | estimate, page could not be opened. Range $3.00 to $8.00 | 1, 5 | No price found in search. Also the sample wire for the Module 5 crimp study. Adafruit product 6180 ($4.25, checked) is black only, and its red and black 22 AWG spools were out of stock. |
+| [ ] | 1 | Wire, 28 AWG (signal) | Silicone Cover Stranded-Core Ribbon Cable, 10 wires, 28 AWG, 1 m, black. Adafruit product 3890 | [Adafruit](https://www.adafruit.com/product/3890) | 1 | $3.95 | $3.95 | checked 2026-12-06, in stock (89) | 1 | Ten wires that peel apart, all black. Used for test lead T2 and spares, which carry no power. Mark each end with a colored heat shrink band. |
+| [ ] | 1 | JST-GH pre-crimped leads | JST GH series pre-crimped leads, 28 AWG, socket contact on both ends, 150 mm or longer. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 20 | $0.75 | $15.00 | estimate, page could not be opened. Range $0.60 to $1.00 each | 1 | Cut in half for 40 single-ended leads. No price found in search. Adafruit product 5754 (checked, $0.95, in stock) is a finished 6 pin JST-GH cable 100 mm long: too short for W3, usable as a spare for test lead T1. |
+| [ ] | 1 | JST-GH housings | JST GHR-06V-S, 6 position. Part number from memory, confirm on the seller page | [DigiKey](https://www.digikey.com/) | 10 | $0.30 | $3.00 | estimate, page could not be opened. Range $0.20 to $0.50 each | 1 | TELEM2 and TELEM3 are 6 position. Spares cover housings whose latch wears out in the fault hunt. |
+| [ ] | 1 | 0.1 inch housings and contacts | 0.1 inch (2.54 mm) crimp housing and female contact kit, the type sold as Dupont. SKU not confirmed | [DigiKey](https://www.digikey.com/) or any electronics seller | 1 | $10.00 | $10.00 | estimate, page could not be opened. Range $8.00 to $12.00 | 1, 2, 5 | Pi end of W2 and W3. Adafruit sells the housings alone (product 3145, checked, $1.95) but no loose contacts, and PiShop sells neither. |
+| [ ] | 1 | XT30 connectors | XT30 male and female pairs, pack of 5 pairs. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $6.00 | $6.00 | estimate, page could not be opened. Range $5.00 to $8.00 | 1 | W2 plugs into the spare XT30 output on the power distribution board (docs.holybro.com). Hold the plug against the board socket before soldering to be sure you fit the mating half. |
+| [ ] | 1 | Inline fuse holder | Inline mini blade (ATM) fuse holder with wire leads, rated 32 V DC or higher. SKU not confirmed | auto parts store | 2 | $3.00 | $6.00 | estimate, local store, no page. Range $2.00 to $4.00 each | 1 | One for W2, one spare. Safety item. Neither Adafruit nor PiShop sells one. |
+| [ ] | 1 | Fuses, 3 A | Mini blade (ATM) fuses, 3 A, 32 V DC, pack. SKU not confirmed | auto parts store | 1 | $5.00 | $5.00 | estimate, local store, no page. Range $4.00 to $7.00 | 1 | Must fit the holder above. Safety item. |
+| [ ] | 1 | Heat shrink | Heat Shrink Tube Assortment Kit, 530 pieces, 1.5 mm to 10 mm, five colors. PiShop SKU 1258-1 | [PiShop.us](https://www.pishop.us/product/heat-shrink-tube-assortment-kit-530-pieces/) | 1 | $6.95 | $6.95 | checked 2026-12-06, in stock (17) | 1 on | Also your wire labels: write the cable name on a yellow sleeve with a fine marker before shrinking it. |
+| [ ] | 1 | Screw terminal strip | Terminal block, 4 pin Euro style. Adafruit product 677. Three blocks give 12 positions | [Adafruit](https://www.adafruit.com/product/677) | 3 | $2.50 | $7.50 | checked 2026-12-06, in stock | 1 | For T1, T2 and R-LOAD. The page gives a wire range of 14 to 22 AWG. For a 28 AWG lead, strip 10 mm and fold the bare end double so the screw grips it, then tug. |
+| [ ] | 1 | Load resistor | Resistor, 10 ohm, 10 W, wirewound. SKU not confirmed | [DigiKey](https://www.digikey.com/) | 1 | $4.00 | $4.00 | estimate, page could not be opened. Range $2.00 to $6.00 | 1 | R-LOAD. Neither Adafruit nor PiShop sells one. Order it with the JST-GH leads. |
+| [ ] | 1 | Resistor, 10 kilohm | Resistor 10K ohm, axial, pack of 10. PiShop SKU 676 | [PiShop.us](https://www.pishop.us/product/resistor-10k-ohm-16w-5-axial-pack-of-10/) | 1 | $0.95 | $0.95 | checked 2026-12-06, in stock (469) | 1 |  |
+| [ ] | 1 | Jumper wires | Male to Male Jumper Cable, 40 pieces, 20 cm. PiShop SKU 284 | [PiShop.us](https://www.pishop.us/product/male-to-male-jumper-cable-x-40-20cm/) | 1 | $2.95 | $2.95 | checked 2026-12-06, in stock (45) | 1, 3 | Probe adapters in Module 1, breadboard wiring in Module 3. |
 
-**Subtotal, Harness materials: $105.00**
+**Subtotal, Harness materials: $82.30**
 
-### Bench tools
+### Bench tools and safety
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Multimeter | Digital multimeter with DC volts, continuity and a 10 A DC range, for example Klein Tools MM325. Model not confirmed as current | [Micro Center](https://www.microcenter.com/) | 1 | $30.00 | $30.00 | estimate (memory) | 0 on |  |
-| [ ] | Soldering iron | Pine64 Pinecil V2. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $40.00 | $40.00 | estimate (memory) | 1 on | Needs the supply in the next row to reach the heat an XT60 joint takes. |
-| [ ] | Soldering iron supply | USB-C Power Delivery supply, 65 W, with a 20 V output, and a USB-C cable. SKU not confirmed | [Micro Center](https://www.microcenter.com/) | 1 | $20.00 | $20.00 | estimate (memory) | 1 on | Strike this if your laptop charger is USB-C at 65 W or more. |
-| [ ] | Solder and flux | Rosin core 63/37 solder, 0.8 mm, small spool, and a flux pen. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $15.00 | $15.00 | estimate (memory) | 1 on |  |
-| [ ] | Crimp tool | Engineer PA-09 crimping pliers. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $45.00 | $45.00 | estimate (memory) | 1 | Suited to the 0.1 inch contacts above and small enough for a JST-GH contact if a pre-crimped lead is ever not to hand. |
-| [ ] | Wire strippers | Wire stripper for 20 to 32 AWG, for example Klein Tools 11057. Model not confirmed as current | local hardware store | 1 | $25.00 | $25.00 | estimate (memory) | 1 |  |
-| [ ] | Cell checker | LiPo cell voltage checker, 1S to 8S, with display. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $15.00 | $15.00 | estimate (memory) | 0 on | Used in the power check in SAFETY.md. |
-| [ ] | Smoke stopper | XT60 smoke stopper (current-limiting plug), for example VIFLY ShortSaver 2. SKU not confirmed | [GetFPV](https://www.getfpv.com/) | 1 | $13.00 | $13.00 | estimate (memory) | 1 on |  |
-| [ ] | Balance charger | ToolkitRC M6AC, 1S to 6S, XT60. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/products/toolkitrc-m6ac-300w-15a-1-6s-ac-charger-xt60) | 1 | $71.99 | $71.99 | estimate (search) | 0 on | Search result showed $71.99. Listed as 100 W on AC power. A 4S pack at 5.0 A needs about 84 W. |
-| [ ] | Metal battery box | Steel ammo can, .50 caliber size. SKU not confirmed | local hardware store | 1 | $20.00 | $20.00 | estimate (memory) | 0 on | SAFETY.md: charge with the lid resting on top, not latched. |
-| [ ] | Sand bucket | Metal or heavy plastic bucket and one bag of dry play sand. SKU not confirmed | local hardware store | 1 | $12.00 | $12.00 | estimate (memory) | 0 on |  |
-| [ ] | Safety glasses | Safety glasses marked ANSI Z87.1. SKU not confirmed | local hardware store | 1 | $8.00 | $8.00 | estimate (memory) | 0 on |  |
-| [ ] | Torque driver | Adjustable torque screwdriver covering roughly 0.4 to 1.2 N m, with 2.0 mm and 2.5 mm hex bits. SKU not confirmed | [Amazon](https://www.amazon.com/) | 1 | $60.00 | $60.00 | estimate (memory) | 3, 5 | The range is a guess for M3 screws. Module 5 must look up the real torque values before this is bought. |
-| [ ] | Hex drivers | Metric hex driver set: 1.5, 2.0, 2.5, 3.0 mm. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $15.00 | $15.00 | estimate (memory) | 3 on | Not on the requested list. The frame kit may include basic tools, check first. |
-| [ ] | Digital scale | Digital kitchen scale, 5 kg capacity, 1 g steps. SKU not confirmed | [Amazon](https://www.amazon.com/) | 1 | $13.00 | $13.00 | estimate (memory) | 3 | Weight budget, MR-8. |
-| [ ] | Thread locker | Medium strength (blue) thread locker, for example Loctite 243, smallest tube. SKU not confirmed | local hardware store | 1 | $8.00 | $8.00 | estimate (memory) | 3, 5 | For metal to metal screws only. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Multimeter | Digital multimeter with DC volts, ohms, continuity, a millivolt range and a 10 A DC range. Model not fixed | hardware store | 1 | $25.00 | $25.00 | estimate, local store, no page. Range $18.00 to $35.00 | 0 on | Adafruit product 2034 and PiShop SKU 2158-1 (model 9205B+, 20 A range, $17.50 on both pages) fit but were out of stock at both on 2026-12-06. Buy that one if it is back. |
+| [ ] | 1 | Soldering iron | Adjustable 60W Pen-Style Soldering Iron, 120 VAC. Adafruit product 3685 | [Adafruit](https://www.adafruit.com/product/3685) | 1 | $19.95 | $19.95 | checked 2026-12-06, in stock (97) | 1 on | 280 to 480 degrees C, takes Hakko tips. Comes without a stand. |
+| [ ] | 1 | Soldering iron stand | Soldering iron stand with sponge. SKU not confirmed | hardware store | 1 | $9.00 | $9.00 | estimate, local store, no page. Range $6.00 to $11.00 | 1 on | A hot iron needs a stand. Adafruit product 150 is $10.95 but out of stock. |
+| [ ] | 1 | Solder | Rosin core solder, 60/40 or 63/37, 0.5 to 0.8 mm, small spool. SKU not confirmed | hardware store | 1 | $10.00 | $10.00 | estimate, local store, no page. Range $8.00 to $14.00 | 1 on | Every solder spool at Adafruit was out of stock (product 1886 is $9.25). Rosin core solder carries its own flux, so the separate flux pen was cut: see "What was cut". |
+| [ ] | 1 | Crimp tool | Ratcheting Crimper Pliers, 18 to 28 AWG. Adafruit product 1213 | [Adafruit](https://www.adafruit.com/product/1213) | 1 | $10.00 | $10.00 | checked 2026-12-06, in stock, sale price | 1, 5, 7 | The page shows "On Sale $34.95 $10.00". If the sale has ended, pay $34.95 and take the difference from the reserve list. Ratcheting, three slots, for the 0.1 inch contacts on 28 to 22 AWG wire. See "Two questions settled". |
+| [ ] | 1 | Wire strippers | Hakko CSP-30-1 wire stripper, 20 to 30 AWG | hardware store or any electronics seller | 1 | $17.50 | $17.50 | estimate, price read on Adafruit, out of stock there. Range $15.00 to $25.00 | 1 on | Adafruit product 527 is $17.50 but out of stock. The in-stock Adafruit stripper (product 4747) only goes down to 24 AWG, too coarse for the 28 AWG leads. |
+| [ ] | 1 | Cell checker | LiPo cell voltage checker, 1S to 8S, with display. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) | 1 | $10.00 | $10.00 | estimate, page could not be opened. Range $6.00 to $15.00 | 0 on | Used in the power check in SAFETY.md. Safety item. No price found in search. |
+| [ ] | 1 | Smoke stopper | XT60 smoke stopper (current-limiting plug), for example VIFLY ShortSaver 2. SKU not confirmed | [GetFPV](https://www.getfpv.com/) | 1 | $13.00 | $13.00 | estimate, page could not be opened. Range $10.00 to $16.00 | 1 on | Safety item. No price found in search. |
+| [ ] | 1 | Balance charger | ToolkitRC M6AC, 1S to 6S, XT60 output. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/products/toolkitrc-m6ac-300w-15a-1-6s-ac-charger-xt60) | 1 | $71.99 | $71.99 | estimate, page could not be opened. Range $71.99 to $90.00 | 0 on | Earlier search showed $71.99. Safety item: not swapped for a cheaper charger. If its box has no XT60 charge lead, add one (about $6). |
+| [ ] | 1 | Metal battery box | Steel ammo can, .50 caliber size | hardware or surplus store | 1 | $20.00 | $20.00 | estimate, local store, no page. Range $15.00 to $25.00 | 0 on | Safety item. SAFETY.md: charge with the lid resting on top, not latched. |
+| [ ] | 1 | Sand for the fire bucket | One bag of dry play sand, in a metal bucket you own | hardware store | 1 | $6.00 | $6.00 | estimate, local store, no page. Range $5.00 to $8.00 | 0 on | Safety item. If you own no metal bucket, add about $6 for one. |
+| [ ] | 1 | Safety glasses | Safety glasses marked ANSI Z87.1 | hardware store | 1 | $8.00 | $8.00 | estimate, local store, no page. Range $5.00 to $12.00 | 0 on | Safety item. |
+| [ ] | 3 | Dust mask | N95 mask, 2 pack | hardware store | 1 | $5.00 | $5.00 | estimate, local store, no page. Range $3.00 to $8.00 | 3 | For cutting cured fiberglass in Module 3. |
+| [ ] | 3 | Thread locker | Medium strength (blue) thread locker, smallest tube | hardware store | 1 | $8.00 | $8.00 | estimate, local store, no page. Range $6.00 to $10.00 | 3, 5 | For metal to metal screws only. |
+| [ ] | 3 | Paint marker | Paint marker in a color that shows on black carbon | hardware store | 1 | $5.00 | $5.00 | estimate, local store, no page. Range $4.00 to $7.00 | 3, 5 | Witness marks in Module 3 and torque stripes in Module 5. |
 
-**Subtotal, Bench tools: $410.99**
+**Subtotal, Bench tools and safety: $238.44**
 
 ### Thrust stand
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Load cell, 5 kg | SparkFun Load Cell, 5 kg, Straight Bar (TAL220B), SEN-14729 | [SparkFun](https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html) | 1 | $15.50 | $15.50 | estimate (search) | 3 | Search result showed $15.50 on the SparkFun page. |
-| [ ] | Load cell amplifier | SparkFun Load Cell Amplifier HX711. SKU not confirmed | [SparkFun](https://www.sparkfun.com/) | 1 | $11.50 | $11.50 | estimate (memory) | 3 |  |
-| [ ] | Microcontroller | Raspberry Pi Pico H (headers fitted). SKU not confirmed | [PiShop.us](https://www.pishop.us/) | 1 | $5.00 | $5.00 | estimate (memory) | 3 |  |
-| [ ] | Inline watt meter | Inline DC watt meter (volts, amps, watts), rated 60 V and 100 A or more, with XT60 or bare leads. SKU not confirmed | [Amazon](https://www.amazon.com/) | 1 | $20.00 | $20.00 | estimate (memory) | 3 | Fit XT60 connectors from the harness group if it comes with bare leads. |
-| [ ] | Breadboard and jumpers | Half-size solderless breadboard and jumper wire set. SKU not confirmed | [Adafruit](https://www.adafruit.com/) | 1 | $8.00 | $8.00 | estimate (memory) | 3 |  |
-| [ ] | Stand hardware | M4 and M5 bolts for the load cell, wood base, small screws. SKU not confirmed | local hardware store | 1 | $8.00 | $8.00 | estimate (memory) | 3 | Check the load cell drawing for its thread sizes before buying bolts. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 1 | Load cell, 5 kg | Strain Gauge Load Cell, 4 wires, 5 kg, 75 mm long. Adafruit product 4541 | [Adafruit](https://www.adafruit.com/product/4541) | 1 | $3.95 | $3.95 | checked 2026-12-06, in stock | 3, 5, 7 | Choose the "5Kg, 75mm long" option on the page. The page gives no hole or thread sizes: measure the holes on the part before you drill the stand or buy bolts. |
+| [ ] | 1 | Load cell amplifier | Adafruit HX711 24-bit ADC for Load Cells. Adafruit product 5974 | [Adafruit](https://www.adafruit.com/product/5974) | 1 | $9.95 | $9.95 | checked 2026-12-06, in stock | 3, 5, 7 | Screw terminals marked E+, E-, A-, A+. Module 3 Lesson 2 already cites this board. |
+| [ ] | 1 | Microcontroller | Raspberry Pi Pico H (headers fitted). PiShop SKU 35-1, maker part SC0917 | [PiShop.us](https://www.pishop.us/product/raspberry-pi-pico-h-pre-soldered-headers/) | 1 | $5.00 | $5.00 | checked 2026-12-06, in stock (407) | 3, 5, 7 |  |
+| [ ] | 1 | Breadboard | Half Sized Premium Breadboard, 400 tie points. Adafruit product 64 | [Adafruit](https://www.adafruit.com/product/64) | 1 | $4.95 | $4.95 | checked 2026-12-06, in stock (9) | 3 | If it has sold out, the full size board (product 239, $5.95, in stock) does the same job. |
+| [ ] | 3 | Inline watt meter | Inline DC watt meter (volts, amps, watts), 60 V and 100 A class, with XT60 connectors fitted on both ends. SKU not confirmed | [RaceDayQuads](https://www.racedayquads.com/) or the battery seller | 1 | $20.00 | $20.00 | estimate, page could not be opened. Range $15.00 to $25.00 | 3, 5 | Buy one with XT60 plugs already fitted so no heavy wire or loose XT60s are needed. The Adafruit panel meter (product 3626, $17.50) stops at 20 A, which is the ESC rating, so it was not chosen. |
+| [ ] | 3 | Stand hardware | Bolts to fit the load cell, wood base, small screws | hardware store | 1 | $8.00 | $8.00 | estimate, local store, no page. Range $5.00 to $10.00 | 3 | Buy after measuring the load cell holes. |
 
-**Subtotal, Thrust stand: $68.00**
+**Subtotal, Thrust stand: $51.85**
 
 ### Structures
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Printer filament | PETG filament, 1.75 mm, 1 kg (or PLA). SKU not confirmed | [Micro Center](https://www.microcenter.com/) | 1 | $20.00 | $20.00 | estimate (memory) | 3, 5 | Check the diameter your printer takes. |
-| [ ] | Fiberglass and epoxy | Small fiberglass repair kit: woven glass cloth plus two-part epoxy resin and hardener. SKU not confirmed | local hardware store | 1 | $40.00 | $40.00 | estimate (memory) | 3 | Pick an epoxy kit, not polyester resin, for indoor work. |
-| [ ] | Nitrile gloves | Nitrile disposable gloves, box of 100. SKU not confirmed | local hardware store | 1 | $12.00 | $12.00 | estimate (memory) | 3 |  |
-| [ ] | Mixing cups and sticks | Graduated mixing cups and stir sticks, small pack. SKU not confirmed | local hardware store | 1 | $8.00 | $8.00 | estimate (memory) | 3 |  |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 3 | Fiberglass and epoxy | Small fiberglass kit: woven glass cloth plus two-part epoxy resin and hardener | hardware or marine store | 1 | $35.00 | $35.00 | estimate, local store, no page. Range $25.00 to $45.00 | 3 | Pick epoxy, not polyester resin, for indoor work. |
+| [ ] | 3 | Nitrile gloves | Nitrile disposable gloves, small box | hardware store | 1 | $10.00 | $10.00 | estimate, local store, no page. Range $8.00 to $12.00 | 3 |  |
 
-**Subtotal, Structures: $80.00**
+**Subtotal, Structures: $45.00**
 
-### Test target
+### Field and test target
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | Brown tarp | Brown poly tarp, 8 ft x 10 ft nominal, cut or folded to 2 m x 2 m. SKU not confirmed | local hardware store | 1 | $12.00 | $12.00 | estimate (memory) | 4, 5 | 2 m is about 6 ft 7 in. A 6 ft x 8 ft tarp is too small on one side. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 4 | Brown tarp | Brown poly tarp, 8 ft x 10 ft nominal, folded to 2 m x 2 m, plus four stakes | hardware store | 1 | $12.00 | $12.00 | estimate, local store, no page. Range $10.00 to $15.00 | 4, 5, 6 | A 6 ft x 8 ft tarp is too small on one side. |
+| [ ] | 4 | Wind meter | Handheld anemometer reading in m/s. SKU not confirmed | [Amazon](https://www.amazon.com/) or a sporting goods store | 1 | $25.00 | $25.00 | estimate, page could not be opened. Range $20.00 to $40.00 | 4, 5, 6 | For the 8 m/s wind limit in MR-9. Adafruit and PiShop sell only bare wind sensors (Adafruit product 1733, $44.95), not a handheld meter. |
 
-**Subtotal, Test target: $12.00**
+**Subtotal, Field and test target: $37.00**
 
 ### Fees
 
-| Own? | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ ] | FAA knowledge test | Unmanned Aircraft General, Small (UAG) knowledge test, paid to the testing vendor PSI | [PSI](https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap11_section_5.html) | 1 | $175.00 | $175.00 | estimate (search) | FAA study, before 6 | Several 2026 training-site pages give $175. Not seen on an FAA or PSI page. |
-| [ ] | FAA registration | Part 107 aircraft registration in FAADroneZone, per aircraft | [FAA](https://www.faa.gov/uas/getting_started/remote_id) | 1 | $5.00 | $5.00 | estimate (search) | 4 | Training-site pages give $5, valid three years. You enter the Remote ID module serial number here. |
+| Own? | Buy | Item | Exact part or SKU | Supplier | Qty | Unit price | Line total | Price status | Used in module | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ ] | 4 | FAA knowledge test | Unmanned Aircraft General, Small (UAG), paid to the testing center when you book | [FAA](https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate) | 1 | $175.00 | $175.00 | checked 2026-12-06 on faa.gov, approximate | FAA study | The FAA page says testing centers charge "approximately $175". The testing vendor site could not be opened, so the exact fee is the one shown when you book. No sales tax. |
+| [ ] | 4 | FAA registration | Part 107 registration in FAADroneZone, per aircraft, valid three years | [FAA](https://www.faa.gov/uas/getting_started/register_drone) | 1 | $5.00 | $5.00 | checked 2026-12-06 on faa.gov | 4 | $5 per aircraft under Part 107, also set in 14 CFR 48.30. You enter the Remote ID module serial number here. No sales tax. |
 
 **Subtotal, Fees: $180.00**
 
-## Getting under the ceiling
+## What was cut to fit the ceiling
 
-The list is $74.91 over. These four swaps save $131.00 and none of them changes the aircraft.
+The first priced list came to $1,874.91 before tax, shipping and about $95 of items the modules added later. With tax and shipping that is well over $1,800. These changes are already applied in the tables above. No safety item was cut: the metal box, sand, glasses, smoke stopper, fuses and holders, cell checker and the ToolkitRC charger all stay, and a soldering iron stand and a dust mask were added.
 
-| Swap | From | To | Saves |
+| Cut or swap | Was | Now | Why it is safe to cut |
 | --- | --- | --- | --- |
-| Remote ID module | $99.00 budget | The $59.99 sale price that search showed at DSLRPros for the same db120, if it is still offered | $39.01 |
-| Soldering iron | Pinecil V2 plus 65 W supply, $60.00 | A plain 60 W temperature-adjustable mains iron with stand, about $25 | $35.00 |
-| Crimp tool | Engineer PA-09, $45.00 | A ratcheting crimper for 0.1 inch contacts (the SN-28B type), about $25. Fine as long as every JST-GH end is a pre-crimped lead | $20.00 |
-| Balance charger | ToolkitRC M6AC, $71.99 | A smaller AC balance charger of about 50 W, about $35. It charges a 4S 5000 mAh pack at about 3 A, which is under 1C and slower | $36.99 |
+| Torque driver | $60.00 | Not bought | Module 5 Lesson 2 measures torque with the load cell and a lever. The driver is optional there |
+| Soldering iron | Pinecil V2 plus 65 W USB-C supply, $60.00 | Adafruit 60 W adjustable iron, $19.95 checked, plus a $9.00 stand | Same joints, less money, and the price could be read |
+| Crimp tool | Engineer PA-09, $45.00 (now $49.95 at Adafruit) | Adafruit ratcheting crimper, $10.00 on sale, $34.95 list | See "Two questions settled" |
+| Spare propellers | $12.00 | Not bought | The ARF kit holds six propellers, two more than the aircraft uses. Buy more after the first breakage |
+| 14 AWG wire and XT60 connector pack | $17.00 | Not bought | No lesson solders an XT60. The watt meter is specified with XT60 plugs fitted |
+| Charge lead | $6.00 | Not bought | Only needed if the charger box has no XT60 lead |
+| Wire labels | $10.00 | Yellow heat shrink from the PiShop kit and a fine marker | Every cable still gets a label at both ends |
+| Hex drivers | $15.00 | The hand tools in the Holybro frame kit | docs.holybro.com says tools for installation are in the package. If they lack a 1.5, 2.0, 2.5 or 3.0 mm key, add Adafruit product 5473 ($12.50, checked, in stock) |
+| Flux pen | $7.95 checked (Adafruit product 3468) | Not bought | Rosin core solder carries flux. Add it back first if money is left: it helps on the XT30 joints |
+| Printer filament | $20.00 | Not bought | The course assumes access to a 3D printer. Ask its owner what filament it runs before buying any |
+| Kitchen scale, first aid kit, mixing cups, zip ties, cooler, cones | About $69 | Use what you own | See the next section |
 
-**Reduced total: $1,874.91 less $131.00 = $1,743.91.** That leaves $56.09 under the ceiling, before tax and shipping. All four replacement prices are estimates from memory.
+**Reserve list.** Use it in this order if the first order runs over its expected cost:
 
-## Cheaper swaps
+1. Borrow a multimeter with a 10 A DC range instead of buying one (frees about $25), or buy the 9205B+ at $17.50 if Adafruit or PiShop has it back in stock.
+2. Buy the Remote ID module from whichever US seller on BlueMark's list is cheapest on the day. The search range was $59.99 to $130.
+3. Wait on pack B until the Module 5 flight cards are a week away.
+4. If the two Holybro rows together cost more than about $540, the list cannot meet $1,800 with tax and shipping. Stop and tell the course builder before ordering the rest. Do not save money on the safety rows.
 
-More ways to cut, not counted above:
+## Use what you own
 
-- **Buy one battery now, the second before Module 4.** Defers about $60. Bench work and the thrust stand need only one pack.
-- **Borrow instead of buy:** multimeter ($30), wire strippers ($25), kitchen scale ($13), safety glasses ($8), bucket ($5 of the $12).
-- **Use a Raspberry Pi 4 you already own.** Saves $67.50. Any memory size works for the payload logger.
-- **Skip the longer camera cable** ($3) until the pod design shows you need it.
-- **RadioMaster Pocket price.** Search showed it as low as $54.99. Shop the listed sellers.
-- **Remote ID.** If the db121 (no battery, powered from the aircraft) is in stock, a search result showed a db121 board at $44.00.
-- **Torque driver.** Do not buy until Module 5 has looked up the torque values. If the frame maker gives none for its M3 screws, a $60 driver may not be the right tool.
+These are needed but are not in the total, because most households have them. If you have to buy one, the total goes over the ceiling by about that much.
 
-## Do not buy yet
-
-| Item | Why wait | Rough price range |
+| Item | Used in | Price if you must buy |
 | --- | --- | --- |
-| Thermal camera | MISSION.md sets a visual-only payload. Module 2 teaches thermal at the bench without one | $250 to $2,000 or more (the range in MISSION.md) |
-| Tag telemetry receiver | Not in the mission. Needs a biologist and a tagged animal | About $40 for a software radio dongle and antenna, up to several hundred dollars for a purpose-built receiver (memory, not looked up) |
-| Spare frame | Buy single arms or landing gear parts after a crash, not a whole frame ahead of time | About $70 to $130 for a bare X500 V2 frame kit, $200 to $330 for another ARF kit (the ARF range is from search, the frame range is a guess) |
+| Digital kitchen scale, 5 kg, 1 g steps | Module 3 on (weight budget, MR-8) | About $13 |
+| First aid kit | All field sessions | About $15 |
+| Disposable cups and stir sticks for epoxy | Module 3 | About $6 |
+| Zip ties, 100 mm | Module 1 on | About $5 |
+| Small insulated cooler and a thermometer | Module 6 | About $20 |
+| Four cones or stakes for the takeoff area | Modules 4 to 6 | About $10 |
+| Binoculars for the wildlife observer | Module 6 | Borrow |
+| Metal bucket for the sand | Module 0 on | About $6 |
+| Two bench clamps, plywood offcut, 12 litre bucket, string, dowel | Module 3 | Household |
 
-## Order timing
+## Two questions settled
 
-| When | What |
-| --- | --- |
-| Module 0 | Bench tools, the fire kit (metal box, sand bucket, glasses), one battery, charger, cell checker, smoke stopper |
-| Before Module 1 | Aircraft group, harness materials, BEC, receiver |
-| Before Module 2 | Payload group |
-| Before Module 3 | Thrust stand and structures groups, scale, thread locker |
-| Before Module 4 | Transmitter, telemetry radio if not bundled, second battery, Remote ID module, tarp, FAA registration |
-| Before Module 6 | FAA knowledge test, taken and passed |
+**Which crimp tool.** Buy the Adafruit ratcheting crimper (product 1213), not the Engineer PA-09. The PA-09 is not a ratcheting tool. Module 1 Lesson 4 says aerospace practice calls for a ratcheting tool, and the JST-GH ends are bought already crimped, so the only contacts you crimp are the 0.1 inch ones on 28 to 22 AWG wire, which is inside this tool's 18 to 28 AWG range. Module 5 Lesson 4 design (a) then compares this tool (group A) against plain pliers or a soldered joint (group B). No second crimp tool is needed.
+
+**Torque driver.** Not bought. No maker's torque value for the frame screws was found, and Module 5 Lesson 2 gets a reference torque from the load cell and a lever. If you later want one, buy it after that lesson, when you know the range you need.
+
+## What each Holybro box contains
+
+Read on docs.holybro.com on 2026-12-06. The Holybro store itself could not be opened, so check the "includes" list on the page you buy from against this.
+
+| Box | Contains | Does not contain |
+| --- | --- | --- |
+| **X500 V2 ARF Kit** (buy this) | The X500 V2 frame kit (carbon plates, arms, landing gear, platform board, rails, battery mount with two straps, hand tools), with four Holybro 2216 KV920 motors and four BLHeli S 20 A ESCs fitted and wired to XT30 plugs, six 1045 propellers, and the power distribution board (XT60 for the battery, XT30 for ESCs and peripherals) | Autopilot, power module, GPS, radios, battery |
+| **X500 V2 Frame Kit**, SKU30120 (do not buy) | The frame parts only | Motors, ESCs, propellers |
+| **Pixhawk 6C set with PM02 V3 and M10 GPS** (buy this) | Pixhawk 6C, PM02 V3 power module (XT60, 2S to 12S input), M10 GPS with compass and safety switch, cable set | Telemetry radios, receiver |
+| **PX4 Development Kit X500 V2** (do not buy) | Everything in the ARF kit, plus a Pixhawk 6C, a PM02 V3, a SiK Telemetry Radio V3 and a GPS. The docs page lists the GPS as **M8N**, not M10 | Receiver, transmitter, battery. Search showed $769.00, about $200 more than the three separate rows here |
+
+Rules that stop a double purchase:
+
+- If you buy the ARF Kit, buy the Pixhawk 6C set and the SiK radio pair separately, as this list does.
+- If you ever buy the PX4 Development Kit instead, strike the ARF kit, the Pixhawk set and the SiK radio rows. Its GPS is listed as M8N, so AIRCRAFT.md would need changing.
+- Sellers offer the Pixhawk 6C with different power modules (PM02, PM06, PM07) and GPS units (M8N, M9N, M10). Pick PM02 V3 and M10. The standard M10 GPS comes with three connector options: pick the JST-GH 10 pin one. If only an M9N or M8N set is in stock, it plugs into the same port, but tell the course builder so AIRCRAFT.md is changed.
+- The ARF kit motors are 920 KV. Read the label on a motor when the kit arrives.
+
+The ARF kit contents come from the "preinstalled items" list on the Holybro development kit page and from reseller listings. Holybro has no separate docs page for the ARF kit.
+
+## Remote ID check
+
+Checked 2026-12-06 against the FAA declaration of compliance system at [uasdoc.faa.gov/listDocs](https://uasdoc.faa.gov/listDocs). The page is a script-driven app that a plain page fetch cannot read, so the list was read through the public search the page itself calls (`https://uasdoc.faa.gov/api/v1/publicDOCRev?search=bluemark`). To see it yourself, open the first link in a browser and type "BlueMark" in the search box.
+
+| Maker and model | FAA tracking number | Type | Status |
+| --- | --- | --- | --- |
+| **BlueMark db120** (the module in this list) | **RID000000058** | Broadcast Module | **accepted** (2022-11-23) |
+| BlueMark db121 (no battery, powered from the aircraft) | RID000000088 | Broadcast Module | accepted |
+| BlueMark db121pcb | RID000000089 | Broadcast Module | accepted |
+| BlueMark db150 | RID000001962 | Broadcast Module | accepted |
+| Dronetag Beacon | RID000000045 | Broadcast Module | accepted |
+| Dronetag Mini | RID000000025 | Broadcast Module | accepted |
+| uAvionix pingRID | RID000000132 | Broadcast Module | accepted |
+| Zing Drone Solutions Z-RID Lite V2 | RID000001141 | Broadcast Module | accepted |
+| Holybro (any model) | none | none | **not on the list** |
+
+Any accepted stand-alone broadcast module with its own GPS and battery can replace the db120 without changing the aircraft. The Holybro Remote ID module is not a substitute: Holybro's own page says it is aimed at manufacturers who file their own declaration with the FAA. When the module arrives, check that the serial number on it is the one you type into FAADroneZone.
+
+## Do not buy
+
+| Item | Why | Rough price |
+| --- | --- | --- |
+| PX4 Development Kit X500 V2 | Duplicates three rows of this list and costs more | $769.00 in search |
+| X500 V2 Frame Kit (SKU30120) | No motors or ESCs | $166.99 in search |
+| Holybro Remote ID module, CubePilot Cube ID | Not on the FAA list for an individual builder | |
+| Adafruit UBEC, product 1385 | Input is 6 to 16 V recommended and the page says its input capacitor may be rated 16 V. A full 4S pack is 16.8 V | $9.95 checked |
+| Thermal camera | MISSION.md sets a visual-only payload | $250 to $2,000 or more |
+| Tag telemetry receiver | Not in the mission | About $40 and up |
+| Spare frame or arms | Buy single parts after a crash | |
+| Raspberry Pi 5 | Different camera connector, more power than the BEC is sized for, changes W2 | $77.50 for 2 GB at PiShop, checked |
 
 ## Compatibility checks
 
-None of these was confirmed on an opened page. Each one lists what the search result said and where to confirm it.
+**1. Battery connector and voltage match the power module. Confirmed.**
+docs.holybro.com lists the PM02 V3 with an XT60 port, an input of 2S to 12S, a 5.2 V 3 A output and a 6 pin JST-GH cable, for the Pixhawk 6C. A 4S pack with XT60 fits. The board is listed at 60 A continuous and 100 A burst, but the same site says the XT60 plug and 12 AWG lead fitted to it are rated **30 A continuous and 60 A for under one minute**. Treat 30 A as the continuous limit of W1.
+Sources: [Holybro power module comparison](https://docs.holybro.com/power-module-and-pdb/power-module-comparison), [Holybro connector and wire rating](https://docs.holybro.com/power-module-and-pdb/power-module/connector-and-wire-rating)
 
-**1. Battery connector matches the power module.**
-A search result for the PX4 documentation says the PM02 V3 package is a "power module with XT60 connector board" rated 60 A. The battery in AIRCRAFT.md is XT60. Match, on the search evidence. The input voltage range of the PM02 V3 was not found in search (one page says up to 12S). Confirm on the Holybro page that 4S is inside the range.
-Source: [PX4 docs, Holybro PM02 V3](https://docs.px4.io/main/en/power_module/holybro_pm02.html)
+**2. Receiver and port.**
+ExpressLRS receivers speak CRSF, which needs a full serial port. AIRCRAFT.md puts the receiver on TELEM3 through W8. The port mapping and parameters are Module 4's to confirm. The receiver's 5 V rating was not confirmed on a page: read it off the board before connecting W8.
 
-**2. Receiver protocol works with Pixhawk 6C on ArduPilot, and which port.**
-ExpressLRS receivers talk CRSF. A search result for the ArduPilot Pixhawk 6C page says the RC IN pin takes every supported receiver protocol "except CRSF/ELRS and SRXL2 which require a true UART connection". So the receiver does **not** go on the RC input. The same page is reported to map SERIAL5 to TELEM3 (USART2) and to give the settings: SERIAL5_PROTOCOL = 23, SERIAL5_OPTIONS = 0, and bit 13 of RC_OPTIONS for the ExpressLRS baud rate. TELEM1 is taken by the telemetry radio and TELEM2 by the Pi, so **the receiver goes on TELEM3**. Forum threads in the same search disagree with each other on the port, so confirm the mapping on the ArduPilot page and in the parameter list of your own firmware.
-Sources: [ArduPilot, Pixhawk 6C](https://ardupilot.org/plane/docs/common-holybro-pixhawk6C.html), [ArduPilot, Crossfire and ELRS RC systems](https://ardupilot.org/copter/docs/common-tbs-rc.html)
+**3. Remote ID.** See "Remote ID check". The db120 is accepted and needs no connection to ArduPilot.
 
-**3. Remote ID module: ArduPilot support and FAA declaration of compliance.**
-Two different things were found.
-- Modules that wire to the autopilot (Holybro Remote ID, CubePilot Cube ID) run the ArduRemoteID firmware and ArduPilot has supported OpenDroneID since version 4.2, by serial or DroneCAN. But a search result for the Holybro module says it "has no Remote ID serial number" and is meant for manufacturers, and a reseller says the Cube ID does not let hobby or commercial users comply with broadcast Remote ID. No FAA-accepted declaration was found for either. Holybro is also reported to say standard ArduPilot firmware does not include the Remote ID function.
-- A stand-alone broadcast module has its own GPS and its own serial number and needs no ArduPilot support at all. The db120 picked above is this kind. BlueMark says it is FAA approved and a seller quotes FAA ID RID000000058.
-**This needs checking.** The FAA declaration of compliance list could not be opened. Look the module up there by maker and model before you buy, and again before you register.
-Sources: [ArduPilot, Remote ID](https://ardupilot.org/dev/docs/common-remoteid.html), [ArduRemoteID on GitHub](https://github.com/ArduPilot/ArduRemoteID), [FAA, Remote ID](https://www.faa.gov/uas/getting_started/remote_id), [BlueMark db120](https://bluemark.io/2022/11/remote-id-db120-add-on/), [DSLRPros db120 listing](https://www.dslrpros.com/products/dronebeacon-db120-remoteid-broadcast-module-with-battery)
-
-**4. Pi 4 or Pi 5, and the Camera Module 3 cable.**
-Stay with the Pi 4, as AIRCRAFT.md says. The Pi 4 camera port takes the standard 15-pin cable. The Pi 5 has a smaller 22-pin port and needs a 22-pin to 15-pin cable (Adafruit lists one, product 5818, shown at $2.70 in search). A UK reseller's current listing says the standard Camera Module 3 now ships with both cables. The Pi 5 also costs more (4 GB reported at $85 to $110 in 2026), draws more power than a 3 A BEC is sized for, and would change wire W2. If you buy a Pi 5 anyway, AIRCRAFT.md must change first.
-Sources: [The Pi Hut, Camera Module 3](https://thepihut.com/products/raspberry-pi-camera-module-3), [Adafruit 5818](https://www.adafruit.com/products/5818), [Raspberry Pi, memory-driven price rises](https://www.raspberrypi.com/news/more-memory-driven-price-rises/), [OMG! Ubuntu, October 2026 prices](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)
+**4. Pi 4 and the Camera Module 3 cable. Confirmed on the product pages.**
+Stay with the Pi 4. The Adafruit 300 mm flex cable (product 1648) is the cable for the Pi 4 camera port. The Pi 5 uses a different, 22 pin cable.
 
 **5. BEC input range covers 4S.**
-A search result for the Pololu page gives the D36V28F5 input range as 5.3 V to 50 V. A full 4S pack is 16.8 V and the land-now level is 14.0 V. Both are inside the range. Output is 5 V at up to 3.2 A. Two other regulators were ruled out: a search result lists the Matek 2S to 8S micro BEC at only 1.5 A continuous, and the Adafruit UBEC (product 1385) has, from memory, an input limit too close to 16.8 V. Check any substitute for both input range and continuous current.
-Source: [Pololu D36V28F5, item 3782](https://www.pololu.com/product/3782)
+The Pololu D36V28F5 is kept: its page (from search, not opened) gives 5.3 V to 50 V in and 5 V at up to 3.2 A out. Substitutes at the two stores that could be read:
+- Adafruit UBEC, product 1385, $9.95, in stock: **does not fit.** The page says 6 V to 16 V recommended and that the input capacitor may be rated 16 V. A full pack is 16.8 V.
+- Waveshare 29036 mini buck module at PiShop, SKU 351-1, $3.25: fits on paper (6 V to 36 V in, 5 V out, 0 to 4 A) but was **out of stock** on 2026-12-06. If it is in stock when you order, it saves about $20 and a separate shipment.
+Whichever you buy, measure its output before it meets the Pi.
+Sources: [Adafruit 1385](https://www.adafruit.com/product/1385), [PiShop SKU 351-1](https://www.pishop.us/product/mini-dc-dc-step-down-buck-converter-module-6-36v-input-3-3v-5v-switchable-output-4a-power-supply-regulator/), [Pololu 3782](https://www.pololu.com/product/3782)
+
+**6. W2 tap. Confirmed.**
+The X500 V2 power distribution board has XT30 outputs for ESCs and peripherals. W2 plugs into the spare one, so the XT30 pack on this list is needed.
+Source: [Holybro X500 V2 kit page](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2)
 
 ## Could not confirm
 
-- Every price, stock level and SKU. No product page was opened.
-- The current US price of the X500 V2 ARF kit and of the Pixhawk 6C set with PM02 and M10. These two lines are 26% of the total and carry the widest spread.
-- A 4S 5000 mAh XT60 LiPo at GetFPV or RaceDayQuads.
-- The current price of the Raspberry Pi 4 in 2 GB and 4 GB, and of the Camera Module 3 in US dollars.
-- The FAA status of any Remote ID module.
-- FAA fees on an FAA or PSI page. The $175 and $5 figures come from training sites.
-- The PM02 V3 input voltage range, the X500 V2 power distribution board layout, and the Pixhawk 6C connector pin counts. Module 1 must take these from the Holybro pages.
-- The torque values for the frame's M3 screws, so the torque driver range is a guess.
+- The price, stock and SKU of every row marked "estimate". The two Holybro boxes matter most.
+- What the Holybro store's Pixhawk 6C set page lists as included. docs.holybro.com describes the parts but not the store bundles.
+- The RadioMaster RP3 V2 supply voltage and the BEC's pad names and output tolerance. Both are read off the parts in Module 1.
+- The hole and thread sizes of the Adafruit load cell. Measure the part.
+- The exact knowledge test fee. The FAA says "approximately $175".
+- Whether every seller collects Massachusetts sales tax, and each seller's shipping charge.
 
 ## Corrections needed in AIRCRAFT.md
 
-Update: AIRCRAFT.md has since been corrected for items 1, 2, 3, 5 and 6. W8 runs from TELEM3, W5 is retired, the Remote ID module is stand-alone, the frame is named as the ARF kit and the Pi is the 2 GB board. The notes are kept as the record of why. Items 4, 7 and 8 are still open.
+The earlier corrections (W8 on TELEM3, stand-alone Remote ID and retired W5, ARF kit named, Pi 2 GB) are applied and are no longer listed. Still open:
 
-1. **Radio control wiring, wire W8 (wrong).** AIRCRAFT.md sends W8 from "Pixhawk RC input" to the ExpressLRS receiver. ArduPilot's Pixhawk 6C page is reported to say the RC input cannot take CRSF or ELRS, which need a real serial port. W8 should run from **TELEM3** (SERIAL5) to the receiver with four wires: TX, RX, 5 V and ground. The settings are in compatibility check 2.
-2. **Remote ID row and wire W5 (wrong for a legal home build).** AIRCRAFT.md says "a broadcast Remote ID module wired to the autopilot" and W5 carries "position and ID data". The modules that take data from the autopilot (Holybro Remote ID, Cube ID) are reported to be parts for manufacturers, with no serial number the builder can register. A broadcast module the FAA accepts is stand-alone, with its own GPS. With the db120 picked here, W5 does not exist. With a db121, W5 is a power lead only. Module 1 builds W5, so that build task needs a new wire or a changed W5.
-3. **Frame row (unclear).** "X500 V2 carbon fiber frame kit" reads as Holybro's bare "Frame Kit", which is reported to have no motors or ESCs. The motors, ESCs and props "from the frame kit" come only in the **ARF Kit**. Name the ARF Kit. Reseller listings for it match the baseline: 2216 KV920 motors, BLHeli S 20 A ESCs, 1045 props. An older PX4 page lists KV880 motors, so read the label on the motors when the kit arrives.
-4. **Wire W2, "power distribution board spare pad" (not confirmed).** Resellers say the kit motors plug into the board with XT30 connectors. Whether the board has a spare solder pad or a spare XT30 socket was not found. Check the board, then fix the wording. XT30 pairs are on this list in case it is a socket.
-5. **Wire W5, "Pixhawk spare serial or CAN port" (detail).** With TELEM1, TELEM2 and TELEM3 all in use, the only serial port left is GPS2 (SERIAL4). CAN1 and CAN2 are free.
-6. **Companion computer row (add detail).** No memory size is given. This list picks the 2 GB board because 2026 price rises put the 4 GB board at roughly $89 to $125 in search results.
-7. **Battery row (may need a change).** If no 4S 5000 mAh XT60 pack can be found at a trusted seller and the 5500 mAh RaceDayQuads pack is bought, the capacity here and the 5.0 A charge figure in SAFETY.md change with it (1C becomes 5.5 A).
-8. **Autopilot row (no change, stock warning).** The Pixhawk 6C set with PM02 and M10 appears to exist still, but several US listings were out of stock or retired, and SparkFun has retired its 6C sets. If it cannot be bought, AIRCRAFT.md needs a new autopilot choice before Module 1.
+1. **Wire W2, "pad or tap to be confirmed".** It is confirmed: the power distribution board has a spare XT30 output. The W2 row can name it.
+2. **Battery row, only if you buy a 5500 mAh pack.** The capacity here and the 5.0 A charge figure in SAFETY.md change with it (1C becomes 5.5 A).
+3. **Autopilot row, only if the M10 set cannot be bought.** If the set in stock has an M9N or M8N GPS, or you buy the PX4 Development Kit (M8N per the docs page), the "M10 GPS" wording changes.
+4. **Thrust stand load cell.** This list now buys the Adafruit 75 mm, 5 kg load cell, not the SparkFun TAL220B. AIRCRAFT.md only says "5 kg bar load cell", which still holds. Module 3 Lesson 2 cites the SparkFun part for bolt sizes.
 
 ## Sources
 
-Search results used for prices and facts, 2026-12-06. Pages were not opened.
+Pages opened and read on 2026-12-06:
+
+- PiShop.us product pages linked in the tables (Raspberry Pi 4 2 GB, Camera Module 3, Pico H, microSD, heat shrink kit, standoffs, jumper cables, 10K resistors, 9205B+ multimeter, Waveshare buck module)
+- Adafruit product pages linked in the tables (1648, 3890, 677, 3685, 1213, 4541, 5974, 64, and for comparison 350, 527, 6179, 6180, 1385, 2034, 3145, 3468, 3626, 4292, 4747, 5473, 5657, 5754)
+- [Holybro docs, PX4 Development Kit X500 V2](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2)
+- [Holybro docs, power module comparison](https://docs.holybro.com/power-module-and-pdb/power-module-comparison)
+- [Holybro docs, connector and wire rating](https://docs.holybro.com/power-module-and-pdb/power-module/connector-and-wire-rating)
+- [Holybro docs, standard M10, M9N and M8N GPS](https://docs.holybro.com/gps-and-rtk-system/m8n-m9n-m10-gps/standard-m10-m9n-m8n-gps/overview)
+- [Holybro docs, Remote ID module](https://docs.holybro.com/radio/remote-id/overview-and-spec)
+- [FAA, how much does it cost to get a remote pilot certificate](https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate)
+- [FAA, register your drone](https://www.faa.gov/uas/getting_started/register_drone)
+- [FAA, Remote ID](https://www.faa.gov/uas/getting_started/remote_id)
+- [FAA declaration of compliance system](https://uasdoc.faa.gov/listDocs)
+
+Search results used for estimates on 2026-12-06. These pages were not opened:
 
 - [GetFPV, Holybro X500 V2 ARF Kit](https://www.getfpv.com/holybro-x500-v2-arf-kit.html)
 - [NewBeeDrone, Holybro X500 V2 kits](https://newbeedrone.com/a/p/products/holybro-x500-v2-kits)
-- [Elektor, Holybro X500 V2 ARF Drone Kit](https://www.elektor.com/products/holybro-x500-v2-arf-drone-kit)
-- [PX4 docs, Holybro X500 V2 build](https://docs.px4.io/v1.15/en/frames_multicopter/holybro_x500V2_pixhawk5x.html)
-- [RaceDayQuads, Holybro Pixhawk 6C aluminum case](https://www.racedayquads.com/products/holybro-pixhawk-6c-aluminum-case)
-- [EpicFPV, Pixhawk 6C](https://epicfpv.ca/products/pixhawk-6c)
+- [Holybro store, PX4 Development Kit X500 V2](https://holybro.com/products/px4-development-kit-x500-v2)
 - [Pyrodrone, Pixhawk 6C PM06 M10 set](https://pyrodrone.com/collections/tariffed-products/products/holybro-pixhawk-6c-plastic-case-pm06-power-module-m10-gps-flight-controller-set)
-- [Holybro, SiK Telemetry Radio V3](https://holybro.com/products/sik-telemetry-radio-v3)
+- [GetFPV, Pixhawk 6C PM02 V3 M9N set](https://www.getfpv.com/holybro-pixhawk-6c-pm02-v3-m9n-gps-plastic-case.html)
+- [Holybro store, SiK Telemetry Radio V3](https://holybro.com/products/sik-telemetry-radio-v3)
+- [SparkFun, SiK Telemetry Radio V3](https://www.sparkfun.com/sik-telemetry-radio-v3-915mhz-100mw.html)
 - [RaceDayQuads, RadioMaster Pocket](https://www.racedayquads.com/products/radiomaster-pocket-edgetx-rc-transmitter-choose-version)
+- [Rotor Riot, Pocket radio controller ELRS](https://rotorriot.com/products/pocket-radio-controller-elrs)
 - [AMain Hobbies, RadioMaster RP3 V2](https://amainhobbies.com/radiomaster-rp3-v2-expresslrs-elrs-2.4ghz-receiver-rm-hp0157.rx-rp3-v2/p1587085)
 - [RaceDayQuads, RDQ Series 4S 5500 mAh XT60](https://www.racedayquads.com/products/rdq-series-14-8v-4s-5500mah-14-8v-70c-lipo-xt60)
 - [RaceDayQuads, ToolkitRC M6AC](https://www.racedayquads.com/products/toolkitrc-m6ac-300w-15a-1-6s-ac-charger-xt60)
-- [RaceDayQuads, Matek 2S to 8S micro BEC](https://www.racedayquads.com/collections/all/products/matek-micro-bec-6-30v-input-to-5v-12v-adjustable-3pcs)
 - [Pololu D36V28F5](https://www.pololu.com/product/3782)
-- [SparkFun, 5 kg load cell TAL220B](https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html)
-- [OpenELAB, Holybro Remote ID module](https://openelab.io/products/holybro-remote-id-module)
-- [ArduPilot forum, Remote ID in the USA](https://discuss.ardupilot.org/t/remote-id-in-the-usa/103720)
-- [GetFPV, CubePilot Cube ID CAN](https://www.getfpv.com/cubepilot-cube-id-can.html)
-- [GearFocus, BlueMark db121 board](https://gearfocus.com/products/last-one-bluemark-db121-pcb-dronebeacon-fpv-faa-remote-id-pc-FZnLB)
-- [Pilot Institute, drone license cost](https://pilotinstitute.com/drone-license-cost/)
-- [FAA AIP, UAS pilot testing and certification](https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap11_section_5.html)
-- [Tom's Hardware, Raspberry Pi price rises 2026](https://www.tomshardware.com/raspberry-pi/component-shortages-drive-raspberry-pi-prices-up-by-up-to-23-percent-escalating-lpddr4-lpddr5-costs-trigger-the-third-price-hike-of-the-year)
-
-## Items the modules call for that are not priced above
-
-The modules were written after this list. They use these items, which are not in the tables or the total. All prices are estimates from memory.
-
-| Item | Used in | Estimate |
-| --- | --- | --- |
-| 10 ohm 10 W resistor, 10 kilohm resistor, screw terminal strip, 22 AWG hookup wire, cable ties, jumper wires | Module 1 | $15 |
-| Handheld wind meter (anemometer) | Modules 4 to 6 flight check (wind limit in MR-9) | $20 to $40 |
-| Small insulated cooler and a thermometer for keeping batteries warm in the field | Module 6 | $20 |
-| Binoculars for the wildlife observer | Module 6 | Own or borrow |
-| Four marker cones for the takeoff area | Modules 4 to 6 | $10 |
-| First aid kit | All field sessions | $15 |
-
-Two notes from the modules:
-
-- The Engineer PA-09 crimp tool is not a ratcheting tool. Module 5's improvement study option (a) compares a ratcheting tool against it, which needs a second tool if you choose that option.
-- No manufacturer torque value was found for the frame fasteners. Module 5 Lesson 2 measures a reference torque with the load cell, so the torque driver is optional.
-
-These additions put the list further over the $1,800 ceiling unless you already own some of them.
+- [DSLRPros, db120](https://www.dslrpros.com/products/dronebeacon-db120-remoteid-broadcast-module-with-battery)
+- [Dronefly, db120](https://www.dronefly.com/products/dronebeacon-db120-remoteid-broadcast-module-with-battery)
+- [BlueMark, where to buy](https://bluemark.io/where-to-buy/)
