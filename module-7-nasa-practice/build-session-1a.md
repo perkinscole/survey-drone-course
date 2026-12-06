@@ -106,9 +106,9 @@ Space projects plan verification years ahead and book test facilities for it. Th
 
 ### Sources
 
-Not opened by the author, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
-- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2, product verification section: <https://www.nasa.gov/seh/5-3-product-verification>
+- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2, section 5.3, Product Verification: <https://www.nasa.gov/reference/5-3-product-verification/>
 
 Used directly:
 

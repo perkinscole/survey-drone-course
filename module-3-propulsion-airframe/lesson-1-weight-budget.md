@@ -137,5 +137,5 @@ One way to do it better: most budgets record a single number per line. Recording
 
 - [MISSION.md](../MISSION.md) for MR-7, MR-8 and MR-9, and [AIRCRAFT.md](../AIRCRAFT.md) for the battery and the design targets.
 - [T-Motor store, AIR2216 II page](https://store.tmotor.com/goods.php?id=1220): thrust rows quoted above. Read from search results only, the page itself was not opened. Listed in [TO-VERIFY.md](TO-VERIFY.md).
-- [Holybro X500 V2 documentation](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2): kit contents. No thrust table found. Not opened directly, see TO-VERIFY.md.
+- [Holybro X500 V2 documentation](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2): kit contents, 610 g frame weight, 2216 KV920 motors, 1045 propellers. Read 2026-12-06. It has no thrust table.
 - AIAA S-120A, Mass Properties Control for Space Systems. Cited from memory, see TO-VERIFY.md.

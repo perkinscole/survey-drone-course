@@ -95,7 +95,7 @@ Create `build-record/test-cards/m1-l2-power-budget.md`. Work each line by hand a
 ![Fuse F1 on the W2 source leg within 10 cm of the PDB tap, compared with the wrong position at the BEC end](diagrams/l2-fuse-placement.svg)
 
 1. **Hover power and current.** Repeat the concept sum with your own numbers if Module 0 gave you a weight estimate. Otherwise use 2.0 kg.
-2. **Per ESC.** Hover current / 4. Compare with the 20 A rating.
+2. **Per ESC.** Hover current / 4. Compare with the 20 A rating. Then compare the whole hover current with the PM02's battery lead: Holybro rates its XT60 plug and 12 AWG wire at 30 A continuous and 60 A for one minute.
 3. **C rate in hover.** Hover current / 5 A.
 4. **Flight time.** MR-7 leaves 30 percent in the pack, so 70 percent of 5 Ah is usable. Usable Ah / hover amps x 60 = minutes. Compare with 12 minutes. Write one sentence on the margin you see.
 5. **W2 normal current, source leg.** The BEC can deliver 5 V x 3 A = 15 W. Assume it wastes 15 percent, so it draws about 15 / 0.85 = 17.6 W. At the land-now voltage of 14.0 V that is 17.6 / 14.0 = about 1.3 A. This is the largest normal current in the source leg.
@@ -140,8 +140,9 @@ Aircraft maintenance practice sizes each wire from three things: the current it 
 ### Sources
 
 - [SAFETY.md](../SAFETY.md), lithium battery procedure, and [AIRCRAFT.md](../AIRCRAFT.md), electrical limits. These govern the lesson.
-- Raspberry Pi documentation, power supply (Pi 4: 0.6 A idle, about 1.2 A under stress, 3 A supply recommended): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
-- PX4 documentation, Holybro PM02 (60 A rated, 5.2 V 3 A output): https://docs.px4.io/main/en/power_module/holybro_pm02.html
-- Holybro, X500 V2 kit (20 A ESCs, recommended battery): https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2
-- FAA Advisory Circular 43.13-1B, chapter 11, Aircraft Electrical Systems: https://www.faasafety.gov/files/events/SO/SO35/2020/SO35100907/AC_43.13_Chapter_11_Electrical.pdf
-- The wire resistance table, the 8 grams per watt figure, the BEC efficiency and the pack resistance are planning values, not checked against a linked source. See [TO-VERIFY.md](TO-VERIFY.md).
+- Raspberry Pi documentation, power supply (Pi 4: 0.6 A idle, about 1.2 A under stress, 3 A supply recommended): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html. Checked 2026-12-06 in its source file: https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc
+- Holybro, power module comparison (PM02 V3: 2S to 12S input, board rated 60 A continuous, 5.2 V 3 A output): https://docs.holybro.com/power-module-and-pdb/power-module-comparison
+- Holybro, connector and wire rating (XT60 with 12 AWG: 30 A continuous, 60 A burst): https://docs.holybro.com/power-module-and-pdb/power-module/connector-and-wire-rating
+- Holybro, X500 V2 kit (BLHeli S 20 A ESCs, 4S 2000 to 5000 mAh battery recommended, checked 2026-12-06): https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2
+- FAA Advisory Circular 43.13-1B, chapter 11, Aircraft Electrical Systems: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861
+- The 20 and 22 AWG rows of the wire table agree with table 11-9 of AC 43.13-1B within 3 percent. The 8 grams per watt figure, the BEC efficiency and the pack resistance are planning values, not checked against a source. See [TO-VERIFY.md](TO-VERIFY.md).

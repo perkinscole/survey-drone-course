@@ -86,5 +86,5 @@ Aviation maintenance treats inspection as a human task with a known miss rate. T
 
 ### Sources
 
-- [FAA: Human Factors in Aviation Maintenance](https://www.faa.gov/about/initiatives/maintenance_hf). FAA landing page for its maintenance human factors material. Not opened directly by the author, see [TO-VERIFY.md](TO-VERIFY.md) item 18.
+- [FAA: Human Factors in Aviation Maintenance](https://www.faa.gov/about/initiatives/maintenance_hf). FAA landing page for its maintenance human factors material. Opened 2026-12-06.
 - [SAFETY.md](../SAFETY.md).

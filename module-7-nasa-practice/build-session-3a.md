@@ -51,7 +51,7 @@ Sample crimps only. **Never pull-test a cable that will fly.** A crimp that surv
 1. List each distinct crimp type on W2, W3 and W8: terminal type, wire gauge, tool and die position. Typically two or three types.
 2. For each type make **5 samples** on 150 mm wires, with the same tool and setting used on the harness.
 3. Inspect each sample under magnification first. A sample that fails C1 to C4 is not pulled. Remake it, and count how many you had to remake. That count is evidence too.
-4. Write the acceptance number for each type on the sheet, and where it came from: the standard's pull force table if it lists your wire gauge, otherwise the terminal maker's figure. If neither exists, write "no published value" and use the samples only to look at consistency.
+4. Write the acceptance number for each type on the sheet, and where it came from: Table 12-1 of the standard if it lists your wire gauge (the numbers are on the findings sheet and in Lesson 3 Stage 2), otherwise the terminal maker's figure. Read the gauge off the wire's insulation or reel label. Do not assume it. If neither source has a value, write "no published value" and use the samples only to look at consistency.
 5. Predict the lowest and highest peak force for the type before pulling.
 6. Pull each sample as in Lesson 3 Stage 2, safety glasses on, stopping at 45 N. Record peak force and failure type.
 7. For each type compute, with a calculator: the lowest, the highest, and lowest divided by highest.
@@ -81,7 +81,7 @@ Use [tutor/lesson-3.md](tutor/lesson-3.md) and explain: what your pull results s
 
 ## 4. Industry note (5 min)
 
-In NASA's standard the pull test belongs to proving the crimp process, which means the combination of tool, contact and wire, on samples, with tools that are calibrated and periodically re-checked. A published NASA analysis of crimp pull-force results (see Sources) looks at how those results spread. Production harness shops outside spaceflight add automated crimp force monitoring on the press, which checks every crimp as it is made.
+In NASA's standard (clause 12.3.5) the pull test belongs to proving the crimp process, which means the combination of tool, contact and wire, on samples: three at the start and end of each shift or production run, all three passing, with the record traceable to the tool and setting. The crimps on the hardware itself are inspected, every one (clause 12.1.1), and not pulled. A published NASA analysis of 780 crimp pull-force results (see Sources) found most failed well above the minimum. Production harness shops outside spaceflight add automated crimp force monitoring on the press, which checks every crimp as it is made.
 
 A small builder has a hand tool with no calibration record and tests nothing.
 
@@ -94,11 +94,14 @@ A small builder has a hand tool with no calibration record and tests nothing.
 
 ### Sources
 
-Not opened by the author. Details in [TO-VERIFY.md](TO-VERIFY.md).
+Opened and read on 2026-12-06. Details in [TO-VERIFY.md](TO-VERIFY.md).
 
-- NASA-STD-8739.4: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>
+- NASA-STD-8739.4A with Change 4, chapter 12 and Table 12-1: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>
+- Analysis of Pull Force Test Results for Crimped Connections, NASA Technical Reports Server record 20210025663 (abstract read): <https://ntrs.nasa.gov/citations/20210025663>
+
+Not opened, the host could not be reached:
+
 - NASA Workmanship Standards pictorial reference: <https://workmanship.nasa.gov/>
-- Analysis of pull force test results for crimped connections, NASA Technical Reports Server: <https://ntrs.nasa.gov/api/citations/20210025663/downloads/2022-03-10%20Analysis%20of%20Pull%20Force%20test%20results%20for%20crimped%20connections-all%20changes%20accepted.docx>
 
 Used directly:
 

@@ -91,7 +91,7 @@ Use [tutor/lesson-3.md](tutor/lesson-3.md) and explain: one rework from finding 
 
 ## 4. Industry note (5 min)
 
-In aerospace work, a defect is documented, given a disposition by someone with the authority to give it, reworked to a written procedure, and reinspected by an inspector, with the record kept for the life of the hardware. The workmanship standards treat rework and repair as separate things: rework brings the item back to the drawing, while a repair leaves it working but different from the drawing and needs approval.
+In aerospace work, a defect is documented, given a disposition by someone with the authority to give it, reworked to a written procedure, and reinspected by an inspector, with the record kept for the life of the hardware. The workmanship standards treat rework and repair as separate things. NASA-STD-8739.4A defines rework as action that makes a nonconforming product "conform to the requirements", and repair as action that makes it "acceptable for the intended use". NASA-STD-8739.6B (section 6.8) allows rework if each case is recorded, and requires a repair to be approved by a material review board before it is done.
 
 A small shop fixes the wire and moves on. Nothing records that the cable was ever opened.
 
@@ -104,10 +104,10 @@ A small shop fixes the wire and moves on. Nothing records that the cable was eve
 
 ### Sources
 
-Not opened by the author. Details in [TO-VERIFY.md](TO-VERIFY.md).
+Opened and read on 2026-12-06. Details in [TO-VERIFY.md](TO-VERIFY.md).
 
-- NASA-STD-8739.4: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>
-- NASA-STD-8739.6, Implementation Requirements for NASA Workmanship Standards: <https://standards.nasa.gov/node/285>
+- NASA-STD-8739.4A with Change 4, definitions in section 3.2: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>
+- NASA-STD-8739.6B, Implementation Requirements for NASA Workmanship Standards, section 6.8: <https://standards.nasa.gov/standard/nasa/nasa-std-87396>
 
 Used directly:
 

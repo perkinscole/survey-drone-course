@@ -34,7 +34,7 @@ ArduPilot's QUAD X layout, seen from above with the nose away from you:
 | 3 | front left | clockwise | main 3 | D |
 | 4 | rear right | clockwise | main 4 | B |
 
-Holybro's guide is written for PX4 firmware, which numbers motors differently. Arm numbers printed on the kit follow the kit's scheme. **Use the table above for which output each ESC plugs into**, and use the kit's markings only for which arm (clockwise or counterclockwise motor) goes in which corner.
+Holybro's guide is written for PX4 firmware. Holybro's Pixhawk 6C sample wiring diagram draws the same four positions and directions as the table above. Arm numbers printed on the kit follow the kit's scheme. **Use the table above for which output each ESC plugs into**, and use the kit's markings only for which arm (clockwise or counterclockwise motor) goes in which corner.
 
 **Work plan**
 
@@ -45,7 +45,7 @@ Holybro's guide is written for PX4 firmware, which numbers motors differently. A
    - Seat each arm's square end in its pocket in the bottom plate.
    - Route each ESC's power lead to the power distribution board and its signal lead toward the Pixhawk. Label each signal lead M1 to M4 by **position**, using the table.
    - Fit the top plate. Start all 16 long arm screws and their flanged locknuts loosely before tightening any, so the plates can settle.
-   - Tighten in a cross pattern, a little at a time. Stop when the plates are in firm contact with the arm and the arm cannot be rocked by hand. Carbon plate crushes: more torque after that point only damages it. No torque value from the frame maker was found, see TO-VERIFY.md.
+   - Tighten in a cross pattern, a little at a time. Stop when the plates are in firm contact with the arm and the arm cannot be rocked by hand. Carbon plate crushes: more torque after that point only damages it. Holybro's X500 V2 pages give no torque value, see TO-VERIFY.md.
    - Put a paint stripe across each nut and its screw end. This is a **witness mark**: if the stripe is ever broken, the nut has moved.
 5. **Motor screws: the too-long screw check (6 min).** The motors come fitted. On each motor, look through the gaps in the base with a light, turning the can by hand. No screw tip may stand above the inside of the motor base, and none may be near the copper windings. A screw that is 2 mm too long reaches the windings, rubs through their coating and shorts the motor. Turn each can a full turn with one finger: it must turn freely with an even, light notchiness and no scraping. Write "4 of 4 clear" or what you found.
 6. **Autopilot, GPS, radios (10 min).** Pixhawk on its foam pads, arrow to the nose. GPS on its mast with its arrow to the nose (W6). SiK radio (W7) and ExpressLRS receiver (W8) where your Module 1 drawing puts them, antennas clear of carbon, which blocks radio signals.
@@ -60,7 +60,7 @@ Holybro's guide is written for PX4 firmware, which numbers motors differently. A
    - Expected: A front right CCW, B rear right CW, C rear left CCW, D front left CW. The test walks clockwise round the frame starting front right.
    - Disconnect the battery before changing anything.
    - **Wrong corner:** two signal leads are swapped at the Pixhawk. Move them and re-test.
-   - **Right corner, wrong direction:** swap any two of that motor's three phase wires, if they are on connectors. If they are soldered or sealed in the arm, do not cut them: reversing direction in the ESC's settings is the other route, and it is in TO-VERIFY.md until checked for this ESC.
+   - **Right corner, wrong direction:** swap any two of that motor's three phase wires, if they are on connectors. If they are soldered or sealed in the arm, do not cut them: reversing direction in the ESC's settings is the other route. Holybro documents it only for its Tekko ESCs, not for the kit's BLHeli S ESC, so it stays in TO-VERIFY.md. Stop and ask Holybro support before trying it.
    - Re-test until all four rows match. Remove the tape flags.
 10. **Record.** Sign and date the sheet. File it in `../build-record/inspections/`. Add the arm screws, the Remote ID mount and any changed wire to your drawing in `../build-record/drawings/`.
 
@@ -91,7 +91,8 @@ One way to do it better: a first article record is usually a form filled in afte
 
 ### Sources
 
-- [ArduPilot Copter: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html): QUAD X diagram (motor numbers, directions, test letters), Motor Test order, props off, reversing a motor. Checked against the page source and its QUAD X drawing in the ArduPilot wiki repository.
+- [ArduPilot Copter: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html): QUAD X diagram (motor numbers, directions, test letters), Motor Test order, props off, reversing a motor. Checked on the live page and its QUAD X drawing on 2026-12-06.
 - [ArduPilot AP_MotorsMatrix.cpp](https://github.com/ArduPilot/ardupilot/blob/master/libraries/AP_Motors/AP_MotorsMatrix.cpp): the QUAD X table in the firmware (motor 1 at 45 degrees CCW, motor 2 at -135 CCW, motor 3 at -45 CW, motor 4 at 135 CW, test order 1, 4, 2, 3). Read directly.
 - [PX4 guide: Holybro X500 V2 with Pixhawk 6C](https://docs.px4.io/main/en/frames_multicopter/holybro_x500v2_pixhawk6c.html): assembly order, the 16 arm screws with flanged locknuts, motors pre-fitted to arms, GPS mount. Checked against the page source in the PX4 repository. It describes the PX4 build, so its motor numbering is not used here.
+- [Holybro X500 V2 documentation](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2) and [Pixhawk 6C sample wiring diagram](https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram): kit contents, motors and ESCs pre-fitted with XT30 plugs, motor positions and directions. Read 2026-12-06.
 - SAE AS9102, Aerospace First Article Inspection Requirement. Cited from memory, see [TO-VERIFY.md](TO-VERIFY.md).

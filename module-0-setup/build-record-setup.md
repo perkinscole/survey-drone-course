@@ -44,7 +44,7 @@ Later modules add three more folders when they first need them: `parameters/` (M
 
 `flight-log.csv` gets one row every time a battery drives the motors: thrust stand runs, tied-down motor tests, hover tests and flights. Bench runs count because they use battery cycles and put wear on motors.
 
-**What the law asks for.** Part 107 does not require a remote pilot to keep a flight logbook for the kind of flying in this course. What it does require is that you can show your certificate and identification on request, and make the aircraft and any required documents available to the FAA ([14 CFR 107.7](https://www.ecfr.gov/current/title-14/section-107.7)), that you check the aircraft and the conditions before each flight ([14 CFR 107.49](https://www.ecfr.gov/current/title-14/section-107.49)), and that you report certain accidents within 10 calendar days ([14 CFR 107.9](https://www.ecfr.gov/current/title-14/section-107.9)). The log is how you show that you did the first two and how you would reconstruct the third. Read those three sections yourself in Week 1 of the [FAA study plan](../faa-study/study-plan.md) and confirm this paragraph against them.
+**What the law asks for.** Part 107 does not require a remote pilot to keep a flight logbook for the kind of flying in this course. What it does require is that you carry your certificate and identification when you fly and show them on request, and make the aircraft and any required documents available to the FAA ([14 CFR 107.7](https://www.ecfr.gov/current/title-14/section-107.7)), that you check the aircraft and the conditions before each flight ([14 CFR 107.49](https://www.ecfr.gov/current/title-14/section-107.49)), and that you report certain safety events (serious injury, loss of consciousness, or damage to other people's property above the $500 thresholds in the rule) within 10 calendar days ([14 CFR 107.9](https://www.ecfr.gov/current/title-14/section-107.9)). The log is how you show that you did the first two and how you would reconstruct the third. This paragraph was checked against the three sections on 2026-12-06. You read them yourself in Week 1 of the [FAA study plan](../faa-study/study-plan.md).
 
 **Columns**
 
@@ -105,4 +105,4 @@ Rules for the log:
 - 14 CFR 107.7, Inspection, testing, and demonstration of compliance: https://www.ecfr.gov/current/title-14/section-107.7
 - 14 CFR 107.9, Safety event reporting: https://www.ecfr.gov/current/title-14/section-107.9
 - 14 CFR 107.49, Preflight familiarization, inspection, and actions for aircraft operation: https://www.ecfr.gov/current/title-14/section-107.49
-- The summary of these three sections was written from the rule text as the author knows it and from search results. The eCFR pages could not be opened during writing. See [TO-VERIFY.md](TO-VERIFY.md).
+- The summary of these three sections was checked against the rule text (eCFR, Title 14 as amended through 2026-11-23) on 2026-12-06. See [TO-VERIFY.md](TO-VERIFY.md).

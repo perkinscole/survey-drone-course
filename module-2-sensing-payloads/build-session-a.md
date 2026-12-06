@@ -39,7 +39,7 @@ A camera that is sharp on the bench is not yet a camera that is sharp on the air
 
 ![W2 and meter points](diagrams/bsa-w2-payload-power.svg)
 
-1. Check plug P-PI against the diagram: one 1 x 6 plug on header pins 4 to 14, the outer row. Red on pin 4.
+1. Check plug P-PI against the diagram: one 1 x 6 plug on header pins 4 to 14, the outer row. Red on pin 4. Then prove the count with the meter, battery off, meter on continuity. The black W2 wire at the plug must beep to the metal shell of the Pi's USB sockets, which is ground. The red wire must **not** beep to the shell, and must beep to the bare header pin next to it at the end of the row (pin 2, the other 5 V pin). If any of the three results is wrong, the plug is on the wrong pins. Do not connect the battery.
 2. Smoke stopper in line. Connect the battery. If the stopper shows no fault, as in the Module 1 first power-up, disconnect, remove the stopper and reconnect.
 3. **Predict** (write it down): the voltage between Pi pin 2 and pin 9 with the Pi idle, and how much it will drop while the camera takes a photo every 2 seconds.
 4. Measure both. For the loaded reading, on the Pi run:

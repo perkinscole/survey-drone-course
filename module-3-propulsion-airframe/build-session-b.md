@@ -128,5 +128,5 @@ One way to do it better: a proof test gives a pass or fail on the day. Measuring
 ### Sources
 
 - [ArduPilot Copter: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html): Motor Test order and directions for QUAD X, props off. Checked against the page source.
-- [14 CFR 25.303, Factor of safety](https://www.ecfr.gov/current/title-14/section-25.303) and [14 CFR 25.305, Strength and deformation](https://www.ecfr.gov/current/title-14/section-25.305): cited from memory and not opened. See [TO-VERIFY.md](TO-VERIFY.md).
+- [14 CFR 25.303, Factor of safety](https://www.ecfr.gov/current/title-14/section-25.303) and [14 CFR 25.305, Strength and deformation](https://www.ecfr.gov/current/title-14/section-25.305): both read on eCFR on 2026-12-06.
 - The 177 mm figure is half the side of the motor square for a 500 mm diagonal: 500 / 1.414 / 2.

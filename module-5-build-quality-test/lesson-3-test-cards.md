@@ -116,15 +116,14 @@ Flight test organizations publish their method. The FAA's handbook for amateur-b
 
 ### Sources
 
-Read in the ArduPilot wiki source and firmware source on GitHub on 2026-12-06 (the pages on ardupilot.org are built from them):
+Opened on ardupilot.org on 2026-12-06. The current stable release that day was Copter 4.7.3:
 
 - [ArduPilot: Measuring Vibration](https://ardupilot.org/copter/docs/common-measuring-vibration.html). The 30 and 60 m/s/s levels and the clipping guidance.
 - [ArduPilot: Diagnosing problems using Logs](https://ardupilot.org/copter/docs/common-diagnosing-problems-using-logs.html). GPS HDop and NSats guidance, board voltage (POWR.Vcc variations of 0.10 to 0.15 V are normal), ERR messages.
 - [ArduPilot Copter: Setting Hover Throttle](https://ardupilot.org/copter/docs/ac_throttlemid.html). CTUN.ThO and the usual 0.2 to 0.6 range.
-- [ArduPilot Copter: Onboard Message Log Messages](https://ardupilot.org/copter/docs/logmessages.html). Field names, confirmed in the firmware's LogStructure files.
+- [ArduPilot Copter: Onboard Message Log Messages](https://ardupilot.org/copter/docs/logmessages.html). Field names and units (VIBE, BAT, CTUN, GPS, POWR, ATT, ERR). BAT.CurrTot is in mAh.
 - [ArduPilot: Downloading and Analyzing Data Logs in Mission Planner](https://ardupilot.org/copter/docs/common-downloading-and-analyzing-data-logs-in-mission-planner.html).
-- [ArduPilot Copter: Radio Failsafe](https://ardupilot.org/copter/docs/radio-failsafe.html), [Battery Failsafe](https://ardupilot.org/copter/docs/failsafe-battery.html), [Cylindrical Fence](https://ardupilot.org/copter/docs/common-ac2_simple_geofence.html), [RTL Mode](https://ardupilot.org/copter/docs/rtl-mode.html), [Auxiliary Functions](https://ardupilot.org/copter/docs/common-auxiliary-functions.html).
+- [ArduPilot Copter: Radio Failsafe](https://ardupilot.org/copter/docs/radio-failsafe.html), [Battery Failsafe](https://ardupilot.org/copter/docs/failsafe-battery.html), [Fences](https://ardupilot.org/copter/docs/common-geofencing-landing-page.html) (fence parameters, what each flight mode does at a fence, the backup fence 20 m further out), [Cylindrical Fence](https://ardupilot.org/copter/docs/common-ac2_simple_geofence.html), [RTL Mode](https://ardupilot.org/copter/docs/rtl-mode.html), [Auxiliary Functions](https://ardupilot.org/copter/docs/common-auxiliary-functions.html).
 
-Not opened directly:
-
-- [FAA AC 90-89C, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf). Its use of flight test cards is known from search results only. See [TO-VERIFY.md](TO-VERIFY.md) item 17. It is written for crewed amateur-built aircraft. Only its test method is borrowed here.
+- [ArduPilot Copter: complete parameter list](https://ardupilot.org/copter/docs/parameters.html). Names, units and ranges of every parameter on the test cards. `RTL_ALT_M` is in meters, `FENCE_RADIUS` runs from 30 to 10000 m.
+- [FAA AC 90-89C, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-89C.pdf), dated 2/14/23. Opened 2026-12-06. Chapter 2 says the flight test plan should contain flight test cards and shows a sample card. It is written for crewed amateur-built aircraft. Only its test method is borrowed here.

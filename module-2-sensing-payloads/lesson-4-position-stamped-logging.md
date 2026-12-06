@@ -43,7 +43,7 @@ The Pi is a **companion computer**: a second computer on the aircraft that does 
 
 ![W3 wiring](diagrams/l4-bench-w3-wiring.svg)
 
-1. **Battery off.** With the meter on continuity, check W3 against the diagram and your Module 1 drawing, end to end, all three wires. Then check that TELEM2 pin 2 does **not** connect to Pi pin 8. That catches a swap.
+1. **Battery off.** Find pin 1 of TELEM2 first. Holybro's ports page says pin 1 is the 5 V pin, at the right-hand end of the connector in its pin order picture, and that it is the red wire on Holybro's own cables. Plug one of the 6 pin cables that came with the Pixhawk into TELEM2 once, see which end the red wire is on, mark that end "1" on your drawing, and unplug it. Then, with the meter on continuity, check W3 against the diagram and your Module 1 drawing, end to end, all three wires. Then check that TELEM2 pin 2 does **not** connect to Pi pin 8. That catches a swap.
 2. Plug W3 into TELEM2 and P-PI onto Pi header pins 4 to 14 (outer row). Check the plug position twice against the drawing.
 3. Power check, then battery on. SSH into the Pi.
 4. Turn the serial port on and the serial login off:
@@ -189,4 +189,4 @@ One way it could be better: an ICD is a document, and documents drift from the c
 - [MAVLink common messages](https://mavlink.io/en/messages/common.html) (`HEARTBEAT`, `GLOBAL_POSITION_INT`, `GPS_RAW_INT`, `SYSTEM_TIME`)
 - [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/) (interface management)
 
-Items not checked against the maker's page, including the TELEM2 pinout, are listed in [TO-VERIFY.md](TO-VERIFY.md). **Check the TELEM2 pinout on Holybro's page yourself before the first power-up of W3.**
+The TELEM2 pinout in the diagram was checked against Holybro's ports page on 2026-12-06: pin 1 VCC 5 V, pin 2 TX (out), pin 3 RX (in), pin 4 CTS (in), pin 5 RTS (out), pin 6 GND, 3.3 V signals. The ArduPilot and MAVLink facts were checked on ardupilot.org and mavlink.io the same day. Raspberry Pi's website could not be opened, so its facts were checked in the documentation source that the site is built from. What is still open is listed in [TO-VERIFY.md](TO-VERIFY.md).

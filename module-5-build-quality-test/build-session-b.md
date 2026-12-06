@@ -96,4 +96,4 @@ In professional flight test the card, the briefing and the debrief are fixed par
 
 - [SAFETY.md](../SAFETY.md) flight check, [MISSION.md](../MISSION.md) requirements.
 - ArduPilot sources as listed in [Lesson 3](lesson-3-test-cards.md).
-- [14 CFR Part 107, Small Unmanned Aircraft Systems](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107). Not opened directly by the author. The statement that Part 107 sets no test flight program is from the author's knowledge of the rule. Confirm against your FAA study notes in `faa-study/`.
+- [14 CFR Part 107, Small Unmanned Aircraft Systems](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107). The full text of Part 107 was read through the eCFR on 2026-12-06 and searched: it contains no flight test or test program requirement.

@@ -32,7 +32,7 @@ Does each failsafe do what its setting says, shown on the ground with props off,
 
 ## Steps
 
-1. Read back and write down these parameters from the aircraft: `FS_THR_ENABLE`, `BATT_LOW_VOLT`, `BATT_LOW_MAH`, `BATT_CRT_VOLT`, `BATT_FS_LOW_ACT`, `BATT_FS_CRT_ACT`, `FENCE_ENABLE`, `FENCE_TYPE`, `FENCE_RADIUS`, `FENCE_ALT_MAX`, `FENCE_ACTION`, and the RTL altitude (`RTL_ALT_M`, or `RTL_ALT` in centimeters on older firmware). Compare each with the baseline.
+1. Read back and write down these parameters from the aircraft: `FS_THR_ENABLE`, `BATT_LOW_VOLT`, `BATT_LOW_MAH`, `BATT_CRT_VOLT`, `BATT_FS_LOW_ACT`, `BATT_FS_CRT_ACT`, `FENCE_ENABLE`, `FENCE_TYPE`, `FENCE_RADIUS`, `FENCE_ALT_MAX`, `FENCE_ACTION`, and the RTL altitude (`RTL_ALT_M` in meters on Copter 4.7 and later, which is the current stable release. Copter 4.6 and earlier call it `RTL_ALT`, in centimeters). Compare each with the baseline.
 2. Radio failsafe, disarmed: with the aircraft disarmed, switch the transmitter off. Watch the ground station for 10 seconds. Switch it back on.
 3. Radio failsafe, armed on the ground: select Stabilize. Arm. Keep the throttle at zero. Switch the transmitter off. Watch the motors and the ground station.
 4. Switch the transmitter on. Confirm the link returns. Confirm the aircraft is still disarmed.

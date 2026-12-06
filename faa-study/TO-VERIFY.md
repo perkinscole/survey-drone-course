@@ -1,85 +1,100 @@
 # To verify: faa-study
 
-**Nothing in this folder was read on an official page during writing.** The writing environment could not open faa.gov, ecfr.gov or any other site. Only web search worked. Facts below come from search result summaries that quote FAA pages ("search"), or from the author's knowledge of the rule text ("memory"). Links were taken from search results ("seen in search") or written from known addresses ("not seen").
+**Checked on 2026-12-06.** When this folder was written, no official page could be opened. On 2026-12-06 the rule text was read through the eCFR API (Title 14 as amended through 2026-11-23, Title 50 through 2026-12-03) and the FAA pages and PDFs were opened and read. Each item below is filed under Confirmed, Corrected or Still unverified. You do not need to re-check the Confirmed items. The Still unverified items each have a step in the lesson that makes them safe without a check.
 
-Tick each line when you have read the page yourself, and correct the lesson file if it differs. Week 1 of the study plan sets aside time for this.
+eCFR API addresses used: `https://www.ecfr.gov/api/versioner/v1/full/2026-11-23/title-14.xml?part=107` (and `part=48`, `part=89`), and `https://www.ecfr.gov/api/versioner/v1/full/2026-12-03/title-50.xml?part=27`.
 
-## Numbers and steps
+## Confirmed
 
-| Done | Claim | Used in | Basis | Check at |
-| --- | --- | --- | --- | --- |
-| [ ] | Knowledge test fee about $175, paid to the testing center | README step 4 | search | https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot and the testing vendor |
-| [ ] | UAG test: 60 scored questions, 2 hours, 70% to pass | README step 4 | search (FAA sample question document and knowledge test guide) | https://www.faa.gov/sites/faa.gov/files/testing_matrix.pdf |
-| [ ] | The test may include extra unscored validation questions | README step 4 | search (testing matrix snippet, third-party reports) | Same |
-| [ ] | 14 calendar day wait after a failed test, in 107.71 | README step 4 | memory, one third-party search result | https://www.ecfr.gov/current/title-14/section-107.71 |
-| [ ] | Eligibility: age 16, English, physical and mental condition | README step 1 | memory | https://www.ecfr.gov/current/title-14/section-107.61 |
-| [ ] | FTN comes from creating an IACRA profile, before booking | README step 2 | search | FAA "Become a Certificated Remote Pilot" page |
-| [ ] | Form 8710-13 in IACRA after the test, result may take up to 48 hours to appear, TSA check, temporary certificate by email, permanent card by mail | README steps 6 and 7 | search for the form, TSA check and mailed card. Memory for the 48 hours and the temporary certificate email | Same page |
-| [ ] | Recurrent online training every 24 calendar months, free, course ALC-677 | README step 10 | search | Same page, 107.65, FAASafety.gov catalog |
-| [ ] | ALC-451 is the initial course for existing Part 61 pilots and is open to anyone as a review | study-plan | memory | FAASafety.gov catalog |
-| [ ] | Registration under Part 107: $5 per aircraft, valid 3 years, through FAADroneZone | README step 8 | search | https://www.faa.gov/uas/getting_started/register_drone |
-| [ ] | Registration certificate must be carried, paper or digital | README step 8 | memory | Same page |
-| [ ] | Remote ID: three ways to comply. Broadcast module must stay in visual line of sight. Module serial number is listed on the registration | README, rules file | search | https://www.faa.gov/uas/getting_started/remote_id and 14 CFR 89.115 |
-| [ ] | Broadcast module must broadcast from takeoff to shutdown. No takeoff if not working. Land as soon as practicable if it stops | rules file | memory | 14 CFR 89.115 |
-| [ ] | Home-built aircraft are exempt from the production rules of Part 89 but not from the operating rules | rules file | memory | 14 CFR Part 89, Subparts B and F |
-| [ ] | UAG test shows sectional chart questions as images from October 26, 2026 | README | search, third-party sites only | FAA testing pages or the testing vendor |
-| [ ] | Part 108 (beyond visual line of sight) proposed August 7, 2025, not final as of late 2026 | rules file | search | Federal Register, FAA newsroom |
-| [ ] | LAANC is available to Part 107 pilots through FAA-approved service suppliers. Other controlled airspace requests go through FAADroneZone | README, rules file | search | https://www.faa.gov/uas/getting_started/laanc |
-| [ ] | B4UFLY is provided by FAA-approved companies (five listed as of August 2026) | rules file, Module 0 | search | https://www.faa.gov/uas/getting_started/b4ufly |
-| [ ] | ACS has five topic areas with the names used in this folder | README, study-plan | search | https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf |
-| [ ] | Share of test questions per ACS area. Deliberately not stated in the lessons | none | not confirmed | The ACS and the testing matrix. Add it to study-plan.md once read |
-| [ ] | The Remote Pilot Study Guide is dated 2016 and predates the night, over-people and Remote ID changes | study-plan | search for the date, memory for the consequence | The guide's cover and the FAA study materials FAQ |
+### Numbers and steps
 
-## Rule paraphrases
-
-Every row of `rules-for-this-mission.md` is a paraphrase from memory, supported in part by search results. Read each section on eCFR and tick it.
-
-| Done | Section | Claim to check |
+| Claim | Used in | Read at (2026-12-06) |
 | --- | --- | --- |
-| [ ] | 107.7 | Certificate, identification and records shown on request |
-| [ ] | 107.9 | 10 calendar days. Serious injury or loss of consciousness. Property damage above $500 |
-| [ ] | 107.12 | Certificate, or direct supervision by a certificated pilot in command |
-| [ ] | 107.13, Part 48, 48.205 | Registration before flight. Number legible on an external surface |
-| [ ] | 107.15 | Condition for safe operation checked before each flight |
-| [ ] | 107.17, 107.27 | Medical condition. Alcohol and drugs |
-| [ ] | 107.19, 107.21 | Pilot in command duties. Emergency deviation |
-| [ ] | 107.23, 107.25, 107.35 | Hazardous operation. Moving vehicles. One aircraft at a time |
-| [ ] | 107.29 | Night and civil twilight: anti-collision lighting visible 3 statute miles, training |
-| [ ] | 107.31, 107.33 | Visual line of sight. Visual observer |
-| [ ] | 107.37 | Yield right of way to all aircraft |
-| [ ] | 107.39, Subpart D, 107.145 | Over people and over moving vehicles. That a home-built 2.0 kg aircraft meets no category |
-| [ ] | 107.41, 107.43, 107.45, 107.47 | Airspace authorization, airports, restricted areas, NOTAM restrictions |
-| [ ] | 107.49 | Paragraph letters (a) to (e) as used in the flight check mapping |
-| [ ] | 107.51 | 87 knots, 400 ft and the structure exception, 3 statute miles, 500 ft below and 2,000 ft from cloud, and the paragraph letters |
-| [ ] | 107.65 | 24 calendar months |
-| [ ] | 89.105, 89.115 | Remote ID operating requirement and broadcast module conditions |
+| UAG test: 60 questions, 2 hours, 70% to pass | README step 4 | FAA testing matrix (revised 4/24/23), UAG row: https://www.faa.gov/sites/faa.gov/files/testing_matrix.pdf. Also ACS Appendix 1 |
+| The test may include unscored validation questions. They are not in the 60, and the allotted time includes them | README step 4 | Same matrix, "Validation Questions" |
+| 14 calendar day wait after a failed test | README step 4 | 14 CFR 107.71, and the matrix |
+| Eligibility: age 16, English, no known physical or mental condition that would interfere | README step 1 | 14 CFR 107.61(a) to (c) |
+| FTN comes from creating an IACRA profile, before registering for the test. Bring government photo identification | README step 2 | https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot |
+| Form 8710-13 in IACRA after the test, 17-digit exam ID, result may take up to 48 hours to appear, TSA security check, email with instructions to print the temporary certificate, permanent certificate by mail | README steps 6 and 7 | Same page, steps 4 to 6. Temporary certificate: 14 CFR 107.64 |
+| Recurrent online training every 24 calendar months, no cost, "Part 107 Small UAS Recurrent (ALC-677)" | README step 10 | Same page, and 14 CFR 107.65 |
+| "Part 107 Small UAS Initial (ALC-451)" is the course for existing Part 61 pilots | study-plan | Same page |
+| Registration under Part 107: $5 per aircraft, valid 3 years, through FAADroneZone | README step 8 | https://www.faa.gov/uas/getting_started/register_drone, 14 CFR 48.30(a) and 48.100(c) |
+| Registration certificate must be in your possession when you fly, paper or digital. Label the aircraft with the number | README step 8 | Same FAA page. Marking: 14 CFR 48.205 |
+| Remote ID: three ways to comply. With a broadcast module the pilot must be able to see the aircraft at all times. The module serial number is listed on the registration, and a Part 107 pilot registers each device separately | README, rules file | https://www.faa.gov/uas/getting_started/remote_id, 14 CFR 89.110, 89.115, 48.110(a)(7) |
+| Broadcast module must broadcast from takeoff to shutdown, must be checked before takeoff, and the aircraft must land as soon as practicable if it stops | rules file | 14 CFR 89.115(a)(2)(i), (a)(3), (a)(4) |
+| Home-built aircraft are exempt from the production rules of Part 89 (Subpart F) but not from the operating rule (Subpart B) | rules file | 14 CFR 89.1, 89.101, 89.501(c) |
+| UAG test has image-based chart questions, from the latest sectional charts, as of October 26, 2026. Printed supplements are still at test centers | README | FAA Airman Testing Community Advisory, October 2026: https://www.faa.gov/training_testing/testing/ATCA_October_2026.pdf |
+| LAANC is available to Part 107 pilots through FAA-approved UAS service suppliers. Other requests go through FAADroneZone | README, rules file | https://www.faa.gov/uas/getting_started/laanc and https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations |
+| ACS (FAA-S-ACS-10B) has five areas: Regulations, Airspace Classification and Operating Requirements, Weather, Loading and Performance, Operations | README, study-plan | https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf |
+| The Remote Pilot Study Guide is FAA-G-8082-22, dated August 2016. The night and over-people rules date from Amendment 107-8 (2021) and Remote ID applies after September 16, 2023, so the guide predates them | study-plan | The guide's cover page, and the amendment notes in 14 CFR 107.29, 107.39 and 89.105 |
+| The BlueMark db120 named in PARTS.md is on the FAA Declaration of Compliance list: type Broadcast Module, status accepted, tracking number RID000000058 | rules file, Module 0 homework | https://uasdoc.faa.gov/listDocs (the list's data service, searched for "db120") |
+| Flying a survey for a land trust is not recreational. Research can use the recreational exception only for qualifying educational organizations | README | https://www.faa.gov/uas/recreational_flyers and https://www.faa.gov/uas/educational_users |
 
-## Document details from memory
+### Rule paraphrases
 
-| Done | Claim | Check at |
+Every row of `rules-for-this-mission.md` was compared with the rule text.
+
+| Section | Result |
+| --- | --- |
+| 107.12 | Confirmed: certificate, or direct supervision by a remote pilot in command who can take control immediately |
+| 107.13, Part 48, 48.205 | Confirmed. 107.13 points to 91.203(a)(2). Marking is 48.205(a) to (c) |
+| 107.15 | Confirmed |
+| 107.17, 107.27 | Confirmed. 107.27 applies 91.17 and 91.19 |
+| 107.19, 107.21 | Confirmed |
+| 107.23, 107.25, 107.35 | Confirmed |
+| 107.29 | Confirmed: lighting visible for at least 3 statute miles, training after April 6, 2021 for night, same lighting in civil twilight |
+| 107.31, 107.33 | Confirmed |
+| 107.37 | Confirmed |
+| 107.39, Subpart D, 107.145 | Confirmed. Category 1 needs 0.55 lb or less (107.110), Categories 2 and 3 need an FAA-accepted declaration of compliance (107.115, 107.125), Category 4 needs an airworthiness certificate (107.140). A home-built 2.0 kg aircraft meets none |
+| 107.41, 107.43, 107.45, 107.47 | Confirmed |
+| 107.49 | Confirmed: (a)(1) weather, (a)(2) airspace and flight restrictions, (a)(3) people and property, (b) briefing, (c) control links, (d) power, (e) attached objects. The flight check mapping uses the right letters |
+| 107.51 | Confirmed: (a) 87 knots (100 mph), (b) 400 ft and the structure exception, (c) 3 statute miles, (d) 500 ft below and 2,000 ft horizontally from cloud |
+| 107.65 | Confirmed: 24 calendar months |
+| 89.105, 89.115 | Confirmed |
+
+### Document details
+
+| Claim | Read at (2026-12-06) |
+| --- | --- |
+| Study Guide chapters: 1 regulations, 2 airspace, 3a and 3b weather, 4 loading, 5 emergency procedures, 6 crew resource management, 7 radio, 8 performance, 9 physiological factors, 10 decision-making, 11 airport operations, 12 maintenance and preflight | The guide's contents page: https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf |
+| PHAK (FAA-H-8083-25C) chapters: 2 decision-making, 10 weight and balance, 11 performance, 12 weather theory, 13 weather services, 14 airport operations, 15 airspace | https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak |
+| The Supplement (FAA-CT-8080-2H) has a load factor chart (Figure 2). Its values match 1 / cosine of bank angle: 1.154 at 30 degrees, 1.414 at 45, 2.000 at 60 | https://www.faa.gov/training_testing/testing/supplements |
+| Sectional charts mark wildlife areas, wilderness areas and national parks, with a request to fly 2,000 ft above them | Study Guide Chapter 2, and AIM 7-5-6: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html |
+| METAR cloud heights are in hundreds of feet above ground level | Study Guide Chapter 3a |
+
+### Links
+
+These opened on 2026-12-06: the PHAK page, the Aeronautical Chart Users' Guide page, the VFR charts page, the testing supplements page, the advisory circular library, the UAS Facility Maps page, the Recreational Flyers page, the Declaration of Compliance list, the study materials FAQ, the ACS, the testing matrix, the UAG sample questions, the Study Guide PDF and AIM Chapter 11 Section 5.
+
+eCFR path check: Part 48 is in Subchapter C and Parts 89 and 107 are in Subchapter F of Title 14, Chapter I, as the links say. The eCFR's HTML pages timed out, so the short section address form was not opened in a browser. If a section link fails, go to https://www.ecfr.gov, choose Title 14 and type the section number.
+
+## Corrected
+
+| What changed | Old | New | Source |
+| --- | --- | --- | --- |
+| Title of 107.9 in the rules table | "Accident reporting" | "Safety event reporting" | 14 CFR 107.9 |
+| 107.9 property threshold wording | "damage ... above $500" | No report if the repair cost is $500 or less, or the fair market value is $500 or less in a total loss | 14 CFR 107.9(b) |
+| Where the rule puts the module serial number on the registration | 89.115 only | 89.115(a)(1)(ii) and 48.110(a)(7) | Rule text |
+| How a 107.9 report is filed (was not stated here) | none | Electronically starting from faa.gov/uas, or by phone to the FAA Regional Operations Center or the Flight Standards office | AC 107-2A paragraph 4.4.1 |
+| NTSB reporting (was not stated here) | none | Separate duty under 49 CFR 830.5 | AIM 11-8-4 |
+| Flight check item 1, in SAFETY.md and the mapping table | certificate, registration and site permission | adds photo identification | 14 CFR 107.7(a)(1) |
+| Number of B4UFLY providers | five (as of August 2026) | six: Airspace Link, Aloft, AutoPylot, Avision, FlightLoop, UASidekick | https://www.faa.gov/uas/getting_started/b4ufly |
+| Share of test questions per ACS area | not stated | Table added to study-plan.md (15 to 25, 15 to 25, 11 to 16, 7 to 11, 35 to 45 percent) | ACS Appendix 1 |
+| AC 107-2 | "search for the current revision" | AC 107-2A, active, issued 2021-02-01 | FAA advisory circular library entry |
+| Where the 2,000 ft request is documented | Chart Users' Guide | Study Guide Chapter 2 and AIM 7-5-6 | Those documents |
+| Where the practice test is pointed to from | the sample question document | the FAA study materials FAQ page | https://www.faa.gov/faq/where-can-i-find-study-materials-part-107-aeronautical-knowledge-test |
+| Part 108 status | "due around the end of 2026" from search results | No Part 108 in Title 14 on eCFR as amended through 2026-11-23 | eCFR structure for Title 14 |
+
+## Still unverified
+
+| Claim | Why | What the lesson does about it |
 | --- | --- | --- |
-| [ ] | Study Guide chapter numbers and titles used in study-plan.md (1 regulations, 2 airspace, 3 weather, 4 loading, 5 emergency procedures, 6 crew resource management, 7 radio, 8 performance, 9 physiological factors, 10 decision-making, 11 airport operations, 12 maintenance and preflight) | The guide's contents page |
-| [ ] | PHAK chapter numbers (2 decision-making, 10 weight and balance, 11 performance, 12 weather theory, 13 weather services, 14 airport operations, 15 airspace) | The handbook's contents page. Numbers differ between editions |
-| [ ] | Load factor in a level turn = 1 / cosine of bank angle, and that the Supplement has a load factor chart | PHAK and the Supplement |
-| [ ] | Sectional charts mark some wildlife areas with a request to stay 2,000 ft above the surface | Aeronautical Chart Users' Guide |
-| [ ] | METAR cloud heights are above ground level at the station | PHAK weather services chapter |
-
-## Links not seen in search results
-
-Written from known addresses. Open each one. If it fails, search the FAA site for the title.
-
-- [ ] https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
-- [ ] https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/
-- [ ] https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
-- [ ] https://www.faa.gov/training_testing/testing/supplements
-- [ ] https://www.faa.gov/regulations_policies/advisory_circulars (search there for AC 107-2)
-- [ ] https://www.faa.gov/uas/commercial_operators/uas_facility_maps
-- [ ] https://www.faa.gov/uas/recreational_flyers
-- [ ] https://uasdoc.faa.gov/listDocs
-- [ ] https://tfr.faa.gov/
-- [ ] https://iacra.faa.gov/ , https://faadronezone-access.faa.gov/ , https://www.faasafety.gov/ , https://aviationweather.gov/ , https://skyvector.com/
-- [ ] The short eCFR section address form used throughout: `https://www.ecfr.gov/current/title-14/section-107.51`
-- [ ] Part 48 and Part 89 eCFR addresses in rules-for-this-mission.md (the subchapter letters in the paths were not checked)
+| Knowledge test fee, about $175 | The FAA pages do not state a fee. The vendor's site (faa.psiexams.com) could not be opened | README step 4: read the price on the booking screen before paying |
+| Whether FAASafety.gov lets someone without a certificate enroll in ALC-451 or ALC-677 as a review | FAASafety.gov could not be opened | study-plan: skip the review if enrollment is refused |
+| The screens inside IACRA and FAADroneZone | Login-only sites that could not be opened. The steps are as the FAA's public pages describe them | Follow the on-screen prompts. The FAA page is linked beside each step |
+| Whether a final Part 108 rule has been published with a later effective date | federalregister.gov could not be opened | rules file: the survey does not depend on it |
+| https://tfr.faa.gov/, https://aviationweather.gov/, https://skyvector.com/ | Could not be opened. The FAA's own pages link to tfr.faa.gov | Used only as tools in study tasks. No rule, limit or fee in this folder depends on them. The flight-day airspace check uses a B4UFLY app, whose FAA page was read |
+| The exact Chart Users' Guide page that shows the wildlife area symbol | The guide's PDF was not read | study-plan Week 3 points to the Study Guide and AIM text, which were read |
 
 ## Conflicts with shared course files, for the course builder
 

@@ -30,15 +30,15 @@ On paper, sketch the power path in the diagram above from your own parts: batter
 
 **Step 2. Find the W2 tap (5 min)**
 
-AIRCRAFT.md leaves the tap unconfirmed. You settle it now, by looking at the board.
+AIRCRAFT.md names a spare XT30 output on the board as the tap. Holybro describes the board's XT30 plugs as being for the ESCs and for peripherals, and its Pixhawk 6C sample wiring diagram draws a regulator fed from one. You confirm it now, by looking at your board.
 
 1. Inspect both faces of the PDB under the lamp. Photograph both.
 2. Choose the first of these that your board has:
-   - **A. A spare socket** of the same type the ESCs plug into (reported to be XT30). W2-P1 is then a matching XT30 plug.
+   - **A. A spare socket** of the same type the ESCs plug into (XT30). W2-P1 is then the XT30 half that mates with it. Before you solder, find which contact of the spare socket is plus: battery unplugged, meter on continuity, one probe on the spare contact and the other on the red wire's contact in the board's battery plug. Do not rely on the molded marks alone.
    - **B. A spare pair of solder pads** marked plus and minus. W2-P1 is then two soldered joints.
    - **C. Neither.** Tap at the battery input pads, where W1 arrives, by soldering alongside the existing leads.
 3. Write the choice, the markings printed beside it and the photo name in `build-record/parts/pdb-tap.md`.
-4. Add a carry-over in PROGRESS.md: "AIRCRAFT.md W2 row: tap confirmed as ____". The course builder corrects the shared file.
+4. If your board has no spare socket, add a carry-over in PROGRESS.md: "AIRCRAFT.md W2 row: tap is ____". The course builder corrects the shared file.
 
 Whichever tap you use, F1 sits within 10 cm of it.
 
@@ -127,8 +127,9 @@ Bringing up new aircraft wiring in stages has a name in most shops: a power-on c
 
 ### Sources
 
-- Holybro, X500 V2 kit (power distribution board, XT30 and XT60 connectors as reported in search): https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2
+- Holybro, X500 V2 kit (power distribution board with an XT60 plug for the battery and XT30 plugs for ESCs and peripherals, arms pre-fitted with motors and ESCs, no soldering; checked 2026-12-06): https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2
+- Holybro, Pixhawk 6C sample wiring diagram (PM02 between battery and board, a regulator on a spare board output): https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram
 - PX4 documentation, Holybro X500 V2 with Pixhawk 6C (PM02 feeds the board and POWER1): https://docs.px4.io/main/en/frames_multicopter/holybro_x500v2_pixhawk6c.html
 - PX4 documentation, Holybro Pixhawk 6C (POWER1 input range 4.9 to 5.5 V): https://docs.px4.io/main/en/flight_controller/pixhawk6c.html
-- FAA Advisory Circular 43.13-1B, chapter 11: https://www.faasafety.gov/files/events/SO/SO35/2020/SO35100907/AC_43.13_Chapter_11_Electrical.pdf
-- The PDB tap, the PDB connector type and the BEC output range could not be confirmed on the manufacturers' pages. See [TO-VERIFY.md](TO-VERIFY.md).
+- FAA Advisory Circular 43.13-1B, chapter 11: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861
+- The number of spare outputs on your board and the BEC output range could not be confirmed on the manufacturers' pages. Steps 2 and 6 settle both by inspection and measurement. See [TO-VERIFY.md](TO-VERIFY.md).

@@ -33,7 +33,7 @@ FAULTS = [
      "plant": "On motor {m}, swap any two of the three motor phase wires at the bullet connectors.",
      "restore": "Swap the same two phase wires on motor {m} back. Repeat the direction test."},
     {"id": "wrong-prop",
-     "needs": "a prop hub that physically fits the wrong motor",
+     "needs": "a prop hub that physically fits the wrong motor (the kit hubs twist on by thread, so it may not)",
      "plant": "Battery disconnected. Fit a propeller of the wrong rotation on motor {m}.",
      "restore": "Battery disconnected. Remove the propeller from motor {m}. Props stay off."},
     {"id": "loose-arm",

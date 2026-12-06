@@ -14,6 +14,8 @@ Two things live here:
 - A deployment generated with `fprime-util new --deployment`, with `DistanceTrigger` added to its topology, built and run on the laptop. `START_SURVEY`, `STOP_SURVEY` and `TRIGGER_DISTANCE_PRM_SET` were sent through `fprime-gds`, and the `SurveyStarted`, `PositionLost` and `SurveyStopped` events and the `LastPositionAge` channel came back.
 - The Python tools: 25 tests, all pass.
 
+**Re-checked on 2026-12-06 after the course was written:** v4.4.2 is still the newest F Prime release tag. A fresh `fprime-bootstrap project --tag v4.4.2`, the copy in step 3 and `fprime-util check` gave the same result: 7 tests pass, with fprime-tools 4.4.0, fprime-gds 4.4.0 and fprime-fpp 3.4.0. The deployment was not rebuilt in that re-check.
+
 **Not built or tested by anyone yet:**
 
 - Anything on a Raspberry Pi. No Pi was available. The cross-compile steps in Build Session 4B are from the F Prime v4.4.2 cross-compilation tutorial and were not run.

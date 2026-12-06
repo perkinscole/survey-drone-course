@@ -20,7 +20,7 @@ At a design review for a survey aircraft, the builder presents twenty requiremen
 
 ## 2. Build task (70 min)
 
-NASA's handbook and NPR 7123.1 describe a series of technical reviews, each with **entrance criteria** (what must exist before the review may start) and **success criteria** (what the board must be able to say at the end). This session is a one-person version. An AI assistant plays the board. It has not seen your build, which is the point.
+NASA's handbook (section 6.7, Technical Assessment) and NPR 7123.1 describe a series of technical reviews, each with **entrance criteria** (what must exist before the review may start) and **success criteria** (what the board must be able to say at the end). This session is a one-person version. An AI assistant plays the board. It has not seen your build, which is the point.
 
 ### Step 1. Entrance check (10 min)
 
@@ -78,7 +78,7 @@ Then explain to the board, in your own words and without the file, how a single 
 
 ## 4. Industry note (5 min)
 
-NASA reviews are held by a standing board that is independent of the project, with entrance and success criteria published for each review type in NPR 7123.1. They take days and the actions are tracked to closure. A five-person company cannot convene an independent board, and so most hold no review at all, or hold one where the designer presents to people who helped design it.
+NASA life-cycle reviews are held by a Standing Review Board, which the handbook's glossary defines as the board that conducts independent reviews of a program or project. The handbook (section 3.11.4.3) points to appendix G of NPR 7123.1 for suggested entrance and success criteria for each review type, and expects each project to adapt them. On a large project a review uses a formal Request for Action (RFA) process and can run over several weeks. The handbook says a small project might do the same review "in a few hours across a tabletop". A five-person company cannot convene an independent board, and so most hold no review at all, or hold one where the designer presents to people who helped design it.
 
 **One improvement.** Independence is the part worth paying for, and it is cheap in small doses. Two small operators can review each other's packages for an afternoon each. A land trust's volunteer engineer can do it. An AI assistant, used as here, cannot inspect hardware and will accept a confident wrong answer, but it has two real properties of a good reviewer: it has not seen the build, and it has no reason to be kind. Treat its RFAs as questions to answer with evidence, not as verdicts.
 
@@ -89,7 +89,10 @@ NASA reviews are held by a standing board that is independent of the project, wi
 
 ### Sources
 
-Not opened by the author, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
-- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2: <https://ntrs.nasa.gov/citations/20170001761>
-- NPR 7123.1, NASA Systems Engineering Processes and Requirements, whose appendix of entrance and success criteria tables this session's agenda is modeled on. Revision D copy hosted by NASA Langley: <https://explorers.larc.nasa.gov/APSMEX25/SMEX/pdf_files/NASA02_NPR_7123_1D.pdf>
+- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2, sections 3.11.4.3 and 6.7 and the glossary in Appendix B: <https://ntrs.nasa.gov/citations/20170001761>. Section 6.7 on the web: <https://www.nasa.gov/reference/6-7-technical-assessment/>
+
+Not opened, the host could not be reached:
+
+- NPR 7123.1, NASA Systems Engineering Processes and Requirements. The handbook says its appendix G holds the entrance and success criteria. That appendix letter is from the handbook, which was written against an earlier revision than the current one. The five success criteria in this session's agenda are this course's own and are not copied from the NPR. Revision D copy hosted by NASA Langley: <https://explorers.larc.nasa.gov/APSMEX25/SMEX/pdf_files/NASA02_NPR_7123_1D.pdf>

@@ -45,7 +45,7 @@ A **pull test** loads sample crimps until they hold a set force or fail. It is d
 
 **Continuity before power.** Each conductor is checked end to end, and each connector is checked for shorts between pins, on paper, before a battery is connected. A beep proves a path exists. It does not prove the path can carry current. The loaded voltage measurement at the end of this lesson proves that.
 
-The JST-GH contact is tiny, takes 30 to 26 AWG wire and is made for machine crimping. So the JST-GH ends use factory-crimped leads, and you crimp the larger 0.1 inch contacts.
+The JST-GH contact is tiny, is listed for 30 to 26 AWG wire and is made for machine crimping. So the JST-GH ends use factory-crimped leads, and you crimp the larger 0.1 inch contacts.
 
 ## 3. Bench demo (20 min)
 
@@ -68,7 +68,7 @@ The JST-GH contact is tiny, takes 30 to 26 AWG wire and is made for machine crim
 3. Then add water until it fails. Weigh the bag. Write the mass and where it failed.
 4. Test two samples of each gauge. Keep the third as your reference sample in a labeled bag.
 
-These hold values are this course's working numbers. The real limits are tables in the standards under Sources. If a sample fails the hold test, change one thing (die, strip length, squeeze) and make three more before you touch a flight wire.
+These hold values are this course's working numbers for hobby contacts and a pliers-style tool. NASA-STD-8739.4A table 12-1 sets the aerospace minimum at 22 newtons (about 2.2 kg) for 28 AWG and 57 newtons (about 5.8 kg) for 22 AWG. Write beside each failure mass whether it reached the NASA figure. If a sample fails the hold test, change one thing (die, strip length, squeeze) and make three more before you touch a flight wire.
 
 ## 4. Build task (35 min)
 
@@ -126,7 +126,7 @@ If the Pi has no operating system yet, record the idle reading, and write a carr
 ![W8 pin to pin: TELEM3 pins 1, 2, 3 and 6 to the receiver pads 5V, RX, TX and GND](diagrams/l4-w8.svg)
 
 1. Four pre-crimped leads into W8-P1: red 1, yellow 2, green 3, black 6. Tug. Cut to 12 cm.
-2. Solder to the receiver pads from your drawing: yellow to the pad marked RX, green to the pad marked TX. Shrink a sleeve over the receiver and the first 1 cm of wire.
+2. Solder to the receiver pads from your drawing: yellow to the pad marked RX, green to the pad marked TX. Red goes only to a pad printed 5V, or VCC on a receiver whose label or packet states a 5 V supply. If the supply pad is printed 3V3, stop: TELEM3 pin 1 is 5 V and would destroy it. Shrink a sleeve over the receiver and the first 1 cm of wire.
 3. Label **W8 TELEM3** and **W8 RX**. Run its rows of the check sheet.
 4. Do not plug W8 into the Pixhawk until its rows pass.
 
@@ -147,7 +147,7 @@ Paste [tutor/lesson-4.md](tutor/lesson-4.md) into an AI assistant with photos of
 
 ## 6. Industry note (5 min)
 
-NASA-STD-8739.4A is NASA's workmanship standard for crimping, cables and harnesses. It calls for full-cycle ratcheting crimp tools, which cannot be released until the squeeze is complete, and for pull tests on sample crimps to verify the tool and contact combination. It and IPC/WHMA-A-620 both use three samples. FAA AC 43.13-1B chapter 11 gives the aircraft maintenance view of routing, clamping and protecting wire. Your pliers-style crimp tool is not full-cycle. The inspection and the pull test are how you make up for that.
+NASA-STD-8739.4A is NASA's workmanship standard for crimping, cables and harnesses. It calls for full-cycle ratcheting crimp tools, which cannot be released until the squeeze is complete, and for pull tests on sample crimps to verify the tool and contact combination. It asks for three samples when a crimp tool setting is being chosen. FAA AC 43.13-1B chapter 11 gives the aircraft maintenance view of routing, clamping and protecting wire. Your pliers-style crimp tool is not full-cycle. The inspection and the pull test are how you make up for that.
 
 **Could be better:** a pull test destroys a few samples and says nothing direct about the crimps that fly. Production lines fit crimp force monitors that record the force curve of every single crimp and reject one that departs from a good reference. That is a check on each flight part with no damage. For hand tools the gap is still open. A bench-scale version, a load cell under the tool, is within reach of the thrust stand parts you build in Module 3.
 
@@ -158,13 +158,14 @@ NASA-STD-8739.4A is NASA's workmanship standard for crimping, cables and harness
 
 ### Sources
 
-- NASA-STD-8739.4A, Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring: https://standards.nasa.gov/standard/nasa/nasa-std-87394
+- NASA-STD-8739.4A with Change 4, Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring (active; section 12.3.1 full-cycle ratcheting tools, section 12.3.5 three-sample pull test, table 12-1 crimp tensile strength; read 2026-12-06): https://standards.nasa.gov/standard/nasa/nasa-std-87394
 - NASA Technical Reports Server, Analysis of Pull Force Test Results for Crimped Connections (three-sample pull tests, full-cycle tools): https://ntrs.nasa.gov/citations/20210025663
 - IPC/WHMA-A-620 table of contents: https://www.ipc.org/TOC/IPC-WHMA-A-620E_TOC.pdf
-- FAA Advisory Circular 43.13-1B, chapter 11: https://www.faasafety.gov/files/events/SO/SO35/2020/SO35100907/AC_43.13_Chapter_11_Electrical.pdf
+- FAA Advisory Circular 43.13-1B, chapter 11: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/99861
 - JST, GH series connector (contact SSHL-002T-P0.2, 30 to 26 AWG; distributor listing of JST data): https://www.digikey.com/en/products/detail/jst-sales-america-inc/MINI-SSHL-002T-P0-2/807829
-- Raspberry Pi documentation (5 V header pins accept power input, under-voltage detection at 4.63 V, GPIO is 3.3 V): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+- Raspberry Pi documentation (5 V header pins accept power input, under-voltage detection at 4.63 V, GPIO is 3.3 V): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html. Checked 2026-12-06 in its source files: https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc and https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc
 - ArduPilot, Communicating with Raspberry Pi via MAVLink: https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
-- ArduPilot, Pixhawk 6C (CRSF and ELRS receivers need a full serial port such as TELEM3): https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html
+- ArduPilot, Pixhawk 6C (CRSF and ELRS receivers need a full serial port such as TELEM3, which is SERIAL5): https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html
+- Holybro, Pixhawk 6C ports (TELEM2 and TELEM3 pin tables, checked 2026-12-06): https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-ports
 - Pixhawk Connector Standard, DS-009: https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf
-- The JST-GH details, the pull test hold values and the receiver pad names are not confirmed on the manufacturers' pages. See [TO-VERIFY.md](TO-VERIFY.md).
+- The JST-GH contact details and the receiver pad names are not confirmed on the manufacturers' pages. The harness uses factory-crimped JST-GH leads for that reason. See [TO-VERIFY.md](TO-VERIFY.md).

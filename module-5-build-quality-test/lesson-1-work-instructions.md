@@ -123,8 +123,8 @@ Shops that hold an FAA production approval must run a quality system with the el
 
 ### Sources
 
-- [14 CFR 21.137, Quality system](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-21/subpart-G/section-21.137). Not opened directly by the author. See [TO-VERIFY.md](TO-VERIFY.md) item 5.
-- [FAA AC 21-43A, Production Under 14 CFR Part 21](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-43A.pdf). FAA guidance on quality systems for production approval holders. Not opened directly.
-- [FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/99861). Not opened directly. See TO-VERIFY.md item 4.
+- [14 CFR 21.137, Quality system](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-21/subpart-G/section-21.137). Read through the eCFR on 2026-12-06. Its list runs from (a) design data control to (o), and includes document control, supplier control, manufacturing process control, inspecting and testing, nonconforming product and article control, handling and storage, and control of quality records.
+- [FAA AC 21-43A, Production Under 14 CFR Part 21, Subparts F, G, K, and O](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_21-43A.pdf), dated 10/01/15. FAA guidance on quality systems for production approval holders. Opened 2026-12-06 to confirm the number and title.
+- [FAA AC 43.13-1B, Acceptable Methods, Techniques, and Practices: Aircraft Inspection and Repair](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/99861). The FAA page for it was opened 2026-12-06 and carries this number and title.
 - [SAE AS9100D, Quality Management Systems: Requirements for Aviation, Space, and Defense Organizations](https://www.sae.org/standards/content/as9100d/). A paid standard, described here only in general terms. See TO-VERIFY.md item 6.
 - [AIRCRAFT.md](../AIRCRAFT.md) wire list.

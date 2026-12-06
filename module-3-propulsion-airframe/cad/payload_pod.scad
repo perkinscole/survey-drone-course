@@ -11,8 +11,8 @@
 //      camera and BEC on it. Fix the numbers until every hole lines up.
 //   3. Print "tray" and four "cap" parts.
 //
-// All sizes are millimetres. Written for OpenSCAD. This file was not
-// compiled when the lesson was written, see TO-VERIFY.md. Open it, press F5
+// All sizes are millimetres. Written for OpenSCAD. It compiles with these
+// defaults. It has not been printed, see TO-VERIFY.md. Open it, press F5
 // and fix anything the console reports before you print.
 
 /* [What to make] */
@@ -24,7 +24,7 @@ rail_spacing = 60;     // MEASURE: centre to centre distance of the two 10 mm ra
 rail_d       = 10;     // MEASURE: rail outside diameter
 rail_fit     = 0.3;    // extra diameter so the clamp slides on. Tune to your printer
 
-/* [Raspberry Pi 4 Model B: check against the mechanical drawing] */
+/* [Raspberry Pi 4 Model B: hole pattern matches Raspberry Pi's HAT mechanical drawing] */
 pi_len      = 85;      // board length
 pi_wid      = 56;      // board width
 pi_hole_x   = 58;      // hole spacing along the length
@@ -34,7 +34,7 @@ pi_pilot_d  = 2.1;     // pilot hole for an M2.5 screw cutting its own thread in
 pi_standoff_h = 16;    // MEASURE: must clear the camera board, its cable and the BEC
 pi_top_clear  = 18;    // height of the tallest part on the Pi (the USB sockets) plus 2
 
-/* [Camera Module 3: check against the mechanical drawing] */
+/* [Camera Module 3: not checked against a drawing, use the drill template] */
 cam_hole_dx = 21;      // hole spacing across the board
 cam_hole_dy = 12.5;    // hole spacing along the board
 cam_lens_to_low_holes = 0;  // MEASURE: distance from lens centre to the hole row nearest the lens

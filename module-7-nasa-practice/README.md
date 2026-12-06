@@ -87,12 +87,13 @@ Downloads, all free: NASA-STD-8739.4, the NASA Systems Engineering Handbook, F P
 
 ## About the sources
 
-The authoring sandbox could open GitHub and the Python package index, and nothing on nasa.gov, ardupilot.org or mavlink.io. So:
+The module was first written without access to nasa.gov, ardupilot.org or mavlink.io. On 2026-12-06 the sources were opened and the lessons corrected against them:
 
-- **F Prime** facts come from the v4.4.2 repository itself and from building and running the starter code.
-- **Every other NASA document** is cited from web search results only. Numbers, revisions and section names are unconfirmed until you open the document. [TO-VERIFY.md](TO-VERIFY.md) lists each one.
+- **F Prime** facts come from the v4.4.2 repository itself (still the newest release on 2026-12-06) and from building the starter code and running its unit tests again that day.
+- **NASA-STD-8739.4A Change 4, NASA-STD-8739.6B, the Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2) and GSFC-HDBK-8004** were downloaded and read. Clause, table and appendix numbers in the lessons come from those copies.
+- **Not opened**, because the hosts could not be reached: NPR 7123.1, the Fault Tree Handbook, the Software Engineering Handbook site, the workmanship pictorial reference and the F Prime website. No number, limit or procedure in this module depends on them. [TO-VERIFY.md](TO-VERIFY.md) lists every item and its status.
 
-Open each document before you rely on it. That is good practice anyway: a verification package that cites a standard its author has not read is a finding.
+When you cite a document in your own verification package, open your copy and check the revision on its cover first. A package that cites a standard its author has not read is a finding.
 
 ## Definition of done for the module
 
@@ -106,4 +107,4 @@ Open each document before you rely on it. That is good practice anyway: a verifi
 ## Other files
 
 - [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md): the shot list for the build record and videos.
-- [TO-VERIFY.md](TO-VERIFY.md): every claim that was not checked against its source, and where to check it.
+- [TO-VERIFY.md](TO-VERIFY.md): what was checked against its source, what was corrected, and what could not be checked.

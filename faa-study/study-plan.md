@@ -28,14 +28,14 @@ Download these free documents into one folder. All are FAA publications.
 | Supplement | Airman Knowledge Testing Supplement for Sport Pilot, Recreational Pilot, Remote Pilot and Private Pilot. The book of charts and figures used in the test | https://www.faa.gov/training_testing/testing/supplements |
 | Sample questions | UAG sample questions | https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf |
 | Part 107 | The rule itself, on eCFR | https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107 |
-| AC 107-2 | Advisory Circular 107-2, the FAA's plain-language guide to Part 107. Search the FAA advisory circular library for the current revision | https://www.faa.gov/regulations_policies/advisory_circulars |
+| AC 107-2A | Advisory Circular 107-2A, the FAA's plain-language guide to Part 107. 107-2A is the active revision (issued February 1, 2021, with an editorial update in May 2022) | https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1038977 |
 
-Also make a free account on [FAASafety.gov](https://www.faasafety.gov/). Its course catalog has the Part 107 training courses. Search results name "Part 107 Small UAS Initial" (ALC-451), written for people who already hold a crewed aircraft pilot certificate, and "Part 107 Small UAS Recurrent" (ALC-677). You do not get credit toward your first certificate from either, but they are free, current and written by the FAA, which makes them a good review in Week 9. Confirm the course names in the catalog.
+Also make a free account on [FAASafety.gov](https://www.faasafety.gov/). Its course catalog has the Part 107 training courses. The FAA's remote pilot page names "Part 107 Small UAS Initial (ALC-451)", written for people who already hold a crewed aircraft pilot certificate, and "Part 107 Small UAS Recurrent (ALC-677)", for anyone who holds a remote pilot certificate. You do not get credit toward your first certificate from either, but they are free, current and written by the FAA, which makes them a good review in Week 9. FAASafety.gov could not be opened when this was checked, so whether the catalog lets you enroll before you hold a certificate is not confirmed. If it does not, skip this review. Nothing else in the plan depends on it.
 
 Three warnings about the materials:
 
 1. **The Study Guide is dated 2016.** The rules on night flight, flight over people, Remote ID and recurrent training changed after it was written. Where the Study Guide and the current rule on eCFR disagree, the rule is right. Weeks 1 and 2 use the rule text for exactly this reason.
-2. **Chapter numbers below are from memory of the documents and were not checked.** Match by chapter title. If a title is not where the table says, find it in the contents page and correct this file.
+2. **Chapter numbers below were checked on 2026-12-06** against the Study Guide's contents page (August 2016 edition) and the FAA's chapter list for the PHAK (FAA-H-8083-25C). The Study Guide splits Chapter 3 into 3a (weather sources) and 3b (effects of weather). If a later edition moves a chapter, match by title.
 3. The ACS is the authority on what is tested. If a task in the ACS is not covered by any week below, add it to the week it fits.
 
 ## The 8 weeks
@@ -51,6 +51,18 @@ Three warnings about the materials:
 | 7 | 4. Flight control and autonomy | Operations: emergencies, decision-making, crew, fitness to fly | Module 4 sets the failsafes |
 | 8 | 4. Flight control and autonomy | Operations: preflight inspection, maintenance, night, airport operations | Module 4 ends with a flight card |
 
+The ACS (Appendix 1) gives the share of the 60 questions that comes from each area:
+
+| ACS area | Share of test |
+| --- | --- |
+| I. Regulations | 15 to 25% |
+| II. Airspace and requirements | 15 to 25% |
+| III. Weather | 11 to 16% |
+| IV. Loading and performance | 7 to 11% |
+| V. Operations | 35 to 45% |
+
+Operations is the largest area. Do not cut Weeks 7 and 8 short.
+
 ### Week 1. Regulations: the operating rules
 
 **Read (75 min)**
@@ -61,8 +73,8 @@ Three warnings about the materials:
 
 **Do (30 min)**
 
-- Open every link in the "Before Week 1" table and in [README.md](README.md). Tick each off in [TO-VERIFY.md](TO-VERIFY.md). Correct any number in this folder that the FAA page contradicts.
-- For each row of rules-for-this-mission.md, find the sentence in the rule that supports it and write its paragraph letter in your notebook. Where the file is wrong, fix the file.
+- Read [TO-VERIFY.md](TO-VERIFY.md). The links and numbers in this folder were checked against the FAA pages on 2026-12-06, and it lists what was confirmed, what was corrected and the few items still open. Note the open ones in your notebook.
+- For each row of rules-for-this-mission.md, find the sentence in the rule that supports it and write its paragraph letter in your notebook. This is study, not proofreading: the test asks for these rules by content.
 
 **Check (15 min)**
 
@@ -106,7 +118,7 @@ A sectional chart is the FAA's map for pilots flying by sight. It shows airspace
    - The nearest three airports: name, identifier, distance and direction, and whether each has a control tower.
    - The tallest obstacle within 5 km, with its height above ground and above sea level. Explain the two numbers.
    - The terrain elevation at the site.
-   - Any special use airspace, military training route or wildlife area marking near the site. Charts mark some wildlife refuges and wilderness areas with a request that aircraft stay 2,000 ft above them. Find that in the Chart Guide and see whether one is near your site.
+   - Any special use airspace, military training route or wildlife area marking near the site. Charts mark wildlife areas, wilderness areas and national parks, and pilots are asked to stay 2,000 ft above their surface. Read that in Study Guide Chapter 2 and in the [Aeronautical Information Manual, paragraph 7-5-6](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html), find the chart symbol in the Chart Guide, and see whether one is near your site. The same AIM paragraph says landing an aircraft on National Park Service, Fish and Wildlife Service or Forest Service land needs that agency's authorization.
 3. Compare with what the B4UFLY app told you in Module 0. They must agree. If they do not, find out why before Week 4.
 
 **Check (15 min)**
@@ -228,8 +240,8 @@ Runs with the first flight card in Module 4.
 
 ### Week 9
 
-- Take the full [FAA sample question set](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf) again, timed, closed book, with the Supplement open as it will be in the test.
-- The FAA's sample document points to an official online practice test on the testing vendor's site, [faa.psiexams.com](https://faa.psiexams.com/). Take it.
+- Take the full [FAA sample question set](https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf) again, timed, closed book, with the Supplement open as it will be in the test. Since October 26, 2026 some chart questions show the chart image inside the question, not in the Supplement (see [README.md](README.md)), so also practice reading a chart on screen.
+- The FAA's study materials page points to an official online UAG practice test on the testing vendor's site, [faa.psiexams.com](https://faa.psiexams.com/FAA/login). Take it.
 - For every wrong answer, write three things: the ACS task it belongs to, the document and page that answers it, and why your answer was wrong. A wrong answer you cannot explain is the next thing to study.
 - The official sample set is small. It shows the style, not the whole bank. The ACS shows the whole range. Go back through your Week 8 marks in the ACS and close each one with the Study Guide or PHAK.
 - Take one of the free Part 107 courses on FAASafety.gov as a review of the rules as they stand now.
@@ -239,7 +251,7 @@ Ready to sit the test when you score 85% or better on two different practice set
 
 ### Week 10
 
-- Confirm the booking, the address and the identification the testing center requires. Confirm the fee, question count, time and passing score on the FAA page and with the vendor.
+- Confirm the booking, the address and the identification the testing center requires. The identification must show your photograph, signature, date of birth and address ([14 CFR 107.67](https://www.ecfr.gov/current/title-14/section-107.67)).
 - The day before: no new material. Decode one METAR and one TAF, and read 107.51 and 107.29 once.
 - Sit the test. Keep the test report.
 - When the result reaches IACRA, complete Form 8710-13 the same day (steps 6 and 7 in [README.md](README.md)).
@@ -250,8 +262,10 @@ If you do not pass: the test report lists the ACS codes of the questions you mis
 
 ### Sources
 
-Found by web search or written from known FAA addresses. Not opened during writing. See [TO-VERIFY.md](TO-VERIFY.md).
+The FAA pages and documents below were opened and read on 2026-12-06. The TFR site, the Aviation Weather Center, FAASafety.gov and SkyVector could not be opened. See [TO-VERIFY.md](TO-VERIFY.md).
 
+- FAA, Aeronautical Information Manual, paragraph 7-5-6, Flights Over Charted U.S. Wildlife Refuges, Parks, and Forest Service Areas: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html
+- FAA, Advisory Circular 107-2A: https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1038977
 - FAA, Airman Certification Standards for UAS: https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf
 - FAA, Remote Pilot Study Guide (FAA-G-8082-22): https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf
 - FAA, Pilot's Handbook of Aeronautical Knowledge: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak

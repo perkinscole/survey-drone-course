@@ -127,7 +127,7 @@ Small operators almost never do this. The aircraft is the only one they have, an
 
 ### Sources
 
-Opened only as search excerpts, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
 - ArduPilot, Using Simulation Parameters to Control the Simulation: <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html>
 

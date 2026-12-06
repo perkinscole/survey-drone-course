@@ -32,7 +32,8 @@ When the aircraft crosses a geofence, does it report the breach and take the set
 - [ ] Site has at least 100 m of clear open ground in every direction from the takeoff mark, away from wildlife and people
 - [ ] A ground marker at 40 m from the takeoff mark in the direction you will fly, and one at 60 m
 - [ ] Fence parameters set as above and read back from the aircraft
-- [ ] `AVOID_ENABLE` read from the aircraft: ______ . If its fence bit (bit 0, value 1) is set, ArduPilot tries to stop the aircraft at the fence in Loiter instead of letting it cross. Write your expectation for run 1 to match
+- [ ] `AVOID_ENABLE` read from the aircraft: ______ . ArduPilot's Fences page says that in Loiter the copter tries to stop at the fence, and declares a breach only if it still passes it. The Cylindrical Fence page says this stopping depends on avoidance being set up, and the fence bit of `AVOID_ENABLE` is bit 0, value 1. Write your expectation for run 1 to match what you read
+- [ ] `FENCE_OPTIONS` read from the aircraft: ______ . Bit 0 (value 1) must be clear. If it is set, the autopilot refuses the pilot's mode changes after a breach until the aircraft is back inside the fence, and the Loiter fallback in the knock-it-off table would not work. On Copter 4.7 the default is 0
 
 ## Steps
 
@@ -50,8 +51,8 @@ When the aircraft crosses a geofence, does it report the breach and take the set
 
 | Quantity or behavior | Expected | Source |
 | --- | --- | --- |
-| Run 1, Loiter | Your expectation, from `AVOID_ENABLE`: stops just inside 40 m / crosses and returns: ______ | ArduPilot Cylindrical Fence page: stops at the fence in some modes if avoidance is set up |
-| Run 2, AltHold: breach | Reported on the ground station when the aircraft reaches about 40 m from home | ArduPilot Cylindrical Fence page, `FENCE_RADIUS` |
+| Run 1, Loiter | Your expectation, from `AVOID_ENABLE`: stops just inside 40 m / crosses and returns: ______ | ArduPilot Fences page: in Loiter it tries to stop at the horizontal boundary, and declares a breach if it passes it |
+| Run 2, AltHold: breach | Reported on the ground station when the aircraft reaches about 40 m from home | ArduPilot Fences page: in modes other than Loiter the fence action runs when the boundary is reached. `FENCE_RADIUS` |
 | Action | Mode changes to RTL. The aircraft returns and lands | `FENCE_ACTION` = 1 |
 | Distance from home at the turn | Between about 35 m and 45 m | GPS position error (MR-6) and stopping distance at 2 m/s |
 | Furthest distance reached | Less than 60 m | ArduPilot creates a backup fence 20 m beyond the breached one |

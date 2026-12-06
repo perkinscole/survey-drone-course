@@ -107,8 +107,8 @@ def summarize(msgs):
     s["curr_max_a"] = max((r["Curr"] for r in (fly_bat or bat)), default=None)
     s["curr_mean_a"] = (
         sum(r["Curr"] for r in fly_bat) / len(fly_bat) if fly_bat else None)
-    # CurrTot: the source comment says amp hours with a 0.001 multiplier, so the
-    # stored number should be milliamp hours. Unverified against a real log.
+    # CurrTot: ArduPilot's log message list gives its unit as mAh (checked
+    # 2026-12-06). Not yet compared against a real log.
     s["used_mah"] = bat[-1].get("CurrTot") if bat else None
 
     gps = _first_instance(msgs.get("GPS", []), "I")
@@ -200,8 +200,8 @@ def format_report(s, checks):
         lines.append("Mean current airborne: %.1f A, peak %.1f A"
                      % (s["curr_mean_a"], s["curr_max_a"]))
     if s.get("used_mah") is not None:
-        lines.append("Consumed capacity (BAT.CurrTot): %.0f mAh (unit unverified, "
-                     "compare with charger put-back)" % s["used_mah"])
+        lines.append("Consumed capacity (BAT.CurrTot): %.0f mAh (not yet checked on a "
+                     "real log, compare with charger put-back)" % s["used_mah"])
     return "\n".join(lines)
 
 

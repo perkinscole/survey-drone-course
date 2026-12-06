@@ -34,7 +34,7 @@ W5 is retired in [AIRCRAFT.md](../AIRCRAFT.md). Nothing is built for it. It stay
 | 5 | [Lesson 4: Harness building](lesson-4-harness.md) | W2, W3 and W8 built, labeled, checked and powered |
 | 6 | [Build Session B: fault hunt](build-session-b.md) | Planted faults found by measurement, with method and time recorded |
 
-Tutor prompts for the four lessons are in [tutor/](tutor/). Photos to take are in [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md). Facts not yet checked against the manufacturer's own page are in [TO-VERIFY.md](TO-VERIFY.md). Read it before Lesson 3.
+Tutor prompts for the four lessons are in [tutor/](tutor/). Photos to take are in [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md). What was checked against the manufacturers' pages on 2026-12-06, what was corrected and what is still open are in [TO-VERIFY.md](TO-VERIFY.md).
 
 ## Names used in this module
 

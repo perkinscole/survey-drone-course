@@ -3,7 +3,7 @@
 # measured_g is the weight of ONE unit on your 1 g scale. Leave it blank until you have weighed the part.
 # group is one of: airframe, propulsion, avionics, payload, harness, battery
 item,group,qty,estimate_g,measured_g,note
-ARF kit structure (plates arms landing gear rails platform board fasteners),airframe,1,610,,A retailer listing gives 610 g. Weigh yours
+ARF kit structure (plates arms landing gear rails platform board fasteners),airframe,1,610,,Holybro lists 610 g for the frame. Weigh yours
 Motor 2216 920 KV with leads,propulsion,4,64,,Estimate from a similar motor of another brand
 ESC 20 A with leads,propulsion,4,20,,Estimate
 Propeller 1045,propulsion,4,12,,Estimate

@@ -113,7 +113,7 @@ Then paste [tutor/lesson-2.md](tutor/lesson-2.md) into an AI assistant and expla
 
 ## 6. Industry note (5 min)
 
-NASA flight projects do failure analysis as a formal reliability task. Goddard Space Flight Center publishes a handbook for it (GSFC-HDBK-8004, a failure mode, effects and criticality analysis guide), and NASA's Fault Tree Handbook with Aerospace Applications (2002) is the standard text for the top-down method. On those projects the analysis is done by reliability engineers alongside the design and updated as it changes.
+NASA flight projects do failure analysis as a formal reliability task. Goddard Space Flight Center publishes a handbook for it (GSFC-HDBK-8004, Guideline for Failure Modes and Effects Analysis and Risk Assessment, approved 2024-08-20), which rates each failure mode on severity, likelihood of occurrence and its detection or prevention provisions. NASA's Fault Tree Handbook with Aerospace Applications (2002) is the standard text for the top-down method. On those projects the analysis is done by reliability engineers alongside the design and updated as it changes.
 
 A small aircraft company usually does this once, in a spreadsheet, for a customer or a waiver application, and the file then sits. A field team often has only a preflight checklist, which is an FMEA with every column deleted except mitigation.
 
@@ -126,11 +126,14 @@ A small aircraft company usually does this once, in a spreadsheet, for a custome
 
 ### Sources
 
-Not opened by the author, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
-- GSFC-HDBK-8004, Goddard's failure mode, effects and criticality analysis handbook: <https://standards.nasa.gov/sites/default/files/standards/GSFC/Baseline/0/GSFC-HDBK-8004_Approved_1.pdf>
+- GSFC-HDBK-8004, Guideline for Failure Modes and Effects Analysis and Risk Assessment, baseline, approved 2024-08-20, active. Record: <https://standards.nasa.gov/standard/GSFC/GSFC-HDBK-8004>. PDF: <https://standards.nasa.gov/sites/default/files/standards/GSFC/Baseline/0/GSFC-HDBK-8004_Approved_1.pdf>
+- ArduPilot, Using Simulation Parameters to Control the Simulation: <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html>
+
+Not opened, the hosts could not be reached. Title, version and date are from search results only:
+
 - NASA Fault Tree Handbook with Aerospace Applications, Version 1.1, August 2002: <https://extapps.ksc.nasa.gov/reliability/Documents/Fault_Tree_Handbook_with_Aerospace_Applications_August_2002.pdf>
 - NASA Software Engineering Handbook, software failure modes and effects analysis topic: <https://swehb.nasa.gov/x/kABiC>
-- ArduPilot, Using Simulation Parameters to Control the Simulation: <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html>
 
 The severity and likelihood scales and the "severity 5 or risk 10" rule are this course's own. They are not taken from a NASA document.

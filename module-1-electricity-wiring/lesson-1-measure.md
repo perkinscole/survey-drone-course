@@ -84,7 +84,7 @@ Lay the parts on the mat. Nothing is mounted yet.
 5. Measure T1-1 to T1-6. Then T1-2 to T1-6. Write both.
 6. Unplug the battery.
 
-If T1-2 reads near 0 V, the port may be switched off in the firmware that is loaded. Move T1 to TELEM1 and repeat. Note it as a carry-over.
+If T1-2 reads near 0 V, the port may be switched off in the firmware that is loaded. Holybro ships the board with PX4 firmware, and this course loads ArduPilot later. Move T1 to TELEM1 and repeat. Note it as a carry-over.
 
 ## 4. Build task (35 min)
 
@@ -119,7 +119,7 @@ Rows 1 to 6 and 9 you measured in the demo. Predicting them now, after the fact,
 6. Replace the meter with a second jumper wire, T1-1 to R-LOAD. Power up. Measure volts across R-LOAD. Unplug.
 7. The resistor is warm. Lesson 2 explains why.
 
-This loads the Pixhawk's port with 0.5 A. The PX4 page for this board lists a 1.5 A limit shared by the ports other than TELEM1, so the test is inside it. Do not leave it running.
+This loads the Pixhawk's port with 0.5 A. Holybro's specification for this board gives one 1.5 A limit for TELEM1 plus GPS2 and a second 1.5 A limit shared by all the other ports, TELEM2 among them, so the test is inside it. Do not leave it running.
 
 **Row 10: the Pi**
 
@@ -157,9 +157,11 @@ In an aircraft shop a reading only counts if the instrument is known to be right
 ### Sources
 
 - Pixhawk Connector Standard, DS-009 (telemetry port pin order, 3.3 V signal levels): https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf
-- Holybro, Pixhawk 6C pinout (the manufacturer's page, to confirm before connecting): https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-pinout
-- PX4 documentation, Holybro Pixhawk 6C (port current limits, POWER input range): https://docs.px4.io/main/en/flight_controller/pixhawk6c.html
+- Holybro, Pixhawk 6C ports (the manufacturer's pin tables, checked 2026-12-06): https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-ports
+- Holybro, Pixhawk 6C technical specification (port current limits, 6 V maximum input): https://docs.holybro.com/autopilot/pixhawk-6c/technical-specification
+- Holybro, power module comparison (PM02 V3: 2S to 12S input, 5.2 V and 3 A output): https://docs.holybro.com/power-module-and-pdb/power-module-comparison
+- PX4 documentation, Holybro Pixhawk 6C (POWER input range 4.9 to 5.5 V): https://docs.px4.io/main/en/flight_controller/pixhawk6c.html
 - PX4 documentation, Holybro PM02 (5.2 V, 3 A regulator output): https://docs.px4.io/main/en/power_module/holybro_pm02.html
-- Raspberry Pi documentation, power supply (typical current by model, 3.3 V GPIO): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+- Raspberry Pi documentation, power supply (typical current by model, 3.3 V GPIO): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html. Checked 2026-12-06 in its source files: https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc and https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc
 - NASA-STD-8739.4A, Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring: https://standards.nasa.gov/standard/nasa/nasa-std-87394
-- Items not confirmed on the manufacturer's own page are listed in [TO-VERIFY.md](TO-VERIFY.md).
+- What was confirmed, corrected or left open is listed in [TO-VERIFY.md](TO-VERIFY.md).

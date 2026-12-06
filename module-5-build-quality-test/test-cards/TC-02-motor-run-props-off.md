@@ -30,6 +30,7 @@ Is each motor in the right position, turning the right way, running smoothly, an
 - [ ] Aircraft held down: straps or sandbags over the landing gear onto a heavy board
 - [ ] Power check from SAFETY.md done
 - [ ] Safety glasses on
+- [ ] For step 6: aircraft outdoors or by a window with a GPS position. With the fence enabled, ArduPilot refuses to arm until the GPS has a position (ArduPilot Cylindrical Fence page)
 
 ## Steps
 

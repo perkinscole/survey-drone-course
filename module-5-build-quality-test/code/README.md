@@ -21,7 +21,7 @@ python3 -m unittest -v
 ## Status
 
 - `study_summary.py`: tested. 7 tests pass.
-- `log_summary.py`: **untested against real flight logs.** No real log existed when it was written. Its tests build a synthetic log from the message format strings in the ArduPilot source (VIBE, BAT, CTUN, GPS, POWR as of the master branch on 2026-12-06) and read it back through pymavlink. Before you rely on it, compare its output with a log viewer on your first SITL log (Lesson 3) and your first real log (TC-05). Write what you find here:
+- `log_summary.py`: **untested against real flight logs.** No real log existed when it was written. Its tests build a synthetic log from the message format strings in the ArduPilot source (VIBE, BAT, CTUN, GPS, POWR as of the master branch on 2026-12-06. The field names the script reads were also checked against the Copter log message list on ardupilot.org on 2026-12-06) and read it back through pymavlink. Before you rely on it, compare its output with a log viewer on your first SITL log (Lesson 3) and your first real log (TC-05). Write what you find here:
 
 | Date | Log | Script matched the viewer? | Differences |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ python3 -m unittest -v
 
 Known assumptions to check on a real log:
 
-1. `BAT.CurrTot` is read as milliamp hours.
+1. `BAT.CurrTot` is read as milliamp hours. ArduPilot's log message list gives mAh as its unit (checked 2026-12-06). Still compare with the charger's put-back after TC-06.
 2. "Airborne" means `CTUN.Alt` above 0.5 m with throttle out above 0.10. A ground run reports no airborne segment.
 3. Only the first instance of VIBE, BAT and GPS is summarized.
 4. Field names can change between ArduPilot releases. If the script reports "no VIBE data", open the log in a viewer and check the names.

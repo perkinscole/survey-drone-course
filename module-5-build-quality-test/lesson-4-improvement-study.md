@@ -141,7 +141,7 @@ Aerospace shops do not adopt a new process on one bench test. Publicly documente
 
 ### Sources
 
-- [NASA-STD-8739.4A, Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring](https://standards.nasa.gov/standard/NASA/NASA-STD-87394). Not opened directly. See [TO-VERIFY.md](TO-VERIFY.md) item 7. No pull force value from it is used in this lesson.
-- [NASA Technical Reports Server: Analysis of Pull Force Test Results for Crimped Connections](https://ntrs.nasa.gov/citations/20210025663). Known from a search summary.
+- [NASA-STD-8739.4A, Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring](https://standards.nasa.gov/standard/NASA/NASA-STD-87394). Opened 2026-12-06 (version A with change 4, active). Section 12.3.1 requires crimp tools with a full-cycle ratcheting mechanism. Section 12.3.5 requires a three-sample pull test at each tool setting considered for a new crimp process, against table 12-1. No pull force value from it is used in this lesson.
+- [NASA Technical Reports Server: Analysis of Pull Force Test Results for Crimped Connections](https://ntrs.nasa.gov/citations/20210025663). The record and its abstract were opened 2026-12-06. The paper itself was not read.
 - [SAE AS9102, Aerospace First Article Inspection Requirement](https://www.sae.org/standards/content/as9102c/). A paid standard, named only as the public reference for first article inspection. Not read.
 - [AIRCRAFT.md](../AIRCRAFT.md): load cell, test coupons, W2.

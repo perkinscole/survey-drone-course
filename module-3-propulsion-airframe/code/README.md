@@ -48,7 +48,7 @@ Pico pins used:
 | DT (data) | GP16, physical pin 21 |
 | SCK (clock) | GP17, physical pin 22 |
 
-The physical pin numbers were written from memory. Check them against the official Pico pinout before wiring, see [../TO-VERIFY.md](../TO-VERIFY.md). To use other pins, change `DATA_GPIO` and `CLOCK_GPIO` in `pico/main.py`.
+The physical pin numbers were checked against Raspberry Pi's Pico pinout drawing on 2026-12-06. To use other pins, change `DATA_GPIO` and `CLOCK_GPIO` in `pico/main.py`.
 
 1. Install MicroPython on the Pico. Copy the three files in `pico/` to it with Thonny or `mpremote cp`.
 2. Record: `python3 analyze.py record --port /dev/ttyACM0 --out stream.csv` (on Windows the port looks like `COM5`). This needs `pyserial`, which is installed along with `pymavlink`.

@@ -37,7 +37,7 @@ A **pinout** is the manufacturer's table of what each connector pin does and at 
 
 What the pinouts say about this aircraft, which you confirm today:
 
-- Pixhawk TELEM ports are 6 pin JST-GH: 5 V, TX, RX, CTS, RTS, GND. CTS and RTS are flow control lines, which you do not use. Signals are 3.3 V.
+- Pixhawk TELEM ports are 6 pin JST-GH: 5 V, TX, RX, CTS, RTS, GND. CTS and RTS are flow control lines, which you do not use. On TELEM3, pins 4 and 5 are not connected. Signals are 3.3 V.
 - The Pi's header pins 8 and 10 are its serial transmit and receive. They are 3.3 V and are damaged by 5 V.
 - Both sides use 3.3 V logic, so W3 connects them directly with no level converter.
 
@@ -47,8 +47,8 @@ What the pinouts say about this aircraft, which you confirm today:
 
 ![A 6 pin JST-GH plug with pin 1 on the red wire, the TELEM2 table, and the two meter readings that prove pin 1, pin 2 and pin 6](diagrams/l3-demo-1-pin1.svg)
 
-1. Open the Holybro Pixhawk 6C pinout page. Find TELEM2, TELEM3 and POWER1. Compare each row with the table in the diagram and with [TO-VERIFY.md](TO-VERIFY.md). Tick the items you have now confirmed with your own eyes. If the page differs from this course, the page wins. Write the difference down.
-2. On the page, find which end of the connector is pin 1. Find the same end on the real TELEM2 socket and on a kit cable.
+1. Open the Holybro Pixhawk 6C ports page. Find TELEM2, TELEM3 and POWER1. The table in the diagram was checked against that page on 2026-12-06 and matched row for row. Look at the page anyway, so you know where a pinout lives. The readings in steps 3 and 4 are your own proof on your own board.
+2. Holybro's tables give pin 1 as the red wire of a kit cable, with the other wires black. Find the red wire's end on the real TELEM2 socket and on a kit cable.
 3. Plug T1 into TELEM2. Power the Pixhawk through the smoke stopper. Repeat the two readings from Lesson 1: T1-1 to T1-6, and T1-2 to T1-6.
 4. Move T1 to **TELEM3**. Read T1-1 to T1-6. W8 will take its 5 V from this pin.
 5. Unplug the battery.
@@ -125,12 +125,12 @@ Wire harness shops work to IPC/WHMA-A-620, "Requirements and Acceptance for Cabl
 
 ### Sources
 
-- Holybro, Pixhawk 6C pinout (manufacturer page, read it in Stage 1): https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-pinout
+- Holybro, Pixhawk 6C ports (manufacturer pin tables for TELEM1 to 3, GPS1 and POWER1, checked 2026-12-06): https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-ports
 - Pixhawk Connector Standard, DS-009 (telemetry, GPS, CAN and power port pin order and levels): https://github.com/pixhawk/Pixhawk-Standards/blob/master/DS-009%20Pixhawk%20Connector%20Standard.pdf
 - ArduPilot, Pixhawk 6C (TELEM2 is SERIAL2, TELEM3 is SERIAL5, receivers using CRSF need a full serial port): https://ardupilot.org/copter/docs/common-holybro-pixhawk6C.html
 - ArduPilot, Communicating with Raspberry Pi via MAVLink (TELEM2 to the Pi's ground, TX and RX pins): https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
-- Raspberry Pi documentation, GPIO and the 40 pin header (pin functions, 3.3 V, not 5 V tolerant): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
-- Holybro, PM02 V3 power module: https://holybro.com/collections/power-modules-pdbs/products/pm02-v3-12s-power-module
+- Raspberry Pi documentation, GPIO and the 40 pin header (pin functions, 3.3 V, not 5 V tolerant): https://www.raspberrypi.com/documentation/computers/raspberry-pi.html. Checked 2026-12-06 in its source file: https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc
+- Holybro, power module comparison (PM02 V3): https://docs.holybro.com/power-module-and-pdb/power-module-comparison
 - IPC/WHMA-A-620 table of contents: https://www.ipc.org/TOC/IPC-WHMA-A-620E_TOC.pdf
 - KiCad documentation: https://docs.kicad.org/
-- What was read directly and what was not is in [TO-VERIFY.md](TO-VERIFY.md).
+- What was confirmed, corrected or left open is in [TO-VERIFY.md](TO-VERIFY.md).

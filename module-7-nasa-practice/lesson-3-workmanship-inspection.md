@@ -13,7 +13,7 @@
 - The thrust stand load cell, HX711 and Pico from Module 3, a bench clamp, locking pliers
 - Safety glasses
 - `templates/harness-inspection-findings.md`
-- The standard, downloaded and open (see Sources)
+- The standard, downloaded and open (see Sources). It is a free PDF of 113 pages
 
 No battery is connected in this lesson. The Pico is powered from the laptop's USB port only.
 
@@ -23,7 +23,7 @@ A survey aircraft comes back from a season with an intermittent telemetry dropou
 
 ## 2. Concept (12 min)
 
-A **workmanship standard** says what a correctly made joint or cable looks like, feature by feature, so that two inspectors reach the same verdict. NASA's is **NASA-STD-8739.4**, the Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring. The revision to look for is A, first issued in 2016, with later numbered changes. NASA also accepts an industry standard as its equivalent: IPC/WHMA-A-620 with its Space Applications addendum. The NASA document is free. The IPC one is sold. Check the current status of both yourself. The author could not open either, and [TO-VERIFY.md](TO-VERIFY.md) says exactly what was and was not confirmed.
+A **workmanship standard** says what a correctly made joint or cable looks like, feature by feature, so that two inspectors reach the same verdict. NASA's is **NASA-STD-8739.4**, the Workmanship Standard for Crimping, Interconnecting Cables, Harnesses, and Wiring. The current issue is Revision A with Change 4, approved 2016-06-30, changed 2022-04-13, listed as active. NASA also accepts an industry standard in its place: NASA-STD-8739.6B says a supplier uses either NASA-STD-8739.4 or IPC/WHMA-A-620C-S, the Space Applications addendum to IPC/WHMA-A-620C. The NASA document is free. The IPC one is sold. [TO-VERIFY.md](TO-VERIFY.md) records the check.
 
 **Reading a criterion.** Each requirement in the standard is a "shall" statement about one feature, and a good one has three parts:
 
@@ -31,9 +31,9 @@ A **workmanship standard** says what a correctly made joint or cable looks like,
 - the **condition** you can see or measure (strands visible at the inspection point, or a gap between two limits),
 - the **verdict**: meeting it is accept, anything else is reject.
 
-There is no "looks fine". If the feature is outside the stated condition it is a finding, even when the cable works. NASA's Workmanship Standards **pictorial reference** shows photos of each condition beside the rule, which is the fastest way to learn what the words mean.
+There is no "looks fine". If the feature is outside the stated condition it is a finding, even when the cable works. The accept and reject lists are in section 20.5. Section 6.4.2 sets the magnification: between 4X and 10X.
 
-**Scope, stated honestly.** The standard was written for spaceflight hardware built with qualified contacts, tools and wire. JST-GH connectors, XT60 connectors, Pi header sockets and a blade fuse holder are hobby and commercial parts. They are **outside what the standard covers**, and the solder joints on W2 fall under a different standard. You cannot certify this harness to NASA-STD-8739.4 and you should never say you did.
+**Scope, stated honestly.** The standard was written for spaceflight hardware built with qualified contacts, tools and wire. JST-GH connectors, XT60 connectors, Pi header sockets and a blade fuse holder are hobby and commercial parts. They are **outside what the standard covers**. Its crimp rules are written for contacts with a closed barrel and an inspection hole, and NASA-STD-8739.6B lists stamped, open-barrel crimps as a nonstandard type for NASA harnesses. The solder joints on W2 fall under a different standard, IPC J-STD-001GS. You cannot certify this harness to NASA-STD-8739.4 and you should never say you did.
 
 What transfers is the method and the criteria that are about physics, not about a part number:
 
@@ -74,7 +74,20 @@ Most people find a second defect on Sample B they did not intend, and one on Sam
 6. Repeat with Sample B.
 7. Enter both in the pull test table of the findings sheet, with how each failed.
 
-The acceptance number is not in this lesson. The standard has a table of minimum crimp pull forces by wire size. Find it, see whether it lists your wire gauge, and write the number and the table reference on the sheet. If your gauge or terminal is not covered, use the terminal maker's published figure, and say which you used.
+The acceptance number comes from Table 12-1 of the standard, "Crimp Tensile Strength", the minimum for copper wire by size. Read the gauge printed on your wire's insulation or on its reel label, then take the row:
+
+| Wire size (AWG) | Minimum pull (N) |
+| --- | --- |
+| 28 | 22 |
+| 26 | 36 |
+| 24 | 36 |
+| 22 | 57 |
+| 20 | 92 |
+| 18 | 142 |
+
+Write the number and "Table 12-1, NASA-STD-8739.4A Change 4" on the sheet. For a size the table does not list, such as 30 AWG, clause 12.3.5.c(4) asks for 60 percent of the wire's own tensile strength from the wire maker's data sheet. If you have no data sheet, use the terminal maker's published figure, and say which you used. The 22 AWG number and above are beyond the 45 N you can pull here. Write "not verifiable on this load cell" for those.
+
+Your hand pull is not the standard's test. Clause 12.3.5.c calls for a tensile tester moving at 25.4 mm per minute. A faster hand pull can read differently, so say on the sheet that the pull was by hand.
 
 ## 4. Build task (35 min)
 
@@ -82,7 +95,7 @@ A formal inspection of **W3**, the MAVLink cable from Pixhawk TELEM2 to the Pi h
 
 1. Copy `templates/harness-inspection-findings.md` to `build-record/inspections/harness-inspection-YYYY-MM-DD.md`. Fill the inspection record table.
 2. **Write the scope statement** (5 min) in your own words: what is outside the standard's coverage, which criteria you are borrowing, which you are not.
-3. **Fill the criteria table** (10 min). For each of C1 to C9, find the matching requirement in the standard, write its clause or table number, and paraphrase it in one line. Quote no more than a short phrase. Places to start looking: the chapter on crimping for C1 to C4, the chapter on forming wires into cables and harnesses for C6 and C7 (it has a table of tie spacing), and the pictorial reference's crimp and cable sections for photos. If you cannot find a clause for a criterion, write "not found" and do not use that criterion.
+3. **Fill the criteria table** (10 min). The template gives the clause or table number for each of C1 to C9, read from Revision A Change 4. Open each clause in your copy, check that it says what the template says, and paraphrase it in one line. Quote no more than a short phrase. Then fill the last column: does it transfer to your connectors? C4 has no clause, because the standard's contacts have no insulation grip. For C4 use the crimp guide from your terminal's maker and write its title in the table. If your copy has a later change number than 4 and a clause has moved, write the new number.
 4. **Remove W3 from the aircraft** (2 min). Battery is already out. Unplug both ends by the housings. Note the routing first with a photo, so it goes back the same way.
 5. **Inspect** (15 min), in this order, each termination from four sides:
    - JST-GH end: every crimp you can see without taking the housing apart. Do not extract terminals to inspect them. Extraction damages the latch. Record "not visible" where that is the case.
@@ -97,7 +110,7 @@ Leave W3 out of the aircraft, tagged "inspected, awaiting rework decision", unti
 **Definition of done**
 
 - The scope statement is written and names JST-GH and the Pi header sockets as outside the standard's coverage.
-- **All nine criteria** have either a clause reference you read yourself or "not found".
+- **All nine criteria** have a clause reference you opened and checked in your copy, or for C4 the maker's guide, and your own one-line paraphrase.
 - Every termination on W3 has a verdict for C1 to C4, or "not visible".
 - The number of findings is stated on the sheet. Zero is allowed only if you inspected under magnification from four sides and say so.
 - Every finding has a photo and a disposition.
@@ -110,7 +123,7 @@ Then paste [tutor/lesson-3.md](tutor/lesson-3.md) into an AI assistant and expla
 
 ## 6. Industry note (5 min)
 
-On NASA flight hardware, crimping and harness work is done by operators trained and certified to the workmanship standards, with calibrated tools, and inspected by separately certified inspectors. NASA-STD-8739.6 sets out how the workmanship standards are applied, including training. Each crimp tool and contact combination is proven on pull-tested samples before it touches flight hardware.
+On NASA flight hardware, crimping and harness work is done by operators trained and certified to the workmanship standards, with calibrated tools, and inspected by separately certified inspectors. NASA-STD-8739.6 sets out how the workmanship standards are applied, including training (its chapter 5). Each crimp tool and contact combination is pull-tested on three samples at the start and end of every shift or production run (clause 12.3.5.b of NASA-STD-8739.4A), and work does not proceed until all three pass.
 
 A small aircraft builder crimps with a hand tool bought online, checks continuity, and ships. Certified training in the IPC standard is available commercially, but it is a multi-day course per person and the standard itself must be bought.
 
@@ -123,14 +136,16 @@ A small aircraft builder crimps with a hand tool bought online, checks continuit
 
 ### Sources
 
-None of these could be opened by the author. Details in [TO-VERIFY.md](TO-VERIFY.md).
+Opened and read on 2026-12-06. Details in [TO-VERIFY.md](TO-VERIFY.md).
 
-- NASA-STD-8739.4, NASA Technical Standards System page: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>. A copy of Revision A hosted by NASA's parts program: <https://nepp.nasa.gov/files/27631/nstd87394a.pdf>
-- NASA Workmanship Standards site and pictorial reference: <https://workmanship.nasa.gov/>. Crimp general requirements page: <https://workmanship.nasa.gov/lib/insp/2%20books/links/sections/files/201.pdf>
-- NASA-STD-8739.6, Implementation Requirements for NASA Workmanship Standards: <https://standards.nasa.gov/node/285>
-- NASA Safety and Mission Assurance news item on IPC/WHMA-A-620 Space training (2023), the source for "equivalent": <https://sma.nasa.gov/news/articles/newsitem/2023/06/22/ipc-whma-a-620-space-alternate-training-credentials-for-inspectors-only>
-- IPC/WHMA-A-620 space addendum, table of contents of revision D-S: <https://www.ipc.org/TOC/IPC-WHMA-A-620D-S-toc.pdf>
-- Analysis of pull force test results for crimped connections, NASA Technical Reports Server: <https://ntrs.nasa.gov/api/citations/20210025663/downloads/2022-03-10%20Analysis%20of%20Pull%20Force%20test%20results%20for%20crimped%20connections-all%20changes%20accepted.docx>
+- NASA-STD-8739.4A with Change 4, NASA Technical Standards System page: <https://standards.nasa.gov/standard/nasa/nasa-std-87394>. The PDF to download: <https://standards.nasa.gov/sites/default/files/standards/NASA/A/4/nasa-std-87394a_w_change_4_0.pdf>. Check that the cover of your copy says Change 4. Older copies are still online.
+- NASA-STD-8739.6B, Implementation Requirements for NASA Workmanship Standards, approved 2021-02-04, active: <https://standards.nasa.gov/standard/nasa/nasa-std-87396>. Section 10.1 names the two accepted cable standards, Table 4 lists the nonstandard interconnect types, section 6.8 covers rework and repair.
+- NASA Workmanship Standards Program page, which calls the IPC/WHMA-A-620 space addendum "an equivalent alternative standard": <https://nepp.nasa.gov/pages/workmanship.cfm>
+- Analysis of Pull Force Test Results for Crimped Connections, NASA Technical Reports Server record 20210025663: <https://ntrs.nasa.gov/citations/20210025663>
+
+Not opened, the host could not be reached:
+
+- NASA Workmanship Standards pictorial reference, photos of accept and reject conditions: <https://workmanship.nasa.gov/>. It is a useful second reference if it opens for you, but no clause number or limit in this module comes from it. Search results show its crimp pages date from 2001, before Revision A, so where it and your copy of the standard differ, the standard wins.
 
 Used directly:
 

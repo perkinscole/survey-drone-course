@@ -133,9 +133,9 @@ A small operator's companion computer often runs whatever was last copied to it.
 
 ### Sources
 
-Opened by the author as files in the F Prime v4.4.2 repository (<https://github.com/nasa/fprime>, tag `v4.4.2`), not run:
+Opened by the author as files in the F Prime v4.4.2 repository (<https://github.com/nasa/fprime>, tag `v4.4.2`, re-read on 2026-12-06), not run:
 
-- Cross-compilation tutorial: `docs/tutorials/cross-compilation.md`, published at <https://fprime.jpl.nasa.gov/latest/docs/tutorials/cross-compilation/>
+- Cross-compilation tutorial: `docs/tutorials/cross-compilation.md`. Read it in the repository, or in your project at `lib/fprime/docs/tutorials/cross-compilation.md`. Its web address, <https://fprime.jpl.nasa.gov/latest/docs/tutorials/cross-compilation/>, is inferred from the install page's address and was not opened
 - Supported platforms: `docs/user-manual/framework/supported-platforms.md`
 - `Drv/PosixUartDriver/` and `Svc/Version/`
 - Sysroot named by the tutorial: <https://github.com/fprime-community/fprime-rpi-5-sysroot/releases>

@@ -24,7 +24,7 @@ Before weighing, the learner committed in writing to: (1) total takeoff weight, 
 What a sound prediction looks like, and why:
 
 - Total: 1700 to 2000 g. The course's unmeasured estimate is 1847 g. A prediction under 1500 g usually forgot the battery or the frame.
-- Heaviest line: the frame structure (about 610 g by one retailer's listing) or the battery (roughly 450 to 550 g). Either is a fair answer. Each is a quarter to a third of the total. The four motors together are a common wrong guess.
+- Heaviest line: the frame structure (about 610 g on Holybro's page) or the battery (roughly 450 to 550 g). Either is a fair answer. Each is a quarter to a third of the total. The four motors together are a common wrong guess.
 - Minutes: energy is 14.8 V x 5.0 Ah = 74 Wh, 70% usable is 51.8 Wh. Power is weight / 7.0 plus about 10 W for electronics. For 1850 g that is about 274 W and 11.3 minutes. Anything from 10 to 13 minutes follows from a sane weight. An answer near 16 minutes forgot the reserve. An answer in hours mixed up Wh and W.
 
 Ask for the predictions first, then the measured results, then ask the learner to account for each gap larger than 10%.

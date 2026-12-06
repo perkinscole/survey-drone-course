@@ -35,7 +35,7 @@ param show SIM_BATT_VOLTAGE
 param show SIM_WIND_SPD
 ```
 
-`SIM_RC_FAIL` and `SIM_GPS1_ENABLE` are described on the ArduPilot simulation parameters page. The battery and wind names were not checked by the author. If one is missing, run `param show SIM_*` and find its current name.
+`SIM_RC_FAIL`, `SIM_GPS1_ENABLE` and `SIM_WIND_SPD` are described on the ArduPilot simulation parameters page, and `SIM_BATT_VOLTAGE` is in the simulator's source (checked 2026-12-06 against the current development version). Names can differ in an older release. If one is missing in yours, run `param show SIM_*` and find its name there.
 
 ### Step 2. Pick the rows (5 min)
 
@@ -90,7 +90,7 @@ Use [tutor/lesson-2.md](tutor/lesson-2.md) and explain the run that surprised yo
 
 ## 4. Industry note (5 min)
 
-Spacecraft teams commonly test fault responses on a testbed that runs the flight software against simulated sensors, and script the fault cases so they can be re-run for every software release. NASA's Software Engineering Handbook is the agency's public guidance on software testing. ArduPilot's own developers do the same thing at smaller scale: the project keeps an automated SITL test suite in its repository. Both statements are from the author's knowledge and are listed in TO-VERIFY.md.
+Spacecraft teams commonly test fault responses on a testbed that runs the flight software against simulated sensors, and script the fault cases so they can be re-run for every software release. NASA's Software Engineering Handbook is the agency's public guidance on software testing. ArduPilot's own developers do the same thing at smaller scale: the project keeps an automated SITL test suite in its repository, under `Tools/autotest`. The first two sentences are from the author's knowledge. The handbook site could not be opened, see TO-VERIFY.md.
 
 A small operator typically tests failsafes once, when the aircraft is new, by switching the transmitter off in the yard.
 
@@ -103,9 +103,13 @@ A small operator typically tests failsafes once, when the aircraft is new, by sw
 
 ### Sources
 
-Opened only as search excerpts, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
 - ArduPilot, Using Simulation Parameters to Control the Simulation: <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html>
+- ArduPilot simulator parameter table (`libraries/SITL/SITL.cpp`) and test suite (`Tools/autotest/`): <https://github.com/ArduPilot/ardupilot>
+
+Not opened, the host could not be reached:
+
 - NASA Software Engineering Handbook: <https://swehb.nasa.gov/>
 
 Failsafe and fence parameter names are deliberately not repeated here. Use the names and values from your Module 4 lessons, which looked them up.

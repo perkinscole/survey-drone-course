@@ -15,7 +15,7 @@ Every lesson that involves power or flight starts with this. Say each line aloud
 
 **Flight check (any session where the aircraft leaves the ground)**
 
-1. Certificate, registration and site permission are in the bag. The registration number is marked on the outside of the aircraft. Remote ID is broadcasting.
+1. Certificate, photo identification, registration and site permission are in the bag. The registration number is marked on the outside of the aircraft. Remote ID is broadcasting.
 2. You are fit to fly: rested, not ill, no alcohol or impairing medicine.
 3. The aircraft has passed its preflight inspection checklist today.
 4. Airspace is checked today in an FAA-approved app, and the result is noted in the flight log.

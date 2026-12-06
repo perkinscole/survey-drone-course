@@ -16,7 +16,7 @@
 
 The battery is only connected in Stage 2 of the bench demo, and only if you power the pod from W2 instead of a bench supply.
 
-**About the NASA sources in this module.** The authoring sandbox could not open nasa.gov pages. Document numbers and section names below come from search results and are listed, with what to check, in [TO-VERIFY.md](TO-VERIFY.md). Open each source yourself before you cite it in your own package.
+**About the NASA sources in this module.** The document numbers, revisions, section numbers and definitions in this module were checked against the documents themselves on 2026-12-06. [TO-VERIFY.md](TO-VERIFY.md) lists each check with its link, and the few items that could not be opened.
 
 ## 1. On the job (3 min)
 
@@ -24,7 +24,7 @@ A survey team loses a contract because its report says the aircraft "meets the c
 
 ## 2. Concept (12 min)
 
-A **requirement** is one statement of what the system must do or be, written so that someone other than you can check it. NASA's Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2) has an appendix on writing them. The habits that matter here:
+A **requirement** is one statement of what the system must do or be, written so that someone other than you can check it. NASA's Systems Engineering Handbook (NASA/SP-2016-6105 Rev 2) has a checklist for writing them, Appendix C. The habits that matter here:
 
 - **"Shall" marks a requirement.** "The aircraft shall..." is binding. "Will" states a fact, "should" states a goal. Only "shall" statements get verified.
 - **One thing each.** MR-3 in MISSION.md holds three limits. A flight that keeps two of them cannot be marked pass or fail. Split it.
@@ -36,8 +36,8 @@ Requirements form a tree. A **parent** is the higher statement, for example MR-8
 **Verification** is proving the built system meets a requirement. The handbook names four methods:
 
 - **Test:** operate the real product and take detailed measurements. The thrust stand run.
-- **Analysis:** calculation, models or simulation. Used when testing the real thing is not possible or not needed. The ground sample distance arithmetic. A SITL run.
-- **Inspection:** look at the built product or its documents. Is the registration number on the airframe?
+- **Analysis:** calculation, models or simulation that predict whether the design is suitable. Generally used when a prototype or the built product is not available. The ground sample distance arithmetic. A SITL run.
+- **Inspection:** visual examination of the built product. It can include its drawings and records. Is the registration number on the airframe?
 - **Demonstration:** operate the product and watch it do the job, pass or fail, without detailed measurement. The aircraft flies the survey and the tarp is found in the map.
 
 The **verification matrix** is a table with one row per requirement: the method, the activity, the number that counts as success, where the evidence is, the result and the status. Its job is to show the gaps.
@@ -85,7 +85,8 @@ Build the requirements set and the verification matrix for your aircraft.
 2. **Rewrite the mission requirements** (15 min). Fill `shall_text` for every MR row. MR-2, MR-3, MR-7 and MR-8 are worked. For each of the others:
    - Start with the thing that must comply: "The aircraft shall", "The payload shall", "The pilot shall", "The survey data set shall".
    - Split any line that holds more than one limit. MR-5, MR-6, MR-9, MR-10 and MR-11 all do. Number the pieces MR-9.1, MR-9.2 and so on, and mark the original `SPLIT`, as MR-3 is.
-   - Give each a number and a condition. Where you have no number, write TBD and say in `rationale` who owes it. For MR-3.2 and MR-10 that is the biologist.
+   - Give each a number and a condition. Where you have no number, write TBD and say in `rationale` who owes it. For MR-3.2 and MR-10 that is the biologist. The handbook's checklist (C.3) prefers a best estimate marked TBR, "to be resolved", with who resolves it and by when. Use TBR where you can make an estimate.
+   - The checklist (C.2) also warns that "The operator shall" sentences are usually descriptions of operations and not product requirements. MISSION.md sets rules for the pilot as well as the aircraft, so keep the "The pilot shall" rows, and say in `rationale` that they are operating rules.
 3. **Write five derived requirements** (8 min), one per area: propulsion, power, payload, software, operations. `SYS-PROP-1` is worked. Each names its parent. Take the numbers from your build record: the Module 3 thrust and weight results, the Module 2 trigger distance, the Module 4 failsafe settings.
 4. **Fill the matrix** (10 min). One row per requirement that is not marked `SPLIT`. For each row choose the method, write the activity and the success number, then look in `build-record/` for evidence you already have: a Module 5 test card, a Module 3 measurement, a flight log, a document. If it exists, write its file path and the result, and set the status. If it does not, leave the row `open`. Do not write evidence from memory.
 5. Run the check (2 min):
@@ -113,7 +114,7 @@ Then paste [tutor/lesson-1.md](tutor/lesson-1.md) into an AI assistant and expla
 
 ## 6. Industry note (5 min)
 
-On a NASA project the requirements sit in a database with a link from every child to its parent, and the matrix is reviewed at formal milestones. The handbook describes the process and gives a matrix example in an appendix. The agency's rules for it are in NPR 7123.1. A full-time systems engineer keeps it current.
+On a NASA project the requirements sit in a database with a link from every child to its parent, and the matrix is reviewed at formal milestones. The handbook describes the process and gives a matrix example in Appendix D (Table D-1). Its columns include the shall statement, the success criteria, the method and the results, as yours do. The agency's rules for it are in NPR 7123.1. A full-time systems engineer keeps it current.
 
 A small aircraft company or a field team has no such person. What they can afford is what you just built: a spreadsheet, kept in the same repository as the design, checked by a script. That is enough to answer a client's or an insurer's "how do you know".
 
@@ -126,10 +127,13 @@ A small aircraft company or a field team has no such person. What they can affor
 
 ### Sources
 
-Not opened by the author, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
-- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2. NTRS record: <https://ntrs.nasa.gov/citations/20170001761>. PDF: <https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf>. Product verification section on the web: <https://www.nasa.gov/seh/5-3-product-verification>. Appendices: <https://www.nasa.gov/reference/system-engineering-handbook-appendix>
-- NPR 7123.1, NASA Systems Engineering Processes and Requirements. A copy of revision D hosted by NASA Langley: <https://explorers.larc.nasa.gov/APSMEX25/SMEX/pdf_files/NASA02_NPR_7123_1D.pdf>
+- NASA Systems Engineering Handbook, NASA/SP-2016-6105 Rev 2. NTRS record: <https://ntrs.nasa.gov/citations/20170001761>. PDF: <https://ntrs.nasa.gov/api/citations/20170001761/downloads/20170001761.pdf>. The four verification methods are defined in section 5.3, in the box "Methods of Verification", also on the web: <https://www.nasa.gov/reference/5-3-product-verification/>. Appendix C, "How to Write a Good Requirement": <https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/>. All appendices, including Appendix D, "Requirements Verification Matrix": <https://www.nasa.gov/reference/system-engineering-handbook-appendix/>
+
+Not opened, the host could not be reached:
+
+- NPR 7123.1, NASA Systems Engineering Processes and Requirements. The handbook names it throughout as the document it supports. Its revision letter was seen only in a search result, which showed revision D, effective 2023-07-05. A copy hosted by NASA Langley: <https://explorers.larc.nasa.gov/APSMEX25/SMEX/pdf_files/NASA02_NPR_7123_1D.pdf>. Nothing in this lesson depends on the revision.
 
 Used directly:
 

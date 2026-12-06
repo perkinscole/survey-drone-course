@@ -9,12 +9,12 @@ Exact part numbers, suppliers and prices are in [PARTS.md](PARTS.md).
 | Item | Choice | Notes |
 | --- | --- | --- |
 | Type | Quadcopter (four rotors), about 500 mm motor to motor | Far under the 55 lb limit for small uncrewed aircraft |
-| Frame | Holybro X500 V2 ARF kit (the version with motors, ESCs and propellers) | Arms, plates, landing gear and power distribution board come in the kit. The bare "frame kit" has no motors or ESCs |
-| Motors | Four 2216 size, 920 KV brushless motors | From the ARF kit |
-| Speed controllers (ESCs) | Four 20 A ESCs | From the ARF kit |
-| Propellers | 10 inch diameter, 4.5 inch pitch (written 1045) | Two clockwise, two counterclockwise |
+| Frame | Holybro X500 V2 ARF kit (the version with motors, ESCs and propellers) | Arms, plates, landing gear and power distribution board come in the kit. The bare "frame kit" has no motors or ESCs. Holybro lists the frame at 610 g, with two 10 mm rails 250 mm long under it |
+| Motors | Four 2216 size, 920 KV brushless motors | From the ARF kit, fitted to the arms. Holybro's X500 V2 page lists KV920. Read the label on your motors, because 880 KV motors have been reported in some kits |
+| Speed controllers (ESCs) | Four 20 A ESCs (BLHeli S firmware) | From the ARF kit, fitted to the arms. Each has an XT30 power plug for the power distribution board |
+| Propellers | 10 inch diameter, 4.5 inch pitch (written 1045) | Two clockwise, two counterclockwise. Each hub twists onto its motor's threaded shaft, with Holybro's clip-on retainer. The twist direction depends on the motor's thread |
 | Battery | 4S lithium polymer, 5000 mAh, XT60 connector | 14.8 V nominal, 16.8 V full. Two packs |
-| Autopilot | Holybro Pixhawk 6C with PM02 power module and M10 GPS | Runs ArduPilot Copter firmware |
+| Autopilot | Holybro Pixhawk 6C with PM02 V3 power module and M10 GPS | Runs ArduPilot Copter firmware. Holybro ships it with PX4, so ArduPilot is loaded first. The PM02 V3 takes 2S to 12S, feeds the Pixhawk 5.2 V at up to 3 A, and its XT60 lead is rated 30 A continuous and 60 A for one minute |
 | Ground station | Mission Planner or QGroundControl on a laptop | Talks to the aircraft over the telemetry radio |
 | Telemetry radio | SiK radio pair, 915 MHz | Aircraft to laptop link |
 | Radio control | ExpressLRS transmitter and receiver | The pilot's hand controller. Always able to take over. The receiver speaks CRSF, which needs a full serial port (TELEM3), not the RC input pins |
@@ -37,13 +37,13 @@ Module 1 draws these and builds W2, W3 and W8. Later modules refer to them by ID
 | ID | From | To | Carries | Built by |
 | --- | --- | --- | --- | --- |
 | W1 | Battery (XT60) | PM02 power module, then power distribution board | Full battery current to the four ESCs | Kit |
-| W2 | Power distribution board output (pad or tap to be confirmed on the board in Module 1) | Inline fuse (3 A), then 5 V BEC, then Pi | Payload power | You |
-| W3 | Pixhawk TELEM2 (JST-GH 6 pin) | Pi GPIO header (TX, RX, ground only) | MAVLink serial data between autopilot and Pi | You |
+| W2 | A spare XT30 output on the power distribution board (Holybro lists the board's XT30 plugs as for ESCs and peripherals. Module 1 Build Session A confirms it on your board) | Inline fuse (3 A), then 5 V BEC, then Pi header pins 4 (5 V) and 6 (ground) | Payload power | You |
+| W3 | Pixhawk TELEM2 (JST-GH 6 pin, SERIAL2 in ArduPilot): pin 2 TX, pin 3 RX, pin 6 ground | Pi GPIO header: pin 10 (RXD), pin 8 (TXD), pin 14 (ground). TX, RX, ground only | MAVLink serial data between autopilot and Pi | You |
 | W4 | Pi camera port | Camera Module 3 | Camera ribbon cable | Bought |
 | W5 | Not used | Not used | ID retired. The Remote ID module is stand-alone and has no wire to the aircraft | None |
-| W6 | Pixhawk GPS1 port | M10 GPS on its mast | GPS, compass, safety switch | Kit |
-| W7 | Pixhawk TELEM1 | SiK telemetry radio | MAVLink to the laptop | Kit |
-| W8 | Pixhawk TELEM3 (JST-GH 6 pin): 5 V, TX, RX, ground | ExpressLRS receiver | Pilot commands and radio link data (CRSF protocol) | You (short cable) |
+| W6 | Pixhawk GPS1 port (JST-GH 10 pin, SERIAL3 in ArduPilot) | M10 GPS on its mast | GPS, compass, safety switch | Kit |
+| W7 | Pixhawk TELEM1 (SERIAL1 in ArduPilot) | SiK telemetry radio | MAVLink to the laptop | Kit |
+| W8 | Pixhawk TELEM3 (JST-GH 6 pin, SERIAL5 in ArduPilot): pin 1 5 V, pin 2 TX, pin 3 RX, pin 6 ground. Pins 4 and 5 stay empty | ExpressLRS receiver | Pilot commands and radio link data (CRSF protocol) | You (short cable) |
 | W9 | Pixhawk main outputs 1 to 4 | ESC signal leads | Motor commands | Kit |
 
 W3 never carries power. The Pi's 5 V pin and the Pixhawk's 5 V pin are not connected to each other.

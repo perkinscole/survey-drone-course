@@ -63,7 +63,7 @@ Build the weighing part of the stand and prove it with known weights. No battery
 ![Load cell to HX711 to Pico wiring](diagrams/l2-stand-wiring.svg)
 
 1. A **load cell** is a metal bar with strain gauges (thin resistors that change value when stretched) glued on. Bending the bar by a hair changes a voltage by a few thousandths of a volt. The **HX711** amplifies that and turns it into a 24-bit number.
-2. Wire T1 to T8 as drawn. Load cell lead colors differ between makers. Use the label or data sheet for yours.
+2. Wire T1 to T8 as drawn. Load cell lead colors differ between makers. The colors drawn are the usual ones. If a label came with yours, follow the label. Step 5 shows whether the signal pair is right.
 3. The HX711 is powered from the Pico's 3V3(OUT) pin, not 5 V, so its data pin never puts more than 3.3 V on the Pico. If your board has separate VCC and VDD pins, connect both to 3V3(OUT).
 4. Copy `hx711.py`, `scale_math.py` and `main.py` from `code/thrust_stand/pico/` to the Pico with Thonny or `mpremote`.
 5. On the laptop run `python3 analyze.py record --port <your port> --out bench_check.csv`. Rows of `time_ms,raw,grams,mark` scroll past. Press the free end of the bar gently with a finger: `raw` changes. If it does not, check T3 and T4.
@@ -94,8 +94,8 @@ Measure the propulsion for the survey aircraft: thrust, volts, amps, watts and g
 
 1. Connect the chain as drawn: battery, watt meter, PM02 (W1), power distribution board, this one ESC. This ESC's signal lead goes to Pixhawk main output 1 (W9). The other three ESCs are unplugged from the board. Mission Planner connects over the SiK radio (W7) so the laptop can sit 2 m back.
 2. **First power-up, no propeller, smoke stopper in line.** Do the power check. Connect. The ESC beeps. In Mission Planner open Setup, Optional Hardware, Motor Test. Press the safety switch on the GPS if your setup uses it. Set Throttle to 10% and press **Test motor A**. The motor spins for a few seconds and stops by itself. If it does not turn, raise to 12%, then 15%.
-3. Note the spin direction. Motor A is motor 1, front right, which must turn counterclockwise seen from above (from the propeller side). If you are testing a different arm, use the [motor layout](diagrams/a-motor-layout.svg). If it is wrong, disconnect the battery and swap two phase wires, or leave it and note it for Build Session A.
-4. Disconnect the battery. Remove the smoke stopper: it cannot pass motor current. Fit the propeller that matches this motor's direction and lock it as the kit shows. Set up the shield. Start the phone filming the watt meter. Go to your seat. Glasses on.
+3. Read the KV number printed on the motor and write it in the record. Holybro lists 920. Note the spin direction. Motor A is motor 1, front right, which must turn counterclockwise seen from above (from the propeller side). If you are testing a different arm, use the [motor layout](diagrams/a-motor-layout.svg). If it is wrong, disconnect the battery and swap two phase wires, or leave it and note it for Build Session A.
+4. Disconnect the battery. Remove the smoke stopper: it cannot pass motor current. Fit the propeller that matches this motor's direction and lock it as the kit shows. Holybro's guide shows the hub twisting onto the motor's threaded shaft with a clip-on retainer, and the twist direction depends on the thread. Tug the propeller along the shaft: it must not lift off. Set up the shield. Start the phone filming the watt meter. Go to your seat. Glasses on.
 5. Write your predictions (part 5) now.
 6. Connect the battery, walk back, and wait for the stand to settle. Type `tare`. Read idle volts and amps off the meter: this is the throttle 0 row.
 7. For each step of 10, 20, 30, 40, 50, 60 and 70%: type `mark 30` (the step's number), set Throttle % to match and Duration to 5 seconds if your version shows that field, press **Test motor A**, and watch from your seat. Wait 20 seconds between steps.
@@ -139,10 +139,13 @@ One way to do it better: published tables rarely state how the voltage was held,
 
 ### Sources
 
-- [ArduPilot Copter: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html): motor order, Motor Test letters, propeller direction, reversing a motor by swapping two leads. Checked against the page source in the ArduPilot wiki repository.
+- [ArduPilot Copter: Connect ESCs and Motors](https://ardupilot.org/copter/docs/connect-escs-and-motors.html): motor order, Motor Test letters, propeller direction, reversing a motor by swapping two leads. Checked on the live page on 2026-12-06.
 - [ArduPilot Copter: Setting Motor Range](https://ardupilot.org/copter/docs/set-motor-range.html): where Motor Test is in Mission Planner, props off, throttle percent. Checked against the page source.
 - [ArduPilot Copter: Motor Thrust Scaling](https://ardupilot.org/copter/docs/motor-thrust-scaling.html): `MOT_THST_EXPO` and the request for thrust stand data. Checked against the page source.
 - [ArduCopter motor_test.cpp](https://github.com/ArduPilot/ardupilot/blob/master/ArduCopter/motor_test.cpp): the test ends on a timeout, percent throttle maps straight onto the ESC signal range, and the test is refused until the radio is calibrated. Read directly.
 - [robert-hh/hx711](https://github.com/robert-hh/hx711): a known MicroPython HX711 driver. The small driver in `code/` follows the same clocking method. Read directly.
-- [SparkFun TAL220B load cell](https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html) and the Raspberry Pi Pico pinout: not opened. Wire colors, bolt sizes and pin numbers are in [TO-VERIFY.md](TO-VERIFY.md).
+- [Raspberry Pi Pico pinout drawing](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/microcontrollers/pico-series/images/pico-pinout.svg): GP16 is pin 21, GP17 is pin 22, 3V3(OUT) is pin 36, GND is pin 38. Read 2026-12-06.
+- [Holybro propeller retainer installation guide](https://docs.holybro.com/drone-development-kit/px4-development-kit-x500v2/propeller-retainer-installation-guide): how the kit propellers attach. Read 2026-12-06.
+- [Adafruit HX711 breakout](https://www.adafruit.com/product/5974): the usual load cell colors (red E+, black E-, white and green on A- and A+) and the split analog and digital supply copied from the SparkFun board. Read 2026-12-06.
+- [SparkFun TAL220B load cell](https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html): not opened. Its wire colors and bolt sizes are in [TO-VERIFY.md](TO-VERIFY.md).
 - [UIUC Propeller Data Site](https://m-selig.ae.illinois.edu/props/propDB.html): cited from memory, see TO-VERIFY.md.

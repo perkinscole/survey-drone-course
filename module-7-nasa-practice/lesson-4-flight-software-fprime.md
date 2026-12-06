@@ -112,7 +112,7 @@ Then paste [tutor/lesson-4.md](tutor/lesson-4.md) into an AI assistant and expla
 
 ## 6. Industry note (5 min)
 
-JPL's public project pages say F Prime has flown on the Ingenuity Mars Helicopter, and list other missions that used it, among them the ISS-RapidScat instrument and the ASTERIA CubeSat. On missions like these the software is modeled first, the component interfaces are reviewed, every component has unit tests traced to its requirements, and the integrated deployment is tested against simulated hardware before it goes near the vehicle. F Prime's own documentation says unit tests should cover the component's requirements and that a record of which test covers which requirement should be kept.
+NASA's own account says F Prime flew on the Ingenuity Mars Helicopter, and before that on the ISS-RapidScat instrument on the International Space Station from 2014 and on the ASTERIA CubeSat in 2017. On missions like these the software is modeled first, the component interfaces are reviewed, every component has unit tests traced to its requirements, and the integrated deployment is tested against simulated hardware before it goes near the vehicle. F Prime's own documentation says unit tests should cover the component's requirements and that a record of which test covers which requirement should be kept.
 
 A small drone company usually ships a Python or shell script on a companion computer, tested by flying it. That is a reasonable starting point: the script took you a week and the framework has cost you a week before taking a single photo.
 
@@ -132,8 +132,11 @@ Opened by the author as files in the F Prime v4.4.2 repository (`docs/` folder o
 - Unit testing in F Prime: `docs/user-manual/overview/unit-testing.md`
 - Supported platforms: `docs/user-manual/framework/supported-platforms.md`
 
-Not opened by the author, see [TO-VERIFY.md](TO-VERIFY.md):
+Opened and read on 2026-12-06, see [TO-VERIFY.md](TO-VERIFY.md):
 
-- F Prime projects page (missions): <https://fprime.jpl.nasa.gov/overview/projects>
-- JPL news, "Meet the Open-Source Software Powering NASA's Ingenuity Mars Helicopter": <https://www.jpl.nasa.gov/news/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/>
-- core Flight System: <https://github.com/nasa/cFS>
+- NASA, "Meet the Open-Source Software Powering NASA's Ingenuity Mars Helicopter", the source for the three missions: <https://www.nasa.gov/solar-system/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/>
+- core Flight System, README and application developer's guide: <https://github.com/nasa/cFS>
+
+Not opened, the host could not be reached:
+
+- F Prime projects page: <https://fprime.jpl.nasa.gov/overview/projects>

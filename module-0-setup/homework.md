@@ -8,7 +8,7 @@ About 3 hours, spread over the week. Put a date next to each item when you plan 
 - [ ] The total, with shipping, tools and FAA fees, is at or under the $1,800 ceiling in [MISSION.md](../MISSION.md). If it is over, decide what moves before you order, and write the decision in BUILD_LOG.md.
 - [ ] Cross off tools you already own.
 - [ ] Safety items are on the list and are ordered in the **first** order, not a later one: metal battery box, sand bucket, cell checker, balance charger, smoke stopper, safety glasses. Add a smoke alarm if the bench room has none.
-- [ ] The Remote ID module is a stand-alone broadcast module with its own GPS and battery, as AIRCRAFT.md says, and it is listed, by make and model, on the FAA's Declaration of Compliance list at https://uasdoc.faa.gov/listDocs. A module that is not on that list does not meet the rule. Look it up yourself before paying. See [faa-study/rules-for-this-mission.md](../faa-study/rules-for-this-mission.md).
+- [ ] The Remote ID module is a stand-alone broadcast module with its own GPS and battery, as AIRCRAFT.md says, and it is listed, by make and model, on the FAA's Declaration of Compliance list at https://uasdoc.faa.gov/listDocs. A module that is not on that list does not meet the rule. The BlueMark db120 named in PARTS.md was found there on 2026-12-06 (Broadcast Module, status accepted, tracking number RID000000058). If you order any other model, it is not covered by that check: confirm that the seller's listing shows an FAA tracking number of the form RID followed by digits before paying, and read the model name on the label when it arrives. See [faa-study/rules-for-this-mission.md](../faa-study/rules-for-this-mission.md).
 - [ ] If your diagnostic marked a row "Extend", any extra item it needs is added.
 - [ ] Write "PARTS.md approved" with the date and the total in BUILD_LOG.md.
 
@@ -23,8 +23,8 @@ About 3 hours, spread over the week. Put a date next to each item when you plan 
 ## 3. Start FAA study (60 min) Date: ______
 
 - [ ] Read [faa-study/README.md](../faa-study/README.md).
-- [ ] Do step 1 of the path there: create an account in IACRA, the FAA's airman application site, and write down your FAA Tracking Number (FTN). Store it somewhere private, not in this repository.
-- [ ] Download the four free documents listed in the study plan's "Before Week 1" section into one folder.
+- [ ] Do step 2 of the path there: create an account in IACRA, the FAA's airman application site, and write down your FAA Tracking Number (FTN). Store it somewhere private, not in this repository.
+- [ ] Download the free documents listed in the study plan's "Before Week 1" section into one folder.
 - [ ] Put the 8 weekly study blocks of about 2 hours in your calendar, and a target test date in Week 10.
 - [ ] Find your nearest knowledge testing center and note how far ahead it is booked.
 - [ ] Read the note on timing in [faa-study/study-plan.md](../faa-study/study-plan.md): the plan as scheduled finishes the exam after Module 4's outdoor test flights. Decide now which of the two options there you will take.
