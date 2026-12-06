@@ -64,7 +64,7 @@ W3 never carries power. The Pi's 5 V pin and the Pixhawk's 5 V pin are not conne
 | Autopilot firmware | ArduPilot Copter, current stable release |
 | Autopilot to Pi protocol | MAVLink (the standard message format between autopilots, ground stations and companion computers) |
 | Pi language and library | Python 3 with pymavlink and picamera2 |
-| Stitching | OpenDroneMap (WebODM) on the laptop |
+| Stitching | OpenDroneMap (ODM), run with Docker on the laptop |
 | Stretch module framework | NASA F Prime, running on the Pi |
 
 Starter code lives in each module's `code/` folder. Code that later modules reuse:

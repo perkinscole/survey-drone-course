@@ -10,7 +10,7 @@
 <text x="32" y="85" font-weight="bold">Raw, read-only</text><text x="32" y="106">flight.csv, photos,</text><text x="32" y="126">autopilot log</text>
 <text x="242" y="85" font-weight="bold">check_coverage.py</text><text x="242" y="106">overlap, height,</text><text x="242" y="126">rows, clock</text>
 <text x="442" y="85" font-weight="bold">geotag.py</text><text x="442" y="106">position into EXIF,</text><text x="442" y="126">geo.txt</text>
-<text x="632" y="85" font-weight="bold">WebODM</text><text x="632" y="106">stitched map</text><text x="632" y="126">(orthomosaic)</text>
+<text x="632" y="85" font-weight="bold">ODM</text><text x="632" y="106">stitched map</text><text x="632" y="126">(orthomosaic)</text>
 <text x="632" y="245" font-weight="bold">QGIS</text><text x="632" y="266">mark lodges, dams,</text><text x="632" y="286">signs of use</text>
 <text x="442" y="245" font-weight="bold">Second count</text><text x="442" y="266">other observer or</text><text x="442" y="286">repeat, unseen</text>
 <text x="242" y="245" font-weight="bold">count_table.py</text><text x="242" y="266">merge double marks,</text><text x="242" y="286">compare counts</text>

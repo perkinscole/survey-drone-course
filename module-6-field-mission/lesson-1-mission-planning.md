@@ -148,7 +148,7 @@ One improvement: readiness reviews usually check the aircraft and crew, and pre-
 
 ### Sources
 
-The FAA, eCFR, ArduPilot and NASA items below were opened and read on 2026-12-06. The journal papers and the Massachusetts pages could not be opened, so what this lesson says about them comes only from abstracts and search summaries. Each is listed in [TO-VERIFY.md](TO-VERIFY.md).
+The FAA, eCFR and ArduPilot items below were opened and read on 2026-12-06, and the NASA handbook page was opened. The journal papers and the Massachusetts pages could not be opened, so what this lesson says about them comes only from abstracts and search summaries. Each is listed in [TO-VERIFY.md](TO-VERIFY.md).
 
 - Hodgson, J. C. and Koh, L. P. (2016). Best practice for minimising unmanned aerial vehicle disturbance to wildlife in biological field research. Current Biology 26(10). https://doi.org/10.1016/j.cub.2016.04.001
 - Mulero-Pázmány, M. and others (2017). Unmanned aircraft systems as a new source of disturbance for wildlife: A systematic review. PLOS ONE 12(6): e0178448. https://doi.org/10.1371/journal.pone.0178448 (open access copy: https://pmc.ncbi.nlm.nih.gov/articles/PMC5479521)

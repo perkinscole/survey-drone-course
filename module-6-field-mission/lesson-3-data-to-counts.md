@@ -7,7 +7,7 @@
 **You need:**
 
 - Laptop with this module's `code/` folder, Python 3 with Pillow and piexif (`pip install pillow piexif`), and matplotlib if you want the PNG map
-- WebODM installed and started once **before** this session (it downloads several gigabytes the first time). Install steps: https://docs.opendronemap.org/installation/
+- OpenDroneMap (ODM) ready **before** this session: install Docker (https://docs.docker.com), then run `docker pull opendronemap/odm` once. It is a large download. The ODM documentation gives 16 GB of memory (RAM plus swap) for 250 photos, 4 GB for 40, and at least 20 GB of free disk. Check your laptop against that table: https://docs.opendronemap.org/installation/
 - QGIS installed: https://qgis.org
 - The survey dataset from Build Session A: `flight.csv` and the photos, in a read-only folder. If the survey was scrubbed for weather, use the rehearsal dataset from Lesson 2. The method is the same and the tarp is your lodge
 - The signed survey protocol, for its definitions
@@ -27,9 +27,9 @@ Raw data becomes a count through a chain of steps. Each step writes new files in
 
 **Coverage check.** `check_coverage.py` reads `flight.csv` and answers: did the photos overlap as MR-5 requires, is any line missing, did the height stay inside MR-3, and are the rows themselves sane (no repeats, time moving forward, positions inside the site). If the logger wrote GPS quality columns, it checks those against MR-6.
 
-**Geotagging.** Stitching software needs to know where each photo was taken. `geotag.py` copies each photo and writes the logged latitude, longitude and height into the copy's **EXIF** block (the metadata stored inside a photo file). It also writes `geo.txt`, a plain list of photo names and positions that OpenDroneMap reads directly.
+**Geotagging.** Stitching software needs to know where each photo was taken. `geotag.py` copies each photo and writes the logged latitude, longitude and height into the copy's **EXIF** block (the metadata stored inside a photo file). It also writes `geo.txt`, a plain list of photo names and positions that OpenDroneMap reads from the project folder.
 
-**Stitching.** WebODM matches points that appear in overlapping photos and builds one **orthomosaic**: a single image corrected so that every pixel is seen from straight above and sits at its map position.
+**Stitching.** ODM matches points that appear in overlapping photos and builds one **orthomosaic**: a single image corrected so that every pixel is seen from straight above and sits at its map position.
 
 **Position check.** MR-6 allows 5 m of error. You test it by finding something in your orthomosaic whose position you know another way, and measuring the difference.
 
@@ -94,8 +94,19 @@ Your own data. Work in a new folder next to the read-only raw folder.
    ```
 
    Open one tagged photo's properties and confirm it shows a position at your site.
-3. **Start the stitch (4 min).** In WebODM (http://localhost:8000 after `./webodm.sh start`), create a project, select every file in `work/tagged` including `geo.txt`, and start a task with the default options. It runs for a long time on a laptop. Carry on with step 5 on single photos if it has not finished, and come back.
-4. **Position check against MR-6 (5 min).** When the orthomosaic is done, download the GeoTIFF and open it in QGIS over a public aerial basemap. Pick a hard-edged landmark visible in both (a road corner, a building corner; for the rehearsal, the tarp against your pad position). Measure the offset with the measure tool. Write it down. 5 m or less passes.
+3. **Start the stitch (4 min).** ODM wants a project folder with the photos in a subfolder named `images`, and `geo.txt` in the base of the project folder. From the folder that holds `work`:
+
+   ```
+   mkdir -p work/odm/survey/images
+   cp work/tagged/*.jpg work/odm/survey/images/
+   cp work/tagged/geo.txt work/odm/survey/
+   docker run -ti --rm -v "$(pwd)/work/odm":/datasets opendronemap/odm --project-path /datasets survey
+   ```
+
+   Match the `*.jpg` pattern to your file names. On Windows give the full path in place of `$(pwd)`, for example `c:/Users/you/course/work/odm`. It runs for a long time on a laptop. Carry on with step 5 on single photos if it has not finished, and come back. The orthomosaic is written to `work/odm/survey/odm_orthophoto/odm_orthophoto.tif`.
+
+   If you would rather click than type, WebODM is a browser front end started with `./webodm.sh start` from its repository and opened at http://localhost:8000. Its documentation could not be opened for this course, and its repository says it is now a separate project that no longer runs ODM, so this lesson does not know whether it reads `geo.txt`. The tagged photos carry the same positions in EXIF. Whichever tool you use, step 4 is the check that the map landed in the right place.
+4. **Position check against MR-6 (5 min).** When the orthomosaic is done, open the GeoTIFF (`odm_orthophoto.tif`) in QGIS over a public aerial basemap. Pick a hard-edged landmark visible in both (a road corner, a building corner; for the rehearsal, the tarp against your pad position). Measure the offset with the measure tool. Write it down. 5 m or less passes.
 5. **Mark features (10 min).** In QGIS, pan over the whole orthomosaic in a fixed pattern, one screen at a time, so no part is skipped. For each lodge or dam that meets the protocol's definition, add a row to `work/annotations.csv` with the columns listed in [code/README.md](code/README.md): type, latitude, longitude, `in_use`, the sign you see, your initials as observer, and the source. Right-clicking the map in QGIS offers a copy of the coordinate under the pointer. Check which order it gives: the file wants latitude in `lat` and longitude in `lon`.
 6. **Encode the use rule (3 min).** In `code/count_table.py`, the function `classify_use` is marked `TODO(learner)`. Replace the default with the rule in your signed protocol and add one test for it.
 7. **Second count (hand off, 2 min).** Give the second observer the orthomosaic, the protocol's definitions page and a blank annotations file. Do not show them your marks or your count. If nobody is available, schedule your own repeat count at least two days from now and hide today's file from yourself until then.
@@ -135,11 +146,12 @@ One improvement: provenance records are usually kept by convention and go stale.
 
 ### Sources
 
-Pages on these sites could not be opened from the authoring environment. Content is known from search summaries only, and each item is in [TO-VERIFY.md](TO-VERIFY.md).
+The OpenDroneMap pages and the two repositories' files were read on 2026-12-06. The QGIS and WebODM documentation sites could not be opened. See [TO-VERIFY.md](TO-VERIFY.md).
 
-- OpenDroneMap documentation, installation of WebODM: https://docs.opendronemap.org/installation/
+- OpenDroneMap documentation, installation and hardware recommendations: https://docs.opendronemap.org/installation/
+- ODM repository README, Docker quickstart and output folders: https://github.com/OpenDroneMap/ODM
 - OpenDroneMap documentation, image geolocation files (`geo.txt` format): https://docs.opendronemap.org/geo/
-- WebODM source and start script: https://github.com/OpenDroneMap/WebODM
+- WebODM source and start script (`webodm.sh`, default port 8000 in `.env`). The old address github.com/OpenDroneMap/WebODM now serves the files of: https://github.com/WebODM/WebODM
 - QGIS documentation: https://docs.qgis.org/
 - piexif documentation: https://piexif.readthedocs.io/
 - Module 2 payload logger column list: [../module-2-sensing-payloads/code/payload_logger/payload_logger/csvlog.py](../module-2-sensing-payloads/code/payload_logger/payload_logger/csvlog.py)

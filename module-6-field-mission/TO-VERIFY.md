@@ -1,67 +1,74 @@
 # To verify: Module 6
 
-When this module was written, the authoring environment could run web searches but could **not open any web page** (FAA, eCFR, journals, mass.gov, OpenDroneMap, ArduPilot, QGIS and vendor sites were all blocked). Everything below is known only from search result summaries or from the author's memory. Nothing in this list has been checked against its source page. Check each before relying on it, and fix the lesson if the source says otherwise.
+**Checked on 2026-12-06.** When this module was written no web page could be opened. On 2026-12-06 the FAA pages, the regulations (eCFR API), the OpenDroneMap documentation, the ODM and WebODM repository files and the ArduPilot source were opened and read. Journals, mass.gov, nps.gov, fws.gov, QGIS, ExifTool, GitHub Docs, vendor battery pages and SORTEE could still not be opened. Each item is filed under Confirmed, Corrected or Still unverified. Every Still unverified item has a step in the lesson that makes it safe without a check.
 
-## Published guidance on wildlife disturbance and beaver surveys (Lesson 1)
+## Confirmed
 
-| Claim in the module | Where to check |
+| Claim | Read at (2026-12-06) |
 | --- | --- |
-| Hodgson and Koh (2016) recommend: a precautionary approach where evidence is missing, following aviation rules, ethics approval where appropriate, launch and recovery away from animals, stopping if flights are disruptive, and full reporting of methods. The lesson's list comes from press summaries, not the paper. The exact numbered recommendations were not read | https://doi.org/10.1016/j.cub.2016.04.001 |
-| Mulero-Pázmány and others (2017): target-oriented flight patterns, larger aircraft and fuel engines drew the strongest reactions, and birds reacted more than other groups. From the abstract only. The paper's own operator recommendations (any heights, takeoff distances, flight patterns) were **not read**. In particular, whether the paper gives a takeoff distance that agrees with the 100 m in MR-10 is unchecked | https://doi.org/10.1371/journal.pone.0178448 or https://pmc.ncbi.nlm.nih.gov/articles/PMC5479521 |
-| The same abstract is reported to say animals outside the breeding period and in large groups were more likely to react. The module does not rely on this, but it bears on a winter survey. Read it with the biologist | Same paper |
-| Puttock and others (2015) flew a lawnmower pattern at about 25 m average height for 1 cm imagery of a Eurasian beaver site and could identify dams and ponds. From a search summary of the abstract and manuscript | https://doi.org/10.1139/juvs-2015-0005 |
-| A 2025 study in Bulgaria found drone transects reliable for beaver presence but with lower detection than ground transects. From a search summary. Flight height and whether lodges were detected are unknown | https://www.mdpi.com/2673-7159/5/4/74 |
-| No published height or distance that is safe for beavers specifically was found. That is an absence of a search result, not a finding | Ask the biologist. Search for agency guidance (state wildlife agency, U.S. Fish and Wildlife Service) on drones near beaver wetlands and near nesting herons, ospreys and eagles, which commonly use such wetlands |
-| Whether any wildlife research permit, agency authorization or animal care review applies to a photo survey of lodges and dams. The module says the biologist or agency decides and invents no requirement | The biologist contact, MassWildlife, and the partner organization's own review process |
+| 14 CFR 107.9 is titled "Safety event reporting". Report no later than 10 calendar days after an operation involving serious injury to any person or any loss of consciousness, or damage to property other than the aircraft unless the repair cost, or the fair market value in a total loss, does not exceed $500 | Rule text, eCFR API, Title 14 as amended through 2026-11-23, part 107 |
+| NTSB notification under 49 CFR 830.5 is a separate duty from 107.9 | FAA Aeronautical Information Manual 11-8-4: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap11_section_8.html |
+| LAANC gives near real-time authorization in controlled airspace at or below the UAS Facility Map altitude, through FAA-approved service suppliers | https://www.faa.gov/uas/getting_started/laanc and https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations |
+| FAA Advisory Circular 120-51E, Crew Resource Management Training, status Active, issued 2004-01-22 | https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/22879 |
+| A visual observer is optional under Part 107 ("If a visual observer is used"). Flight over people not taking part is barred unless they are under cover or a Subpart D category is met | 14 CFR 107.33, 107.39 |
+| Federal land: landing an aircraft on National Park Service, Fish and Wildlife Service or Forest Service land is prohibited without the agency's authorization. On refuges, 50 CFR 27.34 and 27.51 | AIM 7-5-6: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html, and 50 CFR part 27 (eCFR API, 2026-12-03) |
+| `sim_vehicle.py -l LAT,LON,ALT,HEADING` starts SITL at a custom location | `-l`, `--custom-location`, "set custom start location (lat,lon,alt,heading)" in https://github.com/ArduPilot/ardupilot/blob/master/Tools/autotest/sim_vehicle.py |
+| The Module 4 commands quoted in Lesson 1 (`survey_grid.py` options, `sitl_helpers.position_logger`, `sitl_helpers.fly_mission`, ports 5762 and 5763) | Checked against `module-4-flight-control-autonomy/code/` as it is in the repository today |
+| The logger column names (`alt_msl_m`, `fix_type`, `hdop`, `pos_age_s` and the others) | Checked against `module-2-sensing-payloads/code/payload_logger/payload_logger/csvlog.py` today |
+| ODM reads `geo.txt` from the base of the project folder: first line the coordinate system (for example `EPSG:4326`), then `image_name geo_x geo_y [geo_z]`, with x as longitude in the documentation's example | https://docs.opendronemap.org/geo/ |
+| ODM runs from Docker: `docker pull opendronemap/odm`, photos in a folder named `images` inside the project folder, `docker run -ti --rm -v PATH:/datasets opendronemap/odm --project-path /datasets PROJECT`, orthomosaic at `odm_orthophoto/odm_orthophoto.tif` | ODM repository README: https://github.com/OpenDroneMap/ODM |
+| Memory needed: 4 GB for 40 photos, 16 GB for 250 (RAM or RAM plus swap). Minimum 20 GB of disk | https://docs.opendronemap.org/installation/ |
+| WebODM starts with `./webodm.sh start` and listens on port 8000 by default | `webodm.sh` and `.env` in the WebODM repository |
+| The NASA Systems Engineering Handbook page exists at the cited address | https://www.nasa.gov/reference/systems-engineering-handbook/ (page opened. The flight readiness review text itself was not re-read here) |
 
-## FAA rules (Lessons 1 and 2, Build Session A)
+## Corrected
 
-| Claim | Where to check |
-| --- | --- |
-| 14 CFR 107.9 is titled "Safety event reporting" and requires a report to the FAA no later than 10 calendar days after an operation involving serious injury to any person or any loss of consciousness, or damage to property other than the small unmanned aircraft unless the cost of repair or the fair market value in a total loss is $500 or less. Wording from search summaries of mirrors of the rule | https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9 |
-| Reports are filed through FAA DroneZone, and the URL given for it | https://www.faa.gov/uas and the DroneZone site |
-| NTSB notification under 49 CFR part 830 is a separate duty from 107.9. The lessons do not teach it. Decide whether the FAA study plan covers it | https://www.ecfr.gov/current/title-49/subtitle-B/chapter-VIII/part-830 |
-| LAANC gives near real-time authorization in controlled airspace up to the altitude shown on the UAS Facility Map grid, through FAA-approved service suppliers. Requests above the grid altitude need further coordination through DroneZone and long lead times | https://www.faa.gov/uas/getting_started/laanc and https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations |
-| FAA Advisory Circular 120-51E, Crew Resource Management Training, is the current version | https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentid/22879 |
-| Under Part 107 a visual observer is optional. This module requires an observer for the survey flight as a protocol rule, for wildlife. Confirm the Part 107 wording on visual observers and on operations over people before the brief | 14 CFR 107.33, 107.39 |
+| What changed | Old | New | Source |
+| --- | --- | --- | --- |
+| How a 107.9 report is filed (Lesson 2) | "filed through FAA DroneZone" | Electronically starting from faa.gov/uas, or by phone to the FAA Regional Operations Center or the responsible Flight Standards office | AC 107-2A paragraph 4.4.1. DroneZone is not named there, and the DroneZone site could not be opened |
+| 107.9 property wording (Lesson 2) | "costs more than $500 to repair or replace" | no report if the repair cost or the market value is $500 or less | 14 CFR 107.9(b) |
+| NTSB duty (Lesson 2) | not mentioned | one sentence added | AIM 11-8-4 |
+| Grid altitude below the survey height (Lesson 1, tutor prompt 1) | "ask the FAA through DroneZone, well ahead" | file a further coordination request through the LAANC app, at least 72 hours and up to 90 days ahead. DroneZone is for airports without LAANC and has historically taken up to eight weeks | FAA Part 107 Airspace Authorizations page |
+| Federal land row (Lesson 1) | "have their own aircraft rules" | the AIM 7-5-6 and 50 CFR part 27 rules, stated | Those sources |
+| Stitching tool and install steps (Lesson 3, module README, tutor prompt 3, field report template, pipeline diagram) | WebODM, installed by cloning its repository, per docs.opendronemap.org | ODM run from Docker, with the exact folder layout and command. The OpenDroneMap installation page no longer gives WebODM steps. It points to paid installers or the ODM repository. WebODM's README says it is now a separate project that processes with a different engine, not ODM. WebODM is kept as an option, marked as unchecked | https://docs.opendronemap.org/installation/, ODM README, WebODM README |
+| WebODM repository address | github.com/OpenDroneMap/WebODM | github.com/WebODM/WebODM | The old raw-file address serves the new repository's files |
 
-## Massachusetts and other land rules (Lesson 1)
+## Still unverified
 
-| Claim | Where to check |
-| --- | --- |
-| 302 CMR 12.00 governs conduct on DCR property, and drone use there needs a special use permit. Secondary drone-law sites say this, disagree with each other on details, and one says the regulation does not name drones at all. DCR was reported to be redrafting the regulation in 2026 | https://www.mass.gov/regulations/302-CMR-12-parks-and-recreation and DCR directly |
-| 321 CMR 3.01 holds the rules for wildlife management areas. What it says about uncrewed aircraft was not found | https://www.mass.gov/info-details/wildlife-management-area-regulations and MassWildlife directly |
-| Town conservation land, land trusts and sanctuaries set their own rules | The town conservation commission or the trust |
-| Federal land units (national wildlife refuges, national parks, national forests) have their own aircraft rules. Stated generally from memory, with no rule cited | The unit's manager |
-| Nothing was looked up on Massachusetts privacy or trespass law as it applies to drones | A current Massachusetts source |
+### Wildlife papers (Lesson 1). Abstract-level summaries only
 
-## Batteries in the cold (Lesson 2)
+| Claim in the module | Why | What the lesson does about it |
+| --- | --- | --- |
+| Hodgson and Koh (2016) recommend a precautionary approach, following aviation rules, ethics approval where appropriate, launch and recovery away from animals, stopping if flights are disruptive, and full reporting. The list comes from press summaries, not the paper (https://doi.org/10.1016/j.cub.2016.04.001) | doi.org and the journal could not be opened | The lesson says the summary is abstract-level. No number in MR-3 or MR-10 comes from the paper. The biologist sets the limits in the signed protocol |
+| Mulero-Pázmány and others (2017): target-oriented flight patterns, larger aircraft and fuel engines drew the strongest reactions, and birds reacted more than other groups. Abstract only. Whether the paper gives a takeoff distance that agrees with the 100 m in MR-10 is unchecked. The abstract is also reported to say animals outside the breeding period and in large groups were more likely to react (https://doi.org/10.1371/journal.pone.0178448) | Journal and PubMed Central could not be opened | Same. The 100 m is a placeholder for the biologist |
+| Puttock and others (2015), about 25 m height for 1 cm imagery of a Eurasian beaver site | Journal could not be opened | The lesson tells you not to copy that height |
+| 2025 Bulgaria study: drone transects reliable for presence, lower detection than ground transects | mdpi.com could not be opened | Background only |
+| No published height or distance that is safe for beavers specifically was found | An absence of a search result, not a finding | Ask the biologist |
+| Whether any wildlife research permit, agency authorization or animal care review applies | Agency sites could not be opened | The protocol records the biologist's or agency's answer either way |
 
-| Claim | Where to check |
-| --- | --- |
-| Cold raises a lithium polymer pack's internal resistance, so voltage sags further under load and capacity delivered is lower. From vendor articles seen only as search summaries | https://www.dji.com/media-center/announcements/safety-tips-for-flying-in-cold-weather and https://hobbyking.com/blog/LiPoBatteryLowTemperaturePerformanceAnalysis |
-| The lesson's practical rules (keep packs warm in an insulated cooler, hover 30 to 60 seconds and watch voltage, expect less flight time, do not charge a cold pack) follow those summaries. The vendor figures (warm to about 25 degrees C, effects starting below about 15 degrees C, capacity loss of tens of percent) are **not** quoted in the lesson because they were not read at source and DJI's refer to its own smart batteries | Same pages, and your battery maker's datasheet |
-| The go or no-go sheet's pack limits (16.6 V or more, cells within 0.05 V) are the author's starting values, not from a source | Your Module 5 build record and battery datasheet |
+### Massachusetts and other land rules (Lesson 1)
 
-## Software (Lessons 1, 3 and 4)
+| Claim | Why | What the lesson does about it |
+| --- | --- | --- |
+| 302 CMR 12.00 governs conduct on DCR property, and drone use there needs a special use permit | mass.gov could not be opened. Secondary sites disagree | The row is marked not verified. The land manager's written permission must name the rule that applies. No written statement, no flight planning |
+| 321 CMR 3.01 holds the rules for wildlife management areas | Same | Same |
+| Town conservation land, land trusts and sanctuaries set their own rules | Varies by owner | Same |
+| National Park Service's own drone policy wording | nps.gov could not be opened | Federal land is treated as closed without written authorization |
+| Massachusetts privacy or trespass law as it applies to drones | Not looked up | The survey block stays over land whose owner gave written permission (Module 0 checklist) |
 
-| Claim | Where to check |
-| --- | --- |
-| `sim_vehicle.py -l LAT,LON,ALT,HEADING` starts SITL at a custom location | https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html and `sim_vehicle.py --help` |
-| The Module 4 commands quoted in Lesson 1 (`survey_grid.py` options, `sitl_helpers.position_logger`, `sitl_helpers.fly_mission`, ports 5762 and 5763) were copied from those scripts' docstrings on the day of writing. Module 4 was still being written | `module-4-flight-control-autonomy/code/` |
-| The logger column names used here (`time_utc`, `lat`, `lon`, `alt_m`, `filename`, and optional `alt_msl_m`, `fix_type`, `hdop`, `pos_age_s`) were read from Module 2's `csvlog.py` on the day of writing. Module 2 was still being written. Whether the logger or picamera2 writes a time into each photo's EXIF, and in which time zone, was not confirmed. The camera clock check depends on it | `module-2-sensing-payloads/code/payload_logger/` |
-| WebODM installs with Git and Docker: clone the repository, run `./webodm.sh start`, open http://localhost:8000 | https://docs.opendronemap.org/installation/ |
-| OpenDroneMap reads `geo.txt` from the project folder: first line the coordinate system (for example `EPSG:4326`), then `image_name geo_x geo_y [geo_z]` with x as longitude. Whether WebODM accepts `geo.txt` uploaded with the images in the same way was not confirmed | https://docs.opendronemap.org/geo/ and https://docs.webodm.net/references/geo-file-format |
-| How long a stitch of about 200 twelve-megapixel photos takes on a laptop, and how much memory it needs, is unknown. The lesson only says "a long time" | Run it once before Lesson 3 |
-| QGIS offers a copy of the coordinate under the pointer from the map's right-click menu, and has a measure tool. Menu names vary by version | https://docs.qgis.org/ |
-| `exiftool -gps:all= -overwrite_original FILE` removes GPS tags, and `exiftool -gps:all FILE` lists them. From memory. Video files carry location in other tags, which this does not remove | https://exiftool.org |
-| The GitHub page on removing sensitive data from history, and its URL | https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository |
-| `geotag.py` writes GPS tags that Pillow reads back correctly (tested). Whether WebODM and QGIS read them the same way was not tested | Open one tagged photo in each |
+### Other
 
-## Industry notes
-
-| Claim | Where to check |
-| --- | --- |
-| The NASA Systems Engineering Handbook describes readiness reviews including the flight readiness review. From memory. The URL was not checked | https://www.nasa.gov/reference/systems-engineering-handbook/ |
-| Pre-registration in ecology, as described by SORTEE. From a search summary | https://sortee.org/blog/2017/10/26/2017_ee_preregister_research/ |
-| Statements about what field teams, flight test organizations and mapping teams "usually" do are general descriptions with no single source | No one source |
+| Claim | Why | What the lesson does about it |
+| --- | --- | --- |
+| Whether the FAA's online 107.9 report form sits inside FAADroneZone | Login-only site, could not be opened | Lesson 2 gives the phone and Flight Standards routes from AC 107-2A as well |
+| Cold raises a lithium polymer pack's internal resistance, so voltage sags further under load. Practical rules (keep packs warm, hover 30 to 60 seconds and watch voltage, expect less flight time, do not charge a cold pack) | Vendor pages could not be opened | The rules are conservative, and the hover check measures the sag on your own pack before the aircraft leaves |
+| The go or no-go sheet's pack limits (16.6 V or more, cells within 0.05 V) | The author's starting values, not from a source | Read your own pack's voltages with the cell checker and compare with your Module 5 records |
+| Whether WebODM reads `geo.txt` uploaded with the photos | Its documentation site could not be opened | Lesson 3 uses ODM, whose `geo.txt` handling was read. The landmark offset check in step 4 catches a misplaced map with either tool |
+| How long a stitch of about 200 twelve-megapixel photos takes on a laptop | Not measured | Lesson 3 has you carry on with marking single photos while it runs. Run the synthetic or rehearsal set once before the session |
+| Whether the logger or picamera2 writes a time into each photo's EXIF, and in which time zone | Not confirmed in Module 2's code here | `geotag.py` matches each photo to its position by the `filename` column of the log, not by a time stored in the photo, so the pipeline does not depend on it |
+| QGIS: copy coordinate from the right-click menu, and the measure tool. Menu names vary by version | docs.qgis.org could not be opened | Lesson 3 tells you to check which order the copied coordinate uses |
+| `exiftool -gps:all= -overwrite_original FILE` removes GPS tags, and `exiftool -gps:all FILE` lists them. Video files carry location in other tags | exiftool.org could not be opened | Lesson 4 runs the listing command after cleaning, and the publication checklist requires that it prints nothing |
+| The GitHub page on removing sensitive data from history | docs.github.com could not be opened | The publication checklist is done before the first public push, so history rewriting is not relied on |
+| `geotag.py` writes GPS tags that Pillow reads back correctly (tested). Whether ODM and QGIS read them the same way was not tested | Needs the tools | Lesson 3 step 2 has you open one tagged photo and confirm the position, and step 4 measures the map offset |
+| Pre-registration in ecology, as described by SORTEE | sortee.org could not be opened | Industry note only |
+| Statements about what field teams, flight test organizations and mapping teams "usually" do | General descriptions with no single source | None needed |

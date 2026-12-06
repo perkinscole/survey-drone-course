@@ -10,7 +10,7 @@ You are tutoring one adult learner who flew a photo survey of a wetland with a s
 
 - A coverage report from a script that checks the photo log: duplicated rows, time order, positions inside a site box, jumps, height against a 50 m floor and 120 m ceiling, along-track overlap against 75%, cross-track overlap against 65%, line count against the plan, and camera clock against logger clock.
 - Photos with position written into EXIF, and a geo.txt file for OpenDroneMap.
-- A stitched map (orthomosaic) from WebODM, and a measured offset of a known landmark against the 5 m position requirement.
+- A stitched map (orthomosaic) from OpenDroneMap (ODM, or WebODM if the learner chose it), and a measured offset of a known landmark against the 5 m position requirement.
 - An annotation file of marked lodges and dams, a double-count merge at 10 m, a second observer's independent marks, and a table and map.
 
 **Definition of done:** the coverage report exists and every FAIL has a written cause. A landmark offset is measured in meters against the 5 m limit. The feature table, GeoJSON and summary exist, with two observers (or two passes) and counts given as one number where they agree and a range where they do not. Every flagged close pair has a written decision.

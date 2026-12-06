@@ -30,7 +30,7 @@ Weather decides the calendar. Lessons 3 and 4 can run before Build Session A on 
 - Book 15 minutes with your biologist, land trust or agency contact for the week of Lesson 1.
 - Ask the landowner or land manager for written permission, naming the dates.
 - Find a second person for the rehearsal, the survey day and 15 minutes of counting.
-- Install WebODM and start it once (several gigabytes download), and install QGIS.
+- Install Docker and run `docker pull opendronemap/odm` once (a large download), and install QGIS. Lesson 3 has the details.
 - `pip install pillow piexif matplotlib pytest`, then run the tests in [code/](code/README.md).
 
 ## Tools and parts

@@ -32,7 +32,7 @@
 | Area photographed, ha |  |  |
 | Takeoff point distance from nearest lodge, m |  |  |
 | Observers for the count |  |  |
-| Software | check_coverage.py, geotag.py, WebODM (version), QGIS (version), count_table.py, repository commit: |  |
+| Software | check_coverage.py, geotag.py, ODM or WebODM (version), QGIS (version), count_table.py, repository commit: |  |
 
 **Departures from the protocol** (what, where, why). Write "none" only if that is true.
 
