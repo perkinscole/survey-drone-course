@@ -21,7 +21,7 @@ You may not hold the certificate yet. The exam plan in [faa-study/](../faa-study
 | Lessons 1 to 4 | All of it | All of it. Every step is in SITL or on the ground with props off |
 | Build Session A (simulator) | All of it | All of it |
 | Build Session B, fault hunt | All of it | All of it |
-| Build Session B, first hover and tarp mission | Fly them | Do not fly. The two test cards go to the Module 5 flight session, to be flown before TC-05 |
+| Build Session B, first hover and tarp mission | Fly them | Do not fly. The two test cards go to the Module 5 flight session. M4-A is flown with TC-05 and M4-B after TC-10 has passed |
 
 Nothing in the module's definition of done needs a flight. If the gate is not met you finish the module and lose nothing but the calendar order.
 

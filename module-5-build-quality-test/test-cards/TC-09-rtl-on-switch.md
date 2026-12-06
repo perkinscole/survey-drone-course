@@ -6,7 +6,7 @@ Copy to `build-record/test-cards/` before writing on it. Everything above the li
 | --- | --- |
 | Card | TC-09 |
 | Type | Flight |
-| Mission requirements | MR-9, SAFETY.md flight check line 5 |
+| Mission requirements | MR-9, SAFETY.md flight check line 7 |
 | Props | On |
 
 ## Objective

@@ -53,7 +53,7 @@ For each row:
 | --- | --- | --- |
 | Pilot link lost | `param set SIM_RC_FAIL 1` | Mode change, message on the ground station |
 | GPS lost | `param set SIM_GPS1_ENABLE 0` | Position warnings, mode change, what the fence does |
-| Battery low | `param set SIM_BATT_VOLTAGE 13.9` (below your low threshold) | Battery failsafe message and action |
+| Battery low | `param set SIM_BATT_VOLTAGE 14.3` (below your 14.4 V low threshold, above the 14.0 V land-now level) | Battery failsafe message and action |
 | Wind over limit | `param set SIM_WIND_SPD 12` | Drift off the line, ground speed, whether it can hold position |
 | Fence breach | Switch to a manual mode and fly at the fence | Fence action, height and distance at which it acts |
 | Animal reacts (abort drill) | Say "abort" aloud, then command your stop-and-leave action | Seconds from the call until the aircraft is leaving the area |

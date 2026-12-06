@@ -84,4 +84,4 @@ Written from known addresses. Open each one. If it fails, search the FAA site fo
 ## Conflicts with shared course files, for the course builder
 
 - The course README schedules outdoor test flights in Module 4 (Weeks 7 to 8) and Module 5, and also schedules the exam "before Module 6". With study finishing in Week 8 and the test in Week 10, the certificate arrives after those flights. See the timing note in study-plan.md.
-- The SAFETY.md flight check does not name visibility and cloud clearance (107.51), a preflight inspection of the aircraft (107.15, 107.49), pilot fitness (107.17, 107.27), or the registration marking. See "What the flight check does not cover" in rules-for-this-mission.md.
+- The SAFETY.md flight check now names visibility and cloud clearance (107.51), a preflight inspection of the aircraft (107.15, 107.49), pilot fitness (107.17, 107.27) and the registration marking. It still does not name time of day or line of sight for the whole path. See "What the flight check does not cover" in rules-for-this-mission.md.

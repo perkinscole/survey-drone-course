@@ -14,7 +14,7 @@ again with the measured values.
 
 Example
   python3 weight_budget.py weight_budget_template.csv
-  python3 weight_budget.py ../../build-record/weight_budget.csv \
+  python3 weight_budget.py ../../build-record/parts/weight_budget.csv \
       --g-per-w 7.4 --max-thrust-g 1080
 """
 

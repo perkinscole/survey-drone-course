@@ -100,7 +100,7 @@ Two things go into the build record today: the autopilot port settings for the p
 On the Pixhawk 6C, ArduPilot's SERIAL2 is the TELEM2 connector. That is where W3 plugs in.
 
 4. Restart the autopilot (unplug USB, wait 5 seconds, plug in). Connect again and read both parameters back.
-5. Write both values, the firmware version shown by the ground station, and today's date in `build-record/autopilot-parameters.md`.
+5. Write both values, the firmware version shown by the ground station, and today's date in `build-record/parameters/autopilot-parameters.md`.
 
 ### Step 2: ten minutes of GPS at a fixed point (20 min)
 
@@ -126,7 +126,7 @@ To check the script by hand at about 42 degrees north: 0.00001 degrees of latitu
 
 ### Step 3: record it (5 min)
 
-In `build-record/sensor-baseline.md` write: date, place, sky view, satellites and HDOP at start and end, the three scatter numbers, and the barometer drift in meters over 10 minutes.
+In `build-record/test-cards/sensor-baseline.md` write: date, place, sky view, satellites and HDOP at start and end, the three scatter numbers, and the barometer drift in meters over 10 minutes.
 
 ### Definition of done
 

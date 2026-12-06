@@ -13,5 +13,5 @@
 <path d="M610,155 H760" stroke="#111" stroke-width="2" marker-end="url(#a)"/><text x="620" y="145" font-size="14">flight direction</text>
 <text x="20" y="300">overlap = 1 - spacing / footprint = 1 - 11.5 / 46 = 0.75 (MR-5 along the line)</text>
 <text x="20" y="325" font-size="14">One missed photo doubles the spacing to 23 m: overlap 0.50. The script calls anything under 0.60 a gap.</text>
-<text x="20" y="345" font-size="14">Between lines the same sum uses line spacing and the 81 m side: 1 - 28 / 81 = 0.65.</text>
+<text x="20" y="345" font-size="14">Between lines the same sum uses line spacing and the 82 m side: 1 - 28 / 82 = 0.66.</text>
 </svg>

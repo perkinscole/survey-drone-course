@@ -22,7 +22,7 @@ def test_cross_track():
 
 
 def test_gsd_matches_aircraft_md():
-    # AIRCRAFT.md: about 1.8 cm per pixel at 60 m, footprint about 81 m x 46 m.
+    # AIRCRAFT.md: about 1.8 cm per pixel at 60 m, footprint about 82 m x 46 m.
     gsd = geo.gsd_m(60.0, 1.4e-6, 4.74e-3)
     assert math.isclose(gsd, 0.0177, abs_tol=0.0001)
     assert math.isclose(geo.footprint_m(60.0, 4608, 1.4e-6, 4.74e-3), 81.7, abs_tol=0.1)

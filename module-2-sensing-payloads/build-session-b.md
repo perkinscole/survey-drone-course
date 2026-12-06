@@ -28,7 +28,7 @@ On survey morning the payload does not log. The biologist is waiting and the lig
 
 ![Fault map](diagrams/bsb-fault-map.svg)
 
-Keep a table in `build-record/payload-fault-hunt.md`:
+Keep a table in `build-record/test-cards/payload-fault-hunt.md`:
 
 | Fault | Predicted symptom | First evidence (exact log line or reading) | Measurement that pinned it | Minutes to find |
 | --- | --- | --- | --- | --- |
@@ -110,7 +110,7 @@ python tools/check_log.py RUN/photos.csv --photos RUN --line LAT_A,LON_A,LAT_B,L
 
 The overlap check judges the spacing as if you had flown at 60 m. Your walking height does not matter. The trigger distance is what is under test.
 
-8. Save the run folder and the script's output in `build-record/walk-test-1/`.
+8. Save the run folder and the script's output in `build-record/test-cards/walk-test-1/`.
 
 ### Definition of done
 

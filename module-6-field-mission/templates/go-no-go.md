@@ -43,11 +43,11 @@ One sheet per flight day. The observer reads each line and the pilot answers. Wr
 | Pack 1: pack voltage, lowest cell | 16.6 V or more, cells within 0.05 V | V, V |  |
 | Pack 2: pack voltage, lowest cell | 16.6 V or more, cells within 0.05 V | V, V |  |
 | Packs warm to the hand, no swelling or damage | SAFETY.md |  |  |
-| Failsafes set and ground-tested (radio loss, low battery, geofence) | SAFETY.md flight check 5 | date tested: |  |
+| Failsafes set (radio loss, low battery, geofence). Radio loss tested on the ground, props off. Low battery and geofence tested in the simulator | SAFETY.md flight check 7 | date tested: |  |
 | Ground station shows GPS lock and home position | 3D fix | satellites: |  |
 | Payload logger running and writing rows |  | rows seen: |  |
 | Crew brief read, each person said their stop rule back |  |  |  |
-| SAFETY.md flight check said aloud | All 8 lines |  |  |
+| SAFETY.md flight check said aloud | All 10 lines |  |  |
 
 The pack voltage and cell balance limits on this sheet are starting values. Replace them with the values in your Module 5 build record.
 

@@ -84,7 +84,7 @@ The rehearsal flight. Props on.
 5. **Fly the mission (6 min).** Switch to AUTO. Call each line as it starts ("line 2"). The observer calls the aircraft's position if you look down at the laptop.
 6. **The called stop.** When the observer calls "stop", command RTL at once and say "RTL" aloud. Let it land. This ends flight 1 whether or not the grid was finished.
 7. **Flight 2 if needed (6 min).** If the stop came before the last line, swap packs, repeat the go or no-go lines for battery and wind, and fly the full grid without a called stop.
-8. **Make safe and record (5 min).** Disarm, unplug, props off. Cell-check the used pack and write the voltages and percent remaining. Copy `flight.csv` and the photos off the Pi into a new dated folder and set it read-only. Fill in `build-record/flight-log.csv`, including the `reportable_event_107_9` column.
+8. **Make safe and record (5 min).** Disarm, unplug, props off. Cell-check the used pack and write the voltages and percent remaining. Copy the logger's run folder off the Pi (`~/survey-data/run_NNN/`, which holds `photos.csv` and the photos) into a new dated folder. In the copy, rename `photos.csv` to `flight.csv` and move the photos into a folder named `photos`, which is the layout the Module 6 scripts use. Set it read-only. Fill in `build-record/flight-log.csv`, including the `reportable_event_107_9` column.
 9. **Quick look (4 min).** On the laptop, in the field:
 
    ```

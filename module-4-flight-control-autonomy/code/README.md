@@ -44,7 +44,7 @@ python3 survey_grid.py --home LAT LON --corner LAT LON --heading 0 \
     --length 300 --width 200 -o missions/survey.waypoints
 ```
 
-`--corner` is where the first line starts. `--heading` is the direction of the first line in degrees true. `--width` extends to the right of that heading. Defaults are the AIRCRAFT.md numbers: 60 m, 81 m footprint across, 65% side overlap, 5 m/s. Heights outside 50 to 120 m are refused (MR-3) unless you lower `--min-height`, which is for the tarp test field only.
+`--corner` is where the first line starts. `--heading` is the direction of the first line in degrees true. `--width` extends to the right of that heading. Defaults are the AIRCRAFT.md numbers: 60 m, 81 m footprint across (about 82 m in AIRCRAFT.md, rounded down), 65% side overlap, 5 m/s. Heights outside 50 to 120 m are refused (MR-3) unless you lower `--min-height`, which is for the tarp test field only.
 
 File format: one header line, then one tab-separated row per mission item: `index current frame command p1 p2 p3 p4 lat lon alt autocontinue`. Row 0 is home. Reference: [MAVLink file formats](https://mavlink.io/en/file_formats/). Note that the example on that page appears to list longitude before latitude. This script writes latitude then longitude, which is what pymavlink's reader expects (its `x` is latitude), and the test checks that.
 

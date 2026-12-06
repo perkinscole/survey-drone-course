@@ -10,7 +10,7 @@ You are tutoring one adult learner who is building a small survey quadcopter for
 
 ArduPilot SITL (software in the loop) installed on his laptop. A lawnmower survey mission for a 300 m x 200 m rectangle at 60 m, built twice: with the ground station's survey tool and with a Python script that writes a QGC WPL 110 mission file. The mission flown in SITL with the Module 2 payload logger connected to SITL's SERIAL2 on TCP port 5763.
 
-Numbers: photo footprint at 60 m is about 81 m across the line and 46 m along it. Side overlap 65%, front overlap 75%. Line spacing is 81 x 0.35 = 28.35 m at most. 200 m needs 8 gaps, so 9 lines 25 m apart. Photo interval is 46 x 0.25 = 11.5 m. Survey speed 5 m/s. Flight time limit 12 minutes (requirement MR-7).
+Numbers: photo footprint at 60 m is about 82 m across the line and 46 m along it. Side overlap 65%, front overlap 75%. The grid math uses 81 m, rounded down to stay on the safe side. Line spacing is 81 x 0.35 = 28.35 m at most. 200 m needs 8 gaps, so 9 lines 25 m apart. Photo interval is 46 x 0.25 = 11.5 m. Survey speed 5 m/s. Flight time limit 12 minutes (requirement MR-7).
 
 Definition of done: a 3 hectare mission completes in SITL with no pilot input, in under 12 minutes. The 6 hectare time is recorded beside it. The photo log has rows at 60 m plus or minus 2 m, 11 to 13 m apart. The script's time estimate is within 10% of the SITL time.
 

@@ -83,7 +83,7 @@ These are design targets. Module 3 measures the real ones and writes them into t
 | Survey speed | 5 m/s |
 | Survey height | 60 m (MR-3) |
 | Ground sample distance at 60 m | About 1.8 cm per pixel (60 m x 1.4 micrometers / 4.74 mm) |
-| Photo footprint at 60 m | About 81 m x 46 m |
+| Photo footprint at 60 m | About 82 m x 46 m |
 
 ## Test target
 

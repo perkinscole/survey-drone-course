@@ -14,7 +14,7 @@
   <line x1="282" y1="395" x2="282" y2="360" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
   <line x1="424" y1="360" x2="424" y2="395" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
   <line x1="80" y1="360" x2="485" y2="360" stroke="#111" stroke-width="1"/>
-  <text x="180" y="380" text-anchor="middle" font-size="14" fill="#111">footprint across = 81 m</text>
+  <text x="180" y="380" text-anchor="middle" font-size="14" fill="#111">footprint across, planned as 81 m</text>
   <line x1="282" y1="420" x2="424" y2="420" stroke="#111" stroke-width="2"/>
   <line x1="282" y1="412" x2="282" y2="428" stroke="#111" stroke-width="2"/>
   <line x1="424" y1="412" x2="424" y2="428" stroke="#111" stroke-width="2"/>
@@ -30,6 +30,6 @@
   <text x="650" y="272" text-anchor="start" font-size="14" fill="#111">46 x (1 - 0.75)</text>
   <text x="650" y="294" text-anchor="start" font-size="14" fill="#111">= 11.5 m per photo</text>
   <text x="650" y="316" text-anchor="start" font-size="14" fill="#111">= 2.3 s at 5 m/s</text>
-  <text x="20" y="480" text-anchor="start" font-size="14" fill="#111">The long side of the photo (81 m) lies across the flight line. Module 2 mounted the camera that way.</text>
+  <text x="20" y="480" text-anchor="start" font-size="14" fill="#111">The long side of the photo (about 82 m, planned as 81 m) lies across the flight line. Module 2 mounted the camera that way.</text>
   <text x="20" y="502" text-anchor="start" font-size="14" fill="#111">Width 200 m / 28.35 m = 7.05, so 8 gaps are needed: 9 lines, 25 m apart.</text>
 </svg>

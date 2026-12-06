@@ -55,6 +55,6 @@ Treat each of these as unverified until you have opened the page named.
 
 | Item | File | Note |
 | --- | --- | --- |
-| Footprint "about 81 m x 46 m" | AIRCRAFT.md | The arithmetic gives 81.7 m by 45.9 m, so "about 82 m x 46 m" is the closer rounding. Harmless |
+| Footprint was "about 81 m x 46 m" | AIRCRAFT.md | The arithmetic gives 81.7 m by 45.9 m. AIRCRAFT.md now says "about 82 m x 46 m". Closed |
 | MR-6 "position error 5 m or smaller" | MISSION.md | Does not say whether it means the camera's position or the picture's center on the ground. Module 2 takes it as the camera's position. At 60 m, 5 degrees of tilt moves the picture center about 5 m |
 | MR-5 with the stated GSD | MISSION.md | 75% forward overlap needs a photo about every 2.2 s at 5 m/s. Whether the Pi 4 can save full resolution photos that fast is measured in Build Session A, not known |

@@ -89,7 +89,7 @@ If it is more than 5% out, check the 2.00 m first, then whether the camera was s
 
 ### Step 1: the mission camera sheet (15 min)
 
-Create `build-record/camera-sheet.md`. Work each line by hand, with units, from the numbers in AIRCRAFT.md and MISSION.md.
+Create `build-record/mission/camera-sheet.md`. Work each line by hand, with units, from the numbers in AIRCRAFT.md and MISSION.md.
 
 | Line | Work out |
 | --- | --- |
@@ -116,7 +116,7 @@ LEARNER=1 python -m pytest tests/test_learner_exercises.py -k exposure_limit
 
 ### Step 3: the payload decision (15 min)
 
-MISSION.md chose a visual camera. Your job is to show why in a form a reviewer can check. Copy this table into `build-record/payload-trade.md` and fill in the last column from your camera sheet and the mission requirements.
+MISSION.md chose a visual camera. Your job is to show why in a form a reviewer can check. Copy this table into `build-record/mission/payload-trade.md` and fill in the last column from your camera sheet and the mission requirements.
 
 | Question | Visual camera (Camera Module 3) | Thermal camera, 160 x 120 | Thermal camera, 640 x 512 | What this mission needs |
 | --- | --- | --- | --- | --- |

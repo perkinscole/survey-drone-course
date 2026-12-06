@@ -6,7 +6,7 @@ Copy to `build-record/test-cards/` before writing on it. Everything above the li
 | --- | --- |
 | Card | TC-03 |
 | Type | Ground |
-| Mission requirements | MR-9, MR-11, SAFETY.md flight check line 5 |
+| Mission requirements | MR-9, MR-11, SAFETY.md flight check line 7 |
 | Props | Off |
 
 ## Objective
@@ -38,7 +38,7 @@ Does each failsafe do what its setting says, shown on the ground with props off,
 4. Switch the transmitter on. Confirm the link returns. Confirm the aircraft is still disarmed.
 5. RTL switch: disarmed, move the RTL switch. Read the mode on the ground station. Move it back.
 6. Mode switch: step through every position. Read each mode.
-7. Battery failsafe values: confirm by arithmetic that the low settings land the aircraft with 30% left (MR-7): `BATT_LOW_MAH` should be 1500 or more for a 5000 mAh pack, and `BATT_LOW_VOLT` should be at or above 14.0 V. Write your values and reasoning.
+7. Battery failsafe values: confirm by arithmetic that the low settings land the aircraft with 30% left (MR-7): `BATT_LOW_MAH` should be 1500 or more for a 5000 mAh pack, and `BATT_LOW_VOLT` should be at or above 14.4 V (AIRCRAFT.md), with `BATT_CRT_VOLT` at 14.0 V. Write your values and reasoning.
 8. Ground station link loss: disconnect the telemetry radio at the laptop for 10 seconds. Note what the aircraft does (per your Module 4 setting) and reconnect.
 
 ## Expected result (written before the test)

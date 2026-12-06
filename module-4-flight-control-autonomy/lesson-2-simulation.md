@@ -37,7 +37,7 @@ A **survey grid** is a mission whose waypoints are the ends of parallel lines, f
 - **Line spacing** is how far apart the lines are. Neighboring photo strips must share 65% of their width (MR-5 side overlap) so the stitching software can match them. So spacing = footprint across the line x (1 - 0.65).
 - **Photo interval** is how far the aircraft flies between photos. Photos must share 75% along the line (MR-5). So interval = footprint along the line x (1 - 0.75).
 
-The footprint is the patch of ground one photo covers: about 81 m x 46 m from 60 m (AIRCRAFT.md). Module 2 mounted the camera with the 81 m side across the flight line. That choice matters. Turned the other way the spacing would be 16 m instead of 28 m and the mission would take nearly twice as long.
+The footprint is the patch of ground one photo covers: about 82 m x 46 m from 60 m (AIRCRAFT.md). Module 2 mounted the camera with the 82 m side across the flight line. The grid math in this module uses 81 m, rounded down, so side overlap never falls under 65%. That choice of mounting matters. Turned the other way the spacing would be 16 m instead of 28 m and the mission would take nearly twice as long.
 
 Missions are saved in a plain text format, headed `QGC WPL 110`, one tab-separated row per command. Both ground stations and ArduPilot's tools read it. You will write one from Python.
 

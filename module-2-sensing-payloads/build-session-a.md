@@ -31,7 +31,7 @@ A camera that is sharp on the bench is not yet a camera that is sharp on the air
 3. Fix the camera with foam tape so the lens points straight out of the plate's lower face and the **long side of the camera board runs across the aircraft**, left to right. The short side of the image then lies along the flight direction, which is what `ALONG_TRACK_PX` in `config.py` assumes.
 4. Fix the BEC to the plate. It must be fully covered in heat shrink from Module 1.
 5. Route W4 in a gentle curve with no sharp fold.
-6. Weigh the loaded plate. Write the weight in grams in `build-record/payload-weight.md`.
+6. Weigh the loaded plate. Write the weight in grams in `build-record/parts/payload-weight.md`.
 7. Tie the plate under the frame with zip ties so the camera looks down past the landing gear, lens clear. This is temporary. Module 3 replaces the plate with the pod.
 8. Add the plate, the camera direction and W4's route to your drawing.
 
@@ -51,7 +51,7 @@ python3 tools/still.py -o /tmp/load.jpg --exposure-us 2000 --count 30 --interval
 
 5. Afterwards run `vcgencmd get_throttled`. The answer you want is `throttled=0x0`. Any other value means the Pi has seen low voltage or has slowed itself down since it started.
 
-Raspberry Pi specifies a 5.1 V, 3 A supply for the Pi 4, and its low-voltage warning trips at about 4.63 V. The BEC is a 5 V, 3.2 A part, so your margin is the wiring. Write idle volts, loaded volts and the `get_throttled` answer in `build-record/payload-power.md`.
+Raspberry Pi specifies a 5.1 V, 3 A supply for the Pi 4, and its low-voltage warning trips at about 4.63 V. The BEC is a 5 V, 3.2 A part, so your margin is the wiring. Write idle volts, loaded volts and the `get_throttled` answer in `build-record/test-cards/payload-power.md`.
 
 ### Step 3: lock the focus (14 min)
 

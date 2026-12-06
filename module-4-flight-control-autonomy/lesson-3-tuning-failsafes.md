@@ -2,7 +2,7 @@
 
 **Goal.** You know what tuning changes and when to leave it alone, and the aircraft has four failsafes configured, each one triggered in SITL with its behavior written down, and the radio failsafe proven on the real aircraft on the ground.
 
-**Serves.** MR-3 (never above 120 m), MR-7 (land with 30% left), MR-9 (aircraft in sight and under control), MR-10 (leave on command). SAFETY.md flight check line 5.
+**Serves.** MR-3 (never above 120 m), MR-7 (land with 30% left), MR-9 (aircraft in sight and under control), MR-10 (leave on command). SAFETY.md flight check line 7.
 
 **You need**
 

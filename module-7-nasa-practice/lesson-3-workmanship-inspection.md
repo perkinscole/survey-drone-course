@@ -80,7 +80,7 @@ The acceptance number is not in this lesson. The standard has a table of minimum
 
 A formal inspection of **W3**, the MAVLink cable from Pixhawk TELEM2 to the Pi header. W2 and W8 follow in Build Session 3A.
 
-1. Copy `templates/harness-inspection-findings.md` to `build-record/inspection/harness-inspection-YYYY-MM-DD.md`. Fill the inspection record table.
+1. Copy `templates/harness-inspection-findings.md` to `build-record/inspections/harness-inspection-YYYY-MM-DD.md`. Fill the inspection record table.
 2. **Write the scope statement** (5 min) in your own words: what is outside the standard's coverage, which criteria you are borrowing, which you are not.
 3. **Fill the criteria table** (10 min). For each of C1 to C9, find the matching requirement in the standard, write its clause or table number, and paraphrase it in one line. Quote no more than a short phrase. Places to start looking: the chapter on crimping for C1 to C4, the chapter on forming wires into cables and harnesses for C6 and C7 (it has a table of tie spacing), and the pictorial reference's crimp and cable sections for photos. If you cannot find a clause for a criterion, write "not found" and do not use that criterion.
 4. **Remove W3 from the aircraft** (2 min). Battery is already out. Unplug both ends by the housings. Note the routing first with a photo, so it goes back the same way.

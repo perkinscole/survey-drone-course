@@ -12,7 +12,7 @@
 <text x="660.0" y="128" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Raspberry Pi 4</text>
 <text x="660.0" y="146" text-anchor="middle" font-size="14" fill="#111"></text>
 <text x="660.0" y="164" text-anchor="middle" font-size="14" fill="#111">GPIO header</text>
-<text x="660.0" y="182" text-anchor="middle" font-size="14" fill="#111">pins 6, 8, 10</text>
+<text x="660.0" y="182" text-anchor="middle" font-size="14" fill="#111">pins 8, 10, 14</text>
 <polyline points="330,130 560,130" fill="none" stroke="#222" stroke-width="2"/>
 <polyline points="330,150 560,150" fill="none" stroke="#222" stroke-width="2"/>
 <polyline points="330,170 560,170" fill="none" stroke="#222" stroke-width="2"/>

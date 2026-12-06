@@ -12,6 +12,8 @@ The rule from the course: no wire or fastener goes in without appearing on a dra
 | `test-cards/` | One card per test, written before the test: purpose, setup, expected result, pass limit. The result is added after | Module 1 |
 | `photos/` | Photos named in each module's PHOTOS-NEEDED.md | Module 0 |
 | `mission/` | Requirements worksheet, contact notes, written site permission, airspace checks | Module 0 |
+| `parameters/` | Saved autopilot parameter files and notes on what was set. The module creates the folder | Module 2 |
+| `verification/`, `reviews/` | Stretch module only: requirements, verification matrix, failure analysis, review records. The module creates the folders | Module 7 |
 | `flight-log.csv` | One row every time a battery powers the motors or the aircraft leaves the ground | Module 3 or 4 |
 
 File names: `YYYY-MM-DD-short-name`, for example `2027-01-14-w2-continuity.md`. Drawings add a revision letter: `harness-schematic-revA.svg`.

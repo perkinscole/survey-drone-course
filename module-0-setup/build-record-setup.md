@@ -22,6 +22,8 @@ build-record/
 
 Each empty folder holds a file called `.gitkeep`. It is there only so that version control keeps the empty folder. Leave it.
 
+Later modules add three more folders when they first need them: `parameters/` (Modules 2 and 4), and `verification/` and `reviews/` (Module 7).
+
 `mission/` is in addition to the folders the course README names. MR-11 requires "written site permission in the build record", and this is where it goes.
 
 ## What each folder is for
@@ -56,7 +58,7 @@ Each empty folder holds a file called `.gitkeep`. It is there only so that versi
 | `site_name`, `site_lat`, `site_lon` | Where. For bench rows write `bench` and leave the coordinates empty |
 | `site_permission_ref` | File name of the written permission in `mission/` (MR-11) |
 | `airspace_class` | G, E, D, C or B at the site |
-| `airspace_check_source` | The FAA-approved app used today (SAFETY.md flight check item 2) |
+| `airspace_check_source` | The FAA-approved app used today (SAFETY.md flight check item 4) |
 | `airspace_authorization_ref` | LAANC or DroneZone reference number, or `none needed` |
 | `remote_pilot_in_command` | Initials of the certificated pilot responsible for the flight |
 | `visual_observer` | Initials, or `none` |

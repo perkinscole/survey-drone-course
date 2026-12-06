@@ -35,9 +35,9 @@ A **survey protocol** is one page that fixes, before any data exists, what you w
 9. **Data handling.** Where raw files go, who sees exact locations.
 10. **Permissions.** Landowner, airspace, and anything the agency adds.
 
-The transect numbers follow from the camera. At 60 m one photo covers about 81 m across and 46 m along the line (AIRCRAFT.md).
+The transect numbers follow from the camera. At 60 m one photo covers about 82 m across and 46 m along the line (AIRCRAFT.md).
 
-- Line spacing = 81 m x (1 - 0.65) = about 28 m.
+- Line spacing = 82 m x (1 - 0.65) = 28.7 m at most. Plan on 28 m.
 - Photo spacing = 46 m x (1 - 0.75) = 11.5 m.
 
 ![Transect layout](diagrams/l1-transect-layout.svg)
@@ -99,7 +99,7 @@ You plan the **rehearsal flight** first: a small box over the 2 m tarp at your M
 
 Now the real site.
 
-1. **Mark what must be avoided (5 min).** On the site map, mark every lodge already known to your contact. Draw a 100 m circle around each (MR-10). Mark roads, paths, houses and parking. Flight lines must not pass over places where people will be (SAFETY.md flight check line 6).
+1. **Mark what must be avoided (5 min).** On the site map, mark every lodge already known to your contact. Draw a 100 m circle around each (MR-10). Mark roads, paths, houses and parking. Flight lines must not pass over places where people will be (SAFETY.md flight check line 8).
 2. **Place the takeoff point (3 min).** Outside every 100 m circle, on ground you have permission to stand on, with a clear view of the whole box. If no such point exists, the site does not work with MR-10 as written. Take that to the biologist. Do not move the circle yourself.
 3. **Generate and simulate (12 min).** Repeat the bench demo with the real site's five numbers and its coordinates in `-l`. Save `site.waypoints` and `site_sim.csv` into `build-record/mission/`. If the box is larger than 3 hectares (MR-4), split it into two missions with two batteries.
 4. **Read three numbers off the SITL run (3 min).** Total flight time from `fly_mission`, number of lines, lowest overlap from `check_coverage.py`. Write them on the go or no-go sheet as "expected".

@@ -24,7 +24,7 @@ One page. Written before the flight, signed by the biologist contact, not change
 | --- | --- | --- |
 | Direction of lines, degrees true |  | site shape and wind |
 | Number of lines |  | SITL run |
-| Line spacing, m | 28 | 81 m x (1 - 0.65), MR-5 |
+| Line spacing, m | 28 | 82 m x (1 - 0.65), rounded down, MR-5 |
 | Photo spacing, m | 11.5 | 46 m x (1 - 0.75), MR-5 |
 | Flights and batteries needed |  | SITL flight time, MR-7 |
 

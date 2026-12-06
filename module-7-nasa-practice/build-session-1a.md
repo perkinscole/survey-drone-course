@@ -36,7 +36,7 @@ Two weeks before a client demo, a small team's matrix shows six open rows. They 
 
 Method: analysis, from a real photo log.
 
-1. Write the success number first. The along-track footprint at 60 m is 46 m (AIRCRAFT.md gives 81 m x 46 m, and the Module 2 camera mount puts the short side along the line). 75% overlap means the next photo is taken no more than 25% of 46 m later: **11.5 m or less between photos**.
+1. Write the success number first. The along-track footprint at 60 m is 46 m (AIRCRAFT.md gives about 82 m x 46 m, and the Module 2 camera mount puts the short side along the line). 75% overlap means the next photo is taken no more than 25% of 46 m later: **11.5 m or less between photos**.
 2. Predict the largest spacing in your log. Write it down.
 3. Run the spacing summary on one photo log, giving the same file twice:
 

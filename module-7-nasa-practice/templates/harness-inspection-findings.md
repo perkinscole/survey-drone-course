@@ -1,6 +1,6 @@
 # Harness inspection findings
 
-Copy this file to `build-record/inspection/harness-inspection-YYYY-MM-DD.md` and fill it in at the bench.
+Copy this file to `build-record/inspections/harness-inspection-YYYY-MM-DD.md` and fill it in at the bench.
 
 ## Inspection record
 

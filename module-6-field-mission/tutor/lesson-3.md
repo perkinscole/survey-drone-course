@@ -15,7 +15,7 @@ You are tutoring one adult learner who flew a photo survey of a wetland with a s
 
 **Definition of done:** the coverage report exists and every FAIL has a written cause. A landmark offset is measured in meters against the 5 m limit. The feature table, GeoJSON and summary exist, with two observers (or two passes) and counts given as one number where they agree and a range where they do not. Every flagged close pair has a written decision.
 
-Numbers you may refer to: photo footprint at 60 m is about 46 m along the line and 81 m across. Photo spacing 11.5 m, line spacing 28 m, speed 5 m/s. Merge distance 10 m, which is twice the 5 m position error allowed.
+Numbers you may refer to: photo footprint at 60 m is about 46 m along the line and 82 m across. Photo spacing 11.5 m, line spacing 28 m, speed 5 m/s. Merge distance 10 m, which is twice the 5 m position error allowed.
 
 ## The predict step
 

@@ -10,7 +10,16 @@ This repository was built from the course spec "Building Machines That Sense, De
 2. Read [AIRCRAFT.md](AIRCRAFT.md). It defines the aircraft, the names of its parts and wires, and the numbers the lessons use.
 3. Approve [PARTS.md](PARTS.md) before you order anything.
 4. Read [SAFETY.md](SAFETY.md). Every lesson with power or flight starts with its short check.
-5. Do [Module 0](module-0-setup/README.md).
+5. Read [VERIFY-FIRST.md](VERIFY-FIRST.md). It lists what to confirm before you order, wire, power up and fly.
+6. Do [Module 0](module-0-setup/README.md).
+
+## Before you trust this course
+
+The writers of this course could not open official FAA, NASA, ArduPilot or manufacturer web pages. They worked from web search summaries, source files on GitHub and memory. So rules, parameter names, prices and pinouts in the lessons may be wrong or out of date.
+
+- Each module has a `TO-VERIFY.md` that lists what was not checked and where to check it. [faa-study/](faa-study/TO-VERIFY.md) has one too. [PARTS.md](PARTS.md) says the same about every price.
+- [VERIFY-FIRST.md](VERIFY-FIRST.md) is the short list: the items that could damage parts, break a rule, hurt someone or waste money, in the order you meet them.
+- **Confirm every pinout on the manufacturer's own page before you connect anything.** A wrong pinout destroys parts.
 
 ## Schedule
 
@@ -20,14 +29,14 @@ Three sessions a week, 90 minutes each. At least 60 minutes of each session is a
 | --- | --- | --- |
 | 0 | [0. Diagnostic, bench and mission](module-0-setup/README.md) | Gap map, working bench, mission requirements |
 | 1 to 2 | [1. Electricity and aerospace wiring](module-1-electricity-wiring/README.md) | Power distribution and wiring harness, built from your own drawing |
-| 3 to 4 | [2. Sensing and payloads](module-2-sensing-payloads/README.md) | Payload pod that logs position-stamped survey data |
-| 5 to 6 | [3. Propulsion and airframe](module-3-propulsion-airframe/README.md) | Airframe and propulsion, proven on a thrust stand and a load test |
+| 3 to 4 | [2. Sensing and payloads](module-2-sensing-payloads/README.md) | Payload (Pi, camera and logger) that logs position-stamped survey data, on a temporary plate |
+| 5 to 6 | [3. Propulsion and airframe](module-3-propulsion-airframe/README.md) | Airframe, propulsion and payload pod, proven on a thrust stand and a load test |
 | 7 to 8 | [4. Flight control and autonomy](module-4-flight-control-autonomy/README.md) | Autonomous survey mission in simulation, then short test flights |
 | 9 to 10 | [5. Build quality and test](module-5-build-quality-test/README.md) | Inspection-ready aircraft, build record, one improvement study |
 | 11 to 12 | [6. Field mission and telling](module-6-field-mission/README.md) | The survey flown, data processed, field report, three videos |
 | 13 to 16 | [7. Stretch: NASA practice](module-7-nasa-practice/README.md) | Verification package, payload software on F Prime |
 
-Each two-week module runs in this order: Lesson 1, Lesson 2, Build Session A, Lesson 3, Lesson 4, Build Session B. One build session in each module is a fault hunt.
+Each two-week module runs in this order: Lesson 1, Lesson 2, Build Session A, Lesson 3, Lesson 4, Build Session B. One build session in each module is a fault hunt. Module 0 is one setup session plus homework. Module 7 runs four weeks, and each week is one lesson followed by two build sessions.
 
 Study for the FAA remote pilot exam runs alongside Modules 1 to 4. The plan is in [faa-study/](faa-study/README.md). Take the exam before Module 6.
 
@@ -37,11 +46,15 @@ The first outdoor flights are in Modules 4 and 5. They need the certificate too.
 
 - [PROGRESS.md](PROGRESS.md): one row per session. Fill it in at the end of each session.
 - [BUILD_LOG.md](BUILD_LOG.md): one line and one photo per lesson. What broke and what fixed it.
-- `build-record/`: your drawings, inspection sign-offs, test cards and flight log. Module 0 creates it.
+- [build-record/](build-record/README.md): your drawings, inspection sign-offs, test cards and flight log. Module 0 sets it up.
 
 ## How a lesson is laid out
 
 Every lesson has the same seven parts: On the job, Concept, Bench demo, Build task, Predict and explain, Industry note, Log entry. Each lesson has a tutor prompt in its module's `tutor/` folder. Paste it into an AI assistant to run the Predict and explain step and to review photos of your wiring.
+
+## If you maintain this course
+
+[AUTHORING.md](AUTHORING.md) holds the rules for writing or revising a module. When a lesson and [AIRCRAFT.md](AIRCRAFT.md) disagree, AIRCRAFT.md wins and the lesson gets fixed.
 
 ## Limits
 

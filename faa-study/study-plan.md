@@ -194,7 +194,7 @@ Runs with the Module 4 failsafe work.
 
 **Do (50 min)**
 
-- Write your emergency card: one line each for lost radio link, low battery, flyaway, a crewed aircraft approaching low, a person walking under the flight path, an animal reacting, and a battery fire after a crash. For each: what the aircraft does by itself (the failsafe you set in Module 4) and what you do. This becomes item 8 of the flight check in [SAFETY.md](../SAFETY.md), said aloud.
+- Write your emergency card: one line each for lost radio link, low battery, flyaway, a crewed aircraft approaching low, a person walking under the flight path, an animal reacting, and a battery fire after a crash. For each: what the aircraft does by itself (the failsafe you set in Module 4) and what you do. This becomes item 10 of the flight check in [SAFETY.md](../SAFETY.md), said aloud.
 - Lithium battery fires are an ACS emergency topic. Compare the Study Guide's advice with the battery procedure in SAFETY.md and note anything SAFETY.md lacks.
 - Write the briefing you would give a visual observer in under one minute: their job, the words they use, what they do if they lose sight of the aircraft.
 - Write the rule on alcohol in 107.27 in your own words, with its numbers.

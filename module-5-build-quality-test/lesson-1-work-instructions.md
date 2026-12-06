@@ -51,7 +51,7 @@ You write a work instruction and prove it on a practice wire before it touches t
 ![Parts of a work instruction](diagrams/l1-demo-1-work-instruction.svg)
 
 1. Copy [templates/work-instruction.md](templates/work-instruction.md) to `build-record/inspections/YYYY-MM-DD-wi-001-w2-crimp.md`.
-2. Title it "Re-terminate W2 at the BEC input". If your W2 has no crimp there (for example the BEC came with soldered leads), choose the crimped W2 joint nearest the fuse and change the title.
+2. Title it "Re-terminate W2 at the BEC input". If your W2 has no crimp there (Module 1 solders the BEC leads and crimps the 0.1 inch contacts at plug P-PI on the Pi end), choose a crimped W2 contact at P-PI and change the title.
 3. Fill in the reference line with the revision letter of your wire list and harness drawing.
 4. Take the wire gauge, color, contact type and pin names from your wire list. Write them into the instruction. Do not write them from memory.
 5. Write the steps. One action per step. Each step that can have a number gets one: strip length in millimeters (measure the contact's conductor barrel and write that), tool die or setting, heat shrink length.

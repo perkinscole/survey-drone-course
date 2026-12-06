@@ -104,7 +104,7 @@ The logger writes this difference into every row as `clock_offset_s`. It is your
 
 ![Footprints and trigger distance](diagrams/l4-build-trigger-spacing.svg)
 
-On paper, in `build-record/camera-sheet.md` under your Lesson 2 lines:
+On paper, in `build-record/mission/camera-sheet.md` under your Lesson 2 lines:
 
 | Line | Work out |
 | --- | --- |

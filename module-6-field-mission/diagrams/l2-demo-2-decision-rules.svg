@@ -12,7 +12,7 @@
 <text x="30" y="240">GPS warning or position drifting</text><text x="450" y="240">Take manual control, fly back, land</text>
 <text x="30" y="285">Telemetry lost, radio control still good</text><text x="450" y="285">Watch the aircraft. RTL if not back in 30 s</text>
 <text x="30" y="330">Radio control lost</text><text x="450" y="330">Failsafe flies RTL. Hands on sticks, call it out</text>
-<text x="30" y="375">Battery at land-now level (14.0 V)</text><text x="450" y="375">RTL now, whatever line you are on</text>
+<text x="30" y="375">Battery at return level (14.4 V)</text><text x="450" y="375">RTL now, whatever line you are on</text>
 <text x="30" y="420">Aircraft out of sight</text><text x="450" y="420">RTL. Observer keeps calling its position</text>
 </g>
 <g stroke="#111" stroke-width="1.5" fill="none">

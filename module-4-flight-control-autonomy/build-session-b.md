@@ -57,7 +57,7 @@ You are working alone, so a script picks the fault.
 
 ### Part 2: first flights (30 min). Only if the gate is met
 
-**Gate.** All four must be true today: FAA remote pilot certificate held, aircraft registered and marked, Remote ID module serial number on the registration and broadcasting, written permission for this field. If any one is missing, stop here. Write "waiting on legal gate" and the planned date on cards M4-A and M4-B and put them with the Module 5 test cards, to be flown before TC-05. Use the 30 minutes to re-run both cards in SITL and tighten their expected numbers. You have completed this session.
+**Gate.** All four must be true today: FAA remote pilot certificate held, aircraft registered and marked, Remote ID module serial number on the registration and broadcasting, written permission for this field. If any one is missing, stop here. Write "waiting on legal gate" and the planned date on cards M4-A and M4-B and put them with the Module 5 test cards. Module 5 owns the order: M4-A is flown with TC-05, which is the same first hover, and M4-B waits until TC-10 has passed. Use the 30 minutes to re-run both cards in SITL and tighten their expected numbers. You have completed this session.
 
 The field is open ground away from wildlife. It is not the survey site.
 

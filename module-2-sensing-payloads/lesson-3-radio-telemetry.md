@@ -47,7 +47,7 @@ An aircraft can do it faster. It climbs above the trees, turns slowly through a 
 
 ![Radios on the aircraft](diagrams/l3-bench-radio-links.svg)
 
-Copy this table into `build-record/radio-inventory.md` and fill in the empty columns. Work out each wavelength yourself.
+Copy this table into `build-record/parts/radio-inventory.md` and fill in the empty columns. Work out each wavelength yourself.
 
 | Radio | Wire | Frequency | Wavelength | Sends, receives or both | Antenna type and where it is now |
 | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ Copy this table into `build-record/radio-inventory.md` and fill in the empty col
 | 16 m | | | | | |
 | 32 m | | | | | |
 
-Save the table as `build-record/sik-range-table.md`.
+Save the table as `build-record/test-cards/sik-range-table.md`.
 
 ## 4. Build task (35 min)
 
@@ -124,7 +124,7 @@ If the satellite count drops by more than 2 or `remnoise` rises by more than 10,
 
 ### Step 3: what a tag receiver would cost this aircraft (5 min)
 
-In `build-record/payload-trade.md`, under the thermal table from Lesson 2, add a short section "Tag receiver". Answer from today's numbers:
+In `build-record/mission/payload-trade.md`, under the thermal table from Lesson 2, add a short section "Tag receiver". Answer from today's numbers:
 
 1. Rod length for a 216 MHz antenna (half a wavelength), against the 500 mm frame.
 2. Which of today's readings tells you how noisy this aircraft is for a receiver, and what it was.

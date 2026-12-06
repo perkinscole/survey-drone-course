@@ -15,7 +15,7 @@
 <text x="712" y="200">28 m</text><text x="712" y="218" font-size="14">between</text><text x="712" y="235" font-size="14">lines</text>
 <rect x="330" y="111" width="69" height="122" fill="#f6c36a" fill-opacity="0.45" stroke="#b85c00" stroke-width="2"/>
 <rect x="347" y="111" width="69" height="122" fill="none" stroke="#b85c00" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="330" y="252" fill="#7a3d00" font-size="14">one photo: 46 m along, 81 m across</text>
+<text x="330" y="252" fill="#7a3d00" font-size="14">one photo: 46 m along, 82 m across</text>
 <text x="330" y="270" fill="#7a3d00" font-size="14">next photo 11.5 m on (75% overlap)</text>
 <circle cx="560" cy="240" r="9" fill="#5b3a1a"/><text x="575" y="245">lodge</text>
 <circle cx="560" cy="240" r="150" fill="none" stroke="#a00" stroke-width="2" stroke-dasharray="8 6"/>

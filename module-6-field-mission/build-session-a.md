@@ -66,7 +66,7 @@ Times are from arrival. The flight itself is about 12 minutes of the 70.
 
 20. Disarm. Unplug the pack. Props off. Used pack into the metal box, connector capped.
 21. Cell-check the used pack. Write voltages and percent remaining.
-22. Stop the logger cleanly. Copy `flight.csv` and the photo folder to the laptop, into a folder named with the date. Count the files: rows in the CSV and photos in the folder must match. Make a second copy on a separate drive before you leave the site.
+22. Stop the logger cleanly. Copy the logger's run folder (`~/survey-data/run_NNN/`, with `photos.csv` and the photos) to the laptop, into a folder named with the date. In the copy, rename `photos.csv` to `flight.csv` and move the photos into a folder named `photos`. Count the files: rows in the CSV and photos in the folder must match. Make a second copy on a separate drive before you leave the site.
 23. Run the quick look:
 
     ```

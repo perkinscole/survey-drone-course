@@ -2,7 +2,7 @@
 
 **Goal.** Fly the full survey mission in SITL from start to finish with the payload logger attached, four times, each with one injected failure. Then write the test cards for the real flights from what you saw.
 
-**Serves.** MR-3, MR-4, MR-6, MR-7, MR-9. Design rule 3. SAFETY.md flight check line 4: "the behavior to be flown has already run in the simulator."
+**Serves.** MR-3, MR-4, MR-6, MR-7, MR-9. Design rule 3. SAFETY.md flight check line 6: "the behavior to be flown has already run in the simulator."
 
 **You need**
 

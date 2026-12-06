@@ -1,4 +1,4 @@
-# Weight budget for the survey quadcopter. Copy to build-record/weight_budget.csv and fill in measured_g.
+# Weight budget for the survey quadcopter. Copy to build-record/parts/weight_budget.csv and fill in measured_g.
 # estimate_g values are rough starting guesses written before any part was weighed. They are NOT measurements.
 # measured_g is the weight of ONE unit on your 1 g scale. Leave it blank until you have weighed the part.
 # group is one of: airframe, propulsion, avionics, payload, harness, battery

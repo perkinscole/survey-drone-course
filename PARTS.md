@@ -16,7 +16,7 @@ Assumed owned and not priced: a laptop, access to a 3D printer, a USB cable for 
 ## How to use this list
 
 1. Tick the "Own?" box on every line you already have and strike the line total.
-2. Read "Corrections needed in AIRCRAFT.md" at the bottom. Two of them change what you buy and what you wire.
+2. Read "Corrections needed in AIRCRAFT.md" at the bottom. Most are already applied. Three are still open and can change what you buy.
 3. Open each link and confirm the price.
 4. Order in the stages under "Order timing" so that money is not spent before the mission is confirmed.
 
@@ -260,7 +260,7 @@ Source: [Pololu D36V28F5, item 3782](https://www.pololu.com/product/3782)
 
 ## Corrections needed in AIRCRAFT.md
 
-AIRCRAFT.md was not edited. These are for its owner to apply.
+Update: AIRCRAFT.md has since been corrected for items 1, 2, 3, 5 and 6. W8 runs from TELEM3, W5 is retired, the Remote ID module is stand-alone, the frame is named as the ARF kit and the Pi is the 2 GB board. The notes are kept as the record of why. Items 4, 7 and 8 are still open.
 
 1. **Radio control wiring, wire W8 (wrong).** AIRCRAFT.md sends W8 from "Pixhawk RC input" to the ExpressLRS receiver. ArduPilot's Pixhawk 6C page is reported to say the RC input cannot take CRSF or ELRS, which need a real serial port. W8 should run from **TELEM3** (SERIAL5) to the receiver with four wires: TX, RX, 5 V and ground. The settings are in compatibility check 2.
 2. **Remote ID row and wire W5 (wrong for a legal home build).** AIRCRAFT.md says "a broadcast Remote ID module wired to the autopilot" and W5 carries "position and ID data". The modules that take data from the autopilot (Holybro Remote ID, Cube ID) are reported to be parts for manufacturers, with no serial number the builder can register. A broadcast module the FAA accepts is stand-alone, with its own GPS. With the db120 picked here, W5 does not exist. With a db121, W5 is a power lead only. Module 1 builds W5, so that build task needs a new wire or a changed W5.
