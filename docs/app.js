@@ -252,7 +252,7 @@
       h += '<section class="plan"><h2>Your plan</h2><p>Each lesson named below now opens with your result and is adjusted to match. No build task is ever skipped.</p>' + planTable() +
         '<div class="row"><button class="btn ghost" type="button" id="copy-plan">Copy results for PROGRESS.md</button><button class="btn ghost" type="button" id="retake">Retake the quiz</button><span class="note" id="plan-msg" role="status"></span></div></section>';
     } else {
-      h += '<p><strong>42 questions, about 20 minutes.</strong> Answer from what you know now. Do not look anything up: a looked-up answer hides the gap and you get a worse plan. Leave a question blank if you do not know.</p>' +
+      h += '<p><strong>42 questions, about 20 minutes.</strong> Answer from what you know now. Do not look anything up: a looked-up answer hides the gap and you get a worse plan. If you do not know, pick the answer marked I don\'t know. Do not guess: a lucky guess hides a gap, and an honest answer gets you the groundwork for it.</p>' +
         "<p>Your score in each area decides how the lessons for that area are shown: concept folded away, concept shortened, full lesson, or a 20 minute bridge added first.</p>";
     }
     h += '<form id="quiz-form" novalidate>';
@@ -267,11 +267,13 @@
             h += '<label class="opt"><input type="radio" name="' + id + '" id="' + id + "-" + oi + '" value="' + oi + '"' + (String(v) === String(oi) ? " checked" : "") + (done ? " disabled" : "") + "> " + esc(o) +
               (done && !unscored && oi === q.answer ? ' <span class="tag">correct answer</span>' : "") + "</label>";
           });
+          if (!unscored) h += '<label class="opt idk"><input type="radio" name="' + id + '" id="' + id + '-idk" value="idk"' + (v === "idk" ? " checked" : "") + (done ? " disabled" : "") + "> I don't know</label>";
         } else {
-          h += '<label class="num"><input type="text" inputmode="decimal" name="' + id + '" id="' + id + '" aria-labelledby="lbl-' + id + '" value="' + esc(v == null ? "" : v) + '"' + (done ? " disabled" : "") + "> " + esc(q.unit) + "</label>";
+          h += '<label class="num"><input type="text" inputmode="decimal" name="' + id + '" id="' + id + '" aria-labelledby="lbl-' + id + '" value="' + esc(v == null || v === "idk" ? "" : v) + '"' + (done || v === "idk" ? " disabled" : "") + "> " + esc(q.unit) + "</label>" +
+            '<label class="opt idk"><input type="checkbox" class="idk-box" data-for="' + id + '" id="' + id + '-idk"' + (v === "idk" ? " checked" : "") + (done ? " disabled" : "") + "> I don't know</label>";
           if (done) h += '<p class="note">Answer: ' + q.answer + " " + esc(q.unit) + "</p>";
         }
-        if (done) h += '<p class="why">' + (unscored ? "" : ok ? "<strong>Right.</strong> " : "<strong>Not yet.</strong> ") + esc(q.why) + "</p>";
+        if (done) h += '<p class="why">' + (unscored ? "" : ok ? "<strong>Right.</strong> " : v === "idk" ? "<strong>You said you did not know.</strong> " : "<strong>Not yet.</strong> ") + esc(q.why) + "</p>";
         h += "</div>";
       });
       h += "</fieldset>";
@@ -280,6 +282,12 @@
     h += "</form>";
     host.innerHTML = h;
     var form = host.querySelector("#quiz-form");
+    form.querySelectorAll(".idk-box").forEach(function (k) {
+      k.addEventListener("change", function () {
+        var inp = form.querySelector('input[name="' + k.getAttribute("data-for") + '"]');
+        inp.disabled = k.checked; if (k.checked) inp.value = "";
+      });
+    });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var answers = {}, results = {};
@@ -287,7 +295,10 @@
         a.questions.forEach(function (q, i) {
           var id = a.id + "-" + i;
           if (q.type === "choice") { var c = form.querySelector('input[name="' + id + '"]:checked'); if (c) answers[id] = c.value; }
-          else { var t = form.querySelector('input[name="' + id + '"]').value.trim(); if (t) answers[id] = t; }
+          else {
+            var t = form.querySelector('input[name="' + id + '"]').value.trim(), k = form.querySelector("#" + id + "-idk");
+            if (k && k.checked) answers[id] = "idk"; else if (t) answers[id] = t;
+          }
         });
         results[a.id] = gradeArea(a, answers);
       });
