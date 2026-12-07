@@ -1,5 +1,7 @@
 # Diagnostic
 
+**On the course website this page opens as a scored placement quiz. Your score in each area changes how the lessons for that area are shown. The hands-on version below covers the same eight areas and is the one to use if you work from these files.**
+
 **Time: about 30 minutes. Eight tasks, 3 to 4 minutes each.**
 
 The course was written against eight assumed gaps, listed in the gap map in [PROGRESS.md](../PROGRESS.md). This diagnostic checks each one with a short task you do with your hands, or an explanation you give aloud. It is not a test and has no score. Each result leads to one of four changes to the course:

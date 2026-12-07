@@ -1,0 +1,614 @@
+{
+ "areas": [
+  {
+   "id": "electrical",
+   "name": "Electrical fundamentals",
+   "module": "Module 1",
+   "lessons": [
+    "p-m1-lesson-1-measure",
+    "p-m1-lesson-2-power-and-batteries"
+   ],
+   "always": "Every build task and measurement in Module 1 stays in full.",
+   "bridge": "Before Module 1, spend 20 minutes with two AA cells and a battery label. Write out what volts, amps, amp-hours and watts each measure, in your own words.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A battery label says 5000 mAh. What does that number measure?",
+     "options": [
+      "How hard the battery pushes charge",
+      "How fast charge is flowing right now",
+      "How much charge the battery stores",
+      "How fast it uses energy"
+     ],
+     "answer": 2,
+     "why": "mAh (milliamp-hours) is capacity: how much charge is stored. Volts measure push, amps measure flow, watts measure the rate of energy use.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "Two 1.5 V AA cells are joined end to end (series). What voltage do you measure across the pair?",
+     "answer": 3,
+     "tol": 0.05,
+     "unit": "V",
+     "why": "Series adds voltage: 1.5 + 1.5 = 3.0 V. Side by side (parallel) stays at 1.5 V and adds capacity.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "The aircraft battery is \"4S, 14.8 V nominal\". Where does 14.8 come from?",
+     "options": [
+      "Four cells in parallel at 14.8 V each",
+      "Four cells in series at 3.7 V each",
+      "Four amps at 3.7 V",
+      "It is the fully charged voltage"
+     ],
+     "answer": 1,
+     "why": "4S means four cells in series. 4 x 3.7 V = 14.8 V.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "The aircraft draws a steady 20 A from a 5000 mAh battery. How many minutes until it has used 70% of the battery?",
+     "answer": 10.5,
+     "tol": 0.3,
+     "unit": "min",
+     "why": "70% of 5000 mAh is 3.5 Ah. 3.5 Ah / 20 A = 0.175 hours = 10.5 minutes.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "The Raspberry Pi needs 5 V at 3 A. About how many amps does that take from a 15 V battery, ignoring losses?",
+     "answer": 1,
+     "tol": 0.05,
+     "unit": "A",
+     "why": "5 V x 3 A = 15 W. 15 W / 15 V = 1 A.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Why does a thin wire get hot when a thick wire carrying the same current does not?",
+     "options": [
+      "Thin wire has more resistance, so more power turns to heat",
+      "Thin wire carries a higher voltage",
+      "Current moves faster in a thick wire",
+      "Thick wire stores the heat"
+     ],
+     "answer": 0,
+     "why": "A thinner wire has more resistance. At the same current, more resistance means more power lost as heat.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "schematics",
+   "name": "Schematics and harness building",
+   "module": "Module 1",
+   "lessons": [
+    "p-m1-lesson-3-schematics"
+   ],
+   "always": "Every crimping, soldering and harness build task stays in full, whatever your score.",
+   "bridge": "Before the schematics lesson, read about a \"common reference\" for 20 minutes. Then draw one cable with one line per conductor.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A data cable between two computers carries TX, RX and ground. Why does it need the ground wire?",
+     "options": [
+      "To carry power to the other computer",
+      "A voltage is measured between two points, so both ends need a shared reference",
+      "To shield the data from radio noise",
+      "It is a spare in case TX breaks"
+     ],
+     "answer": 1,
+     "why": "A signal voltage only means something compared with a reference. Both computers must share that reference, and the ground wire is it.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "You draw a wiring diagram so someone else can rebuild the system. What must it show?",
+     "options": [
+      "An accurate picture of how the parts look",
+      "Device names and port numbers, with one labeled line per cable",
+      "The colors of the parts",
+      "The order you plugged things in"
+     ],
+     "answer": 1,
+     "why": "A diagram is rebuildable when it names each device and port and labels each connection. A picture of the robot is not.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "The Pi's 5 V pin and the Pixhawk's 5 V pin are never joined. What could go wrong if they were?",
+     "options": [
+      "Nothing, they are both 5 V",
+      "The two supplies sit at slightly different voltages and push current into each other",
+      "The data would travel twice as fast",
+      "The battery would charge"
+     ],
+     "answer": 1,
+     "why": "Two regulators are never at exactly the same voltage. Joined, one feeds the other, which can overheat or damage a supply.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Have you ever made a connector yourself by crimping or soldering?",
+     "options": [
+      "Yes, and I tested it afterwards",
+      "Yes, but I did not test it",
+      "No"
+     ],
+     "answer": 0,
+     "why": "The course has you crimp, inspect and pull test every connector you make. If you have not done this before, the harness lessons are where you learn it.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You have just crimped a contact onto a wire. What is the direct check that the crimp is sound?",
+     "options": [
+      "Look at it and pull on it",
+      "Measure the battery voltage",
+      "Weigh the wire",
+      "Wait a day"
+     ],
+     "answer": 0,
+     "why": "You inspect the crimp by eye and pull on it. A crimp that slips out under a firm pull was never good.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "sensors",
+   "name": "Sensors and payloads",
+   "module": "Module 2",
+   "lessons": [
+    "p-m2-lesson-1-position-sensors"
+   ],
+   "always": "The camera lesson and every bench demo and build task in Module 2 stay in full.",
+   "bridge": "Before Module 2, spend 20 minutes logging any sensor to a console at a fixed rate. Write down the lowest and highest reading with the sensor held still.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A sensor is held still, but its reading jitters between 248 and 252. What is that called?",
+     "options": [
+      "Noise",
+      "Drift",
+      "Resolution",
+      "Latency"
+     ],
+     "answer": 0,
+     "why": "Random jitter around a steady value is noise. You describe it with a number and units, for example the spread from lowest to highest.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "What is a sensor's resolution?",
+     "options": [
+      "The smallest change it can report",
+      "The largest value it can read",
+      "How fast it updates",
+      "How far off its average is"
+     ],
+     "answer": 0,
+     "why": "Resolution is the smallest step the sensor can report. It is different from noise and from accuracy.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "The camera has 1.4 micrometer pixels and a 4.74 mm lens. From 30 m up, how wide is the patch of ground one pixel covers, in centimeters?",
+     "answer": 0.89,
+     "tol": 0.05,
+     "unit": "cm",
+     "why": "Ground width = height x pixel size / focal length = 30 m x 1.4 micrometers / 4.74 mm = about 0.89 cm.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "In that same photo from 30 m, about how many pixels wide is a reed stand 2 m across?",
+     "answer": 225,
+     "tol": 15,
+     "unit": "px",
+     "why": "200 cm / 0.89 cm = about 225 pixels.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "The aircraft flies at 5 m/s. The camera's clock is 1 second off from the GPS clock. How far off is each photo's position, in meters?",
+     "answer": 5,
+     "tol": 0.1,
+     "unit": "m",
+     "why": "5 m/s x 1 s = 5 m. That alone uses up the whole 5 m allowance in MR-6.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "propulsion",
+   "name": "Propulsion and structures",
+   "module": "Module 3",
+   "lessons": [
+    "p-m3-lesson-1-weight-budget",
+    "p-m3-lesson-2-thrust-stand",
+    "p-m3-lesson-3-structures"
+   ],
+   "always": "The thrust stand, the layup and the load test are measurements on your own parts and stay in full.",
+   "bridge": "Before Module 3, spend 20 minutes writing what hover, climb and control margin each need from the motors.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "An aircraft has thrust equal to its weight (1 to 1) at full throttle. What can it do?",
+     "options": [
+      "Climb quickly",
+      "Just hover, with nothing left to climb, fight wind or correct its tilt",
+      "Fly twice as long",
+      "Carry a second battery"
+     ],
+     "answer": 1,
+     "why": "At 1 to 1 all the thrust is spent holding the aircraft up. Control needs extra thrust on top, which is why the course asks for 2 to 1.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "The aircraft weighs 2.0 kg and needs thrust to weight of 2 to 1. It has four motors. How much thrust must each motor make, in kilograms?",
+     "answer": 1,
+     "tol": 0.05,
+     "unit": "kg",
+     "why": "2 x 2.0 kg = 4.0 kg total. Divided by four motors, 1.0 kg each.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "The motors are marked 920 KV. What does KV mean?",
+     "options": [
+      "920 kilovolts",
+      "About 920 rpm per volt with no load",
+      "920 watts",
+      "920 grams of thrust"
+     ],
+     "answer": 1,
+     "why": "KV is the motor's speed constant: rpm per volt with no load.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Two propellers turn clockwise and two turn counterclockwise. What would happen with four turning the same way?",
+     "options": [
+      "It would fly faster",
+      "The aircraft would spin, because the twisting reactions no longer cancel",
+      "Nothing would change",
+      "It would use less battery"
+     ],
+     "answer": 1,
+     "why": "Each motor twists the frame the opposite way to its propeller. Two each way cancel. Four the same way spin the aircraft.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A beam is held at one end and a weight hangs from the free end. Where is the bending stress highest?",
+     "options": [
+      "At the free end",
+      "In the middle",
+      "At the fixed end",
+      "It is the same everywhere"
+     ],
+     "answer": 2,
+     "why": "The bending load grows with distance from the weight, so it is highest at the fixed end.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You pin a second identical beam on top of the first, loosely enough that they can slide on each other. The tip drop becomes about:",
+     "options": [
+      "The same",
+      "Half",
+      "A quarter",
+      "An eighth"
+     ],
+     "answer": 1,
+     "why": "Two beams that can slide share the load like two separate beams, so the drop is about half. Bonded so they cannot slide, it would fall much further.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "name": "Flight control and autonomy",
+   "module": "Module 4",
+   "lessons": [
+    "p-m4-lesson-1-autopilot-setup",
+    "p-m4-lesson-3-tuning-failsafes"
+   ],
+   "always": "No simulator work is ever skipped. Every flight behavior runs in the simulator before it runs on the aircraft.",
+   "bridge": "Before Module 4, spend 20 minutes listing every way a robot you have built can fail while running, and what it does in each case.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "What is a failsafe?",
+     "options": [
+      "A spare battery",
+      "An action set in advance that the aircraft takes by itself when something is lost, such as the radio link",
+      "A stronger propeller",
+      "A switch that turns the motors off in the air"
+     ],
+     "answer": 1,
+     "why": "A failsafe is a pre-set response to a failure: lost link, low battery or leaving the allowed area. The aircraft cannot just stop in the air.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "In a proportional control loop (command = gain x error), the gain is set 10 times too high. What happens?",
+     "options": [
+      "It responds slowly and never arrives",
+      "It overshoots and oscillates",
+      "Nothing changes",
+      "It stops early"
+     ],
+     "answer": 1,
+     "why": "Too much gain overcorrects, so it swings past the target and back. Too little gain is slow and sluggish.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A quadcopter has four motors and nothing else that moves. How does it tilt forward?",
+     "options": [
+      "It speeds up the rear motors and slows the front ones",
+      "It speeds up all four",
+      "It moves a weight forward",
+      "It tilts the propellers"
+     ],
+     "answer": 0,
+     "why": "More thrust at the back and less at the front tips the nose down.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "How does it turn to face a new direction without tilting?",
+     "options": [
+      "It speeds up the pair that spin one way and slows the pair that spin the other way",
+      "It slows all four motors",
+      "It speeds up one motor",
+      "It uses a rudder"
+     ],
+     "answer": 0,
+     "why": "Changing the balance between the clockwise pair and the counterclockwise pair leaves a net twist that turns the aircraft, while total thrust stays the same.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You have never flown this aircraft. What is the cheapest way to find out whether your survey flight plan is wrong?",
+     "options": [
+      "Fly it low and slow first",
+      "Fly it in a simulator",
+      "Ask in a forum",
+      "Fly it over water"
+     ],
+     "answer": 1,
+     "why": "The simulator runs the same autopilot software with a simulated aircraft, so a wrong plan costs nothing.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "name": "Aerospace build and test practice",
+   "module": "Module 5",
+   "lessons": [
+    "p-m5-lesson-1-work-instructions"
+   ],
+   "always": "The sign-off and test card build tasks stay in full.",
+   "bridge": "Before Module 5, write one test card for any mechanism you have built: purpose, setup, expected result, pass or fail limit. 20 minutes.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "When do you write down the pass or fail limit for a test?",
+     "options": [
+      "After the test, once you see the result",
+      "Before the test",
+      "Only if it fails",
+      "It does not need writing down"
+     ],
+     "answer": 1,
+     "why": "A limit written after the result can be bent to fit it. It is written before the test.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "A connection you made last week passed its test last week. How do you know it is good today?",
+     "options": [
+      "The record from last week proves it",
+      "Only by checking it again",
+      "If nothing has crashed, it is fine",
+      "You cannot know"
+     ],
+     "answer": 1,
+     "why": "A record shows what was true when it was made. Vibration, handling and time change things, so you inspect again.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Which describes an inspection in aircraft work?",
+     "options": [
+      "The builder looks it over from memory",
+      "A named person checks against a written list and records the result",
+      "It is tested by flying it",
+      "A photo is taken"
+     ],
+     "answer": 1,
+     "why": "The check is written, done by a named person, and the result is recorded.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "What does traceability mean in a build record?",
+     "options": [
+      "Tracing the outline of parts",
+      "You can tell which part, tool and step went into each piece of the build",
+      "GPS tracking of the aircraft",
+      "A list of suppliers"
+     ],
+     "answer": 1,
+     "why": "When something fails, the record lets you find which part and which step were involved.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "name": "Field science method",
+   "module": "Module 6",
+   "lessons": [
+    "p-m6-lesson-1-mission-planning"
+   ],
+   "always": "The lesson on turning data into a patch table, and the ground check, stay in full.",
+   "bridge": "Read \"What the research showed\" and \"Who gets the data\" in the mission again. Then write one sentence: \"A river group with this map could decide ...\"",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "What makes a survey map useful to someone?",
+     "options": [
+      "It has very high resolution",
+      "It changes a decision they make, such as where to send a removal crew",
+      "It covers a large area",
+      "It was made with a drone"
+     ],
+     "answer": 1,
+     "why": "A survey answers a question someone needs answered. The map matters when a decision changes because of it.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "Another tan plant is marked as reed in your photos. What does that do to your total area?",
+     "options": [
+      "Makes it too high",
+      "Makes it too low",
+      "Nothing",
+      "It depends on the season"
+     ],
+     "answer": 0,
+     "why": "A false stand adds area that is not reed, so the total is too high.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Short, young reed stands do not show from 60 m. What does that do to your count?",
+     "options": [
+      "Makes it too high",
+      "Makes it too low",
+      "Nothing",
+      "Doubles it"
+     ],
+     "answer": 1,
+     "why": "Missed stands make the count and the area too low.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "How can you find out how many stands your method misses?",
+     "options": [
+      "Fly the same flight again",
+      "Check a sample of the site on the ground and compare it with the map",
+      "Use a bigger battery",
+      "Count the pixels"
+     ],
+     "answer": 1,
+     "why": "You need a second, independent look: a walk along the bank to a sample of places, compared against what the photos showed.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Which choice would improve the photos but break the wildlife limits?",
+     "options": [
+      "Flying on a brighter day",
+      "Flying lower than 50 m over the marsh",
+      "Using more overlap",
+      "Cleaning the lens"
+     ],
+     "answer": 1,
+     "why": "Lower flight gives finer detail, but MR-3 sets 50 m as the floor over the marsh. The limits are never traded for better data.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "name": "Flight rules",
+   "module": "FAA study",
+   "lessons": [
+    "p-faa-study-study-plan"
+   ],
+   "always": "There is no skipping the rules. No outdoor flight without certificate, registration, Remote ID and launch permission.",
+   "bridge": "Add \"airspace authorization\" to your site checklist in the mission brief now, and pick a second candidate site.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "Do you hold a current FAA remote pilot certificate?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "why": "If you do, you skip the study plan. You still read the rules for this mission and check your recurrent training is inside 24 calendar months.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You fly a 2.0 kg aircraft to collect data that you give to a watershed association. Which FAA rules is that under?",
+     "options": [
+      "Recreational flyer rules",
+      "Part 107, the small unmanned aircraft rule",
+      "No rules under 2.5 kg",
+      "Airline rules"
+     ],
+     "answer": 1,
+     "why": "Collecting data for an organization is not purely recreational, so this course flies under Part 107.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "Under Part 107, what is the usual greatest height above the ground, in feet?",
+     "answer": 400,
+     "tol": 0,
+     "unit": "ft",
+     "why": "400 feet above ground level, about 120 m. MR-3 uses that as the ceiling.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "What is Remote ID?",
+     "options": [
+      "A radio broadcast from the aircraft in flight giving its identity and location",
+      "The pilot's certificate number",
+      "A phone app for booking airspace",
+      "The registration sticker"
+     ],
+     "answer": 0,
+     "why": "Remote ID is a broadcast from the aircraft, or a module on it, that identifies it and gives its position during flight.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Who decides whether you may take off from a particular piece of land?",
+     "options": [
+      "The FAA",
+      "The owner of the land",
+      "The drone maker",
+      "Nobody"
+     ],
+     "answer": 1,
+     "why": "The FAA governs the airspace. The landowner decides who may launch from the ground. MR-11 asks for that permission in writing.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Have you looked up your intended site in an FAA-approved B4UFLY app?",
+     "options": [
+      "Yes, and it showed no controlled airspace",
+      "Yes, and it showed controlled airspace over the site",
+      "Not yet"
+     ],
+     "answer": 0,
+     "why": "Controlled airspace needs an authorization before you fly. If you have not checked yet, do it in the mission brief session.",
+     "key": false
+    }
+   ]
+  }
+ ]
+}

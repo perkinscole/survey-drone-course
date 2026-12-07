@@ -151,7 +151,7 @@ def main():
             dest = OUT / "assets" / p
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / p, dest)
-    for name in ("index.html", "style.css", "app.js"):
+    for name in ("index.html", "style.css", "app.js", "quiz.json"):
         shutil.copyfile(SRC / name, OUT / name)
     (OUT / ".nojekyll").write_text("")
     with open(OUT / "pages.json", "w") as f:

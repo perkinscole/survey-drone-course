@@ -1,11 +1,18 @@
 (function () {
   "use strict";
   var KEY = "survey-drone-course-v1";
-  var state = { done: {}, checks: {}, last: "" };
+  var state = { done: {}, checks: {}, last: "", quiz: null };
   try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
 
-  var pages = {}, nav = null, order = [];
+  var pages = {}, nav = null, order = [], quiz = null;
+  var QUIZ_PAGE = "p-m0-diagnostic";
+  var MARKS = {
+    skip: { label: "Skip the concept", cls: "m-skip", text: "You know this. The Concept part is folded away. Do the Bench demo, the Build task and Predict and explain as written." },
+    shorten: { label: "Shorten", cls: "m-shorten", text: "You mostly know this. Read the Concept part in 5 minutes instead of 12 and give the saved time to the Build task." },
+    keep: { label: "Full lesson", cls: "m-keep", text: "Run this lesson as written." },
+    extend: { label: "Add a bridge", cls: "m-extend", text: "The quiz showed a missing idea this lesson builds on. Do the 20 minute bridge first, then run the lesson as written." }
+  };
   var main = document.getElementById("main"), side = document.getElementById("side"), menu = document.getElementById("menu");
 
   function el(tag, attrs, html) {
@@ -21,6 +28,11 @@
     return null;
   }
 
+  function sideTag(id) {
+    var a = areaFor(id); if (!a) return "";
+    var mk = state.quiz.results[a.id].mark; if (mk === "keep") return "";
+    return ' <span class="pill small ' + MARKS[mk].cls + '">' + MARKS[mk].label + "</span>";
+  }
   function renderSide(current) {
     var h = '<a class="plain" href="#home">Course home</a><h2>Modules</h2>';
     nav.modules.forEach(function (m, i) {
@@ -31,7 +43,7 @@
       h += '<li><a class="plain' + (m.overview === current ? " current" : "") + '" href="#' + m.overview + '">Overview</a></li>';
       m.sessions.forEach(function (id) {
         h += '<li><a class="' + (state.done[id] ? "done " : "") + (id === current ? "current" : "") + '" href="#' + id +
-          '"><span class="dot"></span><span>' + esc(pages[id].short) + "</span></a></li>";
+          '"><span class="dot"></span><span>' + esc(id === QUIZ_PAGE ? "Placement quiz" : pages[id].short) + sideTag(id) + "</span></a></li>";
       });
       if (m.extras.length) {
         var eopen = m.extras.indexOf(current) >= 0;
@@ -58,13 +70,16 @@
     var h = '<div class="hero"><div class="eyebrow">A 12 week build</div><h1>Build a survey drone. Map invasive plants on the Charles.</h1>' +
       "<p>You build a small quadcopter to aerospace practice, pass the FAA remote pilot exam, and fly a survey of invasive reed on a river marsh. Each session ends with something you can measure.</p>" +
       '<div class="row">';
-    if (nx) h += '<a class="btn go" href="#' + nx + '">' + (d ? "Continue" : "Start") + ": " + esc(pages[nx].short) + "</a>";
+    if (nx) h += '<a class="btn go" href="#' + nx + '">' + (d ? "Continue" : "Start") + ": " + esc(nx === QUIZ_PAGE ? "Placement quiz" : pages[nx].short) + "</a>";
     else h += "<strong>Every session is done.</strong>";
     h += '<span class="note">' + d + " of " + total + " sessions done</span></div></div>";
     h += '<div class="chips">';
     [["p-mission", "The mission"], ["p-aircraft", "The aircraft"], ["p-safety", "Safety"], ["p-parts", "Parts list"], ["p-verify-first", "What was checked"]]
       .forEach(function (c) { if (pages[c[0]]) h += '<a class="chip" href="#' + c[0] + '">' + c[1] + "</a>"; });
-    h += '</div><div class="cards">';
+    h += "</div>";
+    if (quiz && state.quiz) h += '<section class="plan"><h2>Your plan from the placement quiz</h2>' + planTable() + "</section>";
+    else if (quiz) h += '<a class="card quiz-card" href="#' + QUIZ_PAGE + '"><span class="label">Start here</span><span class="name">Take the placement quiz</span><span class="frac">42 questions, about 20 minutes. Your score decides which lessons are shortened and which get extra groundwork.</span></a>';
+    h += '<div class="cards">';
     nav.modules.forEach(function (m) {
       var md = modDone(m), n = m.sessions.length;
       h += '<a class="card" href="#' + m.overview + '"><span class="label">' + esc(m.label) + '</span><span class="name">' + esc(m.name) +
@@ -76,8 +91,13 @@
   function renderPage(id, anchor) {
     var p = pages[id];
     var h = '<div class="eyebrow">' + esc(p.group) + "</div><h1>" + esc(p.title) + "</h1>" + p.html;
-    main.innerHTML = h;
-    var boxes = main.querySelectorAll("input[type=checkbox]");
+    if (id === QUIZ_PAGE && quiz) {
+      main.innerHTML = '<div class="eyebrow">' + esc(p.group) + '</div><h1>Placement quiz</h1><div id="quiz-host"></div>' +
+        '<details class="folded"><summary>The hands-on version of this diagnostic</summary>' + p.html + "</details>";
+      renderQuiz(main.querySelector("#quiz-host"));
+    } else main.innerHTML = h;
+    adapt(id);
+    var boxes = main.querySelectorAll("li input[type=checkbox]");
     var saved = state.checks[id] || {};
     boxes.forEach(function (b, i) {
       b.disabled = false; b.id = "chk-" + i; b.checked = !!saved[i];
@@ -124,6 +144,141 @@
     main.scrollTop = 0; window.scrollTo(0, 0);
   }
 
+
+  // ---------- placement quiz ----------
+  function isRight(q, v) {
+    if (v == null || v === "") return false;
+    if (q.type === "number") { var x = parseFloat(String(v).replace(",", ".")); return !isNaN(x) && Math.abs(x - q.answer) <= q.tol + 1e-9; }
+    return Number(v) === q.answer;
+  }
+  function gradeArea(a, ans) {
+    var wrong = 0, keyWrong = false, right = 0, scored = 0;
+    a.questions.forEach(function (q, i) {
+      var v = ans[a.id + "-" + i];
+      if (a.id === "rules" && (i === 0 || i === 5)) return;
+      scored++;
+      if (isRight(q, v)) right++; else { wrong++; if (q.key) keyWrong = true; }
+    });
+    var mark;
+    if (a.id === "rules") {
+      if (Number(ans["rules-0"]) === 0) mark = "skip";
+      else if (Number(ans["rules-5"]) === 1) mark = "extend";
+      else mark = wrong === 0 ? "shorten" : "keep";
+    } else mark = keyWrong ? "extend" : wrong === 0 ? "skip" : wrong === 1 ? "shorten" : "keep";
+    return { mark: mark, right: right, scored: scored };
+  }
+  function areaFor(id) {
+    if (!quiz || !state.quiz) return null;
+    for (var i = 0; i < quiz.areas.length; i++) if (quiz.areas[i].lessons.indexOf(id) >= 0) return quiz.areas[i];
+    return null;
+  }
+  function pill(mark) { return '<span class="pill ' + MARKS[mark].cls + '">' + MARKS[mark].label + "</span>"; }
+  function planTable() {
+    var h = '<div class="tablewrap"><table><thead><tr><th>Area</th><th>Score</th><th>Result</th><th>What changes</th></tr></thead><tbody>';
+    quiz.areas.forEach(function (a) {
+      var r = state.quiz.results[a.id], what;
+      var links = a.lessons.map(function (id) { return '<a href="#' + id + '">' + esc(pages[id] ? pages[id].short.split(":")[0] : id) + "</a>"; }).join(", ");
+      if (a.id === "rules") what = r.mark === "skip" ? "Skip the study plan. Still read the rules for this mission." : r.mark === "shorten" ? "Do the study plan, moving faster through Weeks 1 and 2." : r.mark === "extend" ? esc(a.bridge) : "Do the study plan as written, starting this week.";
+      else what = r.mark === "skip" ? "Concept folded away in " + links + "." : r.mark === "shorten" ? "Concept in 5 minutes in " + links + "." : r.mark === "extend" ? "Bridge first: " + esc(a.bridge) : "No change. " + links + " as written.";
+      h += "<tr><td><strong>" + esc(a.name) + "</strong><br><span class=\"note\">" + esc(a.module) + "</span></td><td>" + r.right + " of " + r.scored + "</td><td>" + pill(r.mark) + "</td><td>" + what + "</td></tr>";
+    });
+    return h + "</tbody></table></div>";
+  }
+  function planText() {
+    var t = "| Gap | Score | Diagnostic result | Change to the course |\n| --- | --- | --- | --- |\n";
+    var word = { skip: "not a gap", shorten: "partly true", keep: "confirmed", extend: "confirmed" };
+    quiz.areas.forEach(function (a) {
+      var r = state.quiz.results[a.id];
+      t += "| " + a.name + " | " + r.right + "/" + r.scored + " | " + word[r.mark] + " | " + MARKS[r.mark].label + (r.mark === "extend" ? ": " + a.bridge : "") + " |\n";
+    });
+    return t;
+  }
+  function renderQuiz(host) {
+    var done = !!state.quiz, ans = done ? state.quiz.answers : {};
+    var h = "";
+    if (done) {
+      h += '<section class="plan"><h2>Your plan</h2><p>Each lesson named below now opens with your result and is adjusted to match. No build task is ever skipped.</p>' + planTable() +
+        '<div class="row"><button class="btn ghost" type="button" id="copy-plan">Copy results for PROGRESS.md</button><button class="btn ghost" type="button" id="retake">Retake the quiz</button><span class="note" id="plan-msg" role="status"></span></div></section>';
+    } else {
+      h += '<p><strong>42 questions, about 20 minutes.</strong> Answer from what you know now. Do not look anything up: a looked-up answer hides the gap and you get a worse plan. Leave a question blank if you do not know.</p>' +
+        "<p>Your score in each area decides how the lessons for that area are shown: concept folded away, concept shortened, full lesson, or a 20 minute bridge added first.</p>";
+    }
+    h += '<form id="quiz-form" novalidate>';
+    quiz.areas.forEach(function (a, ai) {
+      h += '<fieldset class="q-area"><legend>' + (ai + 1) + ". " + esc(a.name) + (done ? " " + pill(state.quiz.results[a.id].mark) : "") + "</legend>";
+      a.questions.forEach(function (q, i) {
+        var id = a.id + "-" + i, v = ans[id], ok = done && isRight(q, v);
+        var unscored = a.id === "rules" && (i === 0 || i === 5);
+        h += '<div class="q' + (done && !unscored ? (ok ? " right" : " wrong") : "") + '"><p class="q-text" id="lbl-' + id + '">' + esc(q.q) + "</p>";
+        if (q.type === "choice") {
+          q.options.forEach(function (o, oi) {
+            h += '<label class="opt"><input type="radio" name="' + id + '" id="' + id + "-" + oi + '" value="' + oi + '"' + (String(v) === String(oi) ? " checked" : "") + (done ? " disabled" : "") + "> " + esc(o) +
+              (done && !unscored && oi === q.answer ? ' <span class="tag">correct answer</span>' : "") + "</label>";
+          });
+        } else {
+          h += '<label class="num"><input type="text" inputmode="decimal" name="' + id + '" id="' + id + '" aria-labelledby="lbl-' + id + '" value="' + esc(v == null ? "" : v) + '"' + (done ? " disabled" : "") + "> " + esc(q.unit) + "</label>";
+          if (done) h += '<p class="note">Answer: ' + q.answer + " " + esc(q.unit) + "</p>";
+        }
+        if (done) h += '<p class="why">' + (unscored ? "" : ok ? "<strong>Right.</strong> " : "<strong>Not yet.</strong> ") + esc(q.why) + "</p>";
+        h += "</div>";
+      });
+      h += "</fieldset>";
+    });
+    if (!done) h += '<div class="row"><button class="btn go" type="submit">Score my quiz and build my plan</button></div>';
+    h += "</form>";
+    host.innerHTML = h;
+    var form = host.querySelector("#quiz-form");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var answers = {}, results = {};
+      quiz.areas.forEach(function (a) {
+        a.questions.forEach(function (q, i) {
+          var id = a.id + "-" + i;
+          if (q.type === "choice") { var c = form.querySelector('input[name="' + id + '"]:checked'); if (c) answers[id] = c.value; }
+          else { var t = form.querySelector('input[name="' + id + '"]').value.trim(); if (t) answers[id] = t; }
+        });
+        results[a.id] = gradeArea(a, answers);
+      });
+      state.quiz = { answers: answers, results: results };
+      state.done[QUIZ_PAGE] = 1; save(); route();
+    });
+    if (done) {
+      host.querySelector("#retake").addEventListener("click", function () { state.quiz = null; delete state.done[QUIZ_PAGE]; save(); route(); });
+      host.querySelector("#copy-plan").addEventListener("click", function () {
+        var msg = host.querySelector("#plan-msg");
+        navigator.clipboard.writeText(planText()).then(function () { msg.textContent = "Copied."; }, function () { msg.textContent = "Copy was blocked."; });
+      });
+    }
+  }
+  function adapt(id) {
+    var a = areaFor(id); if (!a) return;
+    var mark = state.quiz.results[a.id].mark, m = MARKS[mark];
+    var b = el("aside", { "class": "adapt " + m.cls });
+    var h = '<div class="adapt-head">' + pill(mark) + "<strong>Your quiz result: " + esc(a.name) + "</strong></div><p>" + (a.id === "rules"
+      ? (mark === "skip" ? "You hold a certificate. Skip this study plan. Still read the rules for this mission." : mark === "shorten" ? "You know the basics. Move faster through Weeks 1 and 2." : mark === "extend" ? "Your site showed controlled airspace." : "Do this plan as written, starting this week.")
+      : m.text) + "</p>";
+    if (mark === "extend") h += '<label class="bridge"><input type="checkbox" id="bridge-' + a.id + '"' + (state.checks["bridge-" + a.id] ? " checked" : "") + "> <span><strong>Bridge:</strong> " + esc(a.bridge) + "</span></label>";
+    h += '<p class="note">' + esc(a.always) + ' <a href="#' + QUIZ_PAGE + '">See your whole plan</a></p>';
+    b.innerHTML = h;
+    var first = main.querySelector("h1");
+    first.parentNode.insertBefore(b, first.nextSibling);
+    var cb = b.querySelector("input[type=checkbox]");
+    if (cb) cb.addEventListener("change", function () { state.checks["bridge-" + a.id] = cb.checked; save(); });
+    if (a.id === "rules") return;
+    var hs = main.querySelectorAll("h2"), concept = null;
+    for (var i = 0; i < hs.length; i++) if (/^\s*\d+\.\s*Concept/.test(hs[i].textContent)) { concept = hs[i]; break; }
+    if (!concept) return;
+    if (mark === "shorten") {
+      concept.insertAdjacentHTML("afterend", '<p class="adapt-inline m-shorten">Your plan: read this part in 5 minutes.</p>');
+    } else if (mark === "skip") {
+      var d = el("details", { "class": "folded" });
+      d.appendChild(el("summary", {}, "Concept is folded away because you scored full marks on this area. Open it if you want it."));
+      var n = concept.nextSibling;
+      while (n && !(n.nodeType === 1 && n.tagName === "H2")) { var nx = n.nextSibling; d.appendChild(n); n = nx; }
+      concept.parentNode.insertBefore(d, concept.nextSibling);
+    }
+  }
+
   var pendingAnchor = null;
   function route() {
     var id = (location.hash || "#home").slice(1);
@@ -146,10 +301,11 @@
   });
   window.addEventListener("hashchange", route);
 
-  Promise.all([fetch("pages.json").then(function (r) { return r.json(); }), fetch("nav.json").then(function (r) { return r.json(); })])
+  Promise.all([fetch("pages.json").then(function (r) { return r.json(); }), fetch("nav.json").then(function (r) { return r.json(); }),
+    fetch("quiz.json").then(function (r) { return r.json(); }).catch(function () { return null; })])
     .then(function (res) {
       res[0].forEach(function (p) { pages[p.id] = p; });
-      nav = res[1];
+      nav = res[1]; quiz = res[2];
       nav.modules.forEach(function (m) { order = order.concat(m.sessions); });
       route();
     })
