@@ -3,7 +3,52 @@
   var KEY = "survey-drone-course-v1";
   var state = { done: {}, checks: {}, last: "", quiz: null };
   try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  var syncRef = null, syncOn = false, pushTimer = null, pushing = false, pushAgain = false;
+  function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function save() { state.updated = Date.now(); saveLocal(); schedulePush(); }
+  function schedulePush() {
+    if (!syncRef) return;
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(push, 1200);
+  }
+  function push() {
+    if (!syncRef) return;
+    if (pushing) { pushAgain = true; return; }
+    pushing = true;
+    syncRef.set({ updated: state.updated || 0, json: JSON.stringify(state) }).then(function () { setSync(true); }, function () { setSync(false); })
+      .then(function () { pushing = false; if (pushAgain) { pushAgain = false; push(); } });
+  }
+  function setSync(on) {
+    syncOn = on;
+    var n = document.getElementById("sync-note");
+    if (n) n.textContent = syncNote();
+  }
+  function syncNote() {
+    return syncOn ? "Your progress and quiz results are saved to your Claude account and follow you to any device where you open this page signed in."
+      : "Your progress is saved in this browser only. Open the course from your Claude link to save it across devices.";
+  }
+  function startSync() {
+    if (!window.claude || typeof window.claude.use !== "function") return;
+    Promise.all([window.claude.use("db"), window.claude.use("user")]).then(function (r) {
+      if (!r[0] || !r[1]) return null;
+      return r[1].id().then(function (id) {
+        if (!id) return;
+        syncRef = r[0].doc("data/users/" + id + "/progress");
+        var first = true;
+        syncRef.onSnapshot(function (snap) {
+          var d = snap.exists ? snap.data() : null, remote = null;
+          if (d && typeof d.json === "string") { try { remote = JSON.parse(d.json); } catch (e) {} }
+          if (remote && (remote.updated || 0) > (state.updated || 0)) {
+            state = Object.assign({ done: {}, checks: {}, last: "", quiz: null }, remote);
+            saveLocal();
+            var midQuiz = document.getElementById("quiz-form") && !state.quiz && (location.hash || "").slice(1) === QUIZ_PAGE;
+            if (nav && !midQuiz) route();
+          } else if (first && (state.updated || 0) > ((remote && remote.updated) || 0)) push();
+          first = false; setSync(true);
+        }, function () { syncRef = null; setSync(false); });
+      });
+    }).catch(function () {});
+  }
 
   var pages = {}, nav = null, order = [], quiz = null;
   var QUIZ_PAGE = "p-m0-diagnostic";
@@ -85,7 +130,8 @@
       h += '<a class="card" href="#' + m.overview + '"><span class="label">' + esc(m.label) + '</span><span class="name">' + esc(m.name) +
         '</span><span class="meter"><div style="width:' + (n ? 100 * md / n : 0) + '%"></div></span><span class="frac">' + md + " of " + n + " sessions</span></a>";
     });
-    main.innerHTML = h + '</div><p class="note">Your progress is saved in this browser only. It does not follow you to another device.</p>';
+    main.innerHTML = h + '</div><p class="note" id="sync-note"></p>';
+    document.getElementById("sync-note").textContent = syncNote();
   }
 
   function renderPage(id, anchor) {
@@ -285,7 +331,7 @@
     if (!pages[id] && id !== "home") id = "home";
     side.classList.remove("open"); menu.setAttribute("aria-expanded", "false");
     renderSide(id);
-    if (id === "home") { renderHome(); main.scrollTop = 0; } else { renderPage(id, pendingAnchor); state.last = id; save(); }
+    if (id === "home") { renderHome(); main.scrollTop = 0; } else { renderPage(id, pendingAnchor); state.last = id; saveLocal(); }
     pendingAnchor = null;
     var cur = side.querySelector("a.current"); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest" });
   }
@@ -305,7 +351,7 @@
     fetch("quiz.json").then(function (r) { return r.json(); }).catch(function () { return null; })])
     .then(function (res) {
       res[0].forEach(function (p) { pages[p.id] = p; });
-      nav = res[1]; quiz = res[2];
+      nav = res[1]; quiz = res[2]; startSync();
       nav.modules.forEach(function (m) { order = order.concat(m.sessions); });
       route();
     })
