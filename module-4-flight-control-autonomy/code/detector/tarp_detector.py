@@ -12,8 +12,8 @@ The method is simple on purpose, so you can explain every step:
    meters, and its shape is compact.
 
 What it cannot do: tell the tarp from any other brown thing of the same size.
-Bare soil, a pile of leaves, a brown car roof, a wet log pile and a beaver
-lodge can all pass. A tarp in deep shadow or under glare can fail. That is why
+Bare soil, a pile of leaves, a brown car roof, a wet log pile and a mud
+bank can all pass. A tarp in deep shadow or under glare can fail. That is why
 the response in state_machine.py is only "pause and take more photos at the
 same height", which costs seconds of battery when the detector is wrong.
 

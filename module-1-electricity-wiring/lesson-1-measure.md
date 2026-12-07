@@ -18,7 +18,7 @@
 
 ## 1. On the job (3 min)
 
-A survey team is at a wetland and the camera computer keeps restarting. The pilot says the battery is fine because the checker shows 15.9 V. The technician puts a meter on the computer's own supply pins and reads 4.5 V. The fault was never the battery. It was the path between the battery and the load, and only a measurement at the load could show it.
+A survey team is at a marsh and the camera computer keeps restarting. The pilot says the battery is fine because the checker shows 15.9 V. The technician puts a meter on the computer's own supply pins and reads 4.5 V. The fault was never the battery. It was the path between the battery and the load, and only a measurement at the load could show it.
 
 ## 2. Concept (12 min)
 

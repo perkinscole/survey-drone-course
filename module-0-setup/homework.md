@@ -29,12 +29,13 @@ About 3 hours, spread over the week. Put a date next to each item when you plan 
 - [ ] Find your nearest knowledge testing center and note how far ahead it is booked.
 - [ ] Read the note on timing in [faa-study/study-plan.md](../faa-study/study-plan.md): the plan as scheduled finishes the exam after Module 4's outdoor test flights. Decide now which of the two options there you will take.
 
-## 4. First contact about the mission (45 min) Date: ______
+## 4. Site visit and launch spot permission (45 min) Date: ______
 
-- [ ] Find at least three organizations of the types in [mission-brief.md](mission-brief.md): a town conservation commission, a land trust, the state wildlife agency, a university lab or extension office. List them in `build-record/mission/contacts.md`.
-- [ ] Adapt the first message and send it to all three through their public contact route.
+- [ ] Look up your two candidate sites in a B4UFLY app and write the airspace result for each in `build-record/mission/`.
+- [ ] Walk the best candidate from the bank or a trail, as part 2 of [mission-brief.md](mission-brief.md) describes: photograph the reed stands, check the launch spot, and note any large nest and its position.
+- [ ] Find out who owns the launch spot. List the owner in `build-record/mission/contacts.md`.
+- [ ] Adapt the permission request in part 3 of mission-brief.md and send it through the owner's public contact route.
 - [ ] Put a follow-up date two weeks out in your calendar.
-- [ ] Look up two candidate wetlands in a B4UFLY app and write the airspace result for each in `build-record/mission/`.
 
 ## 5. Any "Extend" bridges from the diagnostic (20 min each) Date: ______
 
@@ -43,7 +44,7 @@ About 3 hours, spread over the week. Put a date next to each item when you plan 
 
 ## 6. Open decisions from MISSION.md Date: ______
 
-The "Still open" list in [MISSION.md](../MISSION.md) has six items. After this week you can close three of them. Tick them there.
+The "Still open" list in [MISSION.md](../MISSION.md) has five items. After this week you can close three of them. Tick them there.
 
 - [ ] Where the bench lives, and where batteries are charged and stored.
 - [ ] Start date and which three days each week.
@@ -54,5 +55,5 @@ The "Still open" list in [MISSION.md](../MISSION.md) has six items. After this w
 1. Parts for Module 1 and all safety items are on the bench, checked in and recorded.
 2. The bench checklist is complete, both halves, with measured values.
 3. You have an FTN.
-4. Three first messages are sent.
+4. The site is walked and the launch spot permission request is sent.
 5. The gap map in [PROGRESS.md](../PROGRESS.md) is filled in, and the Module 0 row is marked done.

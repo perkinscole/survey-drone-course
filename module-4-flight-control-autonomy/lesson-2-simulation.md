@@ -18,7 +18,7 @@ The install steps, commands, ports and parameter names here were checked against
 
 ## 1. On the job (3 min)
 
-A survey crew drives two hours to a wetland with a mission planned the night before on a map. On site the aircraft climbs, flies four of nine lines, and turns for home on low battery. Nobody had added up the line lengths. A simulator would have shown the same thing in ten minutes at a desk, and the crew would have arrived with two shorter missions and two charged packs.
+A survey crew drives two hours to a marsh with a mission planned the night before on a map. On site the aircraft climbs, flies four of nine lines, and turns for home on low battery. Nobody had added up the line lengths. A simulator would have shown the same thing in ten minutes at a desk, and the crew would have arrived with two shorter missions and two charged packs.
 
 ## 2. Concept (12 min)
 

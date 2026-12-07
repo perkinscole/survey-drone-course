@@ -2,7 +2,7 @@
 
 **Goal:** mount the payload electronics on a temporary plate under the aircraft, prove the Pi's power supply holds up, lock focus and exposure, and test for motion blur with a scaled walk.
 
-**Serves:** MR-1 and MR-2 (sharp enough to see a 2 m lodge at 3 cm per pixel or better), MR-8 (payload weight for the 2.0 kg budget).
+**Serves:** MR-1 and MR-2 (sharp enough to see a 2 m reed stand at 3 cm per pixel or better), MR-8 (payload weight for the 2.0 kg budget).
 
 **You need:**
 

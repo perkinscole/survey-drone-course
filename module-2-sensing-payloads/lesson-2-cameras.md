@@ -2,7 +2,7 @@
 
 **Goal:** work out what the Camera Module 3 can resolve from 60 m, prove the arithmetic with a ruler on the bench, and set the exposure limit for a moving aircraft.
 
-**Serves:** MR-1 (detect lodges and dams 2 m across), MR-2 (3 cm per pixel or better), MR-3 (60 m survey height).
+**Serves:** MR-1 (detect reed stands 2 m across), MR-2 (3 cm per pixel or better), MR-3 (60 m survey height).
 
 **You need:**
 
@@ -20,7 +20,7 @@ The Pi takes its power from the battery through W2. Never plug a USB-C supply in
 
 ## 1. On the job (3 min)
 
-A payload engineer is asked, "Can we see a beaver lodge from 60 m with a $25 camera?" The answer is four lines of arithmetic and one bench photo, and it has to be given before anyone buys parts or flies. Teams that skip the arithmetic find out in the field, with a biologist watching, that their pixels are the size of the thing they came to count.
+A payload engineer is asked, "Can we see a reed stand 2 m across from 60 m with a $25 camera?" The answer is four lines of arithmetic and one bench photo, and it has to be given before anyone buys parts or flies. Teams that skip the arithmetic find out in the field, with the season running out, that their pixels are the size of the thing they came to map.
 
 ## 2. Concept (12 min)
 
@@ -42,9 +42,9 @@ For this camera at 60 m: 60 m x 1.4 micrometers / 4.74 mm = 1.77 cm. MR-2 asks f
 
 **Focus.** The Camera Module 3 has a motor that moves its lens. Autofocus can hunt over featureless marsh, so you will lock it. The software takes a **lens position** in dioptres, which is 1 divided by the focus distance in meters. Zero means infinity. Two meters is 0.5.
 
-**Thermal cameras** sense heat that surfaces give off (long-wave infrared), not reflected sunlight. A warm animal on cold ground shows as a bright spot, day or night. The price is detail: affordable thermal sensors have 160 x 120 pixels, against 4608 x 2592 here. At 60 m a 160 pixel image about 65 m wide gives 65 / 160 = 0.4 m per pixel. A 2 m lodge would be 5 pixels across.
+**Thermal cameras** sense heat that surfaces give off (long-wave infrared), not reflected sunlight. A warm animal on cold ground shows as a bright spot, day or night. The price is detail: affordable thermal sensors have 160 x 120 pixels, against 4608 x 2592 here. At 60 m a 160 pixel image about 65 m wide gives 65 / 160 = 0.4 m per pixel. A reed stand 2 m across would be 5 pixels across.
 
-For the beaver survey the target is a structure with a shape, not a warm body. That is a job for many small pixels in daylight. The build task has you write that decision down properly.
+For the reed survey the target is a stand of plants with a shape, a color and a texture, not a warm body. That is a job for many small pixels in daylight. The build task has you write that decision down properly.
 
 ## 3. Bench demo (20 min)
 
@@ -95,7 +95,7 @@ Create `build-record/mission/camera-sheet.md`. Work each line by hand, with unit
 | --- | --- |
 | 1 | GSD at 60 m, in cm |
 | 2 | Footprint at 60 m: long side and short side, in m |
-| 3 | How many pixels across is a 2 m lodge (MR-1)? |
+| 3 | How many pixels across is a reed stand 2 m wide (MR-1)? |
 | 4 | The greatest height that still meets MR-2 (3 cm). Is it under the 120 m limit in MR-3? |
 | 5 | GSD at the 50 m lower limit in MR-3 |
 | 6 | Lens position, in dioptres, for a focus distance of 60 m |
@@ -123,7 +123,7 @@ MISSION.md chose a visual camera. Your job is to show why in a form a reviewer c
 | What it senses | Reflected sunlight | Heat given off by surfaces | Heat given off by surfaces | |
 | Works in the dark | No | Yes | Yes | |
 | Ground per pixel at 60 m | Line 1 of your sheet | About 40 cm | About 10 cm | |
-| Pixels across a 2 m lodge | Line 3 of your sheet | About 5 | About 20 | |
+| Pixels across a 2 m reed stand | Line 3 of your sheet | About 5 | About 20 | |
 | Typical price | About $25 | About $160 to $370 with a carrier board | About $4,000 to $6,500 for the core alone | |
 | Strongest when | The target has a shape, edges or texture | A warm animal is in the open on cool ground, at night or dawn | Same, with enough detail to tell animals apart | |
 | Weakest when | Low light. Target the same color as its surroundings | Sun-warmed ground at midday. Target under water or dense branches | Same | |
@@ -131,7 +131,7 @@ MISSION.md chose a visual camera. Your job is to show why in a form a reviewer c
 Under the table, write three sentences:
 
 1. Which sensor fits MR-1 and MR-2, and the one number that decides it.
-2. A different research question about the same wetland for which thermal would be the right choice, and the time of day you would fly it.
+2. A different research question about the same marsh for which thermal would be the right choice, and the time of day you would fly it.
 3. What would have to change in MISSION.md (see its "If the mission changes" table) to carry it.
 
 ### Definition of done

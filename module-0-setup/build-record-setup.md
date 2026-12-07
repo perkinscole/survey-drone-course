@@ -16,7 +16,7 @@ build-record/
   inspections/       sign-offs: what was checked, the limit, the reading, pass or fail
   test-cards/        one card per test, written before the test
   photos/            photos named in each module's PHOTOS-NEEDED.md
-  mission/           requirements worksheet, contacts, site permission, airspace checks
+  mission/           requirements worksheet, site choice, contacts, site permission, airspace checks
   flight-log.csv     one row per powered motor run or flight
 ```
 
@@ -38,7 +38,7 @@ Later modules add three more folders when they first need them: `parameters/` (M
 
 **`photos/`** Each module has a PHOTOS-NEEDED.md shot list. Name photos `YYYY-MM-DD-module-N-what.jpg`. Close-ups of crimps and solder joints must be sharp enough to judge. The tutor is told never to approve a photo it cannot see clearly.
 
-**`mission/`** The requirements worksheet, contact notes and site permission checklist from [mission-brief.md](mission-brief.md), the written permission itself, and a note of each airspace check.
+**`mission/`** The requirements worksheet, site choice table, contact notes and site permission checklist from [mission-brief.md](mission-brief.md), the written permission itself, and a note of each airspace check.
 
 ## The flight log
 
@@ -95,7 +95,7 @@ Rules for the log:
 
 1. Open `build-record/flight-log.csv` in a spreadsheet. Check that the header row has 42 columns and nothing else. Close it without adding a row.
 2. Copy the checklist from [bench-setup.md](bench-setup.md#checklist) into `build-record/inspections/bench-inspection.md`, with today's date and your measured values.
-3. Copy the worksheet from [mission-brief.md](mission-brief.md#4-requirements-worksheet) into `build-record/mission/requirements-worksheet.md` and fill the draft column. Create `build-record/mission/contacts.md` with a table: organization, type, public contact route, date written, date answered, what they said.
+3. Copy the worksheet from [mission-brief.md](mission-brief.md#4-requirements-worksheet) into `build-record/mission/requirements-worksheet.md` and fill the draft column. Copy the site choice table from part 2 into `build-record/mission/site-choice.md`. Create `build-record/mission/contacts.md` with a table: organization, type, public contact route, date written, date answered, what they said.
 4. Put today's bench photo in `build-record/photos/`.
 
 **Done** when those four files exist and the flight log still has only its header row.

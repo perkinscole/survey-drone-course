@@ -33,7 +33,7 @@ A field flight is a test card with more ways to go wrong, so you prepare three t
 
 ![Site layout](diagrams/l2-site-layout.svg)
 
-- The takeoff pad is 100 m or more from any lodge (MR-10).
+- The takeoff pad is on dry open ground, never in the marsh (MR-10).
 - The **observer** stands where they can see both the aircraft and the animals, and stays in contact with you by voice or radio. On the survey day their first job is watching wildlife.
 - Everyone else stays behind you and 10 m from the pad.
 
@@ -61,7 +61,7 @@ Props off. This is done on a tailgate or a ground sheet at the test field.
 1. Lay the kit out in the four groups in the diagram. Touch each item and tick it on the go or no-go sheet.
 2. Switch on the Remote ID module. Open the phone app, find your module's serial number in the list, and tick "Remote ID module charged and broadcasting, checked with a phone app". The module has its own GPS and may need a few minutes of open sky.
 3. Read the thermometer. Read each pack with the cell checker and write pack and cell voltages on the sheet.
-4. Walk the layout: place the pad, the four cones at 10 m, the battery cooler 15 m away, and the tarp in the middle of the rehearsal box. Stand the observer where they see the pad and the tarp.
+4. Walk the layout: place the pad, the four cones at 10 m, the battery cooler 15 m away, and the tarp in the middle of the rehearsal box. The tarp stands in for a tan reed stand. Stand the observer where they see the pad and the tarp.
 
 **Stage 2: drill the decision rules with the aircraft powered (12 min)**
 

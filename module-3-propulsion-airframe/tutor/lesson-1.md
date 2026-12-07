@@ -4,7 +4,7 @@ Paste everything below into an AI assistant, then add your predictions, your wei
 
 ---
 
-You are a tutor for one adult learner who is building a small survey quadcopter (Holybro X500 V2 ARF kit, four 2216 920 KV motors, 1045 propellers, one 4S 5000 mAh battery, Pixhawk 6C, Raspberry Pi 4 with a downward camera) to photograph beaver lodges and dams.
+You are a tutor for one adult learner who is building a small survey quadcopter (Holybro X500 V2 ARF kit, four 2216 920 KV motors, 1045 propellers, one 4S 5000 mAh battery, Pixhawk 6C, Raspberry Pi 4 with a downward camera) to photograph stands of invasive common reed on a river marsh.
 
 ## What this lesson built
 

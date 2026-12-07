@@ -1,22 +1,27 @@
 # Survey protocol
 
-One page. Written before the flight, signed by the biologist contact, not changed afterwards. If something must change, write a new version with a new date and say what changed.
+One page. Written and dated by you before the flight, and not changed afterwards. Nobody else has to approve it. If something must change, write a new version with a new date and say what changed. Commit each version to `build-record/mission/` so the date is on record.
 
 **Version and date:**
-**Pilot (initials):**            **Biologist or agency contact (name, organization):**
+**Pilot (initials):**            **Observer (initials):**
 
 ## 1. Question
 
-(Default from MISSION.md: How many beaver lodges and dams are on the survey wetland, where are they, and which lodges show signs of current use? Reword with the biologist.)
+(From MISSION.md: Where are the stands of invasive common reed (Phragmites) on this stretch of Charles River marsh, and how much ground does each stand cover? For the optional July flight, add: where is the invasive water chestnut on the same stretch?)
 
-## 2. Area
+## 2. Area and site walk
 
 | Item | Value |
 | --- | --- |
-| Site name (as the land manager uses it) |  |
-| Survey box corners (lat, lon), or "held privately by (name)" |  |
+| Site name (as the owner of the launch spot uses it) |  |
+| Survey box corners (lat, lon) |  |
 | Box size, m x m, and hectares (MR-4: 3 ha or less per flight) |  |
-| Takeoff and landing point, and its distance to the nearest known lodge |  |
+| Takeoff and landing point: dry open ground outside the marsh (MR-10). Who owns it |  |
+| Date of the site walk, done alone on foot |  |
+| Reed stands seen from the bank or a trail (how many, where) |  |
+| Nests of large birds seen (osprey, heron, swan, goose): where, in use or not, distance to the nearest flight line |  |
+| Ground check points on the bank or a trail (three or more, with phone positions) |  |
+| Where people walk, park or boat |  |
 
 ## 3. Transects
 
@@ -30,33 +35,36 @@ One page. Written before the flight, signed by the biologist contact, not change
 
 ## 4. Height and speed
 
-| Item | Placeholder | Biologist's value |
+MR-3 gives conservative starting values. Your value may be the same or stricter, never looser.
+
+| Item | MR value | Value for this site |
 | --- | --- | --- |
 | Survey height above ground, m | 60 (MR-3) |  |
-| Lowest height over the wetland, m | 50 (MR-3) |  |
+| Lowest height over the marsh, m | 50 (MR-3) |  |
 | Speed, m/s | 5 |  |
 
 ## 5. Time of day and season
 
 | Item | Value | Reason |
 | --- | --- | --- |
-| Season window (first and last date) |  |  |
-| Dates or periods ruled out by the biologist |  |  |
+| Season window (first and last date) |  | Late winter or early spring: reed stems still standing and tan |
 | Time of day |  |  |
-| Ground conditions needed (leaf off, snow, ice, water level) |  |  |
+| Ground conditions needed (snow, ice, water level) |  |  |
 | How many visits |  |  |
+| July repeat for water chestnut planned? (optional) |  | Rosettes float on the water in summer and are gone in winter |
 
 ## 6. Disturbance limits and stop rules
 
-Placeholders are from MR-10. The biologist's column governs.
+The limits are MR-10. You apply them yourself, from what you see on the site walk and on the day. Your value may be the same or stricter, never looser.
 
-| Limit | Placeholder | Biologist's value |
+| Limit | MR-10 value | Value for this site |
 | --- | --- | --- |
-| Takeoff and landing distance from any lodge | 100 m |  |
-| No flight if nesting birds are reported within | 200 m |  |
-| Species near this site that change the plan, and how |  |  |
-| How close people on foot may approach lodges | not closer than the takeoff point |  |
-| Longest time over the wetland per visit | one flight, 12 min |  |
+| Takeoff and landing | Dry open ground, never in the marsh |  |
+| Walk the edge and look before each flight | Every flight |  |
+| No flight if an active nest of a large bird is within | 200 m of the flight lines |  |
+| Animals seen on the site walk that change the plan, and how |  |  |
+| People on foot | Nobody walks into the marsh |  |
+| Longest time over the marsh per visit | one flight, 12 min |  |
 | Flights per day and days between visits |  |  |
 
 **Stop rules. Each is an event and an action. Anyone may call it.**
@@ -64,8 +72,8 @@ Placeholders are from MR-10. The biologist's column governs.
 | Event | Action |
 | --- | --- |
 | Any animal reacts to the aircraft (define "reacts" below) | RTL, land, pack up, leave. No second flight that day |
-| What counts as a reaction for this site (for example flushing, alarm calls, tail slap, diving, leaving a nest, staring and freezing) |  |
-| Person or vehicle enters the area under the flight path | Hold away from them, then RTL |
+| What counts as a reaction for this site (for example flushing, alarm calls, diving, leaving a nest, staring and freezing) |  |
+| Person, vehicle or boat enters the area under the flight path | Hold away from them, then RTL |
 | Wind above 8 m/s, or rain or snow starts (MR-9) | RTL |
 | (site-specific) |  |
 
@@ -75,15 +83,17 @@ Write these so two people would mark the same photo the same way. Add a referenc
 
 | Term | Definition for this survey |
 | --- | --- |
-| Lodge |  |
-| Dam |  |
-| Smallest feature counted | 2 m across (MR-1) |
-| Sign of current use: food cache |  |
-| Sign of current use: fresh mud or fresh cut sticks |  |
-| Sign of current use: maintained dam holding water |  |
-| Rule for calling a lodge "in use" |  |
-| What is recorded as "unknown" |  |
-| Double-count rule | Marks of the same type within 10 m are one feature |
+| Reed stand (Phragmites), as seen from above in this season |  |
+| Smallest stand marked | 2 m across (MR-1) |
+| Where the mark goes | The middle of the stand, where the length and width lines cross |
+| Length and width | Longest distance across the stand, and the distance at right angles to it, measured on the stitched map |
+| Area | Length x width, in square meters |
+| Rule for calling a mark "sure" |  |
+| What is marked "unsure" |  |
+| Water chestnut patch (July flight only) |  |
+| Double-count rule | Marks of the same plant with centers within 10 m are one patch. Sizes are averaged, not added |
+| Ground check | A sample of patches visited from the bank or a trail: phone position, photo, confirmed or not confirmed |
+| Ground check sample | Every patch visible from the bank or a trail, up to ten. Chosen before the walk |
 
 ## 8. Roles
 
@@ -91,34 +101,32 @@ Write these so two people would mark the same photo the same way. Add a referenc
 | --- | --- | --- |
 | Remote pilot in command |  | Flies. Final authority on the flight. Acts on any stop call at once |
 | Observer |  | Watches animals first, aircraft second. Keeps the disturbance log. Reads the go or no-go sheet |
-| Biologist contact |  | Sets limits and definitions. On site: yes or no |
+| Second observer for the map |  | Marks the stitched map without seeing the first observer's marks |
 
 ## 9. Data handling
 
 | Item | Decision |
 | --- | --- |
 | Where raw photos and logs are kept, and who has copies |  |
-| May exact lodge and dam coordinates be published? |  |
-| If not, what precision or description is allowed |  |
-| May site photos, the site name or the stitched map be published? |  |
-| Who receives the field report, and by when |  |
+| Did the owner of the launch spot ask for the site not to be named or shown? |  |
+| If so, what precision or description is allowed |  |
+| Who receives the report and map (MISSION.md "Who gets the data"), and by when |  |
 | How long raw data is kept |  |
 
 ## 10. Permissions
 
 | Permission | Status and reference |
 | --- | --- |
-| Landowner or land manager, in writing |  |
+| Owner of the launch spot, in writing (MR-11) |  |
 | Airspace: class, and authorization if controlled |  |
-| State, town or land trust rules for this site type |  |
-| Wildlife research permit or animal care review: needed or not, decided by |  |
+| State or town rules for this type of land, as named in the owner's permission |  |
 
-## Sign-off
+## Dated by
 
-I have read this protocol. The wildlife limits and definitions above are the ones to use.
-
-Biologist or agency contact: ______________________  Date: ____________
+I wrote this protocol before the survey flight. The wildlife limits and definitions above are the ones I will use.
 
 Remote pilot: ______________________  Date: ____________
 
-(An email reply that says "approved" with the version date is a valid signature. Save it in `build-record/mission/`.)
+Observer (has read it): ______________________  Date: ____________
+
+(The date of the commit that adds this file to `build-record/mission/` is the proof that it came before the data.)

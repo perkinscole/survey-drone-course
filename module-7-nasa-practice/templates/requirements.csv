@@ -1,9 +1,9 @@
 id,parent,level,area,source_text,shall_text,rationale
-MR-1,,mission,detect,"Detect beaver lodges and dams 2 m across or larger",,
-MR-2,,mission,image detail,"Ground sample distance of 3 cm or smaller","The payload shall produce images with a ground sample distance of 3 cm or smaller when the aircraft is at the survey height of 60 m above ground.","WORKED EXAMPLE. A 2 m lodge then spans about 67 pixels or more, enough to see a food cache."
-MR-3,,mission,survey height,"60 m above ground. Never below 50 m over the wetland. Never above 120 m (the 400 ft FAA limit)","SPLIT: three requirements in one line. See MR-3.1 to MR-3.3.",
+MR-1,,mission,detect,"Detect Phragmites stands 2 m across or larger. On the July flight, water chestnut patches 2 m across or larger",,
+MR-2,,mission,image detail,"Ground sample distance of 3 cm or smaller","The payload shall produce images with a ground sample distance of 3 cm or smaller when the aircraft is at the survey height of 60 m above ground.","WORKED EXAMPLE. A 2 m reed stand then spans about 67 pixels or more, enough to see its outline."
+MR-3,,mission,survey height,"60 m above ground. Never below 50 m over the marsh. Never above 120 m (the 400 ft FAA limit)","SPLIT: three requirements in one line. See MR-3.1 to MR-3.3.",
 MR-3.1,MR-3,mission,survey height,,"The aircraft shall fly survey lines at 60 m above ground, plus or minus TBD m.","WORKED EXAMPLE. TBD is a number you owe: set it from your Module 4 flight logs."
-MR-3.2,MR-3,mission,survey height,,"The aircraft shall not descend below 50 m above ground while over the wetland.","WORKED EXAMPLE. Wildlife limit, to be confirmed by the biologist."
+MR-3.2,MR-3,mission,survey height,,"The aircraft shall not descend below 50 m above ground while over the marsh.","WORKED EXAMPLE. Wildlife limit. A conservative starting value that you apply yourself on site."
 MR-3.3,MR-3,mission,survey height,,"The aircraft shall not exceed 120 m above ground at any time.","WORKED EXAMPLE. FAA limit of 400 ft for small uncrewed aircraft."
 MR-4,,mission,coverage,"Up to 3 hectares per flight, in straight parallel lines (transects). Larger sites take more flights, so a 6 hectare site is two flights",,
 MR-5,,mission,overlap,"Photos overlap 75% along the line and 65% between lines, so they can be stitched into one map",,
@@ -13,9 +13,9 @@ MR-7.1,MR-7,mission,flight time,,"The aircraft shall complete a survey flight of
 MR-7.2,MR-7,mission,flight time,,"The aircraft shall land from a survey flight with 30% or more of the battery's rated capacity remaining.","WORKED EXAMPLE. Reserve for a go-around and for cold weather."
 MR-8,,mission,weight,"Takeoff weight 2.0 kg or less","The aircraft shall have a takeoff weight of 2.0 kg or less with the payload pod and one battery installed.","WORKED EXAMPLE. Keeps hover throttle at 50% or less with the kit motors."
 MR-9,,mission,conditions,"Daylight, aircraft in sight at all times, wind 8 m/s (about 18 mph) or less, no rain or snow falling",,
-MR-10,,mission,wildlife,"Take off and land at least 100 m from any lodge. No flight if the biologist reports nesting birds within 200 m. Stop and leave if any animal reacts to the aircraft",,
-MR-11,,mission,legal,"FAA remote pilot certificate held, aircraft registered and marked, Remote ID broadcasting, written site permission in the build record",,
-MR-12,,mission,data out,"A stitched map, a table of lodges and dams with coordinates, and a field report",,
+MR-10,,mission,wildlife,"Take off and land on dry open ground, never in the marsh. Walk the edge and look before each flight. No flight if you see an active nest (osprey, heron, swan, goose or other large bird) within 200 m of the flight lines. Stop and leave if any animal reacts to the aircraft",,
+MR-11,,mission,legal,"FAA remote pilot certificate held, aircraft registered and marked, Remote ID broadcasting, written permission from the owner of the launch spot in the build record",,
+MR-12,,mission,data out,"A stitched map, a table of patches with coordinates and area in square meters, a ground check of a sample of patches from the bank, and a field report",,
 SYS-PROP-1,MR-8,system,propulsion,,"The propulsion system shall produce a total static thrust of 2 times the takeoff weight or more at full throttle with a battery at 14.8 V.","WORKED EXAMPLE of a derived requirement. Margin for wind (MR-9) and for climbing out."
 SYS-PWR-1,MR-7.2,system,power,,,"TODO(learner): the battery capacity and current draw requirement that MR-7.2 forces."
 SYS-PAY-1,MR-5,system,payload,,,"TODO(learner): the photo spacing requirement that 75% forward overlap forces at 60 m."

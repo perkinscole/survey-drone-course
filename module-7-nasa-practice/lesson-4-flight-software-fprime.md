@@ -79,7 +79,7 @@ Step 6 fails and step 2 does not. A test that takes its expected value from the 
 
 ## 4. Build task (35 min)
 
-Add a mission rule to the trigger: **no photo requests below a minimum height.** Photos taken while climbing out or descending are at the wrong scale for the map, and MR-3 puts a 50 m floor over the wetland. The default must be 0.0 m so that a walk test on the ground still takes photos. This matches the `min_height_m` option of the Module 2 Python trigger.
+Add a mission rule to the trigger: **no photo requests below a minimum height.** Photos taken while climbing out or descending are at the wrong scale for the map, and MR-3 puts a 50 m floor over the marsh. The default must be 0.0 m so that a walk test on the ground still takes photos. This matches the `min_height_m` option of the Module 2 Python trigger.
 
 1. **Set your trigger distance** (2 min). In `DistanceTrigger.fpp` replace the default of `TRIGGER_DISTANCE` with your Module 2 number. Change `DEFAULT_TRIGGER_DISTANCE_M` in `DistanceTrigger.hpp` to match.
 2. **Model** (5 min). In `DistanceTrigger.fpp`, at the `TODO(learner)`:

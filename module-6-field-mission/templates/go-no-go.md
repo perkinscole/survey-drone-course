@@ -10,19 +10,18 @@ One sheet per flight day. The observer reads each line and the pilot answers. Wr
 | --- | --- | --- |
 | FAA remote pilot certificate held, and carried with photo identification (MR-11, 14 CFR 107.7) |  |  |
 | Aircraft registered, number marked on the aircraft (MR-11) |  |  |
-| Written site permission for this date (MR-11) |  |  |
-| Survey protocol signed by the biologist contact |  | version date: |
+| Written permission from the owner of the launch spot for this date (MR-11) |  |  |
+| Survey protocol written, dated and committed before today |  | version date: |
 | This flight plan has flown in SITL at this site's coordinates |  | file: |
 | Rehearsal at the test field passed |  | date: |
-| Biologist's latest word: no nesting birds reported within 200 m, no other hold (MR-10) |  | asked on: |
 | Forecast inside MR-9 for the flight window |  | source: |
 
 ## Kit (touch each item)
 
 | Group | Items | Packed |
 | --- | --- | --- |
-| Papers | Certificate, photo identification, registration, site permission, signed protocol, this sheet, crew brief card, test card, pen |  |
-| Aircraft | Aircraft, props, spare props, tools, transmitter, laptop, SiK ground radio, payload SD card with free space, phone with a Remote ID app |  |
+| Papers | Certificate, photo identification, registration, launch spot permission, dated protocol with the site walk map, this sheet, crew brief card, test card, pen |  |
+| Aircraft | Aircraft, props, spare props, tools, transmitter, laptop, SiK ground radio, payload SD card with free space, phone with a Remote ID app and location switched on |  |
 | Remote ID | Stand-alone Remote ID module, charged, mounted on the aircraft |  |
 | Power | Two packs in the metal box, insulated cooler, hand warmers (never touching a pack), cell checker, thermometer, laptop and transmitter charged |  |
 | Safety and site | Sand bucket, first aid kit, wind meter, binoculars, takeoff pad, four cones, 2 m brown tarp (rehearsal only), radios or phones for pilot and observer |  |
@@ -36,9 +35,10 @@ One sheet per flight day. The observer reads each line and the pilot answers. Wr
 | Rain or snow falling | None (MR-9) |  |  |
 | Daylight and visibility: whole box visible from the pad | Aircraft in sight at all times (MR-9) |  |  |
 | Temperature | Recorded | degrees C |  |
-| Takeoff point distance from nearest lodge | 100 m or more, or the biologist's value (MR-10) | m |  |
+| Takeoff point | Dry open ground, not in the marsh (MR-10) |  |  |
+| Edge walked today. Nearest active nest of a large bird (osprey, heron, swan, goose) to the flight lines | None within 200 m (MR-10) | m, or none seen |  |
 | Observer's baseline scan done, disturbance log started | 5 minutes |  |  |
-| People, vehicles or new obstacles under the flight lines | None |  |  |
+| People, vehicles, boats or new obstacles under the flight lines | None |  |  |
 | Remote ID module charged and broadcasting, checked with a phone app | Serial number seen in the app |  |  |
 | Pack 1: pack voltage, lowest cell | 16.6 V or more, cells within 0.05 V | V, V |  |
 | Pack 2: pack voltage, lowest cell | 16.6 V or more, cells within 0.05 V | V, V |  |

@@ -4,13 +4,13 @@ Work through this before the repository, the report or any video becomes public.
 
 ## 1. Agreement
 
-- [ ] The biologist contact has said in writing what may be published about the site: name, coordinates, photos, map.
-- [ ] The landowner or land manager has said in writing whether the site may be named or shown.
+- [ ] The owner of the launch spot has said in writing whether the site may be named or shown: name, coordinates, photos, map.
+- [ ] If they asked for privacy, you asked them before adding any patch to the iNaturalist project, because those records are public.
 - [ ] Everyone who appears or is named has agreed, or has been removed.
 
-## 2. Sensitive locations (if the biologist or landowner asked for privacy)
+## 2. Site location (only if the owner of the launch spot asked for privacy)
 
-- [ ] Feature table and GeoJSON are the `--public` versions (coordinates rounded to two decimals), or are left out.
+- [ ] Patch table and GeoJSON are the `--public` versions (coordinates rounded to two decimals), or are left out.
 - [ ] No raw `flight.csv` from the real site is in the repository.
 - [ ] Mission files (`*.waypoints`, `*.plan`) of the real site are left out, or replaced by the test field or synthetic versions. A mission file is a list of coordinates.
 - [ ] SITL start locations, command history and notes with the site's coordinates are removed.
@@ -43,13 +43,26 @@ Work through this before the repository, the report or any video becomes public.
 - [ ] Payload logger code and the Module 6 scripts, with tests passing.
 - [ ] Synthetic dataset generator, clearly labeled synthetic.
 - [ ] Drawings, wire list, test cards, improvement study.
-- [ ] Field report (public version) and the coverage report.
+- [ ] Field report (public version), the patch table and the coverage report.
+- [ ] Every source cited in the report is marked as read in `sources.md`.
 - [ ] A license file, and a README that says what the project is, what it is not (not a product, not flight advice), and the wildlife limits it flew under.
 
 ## 6. History and the outside test
 
 - [ ] `git log --all --stat` has been checked for any removed file that held coordinates, personal data or secrets. If one is found, publish from a fresh repository with clean history, not from this one.
 - [ ] A second person, or an AI assistant given only the repository, was asked to find where it was flown and who flew it, and could not.
-- [ ] After publishing: opened the public page in a private browser window and re-checked the feature table, map images and mission files.
+- [ ] After publishing: opened the public page in a private browser window and re-checked the patch table, map images and mission files.
+
+## 7. Sending the data
+
+After the checklist above has zero open lines. The list is MISSION.md "Who gets the data".
+
+- [ ] Email sent to the Charles River Watershed Association's fieldwork staff, with the field report and the stitched map. The draft is at the end of `field-report.md`. Date:
+- [ ] Each "sure" patch added to the association's invasive species iNaturalist project, or a date set to do it. Date:
+- [ ] The map of their land sent to the owner of the launch spot or the town conservation commission, with thanks. Date:
+- [ ] July water chestnut flight only: each patch sent through the state aquatic plant sighting report. Date, or "not flown":
+- [ ] Nothing sent claims more than the report's Limits section allows.
+
+A reply is not required. If nobody answers, the survey is still complete.
 
 **Checked by:**        **Date:**        **Open lines:**

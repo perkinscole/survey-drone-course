@@ -104,7 +104,7 @@ Anything not done as written, and why.
 
 ## Go or no-go
 
-Go for TC-09 requires stable hold and clear visibility at 60 m. If your visual limit is below 60 m, raise an NCR against MR-3 and discuss the survey height with the biologist. Do not fly a survey higher than you can see.
+Go for TC-09 requires stable hold and clear visibility at 60 m. If your visual limit is below 60 m, raise an NCR against MR-3 and decide the survey height in writing. It may not go below the 50 m floor in MR-3. Do not fly a survey higher than you can see.
 
 **Go / No-go.** Reason:
 

@@ -1,99 +1,91 @@
 # Mission brief
 
-**Time: 15 minutes in the setup session to draft, then homework to make contact.**
+**Time: 15 minutes in the setup session to draft, then homework to visit the site and ask for the launch spot.**
 
-[MISSION.md](../MISSION.md) holds a placeholder mission: count and map beaver lodges and dams on a wetland, and say which lodges are in use. It was written without a biologist. This file is how you turn it into a confirmed mission: who to ask, what to ask, where to write the answers, and what permission you need for the site.
+[MISSION.md](../MISSION.md) holds the mission: map the stands of invasive common reed (Phragmites) on one stretch of Charles River marsh, and optionally repeat the flight in July for invasive water chestnut. The mission is chosen. You do not need an agency or anyone else to sign off before you start. This file takes you through three jobs: read the mission, choose the site from a map, and ask the owner of the launch spot for written permission.
 
-The build for Module 0 is the mission requirements, written down: **what to detect, over what area, for how long.**
+The build for Module 0 is the mission requirements, written down for your site: **what to detect, over what area, for how long.**
 
-Do not edit MISSION.md during the setup session. Work in the worksheet below. When a biologist has confirmed or changed a value, change MISSION.md, note the date and the source next to the change, and check its "If the mission changes" table for the lessons that change with it.
+Do not edit MISSION.md during the setup session. Work in the worksheet below. If you later change a value in MISSION.md, note the date and the reason next to the change, and check its "If the mission changes" table for the lessons that change with it.
 
-## 1. Who to contact
+## 1. Read the mission
 
-These are types of organization. Find the ones that cover your area yourself, from their public websites. Write to an office or a published staff address, not to a person's private account.
+Read [MISSION.md](../MISSION.md) from top to bottom with a pen. Then answer these on paper without looking back. If you cannot, read that section again.
 
-| Type | Why they might care | What they can give you |
-| --- | --- | --- |
-| Town or city conservation commission, or its conservation agent | Beaver dams change water levels on town land, roads and culverts | A site on town conservation land, permission to use it, local knowledge of where beavers are active |
-| Land trust (a nonprofit that owns or manages conservation land) | They monitor their properties and often lack staff time to do it | A site, written landowner permission, a stewardship staff member who can say what output is useful |
-| State wildlife agency (fish and wildlife, or natural resources) | They manage beaver as a furbearer and track species of concern | Disturbance limits, the season to avoid, whether a rare species is recorded near the site, whether any permit applies |
-| University lab or extension office (wildlife biology, ecology, geography or remote sensing) | Researchers and students use drone survey methods and may want a comparison data set | Method advice: altitude, overlap, how to check a count against the ground. Sometimes a co-observer |
+1. What are the two flights, and in which season is each one flown? Which one is the capstone?
+2. Why do reed stands show in late winter? Why is water chestnut absent then?
+3. What are the four things MR-12 says you hand over?
+4. Who gets the data, and when do you contact them: before the survey or after it?
+5. What is the one permission you need before you start, and which requirement asks for it?
+6. What does MR-10 tell you to do before each flight, and what makes you stop?
+7. The section "What the research showed" says how its sources were read. What does that mean you must do before you cite one?
 
-Start with the landowner type, because without a site nothing else can be confirmed. Then take the site to the wildlife agency or a university biologist for the limits.
+Two points to carry into every later module:
 
-Record each one in `build-record/mission/contacts.md`: organization, type, public contact route, date written, date answered, what they said. Do not put anyone's personal phone number or home address in the repository.
+- **Nobody is asked up front.** You take the finished map to the people in "Who gets the data" after the survey. If nobody answers, the survey is still complete.
+- **You apply the wildlife limits yourself.** MR-3 and MR-10 are written, conservative values. You apply them by looking at the site before each flight. If someone who knows the site gives you stricter limits, use theirs.
 
-## 2. First message
+## 2. Choose the site from a map
 
-Keep it to five sentences. Say what you are, what you offer, what you need, and that their limits come first. A draft to adapt:
+Open an online map with a satellite view and follow the Charles River. Find two or three candidate stretches and test each one against the "Choosing the site" list in MISSION.md. Use this table, one column per candidate. Copy it to `build-record/mission/site-choice.md`.
 
-> I am a teacher building a small survey drone as a self-study project, and I am studying for the FAA remote pilot certificate. I would like to fly one short photo survey of a wetland to map beaver lodges and dams, and give you the map and the lodge table. I have not chosen a site, and I will not fly anywhere without written permission from the landowner. Before I design the flight, I would like 20 minutes of advice from someone who knows the wildlife there, so that the season, height and distances are set by you and not by me. Would you be willing to talk, or to point me to the right person?
+| Test, from "Choosing the site" | How to check it today | Candidate 1 | Candidate 2 |
+| --- | --- | --- | --- |
+| A stretch of the Charles River or its marsh, 3 hectares or less per flight (MR-4) | Measure the stretch with the map's measuring tool. One hectare is 100 m x 100 m. Write the area and the number of flights |  |  |
+| Reed you can see from the bank or a trail | On the map, find a trail, a road edge or a bank beside the marsh. Mark it "to walk". Only a visit settles this |  |  |
+| A dry, open launch spot whose owner gives written permission | Find a field, a lawn or a parking area beside the marsh. Find out who owns it: private, town conservation land, or state. Write the owner |  |  |
+| The launch spot is not on land run by the state parks agency (DCR) | DCR land is reported to need a special use permit for takeoff and landing. Avoid it unless you get one |  |  |
+| Airspace you may fly in | Look the spot up in an FAA-approved B4UFLY app (see the checklist in part 5). Write the result and the date |  |  |
+| No people under the flight lines | Look for houses, paths, boat launches and roads under the stretch. Note where paddlers could be in July |  |  |
+| You can see the whole stretch from one standing point (MR-9) | Look for tree lines between the launch spot and the far end of the stretch |  |  |
+
+Then visit the best candidate on foot. This is homework. Stay on the bank or the trail. On the visit:
+
+- Find the reed. Phragmites is a tall reed. In winter its stems stay standing and tan, with feathery seed plumes at the top. Photograph each stand you can see with your phone, with location turned on.
+- Pace or estimate the width of the smallest stand you can see. MR-1 asks for stands 2 m across or larger.
+- Stand on the launch spot. Check that it is dry and open, and that you can see the whole stretch.
+- Walk the edge and look for large stick nests in trees or on platforms (osprey, heron) and for swans or geese on the marsh. Note what you see and where. An active nest within 200 m of the flight lines means no flight (MR-10). In winter most nests are empty, so write the nest position down and look again before each flight.
+
+Record the people you deal with in `build-record/mission/contacts.md`: organization, type, public contact route, date written, date answered, what they said. It holds two groups: the owner of each candidate launch spot now, and the people in "Who gets the data" later. Do not put anyone's personal phone number or home address in the repository.
+
+## 3. Ask for the launch spot
+
+MR-11 needs written permission from the owner of the launch spot in the build record. Write to an office or a published address, not to a person's private account. For town conservation land, that is the conservation commission.
+
+Keep it short. Say what you are, exactly what you ask for, and what the owner gets back. A draft to adapt:
+
+> I am a teacher building a small survey drone as a self-study project, and I am studying for the FAA remote pilot certificate. I would like to take off and land at [the spot] to photograph the marsh beside it from 60 m up, and make a map of the stands of invasive common reed (Phragmites). The aircraft weighs 2 kg or less, each flight lasts 12 minutes or less, and I take off and land on dry ground, never in the marsh. I would fly on one or two days in late winter or early spring, and I may ask to repeat the flight in July to map water chestnut. I will send you the finished map of your land. Could you reply in writing to say whether I may, with any conditions, and tell me whether any drone rule or permit applies on this land?
 
 Change every fact that is not true for you. Do not promise a date. The aircraft does not exist yet.
 
-## 3. Questions for the biologist
-
-Ask these in order. Write the answers down in their words, with numbers and units where they give them. If they do not know, write "not known" and ask who would.
-
-**The question itself**
-
-1. Is a count and map of beaver lodges and dams useful to you? If not, what would be?
-2. What would you do differently if the count were 2 lodges, or 8? (If the answer is "nothing", the question needs changing.)
-3. What signs of current use do you rely on? MISSION.md lists a food cache, fresh mud or cut sticks, and a maintained dam. Is that list right for this area?
-
-**Season**
-
-4. In which months should the survey be flown to see lodges and food caches best?
-5. In which months must it **not** be flown? Ask about nesting birds, denning or young animals, and migration stopovers.
-
-**Disturbance limits**
-
-6. What is the lowest height you would accept over the wetland? MISSION.md assumes never below 50 m and a survey height of 60 m (MR-3).
-7. How far from a lodge should takeoff and landing be? MISSION.md assumes 100 m (MR-10).
-8. Is there a limit on how many flights, how long, or what time of day?
-9. What animal behavior should make me stop and leave? Ask for specific signs, for the species that are actually there.
-
-**Species of concern nearby**
-
-10. Are there nesting raptors, herons, waterfowl or any protected or listed species on or near the site? How far away, and what distance do you want kept? MISSION.md assumes no flight with nesting birds within 200 m (MR-10).
-11. Is the exact location of any of those species sensitive? If so, how should I handle photos and coordinates that show it?
-12. Does this survey need a permit from a wildlife agency, or is landowner permission enough? Who decides?
-
-**Output**
-
-13. What output is useful to you: a stitched map, a table of coordinates, the raw photos, a short report? In what file format and coordinate system?
-14. How accurate do the positions need to be? MISSION.md assumes 5 m (MR-6).
-15. Do you have a ground count, or could someone walk the site, so the photo count can be checked?
-16. May I name your organization in the field report and the videos? Is there anything I must not publish?
-
-End by reading the limits back to them and asking: "Have I got these right, and may I write them into the mission requirements with your name or your organization as the source?"
+When the answer comes, save it in `build-record/mission/` and read it for conditions. A condition from the owner is a requirement. If the owner gives a stricter wildlife limit than MR-10, write it into the worksheet and use it.
 
 ## 4. Requirements worksheet
 
-Copy this table to `build-record/mission/requirements-worksheet.md`. In the session, fill the "My draft" column from what you know now and mark each row **keep**, **change** or **ask**. After the conversation, fill the last two columns.
+Copy this table to `build-record/mission/requirements-worksheet.md`. In the session, fill the "My draft" column from the map and mark each row **keep**, **change** or **check on site**. After the site visit and the owner's answer, fill the last two columns.
 
-The three build questions are marked. Each needs a number today, even if it is a guess with "ask" beside it.
+The three build questions are marked. Each needs a number today, even if it is an estimate with "check on site" beside it.
 
-| ID | Placeholder value in MISSION.md | Question that sets it | My draft (keep, change to ..., or ask) | Confirmed value | Source and date |
+| ID | Value in MISSION.md | What settles it for your site | My draft (keep, change to ..., or check on site) | Value for my site | Source and date |
 | --- | --- | --- | --- | --- | --- |
-| MR-1 **What to detect** | Beaver lodges and dams 2 m across or larger | 1, 2, 3 |  |  |  |
-| MR-2 | Ground sample distance of 3 cm or smaller | 3, 13 |  |  |  |
-| MR-3 | 60 m survey height, never below 50 m, never above 120 m | 6 |  |  |  |
-| MR-4 **Over what area** | Up to 3 hectares per flight. Site area: ______ hectares, so ______ flights | Site choice, 8 |  |  |  |
-| MR-5 | 75% overlap along the line, 65% between lines | 13 |  |  |  |
-| MR-6 | Position error 5 m or smaller | 14 |  |  |  |
-| MR-7 **For how long** | 12 minutes or less per flight, landing with 30% battery or more. Survey window: months ______ to ______ | 4, 5, 8 |  |  |  |
+| MR-1 **What to detect** | Phragmites stands 2 m across or larger. On the July flight, water chestnut patches 2 m across or larger | The smallest stand you saw from the bank |  |  |  |
+| MR-2 | Ground sample distance of 3 cm or smaller | The camera numbers in AIRCRAFT.md and the height in MR-3 |  |  |  |
+| MR-3 | 60 m survey height, never below 50 m over the marsh, never above 120 m | Tree height around the site, and any condition from the owner |  |  |  |
+| MR-4 **Over what area** | Up to 3 hectares per flight. Site area: ______ hectares, so ______ flights | Your map measurement |  |  |  |
+| MR-5 | 75% overlap along the line, 65% between lines | None. Set by the stitching |  |  |  |
+| MR-6 | Position error 5 m or smaller | None. Set by the patch table |  |  |  |
+| MR-7 **For how long** | 12 minutes or less per flight, landing with 30% battery or more. Reed flight window: ______ to ______ | Your start date plus 12 weeks, while the reed still stands tan |  |  |  |
 | MR-8 | Takeoff weight 2.0 kg or less | None. Set by the aircraft |  |  |  |
-| MR-9 | Daylight, in sight, wind 8 m/s or less, no rain or snow | 8 (time of day) |  |  |  |
-| MR-10 | 100 m from any lodge for takeoff and landing. No flight with nesting birds within 200 m. Stop if any animal reacts | 5, 7, 9, 10 |  |  |  |
-| MR-11 | Certificate, registration and marking, Remote ID, written site permission | 12, and the checklist below |  |  |  |
-| MR-12 | Stitched map, table of lodges and dams with coordinates, field report | 13, 16 |  |  |  |
+| MR-9 | Daylight, in sight, wind 8 m/s or less, no rain or snow | The standing point you chose on the visit |  |  |  |
+| MR-10 | Take off and land on dry open ground. Walk the edge and look before each flight. No flight with an active nest of a large bird within 200 m of the flight lines. Stop and leave if any animal reacts | What you saw on the visit, and any stricter limit from the owner |  |  |  |
+| MR-11 | Certificate, registration and marking, Remote ID, written permission from the owner of the launch spot | The owner's written answer, and the checklist below |  |  |  |
+| MR-12 | Stitched map, table of patches with coordinates and area, ground check of a sample of patches from the bank, field report | The trail or bank you can reach patches from |  |  |  |
 
 Rules for filling it in:
 
-- A wildlife limit from the biologist replaces the placeholder even if it makes the survey harder. Design rule 5: limits are never traded for better data.
-- The 120 m ceiling in MR-3 is the FAA limit of 400 feet above ground level in [14 CFR 107.51](https://www.ecfr.gov/current/title-14/section-107.51). A biologist can raise your floor. Nobody can raise that ceiling without an FAA waiver.
-- If the biologist's floor is higher than 60 m, MR-2 gets harder. Work out the new ground sample distance with the formula in [AIRCRAFT.md](../AIRCRAFT.md) (height x 1.4 micrometers / 4.74 mm) before you agree to an output.
+- The wildlife limits in MR-10 are a floor. A stricter limit from the owner, or from anyone who knows the site, replaces the written value even if it makes the survey harder. Design rule 5: limits are never traded for better data.
+- The 120 m ceiling in MR-3 is the FAA limit of 400 feet above ground level in [14 CFR 107.51](https://www.ecfr.gov/current/title-14/section-107.51). You can raise your own floor. Nobody can raise that ceiling without an FAA waiver.
+- If you raise the survey height above 60 m, MR-2 gets harder. Work out the new ground sample distance with the formula in [AIRCRAFT.md](../AIRCRAFT.md) (height x 1.4 micrometers / 4.74 mm) before you commit to it.
 - To size MR-4, measure the candidate site on a map. One hectare is 100 m x 100 m. Write the area and the number of flights at 3 hectares each.
 
 **Done for the session** when all 12 rows have an entry in "My draft" and the three marked rows each have a number.
@@ -113,7 +105,7 @@ Copy the checklist to `build-record/mission/site-permission.md`.
 **Landowner**
 
 - [ ] The owner or manager of the takeoff and landing spot is identified. Name of organization: ____________
-- [ ] The owner or manager of the land under the whole flight path is identified. If it is a different owner, they are asked too.
+- [ ] The owner or manager of the land under the whole flight path is identified and written in `contacts.md`. If it is a different owner, tell them what you plan. They get the map of their land afterwards.
 - [ ] Permission is **in writing** (a letter or an email from the organization) and names the place, the dates or window, what you may do, and any conditions. A copy is in `build-record/mission/`. MR-11 requires this.
 - [ ] The written permission also says, in the land manager's own words, which drone rules apply on that land: the agency regulation, permit or policy by name, or a plain statement that there is none. Ask for that sentence. State and local rules could not be looked up for this course, so the land manager's written statement is your record of them.
 - [ ] You have asked whether the organization has its own drone policy or permit form.
@@ -137,18 +129,20 @@ The FAA controls the airspace. Whoever manages the land controls whether you may
 - [ ] **National Park Service land.** The FAA's Aeronautical Information Manual ([paragraph 7-5-6](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_5.html)) says landing an aircraft on lands or waters administered by the National Park Service is prohibited without authorization from the agency. The NPS's own page, [Uncrewed Aircraft in the National Parks](https://www.nps.gov/articles/unmanned-aircraft-in-the-national-parks.htm), could not be opened for this course. It is reported to say that launching, landing or operating an uncrewed aircraft is prohibited in every kind of NPS unit, including national seashores, historic sites and recreation areas, unless the superintendent approves in writing. Treat NPS land as closed. The site is not NPS land: ______
 - [ ] **National wildlife refuges.** [50 CFR 27.34](https://www.ecfr.gov/current/title-50/section-27.34) prohibits unauthorized landing or takeoff of aircraft on a refuge, and unauthorized flight at heights that harass wildlife. [50 CFR 27.51](https://www.ecfr.gov/current/title-50/section-27.51) prohibits disturbing any animal on a refuge except by special permit. The Fish and Wildlife Service page [May I fly a drone on a national wildlife refuge?](https://www.fws.gov/faq/may-i-fly-drone-national-wildlife-refuge) could not be opened for this course. The site is not a refuge, or the refuge manager has given written authorization: ______
 - [ ] **Other federal land.** The same AIM paragraph says landing on Forest Service land needs that agency's authorization, and asks pilots to stay 2,000 ft above wilderness and primitive areas. Bureau of Land Management land and military land have their own rules, which were not looked up. If the site is on or beside federal land, find the managing office and ask.
-- [ ] **State land.** State parks, state forests, wildlife management areas and reservoir or watershed land often ban or restrict drones, or require a permit. The rules differ from state to state and between agencies in the same state. Find the rule for the agency that manages your site and save a copy or a link: ____________
+- [ ] **State land.** State parks, state forests, wildlife management areas and reservoir or watershed land often ban or restrict drones, or require a permit. The rules differ from state to state and between agencies in the same state. In Massachusetts, land run by the state parks agency (DCR) is reported to need a special use permit for takeoff and landing, so do not launch from it unless you get one. Find the rule for the agency that manages your site and save a copy or a link: ____________
 - [ ] **Local rules.** Towns, cities, counties and park districts may restrict takeoff and landing on their property by ordinance or bylaw. Ask the conservation commission or parks department: ____________
-- [ ] **Protected species.** Ask the state wildlife agency or your biologist whether any listed species, eagle nest or nesting colony is near the site (question 10). Federal and state laws protect some species from disturbance wherever they are, on public or private land. If one is near, the biologist sets the distance, and the answer may be "not this site".
-- [ ] **Permit for the survey itself.** Ask whether the survey needs a research or special use permit from the land manager or the wildlife agency (question 12): ____________
+- [ ] **Protected species.** Federal and state laws protect some species from disturbance wherever they are, on public or private land. Apply MR-10: on your site visit you walked the edge and wrote down every large nest you saw and its distance from the flight lines. If an active nest is within 200 m, move the flight lines or choose another site. If the owner or anyone who knows the site tells you of a nest or gives a stricter distance, use theirs. Nests seen: ____________
+- [ ] **Permit for the survey itself.** Your permission request asks the owner whether any permit applies on that land. Their written answer: ____________
 
 **State and local land rules vary and change.** Nothing in this file tells you what your state, town or landowner allows, and state websites could not be opened when this course was checked. The record that counts is the land manager's written permission with the applicable rule named in it (see the Landowner list above). Keep it in the build record. No written statement of the rules, no flight.
 
-**Done** when every line has a written answer and the written landowner permission is in `build-record/mission/`. The first outdoor flight at the survey site cannot happen before that. Test flights in Modules 4 and 5 happen at a different place, away from wildlife, and that place needs the same checklist: landowner, airspace, land rules.
+**Done** when every line has a written answer and the written landowner permission is in `build-record/mission/`. The first outdoor flight at the survey site cannot happen before that. Test flights in Modules 4 and 5 happen at a different place, on open ground away from the marsh, and that place needs the same checklist: landowner, airspace, land rules.
 
-## 6. If nobody answers
+## 6. If the owner does not answer
 
-Contact takes time. Write to three organizations in the first week, not one. Follow up once after two weeks. If there is still no site by the start of Module 5, tell the tutor and plan Module 6 around the stand-in target in AIRCRAFT.md (the 2 m x 2 m tarp) at your test site. That still exercises every mission requirement except the wildlife ones. A survey over real wildlife is never flown on limits you set yourself.
+An answer takes time. Send the request in the first week. Follow up once after two weeks, and write to the owner of your second candidate at the same time. If there is still no launch spot by the start of Module 5, tell the tutor and plan Module 6 around the stand-in target in AIRCRAFT.md (the 2 m x 2 m tarp) at your test site. That still exercises the aircraft, the flight plan and the data steps. It does not give you a reed map, and the survey site is never flown without the owner's written permission.
+
+This is the only answer the mission waits for. The people in "Who gets the data" are contacted after the survey, and if they do not answer the survey is still complete.
 
 ### Sources
 

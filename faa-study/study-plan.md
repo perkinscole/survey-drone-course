@@ -185,7 +185,7 @@ A METAR is the hourly weather report from an airport. A TAF is the forecast for 
    - Is the wind at or under 8 m/s (MR-9)? The report is in knots. Convert it. Are the gusts?
    - Is visibility 3 statute miles or more?
    - Cloud heights in a METAR are above the ground at the airport. With the lowest layer reported, could you fly at 60 m and stay 500 ft below it?
-   - How close are temperature and dew point, and what does that warn of at a wetland at dawn?
+   - How close are temperature and dew point, and what does that warn of at a river marsh at dawn?
    - Would you fly the survey now? In 6 hours, by the TAF?
 4. Do it again on two more days, including one with poor weather. Decoding gets fast only with repetition.
 5. Put the airport identifiers in `build-record/mission/airspace-notes.md`. These are the reports you will use on flight days for the `weather_source` column of the flight log.

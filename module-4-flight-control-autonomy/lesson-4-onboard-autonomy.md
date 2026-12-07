@@ -18,7 +18,7 @@
 
 ## 1. On the job (3 min)
 
-A survey team reviews its photos that evening and finds one frame with what might be an active lodge, half hidden at the edge of the image. Going back costs a day and a second disturbance of the site. An aircraft that noticed the candidate in flight and took five more frames on the spot would have settled it. The same feature, built carelessly, is an aircraft that descends toward wildlife because some pixels were brown.
+A survey team reviews its photos that evening and finds one frame with what might be a small reed stand, half hidden at the edge of the image. Going back costs a day and a second flight over the marsh. An aircraft that noticed the candidate in flight and took five more frames on the spot would have settled it. The same feature, built carelessly, is an aircraft that descends toward wildlife because some pixels were brown.
 
 ## 2. Concept (12 min)
 
@@ -30,7 +30,7 @@ Three parts, kept separate so each can be wrong without the others failing:
 
 **The detector** looks at one photo and answers one question: is there a brown, compact shape of about 4 square meters? It marks brown pixels by color limits, groups them into blobs, and converts each blob's size from pixels to meters using the **ground sample distance** (the ground width one pixel covers, about 1.8 cm at 60 m). Size is the useful test, and it depends on the logged height being right.
 
-It will be wrong sometimes. Anything brown, compact and tarp-sized passes: bare soil, a leaf pile, a lodge. A tarp in shadow fails. You cannot tune this away. So the response must be cheap when the detector is wrong.
+It will be wrong sometimes. Anything brown, compact and tarp-sized passes: bare soil, a leaf pile, a mud bank. A tarp in shadow fails. You cannot tune this away. So the response must be cheap when the detector is wrong.
 
 **The state machine** decides what to do with a detection. It asks for **Brake** mode, in which ArduPilot stops and holds position and height and ignores the sticks. It waits until the aircraft has stopped, requests a burst of photos, then asks for **Auto**, which resumes the mission where it left off. It never commands a height, a waypoint or a landing. A pause costs about 15 seconds of battery. A descent could cost a wildlife disturbance (MR-10) or the aircraft.
 
@@ -38,7 +38,7 @@ It will be wrong sometimes. Anything brown, compact and tarp-sized passes: bare 
 
 **The pilot always wins**, three ways. Moving the mode switch puts the autopilot in a mode the program did not ask for, and the program stands down for the rest of the flight. The enable switch on channel 8 turns it off. And the autopilot's own failsafes from Lesson 3 act regardless of the Pi.
 
-At the survey site the companion stays disabled until the biologist agrees a pause over a lodge is acceptable. Design rule 5.
+At the survey site you enable the pause and burst only after your own MR-10 check finds no active nest within 200 m. The target is a reed stand, which does not react to a hovering aircraft. Design rule 5.
 
 ## 3. Bench demo (20 min)
 
@@ -77,7 +77,7 @@ At the survey site the companion stays disabled until the biologist agrees a pau
 
 1. **Override in SITL.** Fly again. While the mode shows Brake, type `mode loiter` at the MAVProxy prompt. The companion must log STAND DOWN and send nothing more. Check `events.csv`: no `command` row after the stand down. Type `mode auto` yourself to finish the mission.
 2. **Enable switch in SITL.** Fly again with `rc 8 1000` set before takeoff. There must be no `command` rows at all.
-3. **Low test height.** The tarp test flights will be at 15 m, below the 50 m floor. Run the companion with `--min-height 10` against `missions/sitl_tarp_test_15m.waypoints` and confirm it pauses. Write on test card M4-B that `--min-height` is lowered for the tarp field only and goes back to 50 for the wetland.
+3. **Low test height.** The tarp test flights will be at 15 m, below the 50 m floor. Run the companion with `--min-height 10` against `missions/sitl_tarp_test_15m.waypoints` and confirm it pauses. Write on test card M4-B that `--min-height` is lowered for the tarp field only and goes back to 50 for the marsh.
 4. **Real tarp photos.** Lay the tarp out and photograph it from above with the Pi camera, in sun and in shade, plus the same ground without the tarp. Measure the camera height with a tape. This is on the ground, so no flight gate applies.
 5. **Tune the thresholds.** This is the `TODO(learner)` in `tarp_detector.py`. Use `--stats` with `--box` to read the tarp's hue, saturation and brightness, set the limits, and run the detector on every photo with `--height` set to your measured camera height. Record hits, misses and false candidates, and what caused each.
 6. **Burst on the bench.** Your Module 2 logger owns the camera, so the companion asks it for a burst by writing `burst_request.json` into the photo folder. On the laptop, start the logger with `--source synthetic --camera fake --out /tmp/burst-test`, create `/tmp/burst-test/burst_request.json` containing `{"count": 5, "event_id": 0}` while it runs, and read `photos.csv`. Done: 5 rows have `burst_event` set to 0 and the request file is gone. The "Bursts" section of the [payload logger README](../module-2-sensing-payloads/code/payload_logger/README.md) explains the hand-off.

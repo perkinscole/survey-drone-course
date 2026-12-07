@@ -12,7 +12,7 @@ The review does not start until every box is ticked. An unticked box is a reason
 - [ ] `verification-matrix.csv` passes `check_matrix.py` with no errors, or each remaining gap is on the open items list below with a date.
 - [ ] Every evidence entry is a file that exists in `build-record/`.
 - [ ] The weight statement, the thrust test result and one survey flight log are open on the screen.
-- [ ] MR-3 and MR-10 show who set the wildlife limits and when.
+- [ ] MR-3 and MR-10 show the date of your last site walk and what you saw.
 
 ## Agenda
 

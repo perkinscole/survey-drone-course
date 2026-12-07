@@ -1,6 +1,6 @@
 # To verify: Module 6
 
-**Checked on 2026-12-06.** When this module was written no web page could be opened. On 2026-12-06 the FAA pages, the regulations (eCFR API), the OpenDroneMap documentation, the ODM and WebODM repository files and the ArduPilot source were opened and read. Journals, mass.gov, nps.gov, fws.gov, QGIS, ExifTool, GitHub Docs, vendor battery pages and SORTEE could still not be opened. Each item is filed under Confirmed, Corrected or Still unverified. Every Still unverified item has a step in the lesson that makes it safe without a check.
+**Checked on 2026-12-06.** When this module was written no web page could be opened. On 2026-12-06 the FAA pages, the regulations (eCFR API), the OpenDroneMap documentation, the ODM and WebODM repository files and the ArduPilot source were opened and read. Journals, crwa.org and the other mission research pages, mass.gov, nps.gov, fws.gov, QGIS, ExifTool, GitHub Docs, vendor battery pages and SORTEE could still not be opened. Each item is filed under Confirmed, Corrected or Still unverified. Every Still unverified item has a step in the lesson that makes it safe without a check.
 
 ## Confirmed
 
@@ -35,26 +35,32 @@
 
 ## Still unverified
 
+### Research sources for the mission (MISSION.md, Lesson 1 step 8, Lesson 4). Search summaries only
+
+| Claim in the module | Why | What the lesson does about it |
+| --- | --- | --- |
+| Everything under "What the research showed" in MISSION.md: the Charles River Watershed Association's water chestnut work and its iNaturalist project, the Army Corps draft master plan listing Phragmites, Evans and others (2024), Brooks and others (2021), the NEIWPCC article on winter Phragmites mapping, and the University of Vermont water chestnut mapping | None of these pages could be opened from the course build environment. Each line in MISSION.md comes from a search summary of the page, not the full text | Lesson 1 step 8 has you open and read each source yourself and log it in `build-record/mission/sources.md`. The field report cites only sources marked as read. Where a page and MISSION.md differ, the page wins |
+| The routes in "Who gets the data": the association's iNaturalist project and fieldwork staff email, and the Massachusetts aquatic plant sighting report asking for 2 to 3 photos with the waterbody, town and location | Same. No address or form was opened | Lesson 4 and Build Session B have you find the address and the form on the organization's own pages before sending |
+| How Phragmites looks from above in late winter (tan standing stems against flattened marsh) and that short young stands may be missed | From the NEIWPCC search summary, about a different river | The Lesson 3 ground check tests it at your site, and the report gives the result |
+| That length x width is a fair measure of a stand's area | A choice made for this course, not from a source. It overstates ragged stands | The report's Limits section says so, and the rehearsal checks the method on the 2 m x 2 m tarp |
+
 ### Wildlife papers (Lesson 1). Abstract-level summaries only
 
 | Claim in the module | Why | What the lesson does about it |
 | --- | --- | --- |
-| Hodgson and Koh (2016) recommend a precautionary approach, following aviation rules, ethics approval where appropriate, launch and recovery away from animals, stopping if flights are disruptive, and full reporting. The list comes from press summaries, not the paper (https://doi.org/10.1016/j.cub.2016.04.001) | doi.org and the journal could not be opened | The lesson says the summary is abstract-level. No number in MR-3 or MR-10 comes from the paper. The biologist sets the limits in the signed protocol |
-| Mulero-Pázmány and others (2017): target-oriented flight patterns, larger aircraft and fuel engines drew the strongest reactions, and birds reacted more than other groups. Abstract only. Whether the paper gives a takeoff distance that agrees with the 100 m in MR-10 is unchecked. The abstract is also reported to say animals outside the breeding period and in large groups were more likely to react (https://doi.org/10.1371/journal.pone.0178448) | Journal and PubMed Central could not be opened | Same. The 100 m is a placeholder for the biologist |
-| Puttock and others (2015), about 25 m height for 1 cm imagery of a Eurasian beaver site | Journal could not be opened | The lesson tells you not to copy that height |
-| 2025 Bulgaria study: drone transects reliable for presence, lower detection than ground transects | mdpi.com could not be opened | Background only |
-| No published height or distance that is safe for beavers specifically was found | An absence of a search result, not a finding | Ask the biologist |
-| Whether any wildlife research permit, agency authorization or animal care review applies | Agency sites could not be opened | The protocol records the biologist's or agency's answer either way |
+| Hodgson and Koh (2016) recommend a precautionary approach, following aviation rules, ethics approval where appropriate, launch and recovery away from animals, stopping if flights are disruptive, and full reporting. The list comes from press summaries, not the paper (https://doi.org/10.1016/j.cub.2016.04.001) | doi.org and the journal could not be opened | The lesson says the summary is abstract-level. No number in MR-3 or MR-10 comes from the paper. You apply the MR-10 limits yourself and may only make them stricter |
+| Mulero-Pázmány and others (2017): target-oriented flight patterns, larger aircraft and fuel engines drew the strongest reactions, and birds reacted more than other groups. Abstract only. Whether the paper gives a distance that agrees with the 200 m in MR-10 is unchecked. The abstract is also reported to say animals outside the breeding period and in large groups were more likely to react (https://doi.org/10.1371/journal.pone.0178448) | Journal and PubMed Central could not be opened | Same. The 200 m is a conservative starting value, and the stop rule ends the flight if any animal reacts |
+| No published nest distance that is safe for every large bird at this site was found | An absence of a search result, not a finding | MR-10 as written, the walk along the edge before each flight, and the stop rule |
 
 ### Massachusetts and other land rules (Lesson 1)
 
 | Claim | Why | What the lesson does about it |
 | --- | --- | --- |
-| 302 CMR 12.00 governs conduct on DCR property, and drone use there needs a special use permit | mass.gov could not be opened. Secondary sites disagree | The row is marked not verified. The land manager's written permission must name the rule that applies. No written statement, no flight planning |
+| 302 CMR 12.00 governs conduct on DCR property, and drone use there needs a special use permit | mass.gov could not be opened. Secondary sites disagree | The row is marked not verified, and MISSION.md says to avoid launching from DCR land without a permit. The owner's written permission must name the rule that applies. No written statement, no flight planning |
 | 321 CMR 3.01 holds the rules for wildlife management areas | Same | Same |
-| Town conservation land, land trusts and sanctuaries set their own rules | Varies by owner | Same |
+| Town conservation land, and land owned by conservation groups and sanctuaries, have their own rules | Varies by owner | Same |
 | National Park Service's own drone policy wording | nps.gov could not be opened | Federal land is treated as closed without written authorization |
-| Massachusetts privacy or trespass law as it applies to drones | Not looked up | The survey block stays over land whose owner gave written permission (Module 0 checklist) |
+| Massachusetts privacy or trespass law as it applies to drones | Not looked up | MR-11 requires written permission from the owner of the launch spot. The law on flying over other people's land was not looked up. Keep the flight lines over the marsh and the river, away from houses and yards |
 
 ### Other
 

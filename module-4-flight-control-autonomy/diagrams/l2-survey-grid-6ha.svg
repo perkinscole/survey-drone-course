@@ -8,7 +8,7 @@
   <rect x="150" y="70" width="400" height="400" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
   <polyline points="150,470 150,70 200,70 200,470 250,470 250,70 300,70 300,470 350,470 350,70 400,70 400,470 450,470 450,70 500,70 500,470 550,470 550,70" fill="none" stroke="#111" stroke-width="2.5"/>
   <circle cx="150" cy="540" r="8" fill="#111"/>
-  <text x="165" y="545" text-anchor="start" font-size="14" fill="#111">Home: takeoff and landing, 100 m or more from any lodge (MR-10)</text>
+  <text x="165" y="545" text-anchor="start" font-size="14" fill="#111">Home: takeoff and landing on dry open ground, never in the marsh (MR-10)</text>
   <line x1="150" y1="532" x2="150" y2="470" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
   <line x1="550.0" y1="70" x2="156" y2="536" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="140" y="465" text-anchor="end" font-size="14" fill="#111">start</text>

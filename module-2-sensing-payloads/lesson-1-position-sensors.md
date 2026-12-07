@@ -43,7 +43,7 @@ Two words to keep apart:
 
 Today you measure scatter. Build Session B checks accuracy against a line you measure yourself.
 
-Why it matters for the beaver survey: MR-6 allows 5 m of position error. A lodge is 2 m or more across. If stamps are good to a few meters, a lodge found in a photo can be found again on foot, and next year's map can be laid over this year's.
+Why it matters for the reed survey: MR-6 allows 5 m of position error. A stand is 2 m or more across. If stamps are good to a few meters, a stand found in a photo can be found again on foot from the bank, and next year's map can be laid over this year's.
 
 ## 3. Bench demo (20 min)
 
@@ -142,7 +142,7 @@ Before the 10 minute recording, write down:
 2. How much the barometer altitude will change over 10 minutes, in meters.
 3. Whether the autopilot's fused position (`GLOBAL_POSITION_INT`) will scatter more or less than the raw GPS (`GPS_RAW_INT`). If you recorded a `.tlog`, test it: run the script again with `--message GLOBAL_POSITION_INT`.
 
-Measure, compare, then explain aloud how the aircraft knows where it is, as if to the biologist who will use the map. Use the tutor prompt in [tutor/lesson-1.md](tutor/lesson-1.md).
+Measure, compare, then explain aloud how the aircraft knows where it is, as if to the river group that will use the map. Use the tutor prompt in [tutor/lesson-1.md](tutor/lesson-1.md).
 
 ## 6. Industry note (5 min)
 

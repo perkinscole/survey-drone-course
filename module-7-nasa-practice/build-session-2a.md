@@ -73,7 +73,7 @@ For each failed row, choose one: a parameter change, a new checklist line, a new
 
 1. Make the change in SITL and re-run that injection.
 2. If it passes, write the change into the FMEA mitigation column and onto a list headed "Changes to carry to the real aircraft". Do not change the real aircraft's parameters today. That is a bench job with its own check.
-3. If you accept the risk, write who accepts it and why in the row. For any wildlife row, that person is the biologist, not you.
+3. If you accept the risk, write who accepts it and why in the row. For any wildlife row, that person is you, and accepting a risk never means flying past a written MR-10 limit.
 
 **Definition of done**
 

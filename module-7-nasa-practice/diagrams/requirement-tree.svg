@@ -5,7 +5,7 @@
 <text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Parent and child requirements, and the row that proves each one</text>
 <rect x="250" y="45" width="300" height="50" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
 <text x="400.0" y="66" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Stakeholder need</text>
-<text x="400.0" y="84" text-anchor="middle" font-size="14" fill="#111">Count the lodges without disturbing them</text>
+<text x="400.0" y="84" text-anchor="middle" font-size="14" fill="#111">Map the reed without disturbing wildlife</text>
 <rect x="250" y="135" width="300" height="60" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
 <text x="400.0" y="161" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">MR-8  (mission requirement)</text>
 <text x="400.0" y="179" text-anchor="middle" font-size="14" fill="#111">Takeoff weight shall be 2.0 kg or less</text>

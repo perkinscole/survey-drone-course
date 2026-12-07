@@ -24,11 +24,11 @@ Read aloud before every flight, with everyone present. About two minutes. After 
 | "RTL" | Pilot has commanded return to launch | Pilot |
 | "Landed, disarmed" | Motors are stopped. Still nobody approaches until the pack is unplugged | Pilot |
 
-**4. Stop rules** (read from the signed protocol)
+**4. Stop rules** (read from your dated protocol)
 
 - "If any animal reacts to the aircraft, the observer says stop. I command RTL, we land, pack up and leave. We do not fly again today."
 - "For this site, a reaction means: (read the protocol's definition)."
-- "If a person or a vehicle comes under the flight path, say hold."
+- "If a person, a vehicle or a boat comes under the flight path, say hold."
 - "If the wind rises above 8 m/s or rain or snow starts, I command RTL."
 
 **5. If something fails**
@@ -37,7 +37,7 @@ Read aloud before every flight, with everyone present. About two minutes. After 
 - "If the laptop link drops, I keep flying on the transmitter. Observer, keep calling the aircraft's position."
 - "If the aircraft drifts or will not hold position, I take manual control and land."
 - "If it flies away, the observer keeps eyes on it and calls direction and height. I command RTL, then try manual control. We note the last heading and time."
-- "If it comes down away from the pad, nobody goes to it until I say so. A damaged pack can burn. The sand bucket is (location). I approach, the observer stays back. Nobody walks toward a lodge to recover it: we call the biologist first."
+- "If it comes down away from the pad, nobody goes to it until I say so. A damaged pack can burn. The sand bucket is (location). I approach, the observer stays back. Nobody walks into the marsh or the water to recover it. We mark where it came down and ask the landowner before anyone goes after it."
 
 **6. Emergencies with people**
 

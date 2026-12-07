@@ -69,7 +69,7 @@ Lay up one fiberglass plate, 220 x 160 mm, six layers. It becomes the fiberglass
 
 ## 4. Build task (35 min)
 
-Design the payload pod for the beaver survey and start it printing. The pod hangs under the frame on the two 10 mm rails, holds the Pi, the BEC and the camera, and keeps the lens looking straight down through a window.
+Design the payload pod for the reed survey and start it printing. The pod hangs under the frame on the two 10 mm rails, holds the Pi, the BEC and the camera, and keeps the lens looking straight down through a window.
 
 ![Pod cross-section and parameter names](diagrams/l3-pod-section.svg)
 

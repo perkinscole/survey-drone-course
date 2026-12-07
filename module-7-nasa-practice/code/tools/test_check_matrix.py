@@ -39,7 +39,7 @@ class CheckMatrixTest(unittest.TestCase):
     def test_waiver_needs_a_note(self):
         errors, _ = check_matrix([row(status="waived")])
         self.assertEqual(len(errors), 1)
-        errors, _ = check_matrix([row(status="waived", notes="Biologist, 2027-01-10: not needed off the wetland")])
+        errors, _ = check_matrix([row(status="waived", notes="Pilot, 2027-01-10: not needed off the marsh")])
         self.assertEqual(errors, [])
 
     def test_duplicate_id(self):

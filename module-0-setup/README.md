@@ -2,7 +2,7 @@
 
 **Week 0. One setup session of 90 minutes, plus homework.**
 
-**Outcome:** a confirmed gap map, a working bench and a research question.
+**Outcome:** a confirmed gap map, a working bench and a survey site chosen from a map.
 
 **Build:** mission requirements written: what to detect, over what area, for how long.
 
@@ -16,7 +16,7 @@ This module is not a two-week module and does not use the seven-part lesson form
 | Bench | Your room | Every "today" line in the [bench checklist](bench-setup.md#checklist) is ticked, with the measured number written in |
 | Draft mission requirements | `build-record/mission/requirements-worksheet.md` | The three build questions (what, what area, how long) each have a number and a named source for it |
 | Build record skeleton | [`build-record/`](../build-record/README.md) | The folders exist and `flight-log.csv` opens in a spreadsheet with its header row |
-| First contact list | `build-record/mission/contacts.md` | At least 3 organizations listed, each with a type, a public contact route and the date you will write |
+| Site choice and contact list | `build-record/mission/site-choice.md` and `build-record/mission/contacts.md` | At least 2 candidate sites tested against the "Choosing the site" list in MISSION.md. The owner of each launch spot is listed with a type, a public contact route and the date you will write |
 
 ## Order of work
 
@@ -26,7 +26,7 @@ This module is not a two-week module and does not use the seven-part lesson form
 | 5 to 35 | Diagnostic: 8 short tasks, about 3 to 4 minutes each | [diagnostic.md](diagnostic.md) |
 | 35 to 45 | Fill the gap map with the tutor | [tutor/setup.md](tutor/setup.md) |
 | 45 to 65 | Lay out the bench and the battery station. Measure and tick the checklist | [bench-setup.md](bench-setup.md) |
-| 65 to 80 | Draft the mission requirements worksheet and the contact list | [mission-brief.md](mission-brief.md) |
+| 65 to 80 | Read the mission, choose candidate sites from a map, draft the requirements worksheet | [mission-brief.md](mission-brief.md) |
 | 80 to 87 | Check the build record folders and write the first entries | [build-record-setup.md](build-record-setup.md) |
 | 87 to 90 | Log entry: one row in [PROGRESS.md](../PROGRESS.md), one line and one photo of the bench in [BUILD_LOG.md](../BUILD_LOG.md) | |
 
@@ -45,15 +45,15 @@ You do not need any course parts yet. [PARTS.md](../PARTS.md) is approved and or
 
 ## What happens after the session
 
-The homework in [homework.md](homework.md) takes about 3 hours spread over the week before Module 1: approve the parts list, order parts, start FAA study and make first contact about the mission.
+The homework in [homework.md](homework.md) takes about 3 hours spread over the week before Module 1: approve the parts list, order parts, start FAA study, walk the site and ask the owner of the launch spot for written permission.
 
-The mission stays a placeholder until a biologist, land trust or agency answers. That can take weeks. The course does not wait for it. Modules 1 to 5 are written against the placeholder in [MISSION.md](../MISSION.md), and that file lists which lessons change if the answer changes the mission.
+The mission in [MISSION.md](../MISSION.md) is chosen and needs nobody's sign-off. The one answer you wait for is the launch spot owner's written permission. That can take weeks, and the course does not wait for it: Modules 1 to 5 need no survey site. MISSION.md lists which lessons change if you change the mission.
 
 ## Definition of done for Module 0
 
 1. The gap map has 8 filled rows, and any row marked "skip" or "extend" names the lesson it applies to.
 2. The bench checklist "today" lines are all ticked with measured values.
-3. The requirements worksheet has an entry against each of MR-1 to MR-12: "keep", "change to ..." or "ask the biologist".
+3. The requirements worksheet has an entry against each of MR-1 to MR-12: "keep", "change to ..." or "check on site".
 4. `build-record/` exists with the structure in [build-record-setup.md](build-record-setup.md).
 5. The homework list has a date next to each item.
 
@@ -61,7 +61,7 @@ The mission stays a placeholder until a biologist, land trust or agency answers.
 
 - [diagnostic.md](diagnostic.md): the hands-on diagnostic
 - [bench-setup.md](bench-setup.md): the bench, the battery station and the checklist
-- [mission-brief.md](mission-brief.md): turning the placeholder mission into a confirmed one
+- [mission-brief.md](mission-brief.md): reading the mission, choosing the site from a map and asking for the launch spot
 - [build-record-setup.md](build-record-setup.md): the build record folders
 - [homework.md](homework.md): work before Module 1
 - [tutor/setup.md](tutor/setup.md): tutor prompt for the diagnostic conversation

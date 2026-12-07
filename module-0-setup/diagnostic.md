@@ -90,7 +90,7 @@ Gap map row: Sensors and payloads. Module 2.
 
 1. Connect the brain to the laptop. Write, or open, a program that prints one sensor's reading in a loop. Use whichever sensor you plugged in for Task 2.
 2. Leave the sensor still for 10 seconds. Write down the lowest and highest reading you saw.
-3. Now answer on paper, using the camera numbers in [AIRCRAFT.md](../AIRCRAFT.md) (1.4 micrometer pixels, 4.74 mm lens): from **30 m** up, how wide is the patch of ground one pixel covers? How many pixels wide is a 2 m beaver lodge in that photo?
+3. Now answer on paper, using the camera numbers in [AIRCRAFT.md](../AIRCRAFT.md) (1.4 micrometer pixels, 4.74 mm lens): from **30 m** up, how wide is the patch of ground one pixel covers? How many pixels wide is a reed stand 2 m across in that photo?
 
 **Explain aloud:**
 
@@ -198,23 +198,23 @@ Gap map row: Field science method. Module 6.
 
 **Do**
 
-Write for 2 minutes, no editing: "My survey reports 4 active beaver lodges on the wetland. List every way that number could be wrong."
+Write for 2 minutes, no editing: "My survey reports 4 reed stands covering 600 square meters of the marsh. List every way those numbers could be wrong."
 
 **Explain aloud:**
 
-- Which of your reasons make the count too high, and which too low?
-- How could you find out how many lodges your method misses?
+- Which of your reasons make the numbers too high, and which too low?
+- How could you find out how many stands your method misses?
 - [MISSION.md](../MISSION.md) says the wildlife limits are never traded for better data. Give one example of a choice that would improve the photos and break that rule.
-- Who would use the count, and what decision would it change?
+- Who would use the map, and what decision would it change?
 
 **What the result tells you**
 
 | You saw | Mark | Change |
 | --- | --- | --- |
-| List includes missed lodges and false lodges, a way to check against the ground (a walked count, or a second observer marking the same photos), coverage gaps, and season. You named a real trade against disturbance | Skip | Skip the Concept part of the Module 6 lesson on survey design |
+| List includes missed stands and false stands (another tan plant marked as reed), a way to check against the ground (a walk along the bank to a sample of patches, or a second observer marking the same photos), coverage gaps, and season. You named a real trade against disturbance | Skip | Skip the Concept part of the Module 6 lesson on survey design |
 | A good error list, but no way to measure the miss rate | Shorten | Shorten the Module 6 lesson on survey design. Run the lesson on processing and checking the data in full |
 | List is mostly about the aircraft or the camera, not about the method | Keep | Module 6 as written |
-| No clear link between the count and anyone's decision | Extend | Put this question first in your conversation with the biologist (see [mission-brief.md](mission-brief.md)): "What would you do differently if the count were 2, or 8?" |
+| No clear link between the map and anyone's decision | Extend | Read "What the research showed" and "Who gets the data" in [MISSION.md](../MISSION.md) again, then write one sentence: "A river group with this map could decide ..." Put it at the top of your requirements worksheet (see [mission-brief.md](mission-brief.md)) |
 
 ---
 
@@ -224,7 +224,7 @@ Gap map row: Flight rules. Modules 0 to 6 and [faa-study/](../faa-study/README.m
 
 **Explain aloud, before looking anything up:**
 
-- This aircraft will weigh up to 2.0 kg and you will fly it to collect data for a land trust or an agency. Which set of FAA rules is that under? What do you personally need before the first outdoor flight?
+- This aircraft will weigh up to 2.0 kg and you will fly it to collect data that you give to a watershed association. Which set of FAA rules is that under? What do you personally need before the first outdoor flight?
 - How high may you fly? How far away may the aircraft get?
 - What is Remote ID?
 - Who decides whether you may take off from a particular piece of land?
@@ -233,7 +233,7 @@ Gap map row: Flight rules. Modules 0 to 6 and [faa-study/](../faa-study/README.m
 
 1. Install one of the FAA-approved B4UFLY apps listed on the [FAA B4UFLY page](https://www.faa.gov/uas/getting_started/b4ufly), or open its desktop version.
 2. Look up your own home address. Write down what the app says about the airspace there.
-3. Look up the nearest wetland you might survey. Write the same.
+3. Look up a stretch of Charles River marsh you might survey. Write the same.
 
 **What the result tells you**
 
@@ -270,7 +270,7 @@ In PROGRESS.md the "Diagnostic result" column takes "confirmed", "partly true" o
 Read these only after the timer.
 
 - **Task 1.** Series adds voltage: 1.5 + 1.5 = 3.0 V. Parallel keeps 1.5 V and adds capacity. 4S means four cells in series: 4 x 3.7 V = 14.8 V. 70% of 5000 mAh is 3500 mAh, or 3.5 Ah. 3.5 Ah / 20 A = 0.175 hours = 10.5 minutes. 5 V x 3 A = 15 W. 15 W / 15 V = 1 A. The 20 A figure is a round number for the exercise, not a measurement of this aircraft. Module 3 measures the real hover current.
-- **Task 3.** Ground width of one pixel = height x pixel size / focal length = 30 m x 1.4 micrometers / 4.74 mm = about 0.89 cm. A 2 m lodge is 200 cm / 0.89 cm = about 225 pixels wide. At the survey height of 60 m both numbers halve in detail: about 1.8 cm per pixel, as in AIRCRAFT.md, and about 113 pixels.
+- **Task 3.** Ground width of one pixel = height x pixel size / focal length = 30 m x 1.4 micrometers / 4.74 mm = about 0.89 cm. A 2 m reed stand is 200 cm / 0.89 cm = about 225 pixels wide. At the survey height of 60 m both numbers halve in detail: about 1.8 cm per pixel, as in AIRCRAFT.md, and about 113 pixels.
 - **Task 4.** 2 to 1 at 2.0 kg means 4.0 kg of total thrust, so 1.0 kg from each of four motors. At 1 to 1 the aircraft can only just hover at full throttle, with nothing left to climb, fight wind or correct its attitude.
 
 ### Sources

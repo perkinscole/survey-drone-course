@@ -50,7 +50,7 @@ Nothing in this module was found to be wrong. Two steps were added so that the l
 | Whether the two SiK radios in the kit arrive paired (same Net ID) | Holybro's page calls them plug and play and does not say more | Lesson 3: a solid green light on both radios means they are linked |
 | The radio your Remote ID module uses | Depends on the module you bought | Read it in the module's manual and write it in the radio inventory |
 | GPS L1 at 1575.42 MHz | GPS.gov is not reachable. Raspberry Pi's documentation gives 1575 MHz | No action needed |
-| VHF tag pulse rate and battery life. Yagi as the usual antenna | No reachable source | Background only. Ask the biologist |
+| VHF tag pulse rate and battery life. Yagi as the usual antenna | No reachable source | Background only. Nothing in this mission depends on it |
 | The 10 cm antenna spacing rule | A course starting rule, not from a source | The measured on and off comparison in Lesson 3 decides |
 | Thermal prices, the 57 degree Lepton field of view, the thermal survey study | flir.com and the journal are not reachable | Used only in the payload trade write-up. Get a current price before you spend anything |
 | Typical GPS scatter of 0.5 to 4 m and barometer drift up to about 2 m | GPS.gov is not reachable | Your own Lesson 1 record is the number that counts |
@@ -100,7 +100,7 @@ Treat each of these as unverified until you have opened the page named.
 | The Remote ID module broadcasts on Bluetooth or Wi-Fi at 2.4 GHz | Lesson 3 | The module's manual, and [FAA Remote ID](https://www.faa.gov/uas/getting_started/remote_id) |
 | GPS L1 is at 1575.42 MHz. ExpressLRS in PARTS.md is the 2.4 GHz version | Lesson 3 | GPS.gov, PARTS.md |
 | 47 CFR 90.248 lists 40.66 to 40.70 MHz and 216 to 220 MHz for wildlife tracking. Seen in a search summary of a legal text site, possibly an old revision. The eCFR link address was not tested | Lesson 3 | [eCFR, 47 CFR 90.248](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-90/subpart-J/section-90.248) |
-| VHF tags pulse about once a second and run for months. Yagi antennas are the usual direction finding antenna | Lesson 3 | A tag maker's data sheet, and the biologist |
+| VHF tags pulse about once a second and run for months. Yagi antennas are the usual direction finding antenna | Lesson 3 | A tag maker's data sheet |
 | "At least 10 cm between the SiK and ExpressLRS antennas" is this course's starting rule, not a figure from a source. The measured on and off comparison is what decides | Lesson 3 | Your own readings |
 | Thermal prices: about $164 list for a Lepton 3.5 module, about $370 with a carrier board, about $4,000 to $6,500 for a 640 x 512 Boson core. Search summaries of maker and reseller pages | Lesson 2 | [Teledyne FLIR Lepton](https://www.flir.com/lepton), a current reseller |
 | "A 160 pixel thermal image about 65 m wide at 60 m" assumes a lens with about a 57 degree field of view (Lepton 3.5, from memory) | Lesson 2 | Lepton data sheet |

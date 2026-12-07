@@ -7,7 +7,7 @@ Shots come from `build-record/photos/` and from the PHOTOS-NEEDED.md file in eac
 **Rules for every shot**
 
 - No identifiable person without their consent, given before filming: no faces, voices, name tags or car plates. Hands on tools are fine.
-- If the biologist asked for site privacy: no coordinates on screen, no map with a recognizable shoreline, no horizon or landmark that locates the site, no audio naming the place. Strip GPS metadata from every photo and clip before editing.
+- If the owner of the launch spot asked for site privacy: no coordinates on screen, no map with a recognizable shoreline, no horizon or landmark that locates the site, no audio naming the place. Strip GPS metadata from every photo and clip before editing.
 - No certificate, registration number, Remote ID serial number, home address or street view.
 - Show real readings. If a reading was wrong, show it wrong.
 - Screen recordings: close every other window first.
@@ -50,12 +50,12 @@ Spoken run-through time:
 
 | # | Beat | Your one sentence | Shots (file names) | Seconds | Site or person visible? Consent or crop |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Result: the stitched map with marks, and the count as a range |  | Module 6: map (public version if private) | 15 |  |
-| 2 | Question and limits: what the biologist asked for and what you agreed not to do |  | Signed protocol, limits section. No names without consent | 35 |  |
+| 1 | Result: the stitched map with marks, and the number of reed patches and their area as ranges |  | Module 6: map (public version if private) | 15 |  |
+| 2 | Question and limits: the question, who can use the answer, and what you decided not to do before you flew |  | Dated protocol, limits section, site walk map. No names without consent | 35 |  |
 | 3 | Rehearsal: the plan flown in SITL, then over the tarp |  | Module 6: SITL track, tarp from the air | 40 |  |
 | 4 | Survey day: layout, brief, go or no-go with measured values, the flight |  | Module 6: kit laid out, go or no-go sheet, takeoff from behind the pilot | 60 |  |
-| 5 | Data: one check that failed or nearly failed, and the two observers' counts |  | Coverage report, count summary | 50 |  |
-| 6 | Limits: what the survey does not show, and what happens next |  | Report limits section | 30 |  |
+| 5 | Data: one check that failed or nearly failed, the two observers' tables, and the ground check |  | Coverage report, patch summary, one ground check photo | 50 |  |
+| 6 | Limits: what the survey does not show, and who you sent it to |  | Report limits section, the email with addresses covered | 30 |  |
 
 Spoken run-through time:
 
@@ -65,5 +65,5 @@ If the survey was scrubbed, Video 3 is about the rehearsal and the scrub decisio
 
 - [ ] Every shot has a file name, and the file exists.
 - [ ] Every shot with a person has a consent note.
-- [ ] Every site shot has been checked against the biologist's privacy answer.
+- [ ] Every site shot has been checked against the answer the owner of the launch spot gave about privacy.
 - [ ] Each run-through is between 3 and 5 minutes.

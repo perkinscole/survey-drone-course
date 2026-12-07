@@ -32,7 +32,7 @@ from dataclasses import dataclass, field
 import surveylib as sl
 
 # TODO(learner): set these from your survey protocol before the field flight.
-# Done looks like: the numbers here match the protocol the biologist signed,
+# Done looks like: the numbers here match your dated survey protocol,
 # and the report from your SITL run of the real site passes with them.
 GAP_ALONG_OVERLAP = 0.60       # a photo pair below this is a gap (a missed photo gives about 0.50)
 HEIGHT_TOLERANCE_M = 5.0       # allowed mean deviation from the planned height

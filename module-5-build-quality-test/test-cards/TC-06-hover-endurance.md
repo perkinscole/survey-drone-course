@@ -109,7 +109,7 @@ Anything not done as written, and why.
 
 ## Go or no-go
 
-Go for TC-07 requires part 2 to reach 12 minutes with 30% or more left and pack voltage above 14.0 V throughout. If MR-7 is not met, the choices are less weight, a shorter survey flight (change MR-4 and the Module 6 plan with the biologist), or a different battery. Raise an NCR and decide in writing. Do not change the 30% reserve.
+Go for TC-07 requires part 2 to reach 12 minutes with 30% or more left and pack voltage above 14.0 V throughout. If MR-7 is not met, the choices are less weight, a shorter survey flight (reduce the area per flight in MR-4 and in the Module 6 plan), or a different battery. Raise an NCR and decide in writing. Do not change the 30% reserve.
 
 **Go / No-go.** Reason:
 

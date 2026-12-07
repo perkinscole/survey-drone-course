@@ -44,7 +44,7 @@ You will not change gains in this module. You will set up hover learning and rea
 - **Battery failsafe.** Two levels. Low: go home. Critical: land now. A third trigger counts charge used.
 - **Geofence.** A cylinder around home: a ceiling and a radius. Crossing it triggers RTL.
 
-RTL climbs to a set **return height** before flying home. Over the wetland that height is 60 m, the survey height, so a failsafe never brings the aircraft below the 50 m floor in MR-3 until it is over the landing point.
+RTL climbs to a set **return height** before flying home. Over the marsh that height is 60 m, the survey height, so a failsafe never brings the aircraft below the 50 m floor in MR-3 until it is over the landing point.
 
 A failsafe you have not triggered is a guess. Trigger each one in SITL, then the radio one on the real aircraft with props off.
 

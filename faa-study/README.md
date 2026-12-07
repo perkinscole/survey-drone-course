@@ -1,6 +1,6 @@
 # FAA study: from zero to remote pilot certificate
 
-The survey in [MISSION.md](../MISSION.md) collects data for a land trust or an agency. That is not recreational flying, so it falls under the FAA's small uncrewed aircraft rule, **14 CFR Part 107**. To fly under Part 107 you need a **remote pilot certificate with a small UAS rating**. This folder gets you one.
+The survey in [MISSION.md](../MISSION.md) collects data that you give to a watershed association, the state and the landowner. That is not recreational flying, so it falls under the FAA's small uncrewed aircraft rule, **14 CFR Part 107**. To fly under Part 107 you need a **remote pilot certificate with a small UAS rating**. This folder gets you one.
 
 Study runs alongside Modules 1 to 4. Take the exam before Module 6. Read the timing note in [study-plan.md](study-plan.md) first: it affects when you can make the outdoor test flights in Module 4.
 
@@ -73,7 +73,7 @@ With the certificate, a registered and marked aircraft, and Remote ID broadcasti
 
 ## Before you have the certificate
 
-Bench work, simulator work and motor runs with the aircraft held down need no certificate. Outdoor flight does. The FAA has a separate exception for purely recreational flying ([Recreational Flyers](https://www.faa.gov/uas/recreational_flyers)). This course does not use it, because the flights are test flights for a survey done for someone else. The FAA's page gives volunteering to survey coastlines for a non-profit as an example of flying that is **not** recreational, and says that when in doubt you should assume Part 107. The FAA's [Educational Users](https://www.faa.gov/uas/educational_users) page says research and education flights can use the recreational exception only for qualifying organizations: colleges and universities, JROTC programs, and programs chartered by an FAA-recognized community-based organization. A self-study project for a land trust is none of those. The course's own rule 4 is "legal before airborne": certificate, registration, Remote ID and site permission before any outdoor flight.
+Bench work, simulator work and motor runs with the aircraft held down need no certificate. Outdoor flight does. The FAA has a separate exception for purely recreational flying ([Recreational Flyers](https://www.faa.gov/uas/recreational_flyers)). This course does not use it, because the flights are test flights for a survey whose data you collect to give to others. The FAA's page gives volunteering to survey coastlines for a non-profit as an example of flying that is **not** recreational, and says that when in doubt you should assume Part 107. The FAA's [Educational Users](https://www.faa.gov/uas/educational_users) page says research and education flights can use the recreational exception only for qualifying organizations: colleges and universities, JROTC programs, and programs chartered by an FAA-recognized community-based organization. A self-study survey whose data goes to a watershed association is none of those. The course's own rule 4 is "legal before airborne": certificate, registration, Remote ID and site permission before any outdoor flight.
 
 ### Sources
 

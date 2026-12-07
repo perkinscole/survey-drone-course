@@ -16,7 +16,7 @@
 
 ## 1. On the job (3 min)
 
-A field team flies a wetland survey with the geofence on and feels covered. The GPS antenna cable works loose, the position estimate degrades, and the fence, which needs a position to act on, does nothing. The pilot recovers the aircraft by hand. Back at the shop they find their risk list had "GPS loss" and "fly-away" as two rows, each with a mitigation, and nobody had noticed that one mitigation depended on the thing that failed in the other.
+A field team flies a marsh survey with the geofence on and feels covered. The GPS antenna cable works loose, the position estimate degrades, and the fence, which needs a position to act on, does nothing. The pilot recovers the aircraft by hand. Back at the shop they find their risk list had "GPS loss" and "fly-away" as two rows, each with a mitigation, and nobody had noticed that one mitigation depended on the thing that failed in the other.
 
 ## 2. Concept (12 min)
 

@@ -43,7 +43,7 @@ Each lesson has a tutor prompt in [tutor/](tutor/). Paste it into an AI assistan
 
 | ID | How |
 | --- | --- |
-| MR-1, MR-2 | Lesson 2: the camera resolves a 2 m lodge with 3 cm or better per pixel from 60 m |
+| MR-1, MR-2 | Lesson 2: the camera resolves a reed stand 2 m across with 3 cm or better per pixel from 60 m |
 | MR-3 | Lessons 1 and 2: height comes from the barometer and GPS, and sets the pixel size on the ground |
 | MR-5 | Lesson 4: the trigger distance gives 75% forward overlap |
 | MR-6 | Lessons 1 and 4: every photo gets latitude, longitude, height and time, with 5 m or less of position error |

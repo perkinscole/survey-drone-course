@@ -38,6 +38,6 @@
   <text x="400" y="310" text-anchor="start" font-size="14" font-weight="bold" fill="#111">area in m2 = pixels x (cm per pixel)2</text>
   <text x="400" y="335" text-anchor="start" font-size="14" fill="#111">cm per pixel comes from the logged height</text>
   <text x="20" y="390" text-anchor="start" font-size="14" fill="#111">False positives it cannot avoid: anything brown, compact and 2 to 7 m2. A leaf pile, a mud patch,</text>
-  <text x="20" y="412" text-anchor="start" font-size="14" fill="#111">a beaver lodge. Misses: a tarp in shadow, glare, snow on the tarp, a wrong height in the log.</text>
+  <text x="20" y="412" text-anchor="start" font-size="14" fill="#111">a mud bank. Misses: a tarp in shadow, glare, snow on the tarp, a wrong height in the log.</text>
   <text x="20" y="434" text-anchor="start" font-size="14" fill="#111">The response is sized to that weakness: a short pause and extra photos, never a descent.</text>
 </svg>

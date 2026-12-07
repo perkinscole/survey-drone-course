@@ -87,7 +87,7 @@ Compare the two ways of making the pod, decide, and fit the winner.
    - Does either version put a load across printed layers anywhere? (Your on-end coupons show what that costs.)
    - Weight of the finished pod with fasteners, against the 60 g budget line and the MR-8 margin.
    - Failure mode: which gives warning?
-   - Protection: the tray shields the Pi in a hard landing in a wetland. The plate does not.
+   - Protection: the tray shields the Pi in a hard landing in a marsh. The plate does not.
    - Repeatability: could you make a second one the same?
 
    Printed version: the tray and four caps. Fiberglass version: the cut plate with the Pi, camera and BEC on spacers, hung from the rails on four printed `hanger` blocks and caps with long M3 screws. State which flies, and one sentence on what would change your mind.

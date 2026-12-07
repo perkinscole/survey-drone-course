@@ -1,12 +1,12 @@
 # Survey Drone Course
 
-A 12-week course in how small aircraft are built, wired, controlled and tested. You learn it by building one aircraft and flying one wildlife survey with it.
+A 12-week course in how small aircraft are built, wired, controlled and tested. You learn it by building one aircraft and flying one survey with it: a map of invasive reed (Phragmites) on a stretch of Charles River marsh.
 
 This repository was built from the course spec "Building Machines That Sense, Decide and Move".
 
 ## Start here
 
-1. Read [MISSION.md](MISSION.md). It holds the research question and the mission requirements every build task points back to. The mission in it is a **placeholder** until a biologist confirms it.
+1. Read [MISSION.md](MISSION.md). It holds the research question and the mission requirements every build task points back to. The mission in it is **chosen**. You need nobody's sign-off to start. The only permission you need up front is from the owner of the launch spot.
 2. Read [AIRCRAFT.md](AIRCRAFT.md). It defines the aircraft, the names of its parts and wires, and the numbers the lessons use.
 3. Approve [PARTS.md](PARTS.md) before you order anything.
 4. Read [SAFETY.md](SAFETY.md). Every lesson with power or flight starts with its short check.
@@ -63,4 +63,4 @@ Every lesson has the same seven parts: On the job, Concept, Bench demo, Build ta
 - Civil research use only.
 - Nothing above 24 V DC.
 - No outdoor flight without the FAA certificate, registration, Remote ID and site permission.
-- Wildlife limits in MISSION.md are never traded for better data.
+- The wildlife limits in MR-10 of MISSION.md are applied on site before every flight and are never traded for better data.

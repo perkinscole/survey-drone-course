@@ -16,6 +16,6 @@
 <text x="225" y="120" fill="#a00">corner (lat, lon)</text>
 <line x1="330" y1="120" x2="330" y2="60" stroke="#111" marker-end="url(#a)"/><text x="322" y="54">N</text>
 <path d="M330,85 A35,35 0 0 1 362,107" fill="none" stroke="#111"/><text x="366" y="88" font-size="14">heading, degrees true</text>
-<rect x="60" y="300" width="20" height="20" fill="#111"/><text x="90" y="316">home (lat, lon): the takeoff point, 100 m or more from any lodge</text>
+<rect x="60" y="300" width="20" height="20" fill="#111"/><text x="90" y="316">home (lat, lon): the takeoff point, on dry open ground outside the marsh</text>
 <text x="20" y="370" font-size="14">Width is measured to the right of the first line. Height (60 m), speed (5 m/s) and overlaps (75% and 65%) are the script defaults.</text>
 </svg>

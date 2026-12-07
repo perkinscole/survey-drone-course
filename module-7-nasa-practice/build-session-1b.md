@@ -53,7 +53,7 @@ The board picks rows. Expect it to pick rows marked pass. For each:
 
 ### Step 5. Open, failed and waived rows (10 min)
 
-For each: who owns it (you, or the biologist for MR-3.2 and MR-10), by what date, and what happens to the next survey flight if it is still open then.
+For each: who owns it (you, for every row, including the wildlife limits in MR-3.2 and MR-10), by what date, and what happens to the next survey flight if it is still open then.
 
 ### Step 6. Board findings and close (5 min)
 
@@ -80,7 +80,7 @@ Then explain to the board, in your own words and without the file, how a single 
 
 NASA life-cycle reviews are held by a Standing Review Board, which the handbook's glossary defines as the board that conducts independent reviews of a program or project. The handbook (section 3.11.4.3) points to appendix G of NPR 7123.1 for suggested entrance and success criteria for each review type, and expects each project to adapt them. On a large project a review uses a formal Request for Action (RFA) process and can run over several weeks. The handbook says a small project might do the same review "in a few hours across a tabletop". A five-person company cannot convene an independent board, and so most hold no review at all, or hold one where the designer presents to people who helped design it.
 
-**One improvement.** Independence is the part worth paying for, and it is cheap in small doses. Two small operators can review each other's packages for an afternoon each. A land trust's volunteer engineer can do it. An AI assistant, used as here, cannot inspect hardware and will accept a confident wrong answer, but it has two real properties of a good reviewer: it has not seen the build, and it has no reason to be kind. Treat its RFAs as questions to answer with evidence, not as verdicts.
+**One improvement.** Independence is the part worth paying for, and it is cheap in small doses. Two small operators can review each other's packages for an afternoon each. A volunteer engineer from a local group can do it. An AI assistant, used as here, cannot inspect hardware and will accept a confident wrong answer, but it has two real properties of a good reviewer: it has not seen the build, and it has no reason to be kind. Treat its RFAs as questions to answer with evidence, not as verdicts.
 
 ## 5. Log entry (5 min)
 

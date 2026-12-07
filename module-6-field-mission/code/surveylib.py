@@ -31,12 +31,12 @@ FOCAL_LENGTH_M = 4.74e-3
 IMAGE_WIDTH_PX = 4608
 IMAGE_HEIGHT_PX = 2592
 
-# Mission requirements from MISSION.md. If the biologist changes a value,
-# change it in MISSION.md first, then here.
+# Mission requirements from MISSION.md. If you set a stricter value for your site,
+# write it in your survey protocol first, then here.
 MR3_SURVEY_HEIGHT_M = 60.0
 MR3_MIN_HEIGHT_M = 50.0
 MR3_MAX_HEIGHT_M = 120.0
-MR4_MAX_AREA_HA = 6.0
+MR4_MAX_AREA_HA = 3.0
 MR5_ALONG_OVERLAP = 0.75
 MR5_CROSS_OVERLAP = 0.65
 MR6_POSITION_ERROR_M = 5.0

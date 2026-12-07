@@ -92,7 +92,7 @@ All read 2026-12-06.
 ## Things found that affect other files
 
 - **MR-4, MR-5, MR-7 and the 5 m/s survey speed do not fit together.** A 6 hectare rectangle (300 m x 200 m) at 60 m with 65% side overlap needs 9 lines: 2,900 m of track, 9.7 minutes at 5 m/s before climb, transit, turns and landing. `survey_grid.py` estimates about 14 minutes against the 12 in MR-7. Lesson 2 has the learner find this in SITL and split the site into two 3 hectare flights. MISSION.md has since been changed: MR-4 is now 3 hectares per flight.
-- **A pause over a lodge lengthens time overhead**, which touches MR-10. Lesson 4 keeps the companion disabled at the survey site until the biologist agrees.
+- **A pause lengthens time overhead**, which touches MR-10. Lesson 4 enables the pause and burst at the survey site only after the learner's own MR-10 check finds no active nest within 200 m. The target is a reed stand, which does not react to a hovering aircraft.
 - **14.4 V low battery level** was this module's choice. AIRCRAFT.md now lists it.
 - Only the radio failsafe can be triggered on the ground with props off. Battery and fence are tested in SITL in Lesson 3. SAFETY.md now says this.
 - **Any program that sends a MAVLink heartbeat as system 255 to the Pixhawk hides a lost ground station link.** That includes a second MAVProxy and any pymavlink script left at its default. The Module 2 logger sends as system 1, which is safe. Keep it that way.

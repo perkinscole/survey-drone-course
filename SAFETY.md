@@ -23,7 +23,7 @@ Every lesson that involves power or flight starts with this. Say each line aloud
 6. The behavior to be flown has already run in the simulator.
 7. Failsafes are set to the values in the AIRCRAFT.md settings table: lost radio link, lost ground station link, low battery, geofence, with the return height at 60 m. Lost radio link was tested on the ground with props off. The others were tested in the simulator. The laptop is connected before takeoff, because the ground station failsafe only works once the autopilot has heard the ground station. With the fence on, the aircraft will not arm until the GPS has a position.
 8. People are behind you and at least 10 m from the aircraft. No one is under the flight path.
-9. Wildlife limits in MISSION.md are met. If an animal reacts, land and leave.
+9. The wildlife limits in MR-10 of MISSION.md are met: you take off and land on dry open ground, you walked the edge and looked today, and you saw no active nest of a large bird within 200 m of the flight lines. If any animal reacts to the aircraft, land and leave.
 10. You have said aloud what you will do if it flies away, drops, or loses link.
 
 ## Lithium battery procedure

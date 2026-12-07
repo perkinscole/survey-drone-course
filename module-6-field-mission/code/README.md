@@ -1,4 +1,4 @@
-# Module 6 code: from logs and photos to counts and a map
+# Module 6 code: from logs and photos to a patch table and a map
 
 Python 3. Standard library, plus Pillow and piexif for photo metadata and matplotlib for the optional PNG map.
 
@@ -7,15 +7,15 @@ pip install pillow piexif matplotlib pytest
 python3 -m pytest -q tests
 ```
 
-All tests run without the aircraft, on a **synthetic** dataset the tests generate themselves. Nothing synthetic is a real flight, site or animal sign, and every generated file says so.
+All tests run without the aircraft, on a **synthetic** dataset the tests generate themselves. Nothing synthetic is a real flight, site or plant stand, and every generated file says so.
 
 | File | What it does |
 | --- | --- |
 | `surveylib.py` | Shared helpers: read the logger CSV, convert to local meters, split a flight into transects, camera footprint |
-| `make_synthetic.py` | Writes a synthetic dataset: `flight.csv`, tiny labeled JPEGs, `annotations.csv` from two made-up observers |
+| `make_synthetic.py` | Writes a synthetic dataset: `flight.csv`, tiny labeled JPEGs, `annotations.csv` with made-up reed and water chestnut marks from two made-up observers |
 | `check_coverage.py` | Quality report on `flight.csv` against MR-3 to MR-7 |
 | `geotag.py` | Writes logged positions into copies of the photos (EXIF) and writes `geo.txt` for OpenDroneMap |
-| `count_table.py` | Annotation CSV to the MR-12 table, GeoJSON map layer, PNG and observer comparison |
+| `count_table.py` | Annotation CSV to the MR-12 patch table with areas in square meters, GeoJSON map layer, PNG, observer comparison and ground check count |
 | `plant_faults.py` | Plants five faults in a copy of a dataset for Build Session B |
 | `tests/` | pytest tests for all of the above |
 
@@ -56,23 +56,45 @@ These definitions are choices. Write the ones you use into your survey protocol.
 
 ## Annotation CSV
 
-One row per mark. `count_table.py` needs:
+One row per mark. A mark is one stand of plants as you see it on the stitched map: a point at its middle and two measured distances. `count_table.py` needs:
 
 | Column | Values |
 | --- | --- |
-| `feature_type` | `lodge` or `dam` |
-| `lat`, `lon` | Decimal degrees. Latitude first. In Massachusetts latitude is near 42 and longitude is negative |
-| `in_use` | `yes`, `no` or `unknown` |
-| `sign` | `food_cache`, `fresh_mud`, `fresh_cut`, `maintained_dam` or `none`. Separate several with a semicolon |
+| `plant` | `phragmites` or `water_chestnut` |
+| `lat`, `lon` | Decimal degrees, at the middle of the stand. Latitude first. In Massachusetts latitude is near 42 and longitude is negative |
+| `length_m` | The longest distance across the stand, in meters, from the QGIS measure tool |
+| `width_m` | The distance across the stand at right angles to the length, in meters |
+| `confidence` | `sure` or `unsure` |
 | `observer` | Initials. Use two different values for two observers or two passes |
+| `ground_check` | Optional. Leave blank until someone has looked at the stand from the bank or a trail. Then `confirmed` (it is the mapped plant) or `not_confirmed` |
 | `source`, `notes` | Optional. Photo file name or `orthomosaic`, and free text |
+
+## Output: the MR-12 patch table
+
+`count_table.py` writes `patches.csv`, `patches.geojson`, `patch_summary.md` and, with matplotlib, `patches.png`. With `--public` each name gets `_public` added and coordinates are rounded to two decimal places.
+
+| Column | Meaning |
+| --- | --- |
+| `observer` | Who marked it. Each observer gets their own rows |
+| `id` | `P1`, `P2` for Phragmites, `W1`, `W2` for water chestnut, numbered from north to south |
+| `plant` | `phragmites` or `water_chestnut` |
+| `lat`, `lon` | Center of the patch. The average of the marks that were merged |
+| `length_m`, `width_m` | Average of the merged marks |
+| `area_m2` | Length x width in square meters. The average over the merged marks, never their sum |
+| `confidence` | `sure` or `unsure`, from `classify_confidence` |
+| `ground_checked` | `yes` or `no` |
+| `ground_result` | `confirmed`, `not_confirmed`, `disputed` (two marks of one patch disagree) or `not visited` |
+| `marks_merged` | How many marks became this patch |
+| `notes` | The notes of the merged marks |
+
+**Double counts.** The same stand marked twice, on two photos or on two flights, becomes one patch when the two centers are within the merge distance (10 m by default, `--merge-m` to change it). Patches of the same plant that are close but did not merge are listed as close pairs for you to look at.
 
 ## Yours to finish: `TODO(learner)`
 
 | Where | What to do | Done looks like |
 | --- | --- | --- |
-| `check_coverage.py`, constants block | Set the gap threshold, height tolerance, hdop and position age limits and camera orientation from your protocol, your pod drawing and Module 2's notes | The values match the signed protocol, and your SITL run of the real site passes |
-| `count_table.py`, `classify_use` | Replace the default with the biologist's rule for "in use" | The function reads like the protocol's definition, and you added a test for it |
+| `check_coverage.py`, constants block | Set the gap threshold, height tolerance, hdop and position age limits and camera orientation from your protocol, your pod drawing and Module 2's notes | The values match your dated protocol, and your SITL run of the real site passes |
+| `count_table.py`, `classify_confidence` | Replace the default with your protocol's rule for "sure" and "unsure" | The function reads like the protocol's definition, and you added a test for it |
 
 ## Known limits
 
@@ -80,6 +102,8 @@ One row per mark. `count_table.py` needs:
 - Footprints assume flat ground and a camera pointing straight down. A tilted aircraft in wind shifts the real footprint.
 - The transect splitter needs lines that are straight and longer than their spacing. A site flown as a spiral or as one line will not split usefully.
 - `geotag.py` with piexif inserts metadata without re-compressing the photo. Without piexif it falls back to Pillow, which re-saves the JPEG at quality 95.
+- Area is length x width, the box around a stand. It overstates a rounded or ragged stand. Say so in the report.
+- The merge uses the distance between centers. On a stand tens of meters long, two people can place the center more than 10 m apart, so the stand shows up as a close pair or as "only one observer". Look at each on the map.
 - The coverage check cannot tell whether a photo is sharp, correctly exposed or actually shows the ground. Look at the photos.
 
 ## Burst photos

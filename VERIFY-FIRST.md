@@ -43,7 +43,7 @@ Each row names the step that covers it. Do that step with care and write the res
 | What your receiver sends when the radio link drops | The radio failsafe depends on it | [TC-03](module-5-build-quality-test/test-cards/TC-03-failsafes-ground.md): props off, on the ground |
 | Torque for the frame and motor screws. Holybro publishes none | Loose screws shed parts. Overtight screws crush carbon | [Module 5 Lesson 2](module-5-build-quality-test/lesson-2-torque-weight-balance.md): the lever arm measurement on a spare joint |
 | Cold weather battery limits. Vendor pages could not be opened | A cold pack sags and can trigger a failsafe early | [Go or no-go sheet](module-6-field-mission/templates/go-no-go.md): pack voltage after the first hover |
-| State, town and land trust rules for the site | Flying without permission can bring a fine and loses the site | [Module 6 Lesson 1](module-6-field-mission/lesson-1-mission-planning.md): the written permission names the rule that applies |
+| State, town and landowner rules for the site | Flying without permission can bring a fine and loses the site | [Module 6 Lesson 1](module-6-field-mission/lesson-1-mission-planning.md): the written permission names the rule that applies |
 | The exact FAA test fee. The FAA says "approximately $175" | Small budget risk | The test center's booking screen shows it before you pay |
 
 ## What has never been run
@@ -59,6 +59,7 @@ The tests pass on a laptop. None of the following has happened yet. Your first r
 
 ## Decisions that are still yours
 
-- **The research question and the wildlife limits.** MR-3 and MR-10 in [MISSION.md](MISSION.md) are placeholders written without a biologist. [The mission brief](module-0-setup/mission-brief.md) is how you get them confirmed or replaced.
+- **Applying the wildlife limits.** The mission is chosen and needs nobody's confirmation. MR-3 and MR-10 in [MISSION.md](MISSION.md) are conservative starting values. You apply them yourself by looking at the site before every flight. If someone who knows the site gives you stricter limits, use theirs.
+- **Whether to trust the research behind the mission.** The research sources in [MISSION.md](MISSION.md) were read as search summaries only, not as full pages. The claim that Massachusetts state parks (DCR) land needs a special use permit for takeoff and landing comes from secondary sources. Open each source yourself before you cite it or rely on it.
 - **The site and its written permission.** That includes state and local rules, which only the office that manages the land can settle.
 - **The budget margin.** The expected total is $1,839.19, which is $39.19 over the $1,800 ceiling. The range is $1,568.76 to $2,211.13, because 40 of 59 prices are estimates. The reserve list in [PARTS.md](PARTS.md) says where to save first. It never saves on the safety rows.

@@ -22,7 +22,7 @@
 
 ## 1. On the job (3 min)
 
-On survey morning the payload does not log. The biologist is waiting and the light is going. The technician who has seen this fault before, on purpose, on a quiet day, reads one log line and reseats one connector. The technician who has not starts swapping parts. Fault hunts are how the first kind of technician is made.
+On survey morning the payload does not log. The launch permission is for today only and the light is going. The technician who has seen this fault before, on purpose, on a quiet day, reads one log line and reseats one connector. The technician who has not starts swapping parts. Fault hunts are how the first kind of technician is made.
 
 ## 2. Build task (70 min)
 

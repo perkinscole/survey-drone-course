@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="450" viewBox="0 0 800 450">
-<title>Data pipeline from raw survey files to the MR-12 table and map, with a check at each step</title>
+<title>Data pipeline from raw survey files to the MR-12 patch table, map and ground check, with a check at each step</title>
 <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
 <rect width="800" height="450" fill="#fff"/>
-<text x="20" y="30" font-size="18" font-weight="bold">From raw files to a count: a check sits between every step</text>
+<text x="20" y="30" font-size="18" font-weight="bold">From raw files to a patch table: a check sits between every step</text>
 <g fill="#f4f4f4" stroke="#111" stroke-width="2">
 <rect x="20" y="60" width="170" height="90" rx="6"/><rect x="230" y="60" width="160" height="90" rx="6"/><rect x="430" y="60" width="150" height="90" rx="6"/><rect x="620" y="60" width="160" height="90" rx="6"/>
 <rect x="620" y="220" width="160" height="90" rx="6"/><rect x="430" y="220" width="150" height="90" rx="6"/><rect x="230" y="220" width="160" height="90" rx="6"/><rect x="20" y="220" width="170" height="90" rx="6"/></g>
@@ -11,17 +11,17 @@
 <text x="242" y="85" font-weight="bold">check_coverage.py</text><text x="242" y="106">overlap, height,</text><text x="242" y="126">rows, clock</text>
 <text x="442" y="85" font-weight="bold">geotag.py</text><text x="442" y="106">position into EXIF,</text><text x="442" y="126">geo.txt</text>
 <text x="632" y="85" font-weight="bold">ODM</text><text x="632" y="106">stitched map</text><text x="632" y="126">(orthomosaic)</text>
-<text x="632" y="245" font-weight="bold">QGIS</text><text x="632" y="266">mark lodges, dams,</text><text x="632" y="286">signs of use</text>
-<text x="442" y="245" font-weight="bold">Second count</text><text x="442" y="266">other observer or</text><text x="442" y="286">repeat, unseen</text>
-<text x="242" y="245" font-weight="bold">count_table.py</text><text x="242" y="266">merge double marks,</text><text x="242" y="286">compare counts</text>
-<text x="32" y="245" font-weight="bold">MR-12 outputs</text><text x="32" y="266">table, map, count</text><text x="32" y="286">as a range</text></g>
+<text x="632" y="245" font-weight="bold">QGIS</text><text x="632" y="266">mark reed stands:</text><text x="632" y="286">middle, length, width</text>
+<text x="442" y="245" font-weight="bold">Second marking</text><text x="442" y="266">other observer or</text><text x="442" y="286">repeat, unseen</text>
+<text x="242" y="245" font-weight="bold">count_table.py</text><text x="242" y="266">merge double marks,</text><text x="242" y="286">area in m2, compare</text>
+<text x="32" y="245" font-weight="bold">MR-12 outputs</text><text x="32" y="266">patch table, map,</text><text x="32" y="286">ground check on foot</text></g>
 <g stroke="#111" stroke-width="2" fill="none">
 <path d="M190,105 H227" marker-end="url(#a)"/><path d="M390,105 H427" marker-end="url(#a)"/><path d="M580,105 H617" marker-end="url(#a)"/>
 <path d="M700,150 V217" marker-end="url(#a)"/><path d="M620,265 H583" marker-end="url(#a)"/><path d="M430,265 H393" marker-end="url(#a)"/><path d="M230,265 H193" marker-end="url(#a)"/></g>
 <g font-size="14" fill="#a00">
 <text x="230" y="180">FAIL here: fix the cause or</text><text x="230" y="198">report the hole. Do not stitch around it</text>
 <text x="600" y="190">tarp or landmark lands</text><text x="600" y="208">within 5 m of its known spot?</text>
-<text x="230" y="340">counts differ: report both</text></g>
+<text x="230" y="340">count or area differ: report both</text><text x="20" y="340">how many were really reed?</text></g>
 <text x="20" y="390" font-size="14">Every arrow is a file written to a new folder. The raw folder is never edited.</text>
 <text x="20" y="412" font-size="14">A number in the report can be traced back along the arrows to the photo it came from.</text>
 </svg>

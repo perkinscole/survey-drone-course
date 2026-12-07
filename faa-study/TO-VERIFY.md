@@ -28,7 +28,7 @@ eCFR API addresses used: `https://www.ecfr.gov/api/versioner/v1/full/2026-11-23/
 | ACS (FAA-S-ACS-10B) has five areas: Regulations, Airspace Classification and Operating Requirements, Weather, Loading and Performance, Operations | README, study-plan | https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf |
 | The Remote Pilot Study Guide is FAA-G-8082-22, dated August 2016. The night and over-people rules date from Amendment 107-8 (2021) and Remote ID applies after September 16, 2023, so the guide predates them | study-plan | The guide's cover page, and the amendment notes in 14 CFR 107.29, 107.39 and 89.105 |
 | The BlueMark db120 named in PARTS.md is on the FAA Declaration of Compliance list: type Broadcast Module, status accepted, tracking number RID000000058 | rules file, Module 0 homework | https://uasdoc.faa.gov/listDocs (the list's data service, searched for "db120") |
-| Flying a survey for a land trust is not recreational. Research can use the recreational exception only for qualifying educational organizations | README | https://www.faa.gov/uas/recreational_flyers and https://www.faa.gov/uas/educational_users |
+| Flying a survey whose data goes to a watershed association is not recreational. Research can use the recreational exception only for qualifying educational organizations | README | https://www.faa.gov/uas/recreational_flyers and https://www.faa.gov/uas/educational_users |
 
 ### Rule paraphrases
 

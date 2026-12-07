@@ -45,7 +45,7 @@ MAV_CMD_DO_CHANGE_SPEED = 178
 
 # AIRCRAFT.md and MISSION.md numbers
 SURVEY_HEIGHT_M = 60.0       # MR-3
-MIN_HEIGHT_M = 50.0          # MR-3 floor over the wetland
+MIN_HEIGHT_M = 50.0          # MR-3 floor over the marsh
 MAX_HEIGHT_M = 120.0         # MR-3 ceiling (400 ft)
 FOOTPRINT_ACROSS_M = 81.0    # long side of the photo, across the flight line. About 82 m in AIRCRAFT.md, rounded down here so side overlap stays at 65% or more
 FOOTPRINT_ALONG_M = 46.0     # short side of the photo, along the flight line
@@ -195,7 +195,7 @@ def estimate_flight_time_s(items: list[MissionItem], speed_ms: float, height_m: 
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--home", nargs=2, type=float, metavar=("LAT", "LON"), required=True,
-                   help="takeoff point. MR-10: at least 100 m from any lodge")
+                   help="takeoff point. MR-10: dry open ground, never in the marsh")
     p.add_argument("--corner", nargs=2, type=float, metavar=("LAT", "LON"), required=True)
     p.add_argument("--heading", type=float, required=True, help="direction of first line, degrees true")
     p.add_argument("--length", type=float, required=True, help="meters along the lines")
@@ -207,7 +207,7 @@ def main(argv=None) -> int:
     p.add_argument("--front-overlap", type=float, default=FRONT_OVERLAP)
     p.add_argument("--speed", type=float, default=SURVEY_SPEED_MS)
     p.add_argument("--min-height", type=float, default=MIN_HEIGHT_M,
-                   help="lower only for the tarp test field, never for the wetland")
+                   help="lower only for the tarp test field, never for the marsh")
     p.add_argument("-o", "--output", default="survey.waypoints")
     a = p.parse_args(argv)
 

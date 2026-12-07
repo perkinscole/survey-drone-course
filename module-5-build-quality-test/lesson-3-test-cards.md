@@ -18,7 +18,7 @@
 
 ## 1. On the job (3 min)
 
-A flight test team has a new aircraft that hovers well. The schedule says fly the full mission tomorrow. The test lead says no: the card for today is a five minute hover, and the card after that depends on what today's log shows. On the hover the battery sags more than predicted. They find a high resistance connector on the ground, not at 60 m over a wetland.
+A flight test team has a new aircraft that hovers well. The schedule says fly the full mission tomorrow. The test lead says no: the card for today is a five minute hover, and the card after that depends on what today's log shows. On the hover the battery sags more than predicted. They find a high resistance connector on the ground, not at 60 m over a marsh.
 
 ## 2. Concept (12 min)
 

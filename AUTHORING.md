@@ -49,7 +49,7 @@ At least 60 of the 90 minutes is with tools or parts in hand. Parts 3, 4 and the
 2. Nothing above 24 V DC. Lithium batteries follow SAFETY.md.
 3. Simulate before you fly. Every flight behavior runs in SITL before it runs on the aircraft.
 4. Legal before airborne. No outdoor flight without certificate, registration, Remote ID and site permission.
-5. Wildlife comes first. Limits are set with a biologist and never traded for better data.
+5. Wildlife comes first. The wildlife limits in MR-10 are written in MISSION.md, and the learner applies them on site before every flight. Stricter limits from anyone who knows the site replace them. They are never traded for better data.
 6. One aircraft. No throwaway exercises. Bench demos use parts that end up on the aircraft, or on its test equipment, wherever possible.
 7. Predict, then measure.
 8. Draw and record what you build. No wire or fastener goes in without appearing on the drawing and the build record.
@@ -74,7 +74,7 @@ For sessions that fly, use: `Do the power check and the flight check in [SAFETY.
 - A diagram for every wiring step. No wiring step relies on text alone.
 - No quizzes, badges or motivational copy.
 - **No em-dashes and no en-dashes anywhere.** Use commas, "to" for ranges, or restructure the sentence.
-- Tailor every build task to the mission in MISSION.md (beaver lodge and dam survey with a downward visual camera). No generic exercises.
+- Tailor every build task to the mission in MISSION.md (a map of invasive reed stands on a river marsh, with a downward visual camera). No generic exercises.
 - Where hardware cannot be checked by code, the check is a measurement, photo or flight log the learner records.
 - State only what you know or have looked up. Do not invent facts about named companies. Industry notes describe general, publicly documented practice and cite a public standard or document where one applies.
 - The learner is a strong software engineer and CS teacher who runs a VEX IQ robotics program. Do not explain programming basics. Do explain every electrical, mechanical and aviation term.

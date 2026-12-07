@@ -11,7 +11,7 @@ Faults it can plant:
     dropped_line    every photo row of one transect is gone
     duplicate_rows  a block of rows is written twice
     swap_latlon     latitude and longitude are swapped on a run of rows
-    miscount        one lodge gets an extra mark too far away to merge
+    miscount        one reed patch gets an extra mark too far away to merge
 
 Usage:
     python3 plant_faults.py synthetic-data fault-hunt            (all five)
@@ -98,10 +98,10 @@ def plant_swap_latlon(rows: list[dict], rng: random.Random) -> dict:
 
 
 def plant_miscount(marks: list[dict], rng: random.Random) -> dict:
-    lodges = [m for m in marks if m["feature_type"].strip().lower() == "lodge"]
-    if not lodges:
-        return {"fault": "miscount", "skipped": "no lodge marks"}
-    victim = rng.choice(lodges)
+    reeds = [m for m in marks if m["plant"].strip().lower() == "phragmites"]
+    if not reeds:
+        return {"fault": "miscount", "skipped": "no phragmites marks"}
+    victim = rng.choice(reeds)
     lat, lon = float(victim["lat"]), float(victim["lon"])
     east, north = rng.choice([(16.0, 0.0), (0.0, 17.0), (-12.0, 12.0), (13.0, -11.0)])
     new_lat, new_lon = sl.latlon_from_offset(lat, lon, east, north)
@@ -109,9 +109,12 @@ def plant_miscount(marks: list[dict], rng: random.Random) -> dict:
     extra["lat"], extra["lon"] = f"{new_lat:.7f}", f"{new_lon:.7f}"
     if "source" in extra:
         extra["source"] = "single photo"
+    if "ground_check" in extra:
+        extra["ground_check"] = ""
     marks.append(extra)
     return {"fault": "miscount", "file": "annotations.csv", "observer": victim.get("observer", ""),
             "extra_mark_lat": extra["lat"], "extra_mark_lon": extra["lon"],
+            "extra_area_m2": round(float(extra["length_m"]) * float(extra["width_m"])),
             "found_by": "count_table.py: close pairs that did not merge, and the observer comparison"}
 
 

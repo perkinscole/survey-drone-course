@@ -61,9 +61,13 @@ def test_miscount_changes_the_count(dataset, tmp_path):
     report, counts = hunt(str(out))
     assert report.passed
     observer = key[0]["observer"]
-    lodges = [f for f in counts["features"] if f.observer == observer and f.feature_type == "lodge"]
-    assert len(lodges) == 4                   # the truth is 3
+    reeds = [p for p in counts["patches"] if p.observer == observer and p.plant == "phragmites"]
+    assert len(reeds) == 4                    # the truth is 3
     assert len(counts["near_pairs"]) == 1
+    clean = ct.build_outputs(os.path.join(dataset, "annotations.csv"), str(tmp_path / "clean"))
+    area = lambda result: sum(p.area_m2 for p in result["patches"]
+                              if p.observer == observer and p.plant == "phragmites")
+    assert area(counts) > area(clean)         # the extra mark adds reed area that is not there
 
 
 def test_refuses_a_folder_with_files(dataset, tmp_path):

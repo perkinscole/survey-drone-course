@@ -71,7 +71,7 @@ Starter code lives in each module's `code/` folder. Code that later modules reus
 
 - `module-2-sensing-payloads/code/payload_logger/`: takes photos and writes one CSV row per photo with time, latitude, longitude, height and file name.
 - `module-4-flight-control-autonomy/code/`: SITL mission scripts and the onboard detector.
-- `module-6-field-mission/code/`: turns logs and photos into counts and a map.
+- `module-6-field-mission/code/`: turns logs and photos into a patch table and a map.
 
 ## Autopilot settings the lessons rely on
 
@@ -113,4 +113,4 @@ These are design targets. Module 3 measures the real ones and writes them into t
 
 ## Test target
 
-Outdoor flights in Modules 4 and 5 happen away from wildlife. They use a **2 m x 2 m brown tarp** on open ground as a stand-in lodge. The onboard detector in Module 4 is developed against the tarp.
+Outdoor flights in Modules 4 and 5 happen on open ground, away from the marsh. They use a **2 m x 2 m brown tarp** as a stand-in for a tan reed stand. The onboard detector in Module 4 is developed against the tarp.
