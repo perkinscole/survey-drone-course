@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Lesson 1 build: layout of the lidar range test with tape marks from 0.5 m to 6 m</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Range test seen from above: tape from the sensor&#x27;s front face, target square to the beam</text>
+  <rect x="30" y="150" width="70" height="50" class="tint"/>
+  <text x="65" y="180" class="small" text-anchor="middle">sensor</text>
+  <text x="30" y="222" class="small">front face = zero</text>
+  <path d="M100,175 L740,155 L740,195 z" class="thin" style="fill:#fdf1dc"/>
+  <text x="350" y="140" class="small" text-anchor="middle">beam: 3.6 degrees wide, about 6 cm across at 1 m, 38 cm at 6 m</text>
+  <path d="M100,260 L740,260" class="line"/>
+  <path d="M100,252 L100,268" class="line"/>
+  <text x="100" y="288" class="small" text-anchor="middle">0</text>
+  <path d="M153,252 L153,268" class="line"/>
+  <text x="153" y="288" class="small" text-anchor="middle">0.5</text>
+  <path d="M207,252 L207,268" class="line"/>
+  <text x="207" y="288" class="small" text-anchor="middle">1</text>
+  <path d="M313,252 L313,268" class="line"/>
+  <text x="313" y="288" class="small" text-anchor="middle">2</text>
+  <path d="M527,252 L527,268" class="line"/>
+  <text x="527" y="288" class="small" text-anchor="middle">4</text>
+  <path d="M740,252 L740,268" class="line"/>
+  <text x="740" y="288" class="small" text-anchor="middle">6 m</text>
+  <text x="420" y="312" class="small" text-anchor="middle">tape measure on the floor, masking tape at each mark</text>
+  <path d="M313,140 L313,212" class="line" stroke-width="6"/>
+  <text x="323" y="228" class="small">target, held at lens height</text>
+  <path d="M760,100 L760,250" class="line" stroke-width="6" stroke="#666666"/>
+  <text x="752" y="92" class="small" text-anchor="end">far wall</text>
+  <rect x="30" y="335" width="360" height="96" class="box" rx="6"/>
+  <text x="210.0" y="360" class="b" text-anchor="middle">Four surfaces</text>
+  <text x="210.0" y="378" class="small" text-anchor="middle">white wall or card, bark,</text>
+  <text x="210.0" y="398" class="small" text-anchor="middle">leaves, 10 mm stick</text>
+  <text x="210.0" y="416" class="small" text-anchor="middle">five readings at each mark</text>
+  <rect x="410" y="335" width="360" height="96" class="box" rx="6"/>
+  <text x="590.0" y="360" class="b" text-anchor="middle">Write down</text>
+  <text x="590.0" y="378" class="small" text-anchor="middle">tape distance and lidar reading,</text>
+  <text x="590.0" y="398" class="small" text-anchor="middle">or leave the reading blank if the</text>
+  <text x="590.0" y="416" class="small" text-anchor="middle">sensor reported the wall behind</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+  <title>Measuring the glide ratio of a paper glider</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo stage 2: glide ratio of a paper glider</text>
+  <line x1="40" y1="280" x2="770" y2="280" class="line"/>
+  <line x1="80" y1="280" x2="80" y2="80" class="thin"/>
+  <path d="M60,280 L60,110" class="dim"/>
+  <text x="20" y="100" class="small">release height H</text>
+  <text x="20" y="300" class="small">tape on the wall at H</text>
+  <path d="M80,110 L120,104 L92,118 z" class="tint"/>
+  <path d="M120,112 C300,150 520,230 690,278" class="dash"/>
+  <path d="M640,262 L680,270 L650,276 z" class="tint"/>
+  <path d="M80,300 L690,300" class="dim"/>
+  <text x="330" y="322" class="small">distance D along the floor</text>
+  <text x="300" y="120" class="b">glide ratio = D / H</text>
+  <text x="300" y="144" class="small">In a steady glide this equals lift / drag (L/D).</text>
+  <text x="300" y="166" class="small">Throw gently and level, at the speed it wants to fly.</text>
+  <text x="300" y="188" class="small">Five throws. Use the middle value (the median).</text>
+  <text x="300" y="210" class="small">A throw that climbs first, or turns, does not count.</text>
+</svg>

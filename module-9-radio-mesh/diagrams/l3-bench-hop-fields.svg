@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="462" viewBox="0 0 800 462">
+  <title>The hop and signal fields of one logged packet and what each one means</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="462" fill="#ffffff"/>
+  <text x="20" y="30" class="h">What one row of your log can and cannot tell you</text>
+  <rect x="20" y="55" width="760" height="60" rx="6" class="box"/>
+  <text x="30" y="78" class="small">from_id</text>
+  <text x="30" y="102" class="b">!...B</text>
+  <text x="138" y="78" class="small">hop_start</text>
+  <text x="138" y="102" class="b">3</text>
+  <path d="M130,55 L130,115" class="thin"/>
+  <text x="246" y="78" class="small">hop_limit</text>
+  <text x="246" y="102" class="b">2</text>
+  <path d="M238,55 L238,115" class="thin"/>
+  <text x="354" y="78" class="small">hops</text>
+  <text x="354" y="102" class="b">1</text>
+  <path d="M346,55 L346,115" class="thin"/>
+  <text x="462" y="78" class="small">relay_node</text>
+  <text x="462" y="102" class="b">7e</text>
+  <path d="M454,55 L454,115" class="thin"/>
+  <text x="570" y="78" class="small">rx_rssi_dbm</text>
+  <text x="570" y="102" class="b">-41</text>
+  <path d="M562,55 L562,115" class="thin"/>
+  <text x="678" y="78" class="small">rx_snr_db</text>
+  <text x="678" y="102" class="b">11.5</text>
+  <path d="M670,55 L670,115" class="thin"/>
+  <path d="M190,115 L190,160" class="flow"/>
+  <path d="M298,115 L250,160" class="flow"/>
+  <text x="40" y="182">hops = hop_start - hop_limit.</text>
+  <text x="40" y="204">0 means you heard the sender itself.</text>
+  <text x="40" y="226">1 means one node repeated it on the way.</text>
+  <path d="M500,115 L500,160" class="flow"/>
+  <text x="420" y="182">last byte of the number of the node</text>
+  <text x="420" y="204">that repeated it: compare with</text>
+  <text x="420" y="226">the end of node M's !id</text>
+  <rect x="60" y="290" width="110" height="50" rx="6" class="box"/>
+  <text x="115.0" y="312" class="b mid">B</text>
+  <text x="115.0" y="331" class="small mid">sender</text>
+  <rect x="340" y="290" width="110" height="50" rx="6" class="tint"/>
+  <text x="395.0" y="312" class="b mid">M</text>
+  <text x="395.0" y="331" class="small mid">relay</text>
+  <rect x="620" y="290" width="130" height="50" rx="6" class="box"/>
+  <text x="685.0" y="312" class="b mid">A</text>
+  <text x="685.0" y="331" class="small mid">your laptop</text>
+  <path d="M170,315 L338,315" class="flow"/>
+  <path d="M450,315 L618,315" class="flow"/>
+  <text x="200" y="305" class="small">weak, far</text>
+  <text x="480" y="305" class="small">strong, near</text>
+  <rect x="20" y="370" width="760" height="76" rx="6" class="warn"/>
+  <text x="36" y="394" class="b">rx_rssi_dbm and rx_snr_db are measured by your own node on the last hop only.</text>
+  <text x="36" y="416">Here they describe the short M to A link. They say nothing about the weak B to M link.</text>
+  <text x="36" y="436" class="small">For the signal on every hop, use a traceroute: it records the SNR at each node on the way.</text>
+</svg>

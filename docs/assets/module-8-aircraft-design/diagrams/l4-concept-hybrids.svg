@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Three kinds of VTOL hybrid that ArduPilot Plane supports</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Hybrids: three ways to add vertical takeoff to a wing</text>
+  <rect x="20" y="50" width="245" height="290" class="box"/>
+  <text x="32" y="76" class="b">Quadplane, separate lift</text>
+  <rect x="50" y="130" width="185" height="26" class="tint"/>
+  <rect x="134" y="96" width="16" height="130" class="box"/>
+  <line x1="90" y1="100" x2="90" y2="190" class="line"/>
+  <line x1="195" y1="100" x2="195" y2="190" class="line"/>
+  <circle cx="90" cy="100" r="16" class="dash"/>
+  <circle cx="195" cy="100" r="16" class="dash"/>
+  <circle cx="90" cy="190" r="16" class="dash"/>
+  <circle cx="195" cy="190" r="16" class="dash"/>
+  <rect x="118" y="216" width="48" height="12" class="tint"/>
+  <path d="M142,236 L142,250" class="line"/>
+  <text x="152" y="252" class="small">pusher</text>
+  <text x="32" y="280" class="small">Four lift motors on two booms,</text>
+  <text x="32" y="298" class="small">one forward motor. Lift motors</text>
+  <text x="32" y="316" class="small">stop in cruise and are dead</text>
+  <text x="32" y="334" class="small">weight and drag. Simplest.</text>
+  <rect x="278" y="50" width="245" height="290" class="box"/>
+  <text x="290" y="76" class="b">Tiltrotor</text>
+  <rect x="308" y="130" width="185" height="26" class="tint"/>
+  <rect x="392" y="96" width="16" height="130" class="box"/>
+  <circle cx="330" cy="118" r="16" class="dash"/>
+  <circle cx="470" cy="118" r="16" class="dash"/>
+  <path d="M330,118 C350,100 356,96 362,92" class="flow"/>
+  <path d="M470,118 C450,100 444,96 438,92" class="flow"/>
+  <text x="290" y="280" class="small">Some or all rotors swing from</text>
+  <text x="290" y="298" class="small">up to forward. Less dead weight</text>
+  <text x="290" y="316" class="small">in cruise. Adds tilt servos and</text>
+  <text x="290" y="334" class="small">a harder transition.</text>
+  <rect x="536" y="50" width="245" height="290" class="box"/>
+  <text x="548" y="76" class="b">Tailsitter</text>
+  <path d="M600,230 L658,96 L716,230 z" class="tint"/>
+  <circle cx="632" cy="112" r="14" class="dash"/>
+  <circle cx="684" cy="112" r="14" class="dash"/>
+  <line x1="590" y1="240" x2="726" y2="240" class="line"/>
+  <text x="596" y="258" class="small">sits on its tail</text>
+  <text x="548" y="280" class="small">The whole aircraft pitches over</text>
+  <text x="548" y="298" class="small">to fly. No extra motors, but a</text>
+  <text x="548" y="316" class="small">big wing upright in wind on</text>
+  <text x="548" y="334" class="small">takeoff and landing.</text>
+  <text x="20" y="370" class="small">ArduPilot Plane calls all three QuadPlanes. Set Q_ENABLE = 1, then Q_FRAME_CLASS and Q_FRAME_TYPE.</text>
+  <text x="20" y="392" class="small">Tiltrotors add Q_TILT_ENABLE and Q_TILT_MASK. Tailsitters add Q_TAILSIT_ENABLE.</text>
+  <text x="20" y="414" class="small">Source: ardupilot.org/plane, QuadPlane pages, read 2026-12-07.</text>
+</svg>

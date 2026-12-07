@@ -1,0 +1,101 @@
+surface,tape_m,lidar_m
+white wall,0.5,0.51
+white wall,0.5,0.52
+white wall,0.5,0.51
+white wall,0.5,0.50
+white wall,0.5,0.52
+white wall,1,1.01
+white wall,1,1.00
+white wall,1,1.02
+white wall,1,1.01
+white wall,1,1.01
+white wall,2,2.01
+white wall,2,2.02
+white wall,2,2.00
+white wall,2,2.01
+white wall,2,2.01
+white wall,4,4.02
+white wall,4,4.01
+white wall,4,4.01
+white wall,4,4.00
+white wall,4,4.01
+white wall,6,6.01
+white wall,6,6.01
+white wall,6,6.02
+white wall,6,6.02
+white wall,6,5.98
+bark,0.5,0.48
+bark,0.5,0.52
+bark,0.5,0.51
+bark,0.5,0.52
+bark,0.5,0.52
+bark,1,1.06
+bark,1,1.00
+bark,1,1.01
+bark,1,1.06
+bark,1,1.03
+bark,2,2.03
+bark,2,2.01
+bark,2,1.99
+bark,2,2.02
+bark,2,2.02
+bark,4,4.00
+bark,4,4.01
+bark,4,4.02
+bark,4,4.00
+bark,4,4.02
+bark,6,6.02
+bark,6,6.02
+bark,6,6.01
+bark,6,6.03
+bark,6,6.04
+leaves,0.5,0.57
+leaves,0.5,0.50
+leaves,0.5,0.59
+leaves,0.5,0.52
+leaves,0.5,0.60
+leaves,1,0.99
+leaves,1,1.10
+leaves,1,1.05
+leaves,1,0.98
+leaves,1,1.03
+leaves,2,2.05
+leaves,2,2.07
+leaves,2,1.99
+leaves,2,1.98
+leaves,2,2.06
+leaves,4,4.02
+leaves,4,4.06
+leaves,4,4.10
+leaves,4,3.95
+leaves,4,4.07
+leaves,6,
+leaves,6,
+leaves,6,
+leaves,6,
+leaves,6,
+thin stick,0.5,0.57
+thin stick,0.5,0.52
+thin stick,0.5,0.51
+thin stick,0.5,0.55
+thin stick,0.5,0.54
+thin stick,1,1.06
+thin stick,1,1.02
+thin stick,1,0.99
+thin stick,1,1.03
+thin stick,1,1.02
+thin stick,2,
+thin stick,2,8.02
+thin stick,2,
+thin stick,2,8.00
+thin stick,2,
+thin stick,4,
+thin stick,4,7.97
+thin stick,4,
+thin stick,4,7.98
+thin stick,4,
+thin stick,6,
+thin stick,6,8.02
+thin stick,6,
+thin stick,6,8.01
+thin stick,6,

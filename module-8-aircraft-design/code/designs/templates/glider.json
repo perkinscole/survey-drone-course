@@ -1,0 +1,35 @@
+{
+  "name": "My chuck glider",
+  "notes": "Glider masses are examples. Weigh your own sheet, stick and clay. Every null is yours to fill in.",
+  "family": "glider",
+  "launch": "throw",
+  "mass_items_g": {
+    "wing, 1.5 mm balsa": null,
+    "tailplane and fin, 1.5 mm balsa": null,
+    "fuselage stick": null,
+    "glue": null,
+    "nose clay": null
+  },
+  "takeoff_mass_g": null,
+  "wing": {
+    "span_m": null,
+    "area_m2": null,
+    "cl_max": null
+  },
+  "tail": {
+    "h_area_m2": null,
+    "h_span_m": null,
+    "h_arm_m": null,
+    "v_area_m2": null,
+    "v_arm_m": null
+  },
+  "cg_aft_of_le_m": null,
+  "drag": {
+    "cd0": 0.04,
+    "oswald_e": 0.7
+  },
+  "speeds": {
+    "stall_ms": null,
+    "cruise_ms": null
+  }
+}

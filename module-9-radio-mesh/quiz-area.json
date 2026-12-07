@@ -1,0 +1,80 @@
+{
+ "id": "radiomesh",
+ "name": "Radio links and mesh networking",
+ "module": "Module 9",
+ "lessons": [],
+ "always": "The radio rules and settings record in Lesson 2 (region US, stock antenna, the FCC ID read off each board), the range walk in Build Session A, the integration test on the aircraft in Lesson 4, and all of Build Session B stay in full.",
+ "bridge": "Before Module 9, spend 20 minutes with your Module 2 Lesson 3 range table. Convert each SiK rssi reading to dBm with rssi / 1.9 - 127, write the drop in dB for each doubling of distance, and note which doublings were far from 6 dB and what was near the path.",
+ "questions": [
+  {
+   "type": "choice",
+   "q": "A transmitter puts out 20 dBm. Both antennas have 0 dBi of gain. The path loss is 100 dB. The receiver can decode signals down to -110 dBm. What is the link margin?",
+   "options": [
+    "10 dB",
+    "30 dB",
+    "80 dB",
+    "130 dB"
+   ],
+   "answer": 1,
+   "why": "Received level = 20 + 0 + 0 - 100 = -80 dBm. Margin is the received level minus the weakest decodable level: -80 - (-110) = 30 dB.",
+   "key": true
+  },
+  {
+   "type": "number",
+   "q": "A radio's transmit power is given as 20 dBm (decibels relative to one milliwatt). How many milliwatts is that?",
+   "answer": 100,
+   "tol": 1,
+   "unit": "mW",
+   "why": "0 dBm is 1 mW and every 10 dB is ten times the power. 20 dB is ten times ten, so 20 dBm is 100 mW.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "In free space, with nothing near the path, the distance between two antennas is doubled. By how many decibels does the path loss rise? (Round to the nearest whole number.)",
+   "answer": 6,
+   "tol": 0.1,
+   "unit": "dB",
+   "why": "Free space loss grows with the square of distance. Doubling the distance is four times the loss, and a factor of four in power is 6 dB.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A LoRa radio is changed from spreading factor 9 to spreading factor 10, with the same bandwidth. What happens?",
+   "options": [
+    "Each packet takes about half as long to send and reaches less far",
+    "Each packet takes about twice as long to send and can be decoded at a weaker signal",
+    "Nothing changes except the frequency",
+    "The transmit power doubles"
+   ],
+   "answer": 1,
+   "why": "Each step up in spreading factor doubles the length of every chirp, so airtime about doubles. The receiver collects energy for longer, so it decodes a weaker signal. The cost of the extra reach is time on the air.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "Two antennas are 500 m apart over flat open ground, both at head height, with nothing between them. Why does raising one of them to 30 m make the link stronger?",
+   "options": [
+    "Radio waves are stronger higher up",
+    "The path between the antennas becomes shorter",
+    "The space around the direct path clears the ground, so the ground reflection cancels less of the signal",
+    "A higher antenna has more gain"
+   ],
+   "answer": 2,
+   "why": "A radio path needs clear space around the straight line (the first Fresnel zone), not just the line. With both antennas low, the ground sits inside that space and the reflection off it partly cancels the direct signal. Height clears it. The path actually gets slightly longer.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "In a flooding mesh network every packet carries a hop limit that each relay lowers by one. A node receives a packet whose hop limit has reached 0. What does it do?",
+   "options": [
+    "Discards it without reading it",
+    "Uses the packet itself but does not repeat it",
+    "Repeats it once more and resets the limit",
+    "Sends it back to the original sender"
+   ],
+   "answer": 1,
+   "why": "The hop limit stops packets from circulating for ever. A packet at 0 has still arrived, so the node that hears it can use it. It just is not passed on again.",
+   "key": false
+  }
+ ]
+}

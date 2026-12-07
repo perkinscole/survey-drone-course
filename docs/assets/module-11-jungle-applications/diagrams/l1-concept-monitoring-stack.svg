@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="515" viewBox="0 0 800 515">
+  <title>The monitoring stack from satellite to aircraft to ground sensor to patrol</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="515" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The monitoring stack: each layer trades coverage for detail</text>
+  <rect x="120" y="55" width="560" height="74" class="tint"/>
+  <text x="134" y="77" class="b">Satellite</text>
+  <text x="134" y="98" class="small">Covers a whole basin. Pixels of meters to hundreds of meters.</text>
+  <text x="134" y="117" class="small">Comes back on a schedule. Optical sensors are blocked by cloud, radar is not.</text>
+  <path d="M400,129 L400,151" class="flow"/>
+  <text x="412" y="146" class="small">alert: where to look</text>
+  <rect x="120" y="153" width="560" height="74" class="box"/>
+  <text x="134" y="175" class="b">Aircraft, crewed or uncrewed</text>
+  <text x="134" y="196" class="small">Covers hectares per flight. Pixels of centimeters.</text>
+  <text x="134" y="215" class="small">Goes where it is sent. Your aircraft: 1.8 cm pixels, 3 hectares per flight.</text>
+  <path d="M400,227 L400,249" class="flow"/>
+  <text x="412" y="244" class="small">evidence: what is there</text>
+  <rect x="120" y="251" width="560" height="74" class="tint"/>
+  <text x="134" y="273" class="b">Ground sensor</text>
+  <text x="134" y="294" class="small">Covers one spot. Camera trap or sound recorder.</text>
+  <text x="134" y="313" class="small">Watches or listens all day and night.</text>
+  <path d="M400,325 L400,347" class="flow"/>
+  <text x="412" y="342" class="small">decision: what to do</text>
+  <rect x="120" y="349" width="560" height="74" class="box"/>
+  <text x="134" y="371" class="b">Patrol</text>
+  <text x="134" y="392" class="small">People on foot or by boat.</text>
+  <text x="134" y="411" class="small">The only layer that can ask questions and act. The layer most at risk.</text>
+  <path d="M70,420 L70,70" class="flow"/>
+  <text x="20" y="440" class="small">more ground</text>
+  <text x="20" y="458" class="small">covered</text>
+  <path d="M740,70 L740,420" class="flow"/>
+  <text x="700" y="440" class="small">more detail</text>
+  <text x="120" y="478" class="small">Detection threshold: the smallest thing a layer can show. Revisit: how often it looks.</text>
+  <text x="120" y="498" class="small">Latency: time from the event to a person who can act holding the evidence.</text>
+</svg>

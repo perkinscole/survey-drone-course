@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>Lesson 2 bench: position error against time for raw IMU, bias removed, and IMU with a velocity sensor</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Position error in the synthetic sample log (output of drift_demo.py)</text>
+  <path d="M80,70 L80,360 L720,360" class="line"/>
+  <path d="M80,360 L80,366" class="thin"/>
+  <text x="80" y="384" class="small" text-anchor="middle">0</text>
+  <path d="M187,360 L187,366" class="thin"/>
+  <text x="187" y="384" class="small" text-anchor="middle">10</text>
+  <path d="M293,360 L293,366" class="thin"/>
+  <text x="293" y="384" class="small" text-anchor="middle">20</text>
+  <path d="M400,360 L400,366" class="thin"/>
+  <text x="400" y="384" class="small" text-anchor="middle">30</text>
+  <path d="M507,360 L507,366" class="thin"/>
+  <text x="507" y="384" class="small" text-anchor="middle">40</text>
+  <path d="M613,360 L613,366" class="thin"/>
+  <text x="613" y="384" class="small" text-anchor="middle">50</text>
+  <path d="M720,360 L720,366" class="thin"/>
+  <text x="720" y="384" class="small" text-anchor="middle">60</text>
+  <path d="M74,360 L80,360" class="thin"/>
+  <text x="68" y="365" class="small" text-anchor="end">0</text>
+  <path d="M74,296 L80,296" class="thin"/>
+  <text x="68" y="301" class="small" text-anchor="end">10</text>
+  <path d="M74,231 L80,231" class="thin"/>
+  <text x="68" y="236" class="small" text-anchor="end">20</text>
+  <path d="M74,167 L80,167" class="thin"/>
+  <text x="68" y="172" class="small" text-anchor="end">30</text>
+  <path d="M74,102 L80,102" class="thin"/>
+  <text x="68" y="107" class="small" text-anchor="end">40</text>
+  <text x="400" y="406" class="small" text-anchor="middle">seconds since the start</text>
+  <text x="28" y="215" class="small" text-anchor="middle" transform="rotate(-90 28 215)">position error, m</text>
+  <path d="M80.0,360.0 L133.3,355.7 L186.7,342.7 L293.3,287.6 L400.0,210.9 L720.0,78.6" fill="none" stroke="#222222" stroke-width="3"/>
+  <circle cx="133.3" cy="355.7" r="4" class="box"/>
+  <circle cx="186.7" cy="342.7" r="4" class="box"/>
+  <circle cx="293.3" cy="287.6" r="4" class="box"/>
+  <circle cx="400.0" cy="210.9" r="4" class="box"/>
+  <circle cx="720.0" cy="78.6" r="4" class="box"/>
+  <path d="M80.0,360.0 L133.3,359.8 L186.7,358.8 L293.3,352.8 L400.0,345.7 L720.0,334.9" fill="none" stroke="#222222" stroke-width="3" stroke-dasharray="9 5"/>
+  <circle cx="133.3" cy="359.8" r="4" class="box"/>
+  <circle cx="186.7" cy="358.8" r="4" class="box"/>
+  <circle cx="293.3" cy="352.8" r="4" class="box"/>
+  <circle cx="400.0" cy="345.7" r="4" class="box"/>
+  <circle cx="720.0" cy="334.9" r="4" class="box"/>
+  <path d="M80.0,360.0 L133.3,359.5 L186.7,359.6 L293.3,359.1 L400.0,358.4 L720.0,359.1" fill="none" stroke="#222222" stroke-width="3" stroke-dasharray="2 5"/>
+  <circle cx="133.3" cy="359.5" r="4" class="box"/>
+  <circle cx="186.7" cy="359.6" r="4" class="box"/>
+  <circle cx="293.3" cy="359.1" r="4" class="box"/>
+  <circle cx="400.0" cy="358.4" r="4" class="box"/>
+  <circle cx="720.0" cy="359.1" r="4" class="box"/>
+  <text x="470" y="100" class="small">as logged: 43.7 m at 60 s</text>
+  <text x="520" y="315" class="small">bias removed: 3.9 m at 60 s</text>
+  <text x="120" y="300" class="small">IMU + velocity sensor: under 0.3 m</text>
+  <path d="M250,306 L300,352" class="thin"/>
+  <text x="400" y="438" class="small" text-anchor="middle">Points are the values the script prints at 5, 10, 20, 30 and 60 s. Your own log will differ.</text>
+</svg>

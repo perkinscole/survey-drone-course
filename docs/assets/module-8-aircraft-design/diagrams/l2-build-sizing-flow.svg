@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>The fixed wing sizing chain from mission to design sheet</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: the sizing chain</text>
+  <rect x="20" y="55" width="170" height="80" class="box"/>
+  <text x="30" y="80" class="b">1. Takeoff mass</text>
+  <text x="30" y="102" class="small">payload you weighed</text>
+  <text x="30" y="120" class="small">+ parts + airframe guess</text>
+  <path d="M190,95 L212,95" class="flow"/>
+  <rect x="215" y="55" width="170" height="80" class="box"/>
+  <text x="225" y="80" class="b">2. Stall speed</text>
+  <text x="225" y="102" class="small">from how it is launched:</text>
+  <text x="225" y="120" class="small">a throw, 8 m/s or less</text>
+  <path d="M385,95 L407,95" class="flow"/>
+  <rect x="410" y="55" width="170" height="80" class="tint"/>
+  <text x="420" y="80" class="b">3. Wing area</text>
+  <text x="420" y="102" class="small">weight / (1/2 x density</text>
+  <text x="420" y="120" class="small">x stall x stall x CL max)</text>
+  <path d="M580,95 L602,95" class="flow"/>
+  <rect x="605" y="55" width="175" height="80" class="box"/>
+  <text x="615" y="80" class="b">4. Aspect ratio</text>
+  <text x="615" y="102" class="small">gives span and chord</text>
+  <text x="615" y="120" class="small">try 5, 7 and 9</text>
+  <path d="M692,135 L692,172" class="flow"/>
+  <rect x="605" y="175" width="175" height="80" class="box"/>
+  <text x="615" y="200" class="b">5. Reynolds number</text>
+  <text x="615" y="222" class="small">speed x chord / 0.0000146</text>
+  <text x="615" y="240" class="small">picks the airfoil family</text>
+  <path d="M605,215 L583,215" class="flow"/>
+  <rect x="410" y="175" width="170" height="80" class="box"/>
+  <text x="420" y="200" class="b">6. Cruise speed</text>
+  <text x="420" y="222" class="small">1.3 x stall or more, above</text>
+  <text x="420" y="240" class="small">the wind, below the camera</text>
+  <path d="M410,215 L388,215" class="flow"/>
+  <rect x="215" y="175" width="170" height="80" class="tint"/>
+  <text x="225" y="200" class="b">7. Drag polar</text>
+  <text x="225" y="222" class="small">CD = CD0 + k x CL x CL</text>
+  <text x="225" y="240" class="small">gives L/D and power</text>
+  <path d="M215,215 L193,215" class="flow"/>
+  <rect x="20" y="175" width="170" height="80" class="box"/>
+  <text x="30" y="200" class="b">8. Energy</text>
+  <text x="30" y="222" class="small">minutes to the 30%</text>
+  <text x="30" y="240" class="small">reserve (MR-7)</text>
+  <path d="M105,255 L105,292" class="flow"/>
+  <rect x="20" y="295" width="760" height="60" class="tint"/>
+  <text x="30" y="320" class="b">9. Does the airframe guess in step 1 still hold?</text>
+  <text x="30" y="342" class="small">A bigger wing weighs more. If the mass moved by more than 5%, go round again. Two or three passes is normal.</text>
+  <text x="20" y="385" class="small">Every box is one function in code/sizing/. The tool tools/size_wing.py runs boxes 3 to 7 in one go.</text>
+</svg>

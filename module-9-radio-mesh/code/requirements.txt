@@ -1,0 +1,4 @@
+# The tests need only pytest. numpy is not used.
+pytest
+# The scripts that talk to a real node (mesh_logger.py, photo_notify.py, plant_fault.py) need:
+#   pip install "meshtastic[cli]"

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+  <title>Lesson 1 concept: six things that go wrong for an aircraft under a forest canopy</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Under a canopy: six things the open marsh never asked of the aircraft</text>
+  <path d="M20,300 L780,300" class="line"/>
+  <rect x="150" y="120" width="22" height="180" class="box" style="fill:#d9d2c5"/>
+  <rect x="330" y="120" width="22" height="180" class="box" style="fill:#d9d2c5"/>
+  <rect x="540" y="120" width="22" height="180" class="box" style="fill:#d9d2c5"/>
+  <rect x="700" y="120" width="22" height="180" class="box" style="fill:#d9d2c5"/>
+  <ellipse cx="120" cy="105" rx="95" ry="30" class="tint" style="fill:#dfe9dc"/>
+  <ellipse cx="300" cy="105" rx="90" ry="30" class="tint" style="fill:#dfe9dc"/>
+  <ellipse cx="470" cy="105" rx="70" ry="30" class="tint" style="fill:#dfe9dc"/>
+  <ellipse cx="610" cy="105" rx="80" ry="30" class="tint" style="fill:#dfe9dc"/>
+  <ellipse cx="730" cy="105" rx="70" ry="30" class="tint" style="fill:#dfe9dc"/>
+  <rect x="600" y="44" width="34" height="16" class="box"/>
+  <text x="642" y="58" class="small">GPS satellite</text>
+  <path d="M610,60 L430,205" class="dash"/>
+  <path d="M615,60 L545,170 L440,208" class="dash"/>
+  <rect x="395" y="206" width="60" height="10" class="tint"/>
+  <path d="M385,204 L415,204 M435,204 L465,204" class="line"/>
+  <text x="425" y="236" class="small" text-anchor="middle">aircraft</text>
+  <path d="M540,190 L470,180" class="thin"/>
+  <path d="M360,128 L385,128 L300,300 L240,300 z" class="thin" style="fill:#fdf1dc"/>
+  <path d="M190,160 L250,160" class="flow"/>
+  <path d="M190,180 L250,180" class="flow"/>
+  <circle cx="50" cy="262" r="8" class="box"/>
+  <path d="M50,270 L50,300" class="line"/>
+  <text x="30" y="250" class="small">pilot</text>
+  <path d="M62,268 L392,212" class="dash"/>
+  <circle cx="520" cy="118" r="12" class="box"/>
+  <text x="520" y="123" class="b" text-anchor="middle">1</text>
+  <circle cx="430" cy="270" r="12" class="box"/>
+  <text x="430" y="275" class="b" text-anchor="middle">2</text>
+  <circle cx="497" cy="172" r="12" class="box"/>
+  <text x="497" y="177" class="b" text-anchor="middle">3</text>
+  <circle cx="300" cy="255" r="12" class="box"/>
+  <text x="300" y="260" class="b" text-anchor="middle">4</text>
+  <circle cx="220" cy="140" r="12" class="box"/>
+  <text x="220" y="145" class="b" text-anchor="middle">5</text>
+  <circle cx="240" cy="222" r="12" class="box"/>
+  <text x="240" y="227" class="b" text-anchor="middle">6</text>
+  <text x="40" y="335">1  GPS degrades: signals weakened by leaves, reflected by trunks (multipath)</text>
+  <text x="40" y="357">2  Clutter: every meter of the path has to be checked</text>
+  <text x="40" y="379">3  Thin branches: too small for a sensor, big enough to stop a propeller</text>
+  <text x="40" y="401">4  Light: deep shade and bright sun patches in one camera frame</text>
+  <text x="40" y="423">5  Wind: gusts through gaps, downwash bouncing off ground and trunks</text>
+  <text x="40" y="445">6  Radio shadow: wet wood and leaves between the two antennas</text>
+</svg>

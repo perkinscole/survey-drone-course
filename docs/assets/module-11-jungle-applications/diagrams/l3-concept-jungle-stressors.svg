@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="478" viewBox="0 0 800 478">
+  <title>Four groups of stress on an aircraft system at a rainforest site</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="478" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Four groups of stress, what each takes away, and where the course deals with it</text>
+  <rect x="300" y="190" width="200" height="70" class="tint"/>
+  <text x="322" y="220" class="b">Aircraft, payload,</text>
+  <text x="322" y="242" class="b">links and team</text>
+  <rect x="30" y="60" width="300" height="112" class="box"/>
+  <text x="42" y="84" class="b">Canopy</text>
+  <text x="42" y="106" class="small">Blocks and scatters radio,</text>
+  <text x="42" y="124" class="small">including navigation satellites.</text>
+  <text x="42" y="142" class="small">Removes launch spots.</text>
+  <text x="42" y="162" class="small">Modules 9 and 10</text>
+  <rect x="470" y="60" width="300" height="112" class="box"/>
+  <text x="482" y="84" class="b">Water and heat</text>
+  <text x="482" y="106" class="small">Condensation, rain, hot batteries</text>
+  <text x="482" y="124" class="small">and hot regulators.</text>
+  <text x="482" y="162" class="small">Modules 1, 3 and 5</text>
+  <rect x="30" y="300" width="300" height="112" class="box"/>
+  <text x="42" y="324" class="b">Distance</text>
+  <text x="42" y="346" class="small">River travel, no shop, charging</text>
+  <text x="42" y="364" class="small">from a generator or the sun.</text>
+  <text x="42" y="402" class="small">Modules 5 and 8</text>
+  <rect x="470" y="300" width="300" height="112" class="box"/>
+  <text x="482" y="324" class="b">No network</text>
+  <text x="482" y="346" class="small">No map tiles, no downloads,</text>
+  <text x="482" y="364" class="small">no forecast, no call for help.</text>
+  <text x="482" y="402" class="small">Module 9</text>
+  <path d="M330,172 L380,190" class="flow"/>
+  <path d="M470,172 L420,190" class="flow"/>
+  <path d="M330,300 L380,262" class="flow"/>
+  <path d="M470,300 L420,262" class="flow"/>
+  <text x="30" y="440" class="small">The Charles River site gave you open sky, dry ground, a road, a shop and a phone signal.</text>
+  <text x="30" y="459" class="small">A failure table asks what happens when each one is missing.</text>
+</svg>

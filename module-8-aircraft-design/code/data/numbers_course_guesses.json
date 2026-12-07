@@ -1,0 +1,11 @@
+{
+  "takeoff_mass_g": {"value": 1847, "measured": false, "from": "Module 3 final weigh-in. 1847 is the unweighed template total"},
+  "hover_g_per_w": {"value": 7.0, "measured": false, "from": "Module 3 Lesson 2 thrust table, grams per watt at hover thrust. 7.0 is the Module 3 guess"},
+  "other_w": {"value": 10.0, "measured": false, "from": "Watt meter reading with the aircraft powered and idle. 10 is the Module 3 guess"},
+  "max_thrust_per_motor_g": {"value": 1000.0, "measured": false, "from": "Module 3 Lesson 2, thrust at the top throttle step. 1000 is a placeholder"},
+  "prop_diameter_m": {"value": 0.254, "measured": false, "from": "Ruler across one propeller, tip to tip. 0.254 is 10 inches"},
+  "battery_wh": {"value": 74.0, "measured": false, "from": "Pack label: volts x amp-hours"},
+  "packs": {"value": 2, "measured": false, "from": "Count the packs you own"},
+  "capture_time_s": {"value": 2.0, "measured": false, "from": "Module 2 Build Session A, longest capture time. 2.0 is the limit that session allowed"},
+  "sight_limit_m": {"value": 400.0, "measured": false, "from": "Your own flights: the farthest distance at which you could still tell which way the aircraft pointed. 400 is a placeholder"}
+}

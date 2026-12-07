@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="479" viewBox="0 0 800 479">
+  <title>Actors and purposes: who is reported to use uncrewed systems in the forest and for what</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="479" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Who is publicly reported to use the stack, and for what</text>
+  <rect x="20" y="50" width="205" height="40" class="tint"/>
+  <text x="30" y="76" class="b">Actor</text>
+  <rect x="230" y="50" width="180" height="40" class="tint"/>
+  <text x="238" y="76" class="b">Environmental</text>
+  <rect x="415" y="50" width="165" height="40" class="tint"/>
+  <text x="423" y="76" class="b">Security</text>
+  <rect x="585" y="50" width="195" height="40" class="tint"/>
+  <text x="593" y="76" class="b">Military or conflict</text>
+  <rect x="20" y="90" width="205" height="54" class="box"/>
+  <text x="30" y="113" class="small">Space and research</text>
+  <text x="30" y="132" class="small">agencies</text>
+  <rect x="230" y="90" width="180" height="54" class="box"/>
+  <text x="238" y="122" class="small">Yes: INPE alerts</text>
+  <rect x="415" y="90" width="165" height="54" class="box"/>
+  <rect x="585" y="90" width="195" height="54" class="box"/>
+  <rect x="20" y="144" width="205" height="54" class="box"/>
+  <text x="30" y="167" class="small">Environmental agencies</text>
+  <text x="30" y="186" class="small">and police</text>
+  <rect x="230" y="144" width="180" height="54" class="box"/>
+  <text x="238" y="176" class="small">Yes: drones as evidence</text>
+  <rect x="415" y="144" width="165" height="54" class="box"/>
+  <text x="423" y="176" class="small">Yes: illegal mining</text>
+  <rect x="585" y="144" width="195" height="54" class="box"/>
+  <rect x="20" y="198" width="205" height="54" class="box"/>
+  <text x="30" y="221" class="small">Armed forces</text>
+  <rect x="230" y="198" width="180" height="54" class="box"/>
+  <text x="238" y="230" class="small">Reported, and disputed</text>
+  <rect x="415" y="198" width="165" height="54" class="box"/>
+  <text x="423" y="230" class="small">Yes: borders, rivers</text>
+  <rect x="585" y="198" width="195" height="54" class="box"/>
+  <text x="593" y="230" class="small">Yes</text>
+  <rect x="20" y="252" width="205" height="54" class="box"/>
+  <text x="30" y="275" class="small">Conservation groups</text>
+  <text x="30" y="294" class="small">and universities</text>
+  <rect x="230" y="252" width="180" height="54" class="box"/>
+  <text x="238" y="284" class="small">Yes</text>
+  <rect x="415" y="252" width="165" height="54" class="box"/>
+  <rect x="585" y="252" width="195" height="54" class="box"/>
+  <rect x="20" y="306" width="205" height="54" class="box"/>
+  <text x="30" y="329" class="small">Indigenous and community</text>
+  <text x="30" y="348" class="small">organizations</text>
+  <rect x="230" y="306" width="180" height="54" class="box"/>
+  <text x="238" y="338" class="small">Yes: own territory</text>
+  <rect x="415" y="306" width="165" height="54" class="box"/>
+  <rect x="585" y="306" width="195" height="54" class="box"/>
+  <rect x="20" y="360" width="205" height="54" class="box"/>
+  <text x="30" y="383" class="small">Armed groups and</text>
+  <text x="30" y="402" class="small">illegal economies</text>
+  <rect x="230" y="360" width="180" height="54" class="box"/>
+  <rect x="415" y="360" width="165" height="54" class="box"/>
+  <text x="423" y="392" class="small">Evade enforcement</text>
+  <rect x="585" y="360" width="195" height="54" class="box"/>
+  <text x="593" y="392" class="small">Yes: attacks, Colombia</text>
+  <text x="20" y="442" class="small">Every cell is "as reported by the sources in Lessons 1 and 2". An empty cell means no report was found,</text>
+  <text x="20" y="461" class="small">not that it does not happen. The same kinds of aircraft and sensors appear in every column.</text>
+</svg>

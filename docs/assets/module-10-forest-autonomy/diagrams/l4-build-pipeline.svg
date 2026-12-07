@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410">
+  <title>Lesson 4 build: tile the photos, label, group into blocks, score two ways, then mark a new photo</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="410" fill="#ffffff"/>
+  <text x="20" y="30" class="h">From your survey photos to a score you can defend</text>
+  <rect x="20" y="70" width="140" height="110" class="box" rx="6"/>
+  <text x="90.0" y="102" class="b" text-anchor="middle">1  Tile</text>
+  <text x="90.0" y="120" class="small" text-anchor="middle">tile_photos.py</text>
+  <text x="90.0" y="140" class="small" text-anchor="middle">128 pixel tiles,</text>
+  <text x="90.0" y="158" class="small" text-anchor="middle">one in four kept</text>
+  <path d="M160,125 L173,125" class="flow"/>
+  <rect x="174" y="70" width="140" height="110" class="box" rx="6"/>
+  <text x="244.0" y="102" class="b" text-anchor="middle">2  Label</text>
+  <text x="244.0" y="120" class="small" text-anchor="middle">labels.csv</text>
+  <text x="244.0" y="140" class="small" text-anchor="middle">1 reed, 0 not,</text>
+  <text x="244.0" y="158" class="small" text-anchor="middle">blank if unsure</text>
+  <path d="M314,125 L327,125" class="flow"/>
+  <rect x="328" y="70" width="140" height="110" class="box" rx="6"/>
+  <text x="398.0" y="102" class="b" text-anchor="middle">3  Block</text>
+  <text x="398.0" y="120" class="small" text-anchor="middle">one name per</text>
+  <text x="398.0" y="140" class="small" text-anchor="middle">stand or flight line</text>
+  <text x="398.0" y="158" class="small" text-anchor="middle">mark ground rows</text>
+  <path d="M468,125 L481,125" class="flow"/>
+  <rect x="482" y="70" width="140" height="110" class="tint" rx="6"/>
+  <text x="552.0" y="102" class="b" text-anchor="middle">4  Score</text>
+  <text x="552.0" y="120" class="small" text-anchor="middle">evaluate.py</text>
+  <text x="552.0" y="140" class="small" text-anchor="middle">random split and</text>
+  <text x="552.0" y="158" class="small" text-anchor="middle">location split</text>
+  <path d="M622,125 L635,125" class="flow"/>
+  <rect x="636" y="70" width="140" height="110" class="box" rx="6"/>
+  <text x="706.0" y="102" class="b" text-anchor="middle">5  Mark</text>
+  <text x="706.0" y="120" class="small" text-anchor="middle">predict.py</text>
+  <text x="706.0" y="140" class="small" text-anchor="middle">a photo that was</text>
+  <text x="706.0" y="158" class="small" text-anchor="middle">not labeled</text>
+  <rect x="20" y="215" width="240" height="120" class="box" rx="6"/>
+  <text x="140.0" y="252" class="b" text-anchor="middle">In</text>
+  <text x="140.0" y="270" class="small" text-anchor="middle">8 to 12 survey photos</text>
+  <text x="140.0" y="290" class="small" text-anchor="middle">four or more reed stands</text>
+  <text x="140.0" y="308" class="small" text-anchor="middle">Module 6 ground check notes</text>
+  <rect x="280" y="215" width="240" height="120" class="tint" rx="6"/>
+  <text x="400.0" y="252" class="b" text-anchor="middle">Out</text>
+  <text x="400.0" y="270" class="small" text-anchor="middle">precision and recall with</text>
+  <text x="400.0" y="290" class="small" text-anchor="middle">hits, false alarms, misses</text>
+  <text x="400.0" y="308" class="small" text-anchor="middle">the ground check line</text>
+  <rect x="540" y="215" width="240" height="120" class="box" rx="6"/>
+  <text x="660.0" y="252" class="b" text-anchor="middle">Also out</text>
+  <text x="660.0" y="270" class="small" text-anchor="middle">marked.png: one false alarm</text>
+  <text x="660.0" y="290" class="small" text-anchor="middle">and one miss, each described</text>
+  <text x="660.0" y="308" class="small" text-anchor="middle">in a sentence</text>
+  <text x="400" y="368" class="small" text-anchor="middle">Step 3 of the build also has you write reed_feature in learner_exercises.py and test it.</text>
+  <text x="400" y="390" class="small" text-anchor="middle">No survey photos yet: run the same steps on the demo photos and say so in the record.</text>
+</svg>

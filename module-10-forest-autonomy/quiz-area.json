@@ -1,0 +1,84 @@
+{
+  "id": "forest-autonomy",
+  "name": "Forest autonomy and plant detection",
+  "module": "Module 10",
+  "lessons": [],
+  "always": "The lidar range table on real bark and sticks, the IMU drift measured on your own aircraft, the bench and cart checks of avoidance with the stated abort, the location split scored against your ground check, and the fault hunt stay in full.",
+  "bridge": "Before Module 10, spend 20 minutes on paper. For speeds of 2, 3, 4 and 5 m/s work out speed x 0.3 s plus speed squared divided by (2 x 2.5 m/s/s) plus a 2 m margin, and mark which speeds fit inside a 6 m sensor range. Then work out 1/2 x 0.05 x t squared for t = 10 s and 30 s, and write one sentence on what each result means for an aircraft with no GPS.",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "An aircraft brakes at a fixed deceleration. Its speed is doubled. What happens to the distance it covers while braking to a stop?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It becomes four times as long",
+        "It becomes eight times as long"
+      ],
+      "answer": 2,
+      "why": "Braking distance is speed squared divided by twice the deceleration, so doubling the speed gives four times the distance. This is why sensor range sets a top speed among obstacles.",
+      "key": true
+    },
+    {
+      "type": "number",
+      "q": "An accelerometer has a constant bias of 0.05 m/s/s that nothing corrects. Position comes from adding up acceleration twice. How far out is the position after 20 seconds?",
+      "answer": 10,
+      "tol": 0.5,
+      "unit": "m",
+      "why": "Error is 1/2 x bias x time squared: 0.5 x 0.05 x 400 = 10 m. The error grows with the square of time, so an IMU alone cannot hold position for long.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "Why does a GPS receiver give a worse position under a closed tree canopy than over open water?",
+      "options": [
+        "Trees are magnetic and bend the signal",
+        "Leaves and wood weaken the signals and trunks reflect them, so the receiver measures paths that are longer than the straight line",
+        "The satellites are below the horizon in a forest",
+        "GPS only works above a height of 30 m"
+      ],
+      "answer": 1,
+      "why": "Weakened signals and reflected signals (multipath) both corrupt the distance measurements the position is worked out from.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "A classifier marks 40 image tiles as reed. 30 of those really are reed. The images hold 60 reed tiles in all. What are its precision and recall?",
+      "options": [
+        "Precision 0.75, recall 0.50",
+        "Precision 0.50, recall 0.75",
+        "Precision 0.67, recall 0.75",
+        "Precision 0.75, recall 0.67"
+      ],
+      "answer": 0,
+      "why": "Precision is correct calls over all calls: 30 / 40 = 0.75. Recall is correct calls over all real reed: 30 / 60 = 0.50.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "You label tiles cut from overlapping photos of four reed stands, shuffle all the tiles, train on 80% and test on the other 20%. The score is very high. What is the main reason to distrust it?",
+      "options": [
+        "20% is too small a share for any test",
+        "Shuffling changes the labels",
+        "Test tiles come from the same stands and the same light as training tiles, so the test asks about ground the classifier has in effect already seen",
+        "A high score always means the code has a bug"
+      ],
+      "answer": 2,
+      "why": "Neighboring tiles are near copies of each other. An honest test holds out whole stands or whole flight lines, so the score describes ground the classifier has never seen.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "A rangefinder with a beam 3.6 degrees wide points straight ahead. A thin tree trunk stands 10 degrees to the left of the nose, 3 m away. What does the sensor report?",
+      "options": [
+        "The trunk, at 3 m",
+        "The trunk, at a slightly longer distance",
+        "Nothing about the trunk: it is outside the beam",
+        "An error code"
+      ],
+      "answer": 2,
+      "why": "The beam covers 1.8 degrees either side of its axis. Anything outside that is not measured, however close it is.",
+      "key": false
+    }
+  ]
+}

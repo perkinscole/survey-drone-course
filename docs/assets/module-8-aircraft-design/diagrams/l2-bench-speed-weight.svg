@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+  <title>Timing a paper glider over a marked distance, light and heavy</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo: speed against weight</text>
+  <line x1="40" y1="260" x2="770" y2="260" class="line"/>
+  <line x1="300" y1="260" x2="300" y2="90" class="dash"/>
+  <line x1="600" y1="260" x2="600" y2="90" class="dash"/>
+  <text x="262" y="82" class="small">mark A</text>
+  <text x="562" y="82" class="small">mark B</text>
+  <path d="M300,280 L600,280" class="dim"/>
+  <text x="400" y="302" class="small">3.00 m, taped on the floor</text>
+  <path d="M90,120 C250,140 500,190 720,250" class="dash"/>
+  <path d="M330,146 L372,150 L340,160 z" class="tint"/>
+  <rect x="660" y="60" width="50" height="90" rx="6" class="box"/>
+  <text x="636" y="170" class="small">phone on its side,</text>
+  <text x="636" y="188" class="small">square to the path,</text>
+  <text x="636" y="206" class="small">filming both marks</text>
+  <text x="40" y="60" class="small">Count video frames from mark A to mark B.</text>
+  <text x="40" y="80" class="small">speed = 3.00 m x frames per second / frames counted</text>
+  <text x="40" y="318" class="small">Then tape a weighed coin at the balance point and repeat. Predict the new speed first.</text>
+</svg>

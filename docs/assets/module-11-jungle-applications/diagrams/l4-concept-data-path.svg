@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>The path of one photograph from consent to deletion, with the decision at each step</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One photograph, six steps. At each step, who decides?</text>
+  <rect x="20" y="70" width="118" height="110" class="tint"/>
+  <text x="28" y="94" class="b">Before flight</text>
+  <text x="28" y="120" class="small">Consent of the</text>
+  <text x="28" y="138" class="small">people who</text>
+  <text x="28" y="156" class="small">live there</text>
+  <path d="M138,82 L148,82" class="flow"/>
+  <rect x="148" y="70" width="118" height="110" class="box"/>
+  <text x="156" y="94" class="b">Taken</text>
+  <text x="156" y="120" class="small">What is in</text>
+  <text x="156" y="138" class="small">frame: land,</text>
+  <text x="156" y="156" class="small">houses, people?</text>
+  <path d="M266,82 L276,82" class="flow"/>
+  <path d="M207,180 L207,228" class="flow"/>
+  <rect x="276" y="70" width="118" height="110" class="box"/>
+  <text x="284" y="94" class="b">Stored</text>
+  <text x="284" y="120" class="small">Whose card,</text>
+  <text x="284" y="138" class="small">whose laptop?</text>
+  <path d="M394,82 L404,82" class="flow"/>
+  <path d="M335,180 L335,228" class="flow"/>
+  <rect x="404" y="70" width="118" height="110" class="box"/>
+  <text x="412" y="94" class="b">Copied, sent</text>
+  <text x="412" y="120" class="small">By what link,</text>
+  <text x="412" y="138" class="small">to which</text>
+  <text x="412" y="156" class="small">country?</text>
+  <path d="M522,82 L532,82" class="flow"/>
+  <path d="M463,180 L463,228" class="flow"/>
+  <rect x="532" y="70" width="118" height="110" class="box"/>
+  <text x="540" y="94" class="b">Used</text>
+  <text x="540" y="120" class="small">Published,</text>
+  <text x="540" y="138" class="small">or filed as</text>
+  <text x="540" y="156" class="small">evidence?</text>
+  <path d="M650,82 L660,82" class="flow"/>
+  <path d="M591,180 L591,228" class="flow"/>
+  <rect x="660" y="70" width="118" height="110" class="box"/>
+  <text x="668" y="94" class="b">Kept, deleted</text>
+  <text x="668" y="120" class="small">For how long?</text>
+  <text x="668" y="138" class="small">Who can</text>
+  <text x="668" y="156" class="small">recall it?</text>
+  <path d="M719,180 L719,228" class="flow"/>
+  <rect x="148" y="230" width="632" height="56" class="box"/>
+  <text x="160" y="254" class="small">At every step after the first, a copy can reach someone the community did not choose:</text>
+  <text x="160" y="274" class="small">a funder, an agency, a court, a miner, an armed group, or the public.</text>
+  <rect x="20" y="310" width="760" height="92" class="tint"/>
+  <text x="32" y="334" class="b">Questions for the engineer</text>
+  <text x="32" y="356" class="small">Who can stop the flights? Who holds the only copies? Who may see them? When are they deleted?</text>
+  <text x="32" y="376" class="small">Which country's rules cover the aircraft, the radio and the files? Has a qualified person checked</text>
+  <text x="32" y="394" class="small">the export rules for the hardware, the software and the design?</text>
+</svg>

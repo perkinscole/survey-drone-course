@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="502" viewBox="0 0 800 502">
+  <title>GPS scatter test in the open and under tree cover, aircraft on the ground with props off</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="502" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Same aircraft, same test, two places. Props off, on the ground, not armed</text>
+  <circle cx="50" cy="90" r="6" fill="#222"/>
+  <path d="M50,96 L200,300" class="line"/>
+  <circle cx="130" cy="75" r="6" fill="#222"/>
+  <path d="M130,81 L200,300" class="line"/>
+  <circle cx="200" cy="70" r="6" fill="#222"/>
+  <path d="M200,76 L200,300" class="line"/>
+  <circle cx="280" cy="78" r="6" fill="#222"/>
+  <path d="M280,84 L200,300" class="line"/>
+  <circle cx="350" cy="95" r="6" fill="#222"/>
+  <path d="M350,101 L200,300" class="line"/>
+  <path d="M155,318 L245,318" class="line"/>
+  <path d="M200,318 L200,300" class="line"/>
+  <circle cx="200" cy="298" r="5" fill="#222"/>
+  <path d="M165,318 L160,334 M235,318 L240,334" class="line"/>
+  <path d="M30,335 L380,335" class="line"/>
+  <text x="60" y="362" class="b">Open sky</text>
+  <text x="60" y="382" class="small">Module 2 Lesson 1 spot. 5 minutes of log.</text>
+  <circle cx="450" cy="90" r="6" fill="#222"/>
+  <path d="M450,96 L600,300" class="thin"/>
+  <circle cx="530" cy="75" r="6" fill="#222"/>
+  <path d="M530,81 L600,300" class="thin"/>
+  <circle cx="600" cy="70" r="6" fill="#222"/>
+  <path d="M600,76 L600,300" class="line"/>
+  <circle cx="680" cy="78" r="6" fill="#222"/>
+  <path d="M680,84 L600,300" class="thin"/>
+  <circle cx="750" cy="95" r="6" fill="#222"/>
+  <path d="M750,101 L600,300" class="line"/>
+  <path d="M520,150 L465,250 L575,250 z" class="green"/>
+  <path d="M520,250 L520,335" class="line"/>
+  <path d="M600,150 L545,250 L655,250 z" class="green"/>
+  <path d="M600,250 L600,335" class="line"/>
+  <path d="M680,150 L625,250 L735,250 z" class="green"/>
+  <path d="M680,250 L680,335" class="line"/>
+  <path d="M555,318 L645,318" class="line"/>
+  <path d="M600,318 L600,300" class="line"/>
+  <circle cx="600" cy="298" r="5" fill="#222"/>
+  <path d="M565,318 L560,334 M635,318 L640,334" class="line"/>
+  <path d="M420,335 L780,335" class="line"/>
+  <text x="450" y="362" class="b">Under dense evergreens</text>
+  <text x="450" y="382" class="small">At least 5 m inside the edge. 5 minutes of log.</text>
+  <rect x="30" y="402" width="740" height="62" class="tint"/>
+  <text x="44" y="426">Record at each spot: time to 3D fix, satellite count, HDOP, 95% scatter distance.</text>
+  <text x="44" y="450" class="small">Result: one ratio. Scatter under trees / scatter in the open. Compare with MR-6 (5 m) and JR-7 (10 m).</text>
+  <text x="30" y="486" class="small">Grey lines: signals weakened or blocked by branches. GPS mast up, battery connected only while logging.</text>
+</svg>

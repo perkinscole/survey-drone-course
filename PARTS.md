@@ -339,6 +339,18 @@ Still open, and only if you buy something different from this list:
 1. **Battery row, if you buy a 5500 mAh pack.** The capacity there and the 5.0 A charge figure in SAFETY.md change with it (1C becomes 5.5 A), and so does the 1,500 mAh reserve in Module 4.
 2. **Autopilot row, if the M10 set cannot be bought.** If the set in stock has an M9N or M8N GPS, or you buy the PX4 Development Kit (M8N per the docs page), the "M10 GPS" wording changes.
 
+## Parts for Modules 8 to 11
+
+These are not in the list or the total above. Buy them only when you reach the module. Every price is an estimate: no seller page could be opened when these modules were written.
+
+| Module | What you buy | Estimated cost | Full list |
+| --- | --- | --- | --- |
+| 8. Aircraft design | Balsa and small supplies for a hand-thrown glider | $17.50 | [module-8-aircraft-design/parts.md](module-8-aircraft-design/parts.md) |
+| 9. Radio and Meshtastic mesh | Three Meshtastic radios (two Heltec Mesh Node T114, one SenseCAP T1000-E) and mounting supplies | about $128 | [module-9-radio-mesh/parts.md](module-9-radio-mesh/parts.md) |
+| 10. Autonomy in forests | Benewake TFmini Plus lidar rangefinder, a foam panel and canes | about $72 | [module-10-forest-autonomy/parts.md](module-10-forest-autonomy/parts.md) |
+| 11. South American forests | Nothing | $0 | [module-11-jungle-applications/parts.md](module-11-jungle-applications/parts.md) |
+| **Total** |  | **about $218** |  |
+
 ## Sources
 
 Pages opened and read on 2026-12-06:

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+  <title>Lesson 2 concept: IMU prediction corrected by GPS, optical flow, visual odometry or SLAM</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The estimator predicts with the IMU and is corrected by other sources</text>
+  <rect x="30" y="70" width="200" height="80" class="tint" rx="6"/>
+  <text x="130.0" y="96" class="b" text-anchor="middle">IMU</text>
+  <text x="130.0" y="115" class="small" text-anchor="middle">acceleration and turn rate</text>
+  <text x="130.0" y="134" class="small" text-anchor="middle">hundreds of times a second</text>
+  <rect x="300" y="70" width="220" height="80" class="box" rx="6"/>
+  <text x="410.0" y="96" class="b" text-anchor="middle">Predict</text>
+  <text x="410.0" y="115" class="small" text-anchor="middle">add up twice: speed, then position</text>
+  <text x="410.0" y="134" class="small" text-anchor="middle">error grows with time squared</text>
+  <rect x="590" y="70" width="180" height="80" class="tint" rx="6"/>
+  <text x="680.0" y="96" class="b" text-anchor="middle">Position estimate</text>
+  <text x="680.0" y="115" class="small" text-anchor="middle">what the autopilot</text>
+  <text x="680.0" y="134" class="small" text-anchor="middle">believes</text>
+  <path d="M230,110 L298,110" class="flow"/>
+  <path d="M520,110 L588,110" class="flow"/>
+  <rect x="270" y="200" width="280" height="60" class="box" rx="6"/>
+  <text x="410.0" y="226" class="b" text-anchor="middle">Correct (EKF3)</text>
+  <text x="410.0" y="244" class="small" text-anchor="middle">pull the estimate toward a measurement</text>
+  <path d="M410,200 L410,152" class="flow"/>
+  <rect x="20" y="310" width="184" height="84" class="box" rx="6"/>
+  <text x="112.0" y="338" class="b" text-anchor="middle">GPS</text>
+  <text x="112.0" y="357" class="small" text-anchor="middle">position</text>
+  <text x="112.0" y="376" class="small" text-anchor="middle">weak under canopy</text>
+  <path d="M112,310 L360,262" class="flow"/>
+  <rect x="212" y="310" width="184" height="84" class="box" rx="6"/>
+  <text x="304.0" y="338" class="b" text-anchor="middle">Optical flow</text>
+  <text x="304.0" y="357" class="small" text-anchor="middle">speed over ground</text>
+  <text x="304.0" y="376" class="small" text-anchor="middle">needs height, texture, light</text>
+  <path d="M304,310 L393,262" class="flow"/>
+  <rect x="404" y="310" width="184" height="84" class="box" rx="6"/>
+  <text x="496.0" y="338" class="b" text-anchor="middle">Visual odometry</text>
+  <text x="496.0" y="357" class="small" text-anchor="middle">own motion from camera</text>
+  <text x="496.0" y="376" class="small" text-anchor="middle">drifts slowly, forgets</text>
+  <path d="M496,310 L426,262" class="flow"/>
+  <rect x="596" y="310" width="184" height="84" class="box" rx="6"/>
+  <text x="688.0" y="338" class="b" text-anchor="middle">SLAM</text>
+  <text x="688.0" y="357" class="small" text-anchor="middle">position in its own map</text>
+  <text x="688.0" y="376" class="small" text-anchor="middle">cancels drift on a revisit</text>
+  <path d="M688,310 L459,262" class="flow"/>
+  <text x="400" y="425" class="small" text-anchor="middle">Without a correction, a tilt error of 1 degree reads as 0.17 m/s/s of sideways acceleration.</text>
+  <text x="400" y="446" class="small" text-anchor="middle">With a speed measurement the error is added up once, so it grows with time, not time squared.</text>
+</svg>

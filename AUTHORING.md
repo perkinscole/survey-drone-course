@@ -45,7 +45,7 @@ At least 60 of the 90 minutes is with tools or parts in hand. Parts 3, 4 and the
 
 ## Design rules that bind every lesson
 
-1. Bench first: 60 of 90 minutes with tools or parts in hand.
+1. Bench first: 60 of 90 minutes with tools or parts in hand. Module 11 is the one exception: it is analysis from sources, and its hands-on time is reading, data and writing.
 2. Nothing above 24 V DC. Lithium batteries follow SAFETY.md.
 3. Simulate before you fly. Every flight behavior runs in SITL before it runs on the aircraft.
 4. Legal before airborne. No outdoor flight without certificate, registration, Remote ID and site permission.
@@ -54,7 +54,7 @@ At least 60 of the 90 minutes is with tools or parts in hand. Parts 3, 4 and the
 7. Predict, then measure.
 8. Draw and record what you build. No wire or fastener goes in without appearing on the drawing and the build record.
 9. Question the method. Every lesson has an industry note with one possible improvement.
-10. Civil use only. Nothing about weapons, targeting or defense applications.
+10. Civil use only. Nothing the learner builds or practices is for weapons, targeting or surveillance of people. Module 11 may describe security and military uses from public sources, as analysis only.
 
 Also out of scope: crewed aircraft, mains wiring, circuit board design, welding, machining, math beyond arithmetic and simple ratios.
 

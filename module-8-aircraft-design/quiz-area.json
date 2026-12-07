@@ -1,0 +1,76 @@
+{
+  "id": "design",
+  "name": "Aircraft design",
+  "module": "Module 8",
+  "lessons": [],
+  "always": "Build Session A (build and test the glider), the moment table and payload-off check in Lesson 3, the sector plan that keeps the hybrid in sight in Lesson 4, and the whole of Build Session B stay in full.",
+  "bridge": "Before Module 8, spend 20 minutes with your Module 3 thrust table and weight budget. Work out your takeoff weight in newtons (kilograms x 9.81), the thrust each motor makes in hover (takeoff mass / 4), and the watts one motor drew at that thrust. Then fold a paper dart, throw it gently from shoulder height five times, and divide the middle distance by the release height. You will use all four numbers in Lesson 1.",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "A wing flies at a fixed angle to the air. Its speed doubles. What happens to its lift?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It becomes four times as large",
+        "It halves"
+      ],
+      "answer": 2,
+      "why": "Lift goes with speed x speed. Twice the speed gives four times the lift at the same angle. This is why a heavier aircraft with the same wing has to fly faster, and why stall speed follows from weight and wing area.",
+      "key": true
+    },
+    {
+      "type": "number",
+      "q": "An aircraft weighs 12 N and has a wing area of 0.30 square meters. What is its wing loading?",
+      "answer": 40,
+      "tol": 0.5,
+      "unit": "N per square meter",
+      "why": "Wing loading is weight divided by wing area: 12 / 0.30 = 40 N per square meter. Wing loading sets how fast the aircraft must fly to stay up.",
+      "key": false
+    },
+    {
+      "type": "number",
+      "q": "A glider is released in a steady glide from 2 m above flat ground and touches down 12 m further on. What is its glide ratio?",
+      "answer": 6,
+      "tol": 0.1,
+      "unit": "",
+      "why": "Glide ratio is distance forward divided by height lost: 12 / 2 = 6. In a steady glide this equals the lift to drag ratio.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "A fixed wing aircraft is loaded so that its center of gravity is behind its neutral point. A gust lifts the nose. What happens next, with no pilot or autopilot input?",
+      "options": [
+        "The nose returns to where it was",
+        "The nose keeps rising",
+        "Nothing changes, because the weight is the same",
+        "The aircraft rolls level"
+      ],
+      "answer": 1,
+      "why": "The extra lift from the gust acts at the neutral point. If that is ahead of the center of gravity, the extra lift pushes the nose up further. The aircraft is unstable in pitch. With the center of gravity ahead of the neutral point the same lift pushes the nose back down.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "Two wings have the same area and carry the same weight at the same speed. One is long and narrow, the other short and wide. Which has less induced drag (the drag that comes from making lift)?",
+      "options": [
+        "The short, wide wing",
+        "The long, narrow wing",
+        "They are the same, because the area is the same",
+        "It depends only on the color and finish"
+      ],
+      "answer": 1,
+      "why": "Induced drag comes from the loss of lift around the wing tips, and it falls as the aspect ratio (span divided by chord) rises. The long narrow wing has the higher aspect ratio. Sailplanes have long narrow wings for this reason.",
+      "key": false
+    },
+    {
+      "type": "number",
+      "q": "A hybrid aircraft hovers at 300 W for 60 seconds and then cruises at 80 W for 900 seconds. How many watt-hours does the flight use?",
+      "answer": 25,
+      "tol": 0.3,
+      "unit": "Wh",
+      "why": "Hover: 300 W x 60 s = 18,000 watt-seconds. Cruise: 80 W x 900 s = 72,000 watt-seconds. Together 90,000 watt-seconds, and divided by 3600 that is 25 Wh. One minute of hover used a fifth of the energy.",
+      "key": false
+    }
+  ]
+}

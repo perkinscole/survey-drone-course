@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="455" viewBox="0 0 800 455">
+  <title>Build Session B: where the planner fault, the two rangefinder setup faults and the classifier scoring fault sit</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="455" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Four planted faults in three places. Each one looks fine at first glance</text>
+  <rect x="20" y="60" width="244" height="250" class="box" rx="6"/>
+  <text x="142" y="86" class="b" text-anchor="middle">Planner (code)</text>
+  <text x="142" y="106" class="small" text-anchor="middle">fault_hunt/buggy_planner.py</text>
+  <path d="M32,118 L252,118" class="thin"/>
+  <text x="36" y="144" class="b">Looks fine:</text>
+  <text x="36" y="168" class="small">every flight reaches the goal</text>
+  <text x="36" y="192" class="small"></text>
+  <text x="36" y="216" class="b">Look at:</text>
+  <text x="36" y="240" class="small">closest gap against the</text>
+  <text x="36" y="264" class="small">0.5 m margin, trunk by trunk</text>
+  <rect x="278" y="60" width="244" height="250" class="tint" rx="6"/>
+  <text x="400" y="86" class="b" text-anchor="middle">Rangefinder setup (aircraft)</text>
+  <text x="400" y="106" class="small" text-anchor="middle">R1 orientation, R2 range units</text>
+  <path d="M290,118 L510,118" class="thin"/>
+  <text x="294" y="144" class="b">Looks fine:</text>
+  <text x="294" y="168" class="small">the distance reading is correct</text>
+  <text x="294" y="192" class="small"></text>
+  <text x="294" y="216" class="b">Look at:</text>
+  <text x="294" y="240" class="small">the proximity display, with the</text>
+  <text x="294" y="264" class="small">board and with the far wall</text>
+  <rect x="536" y="60" width="244" height="250" class="box" rx="6"/>
+  <text x="658" y="86" class="b" text-anchor="middle">Classifier score (code)</text>
+  <text x="658" y="106" class="small" text-anchor="middle">fault_hunt/leaky_eval.py</text>
+  <path d="M548,118 L768,118" class="thin"/>
+  <text x="552" y="144" class="b">Looks fine:</text>
+  <text x="552" y="168" class="small">precision and recall near 1.00</text>
+  <text x="552" y="192" class="small"></text>
+  <text x="552" y="216" class="b">Look at:</text>
+  <text x="552" y="240" class="small">the module&#x27;s own location split</text>
+  <text x="552" y="264" class="small">on the same tiles</text>
+  <rect x="20" y="335" width="760" height="100" class="warn" rx="6"/>
+  <text x="400.0" y="362" class="b" text-anchor="middle">The method is the same each time</text>
+  <text x="400.0" y="380" class="small" text-anchor="middle">write the predicted symptom before you look, find the first number that disagrees,</text>
+  <text x="400.0" y="400" class="small" text-anchor="middle">then make the one measurement that pins the cause. Restore and restart after each aircraft fault.</text>
+  <text x="400.0" y="418" class="small" text-anchor="middle">Props off for the whole session.</text>
+</svg>

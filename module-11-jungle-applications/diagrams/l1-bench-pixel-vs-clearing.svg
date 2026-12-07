@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>Pixels across a one hectare clearing for three pixel sizes</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One clearing of 1 hectare (100 m x 100 m) seen by three sensors</text>
+  <rect x="30" y="70" width="200" height="200" class="box"/>
+  <rect x="90" y="130" width="80" height="80" class="green"/>
+  <text x="30" y="292" class="b">250 m pixels</text>
+  <text x="30" y="312" class="small">The clearing is 0.4 of a pixel</text>
+  <text x="30" y="330" class="small">across. One pixel is 6.25 ha.</text>
+  <rect x="300" y="90" width="160" height="160" class="green"/>
+  <path d="M300,70 L300,270" class="thin"/>
+  <path d="M280,90 L480,90" class="thin"/>
+  <path d="M348,70 L348,270" class="thin"/>
+  <path d="M280,138 L480,138" class="thin"/>
+  <path d="M396,70 L396,270" class="thin"/>
+  <path d="M280,186 L480,186" class="thin"/>
+  <path d="M444,70 L444,270" class="thin"/>
+  <path d="M280,234 L480,234" class="thin"/>
+  <text x="290" y="292" class="b">30 m pixels</text>
+  <text x="290" y="312" class="small">3.3 pixels across.</text>
+  <text x="290" y="330" class="small">One pixel is 0.09 ha.</text>
+  <rect x="560" y="90" width="160" height="160" class="green"/>
+  <path d="M560,90 L560,250" class="thin"/>
+  <path d="M560,90 L720,90" class="thin"/>
+  <path d="M576,90 L576,250" class="thin"/>
+  <path d="M560,106 L720,106" class="thin"/>
+  <path d="M592,90 L592,250" class="thin"/>
+  <path d="M560,122 L720,122" class="thin"/>
+  <path d="M608,90 L608,250" class="thin"/>
+  <path d="M560,138 L720,138" class="thin"/>
+  <path d="M624,90 L624,250" class="thin"/>
+  <path d="M560,154 L720,154" class="thin"/>
+  <path d="M640,90 L640,250" class="thin"/>
+  <path d="M560,170 L720,170" class="thin"/>
+  <path d="M656,90 L656,250" class="thin"/>
+  <path d="M560,186 L720,186" class="thin"/>
+  <path d="M672,90 L672,250" class="thin"/>
+  <path d="M560,202 L720,202" class="thin"/>
+  <path d="M688,90 L688,250" class="thin"/>
+  <path d="M560,218 L720,218" class="thin"/>
+  <path d="M704,90 L704,250" class="thin"/>
+  <path d="M560,234 L720,234" class="thin"/>
+  <path d="M720,90 L720,250" class="thin"/>
+  <path d="M560,250 L720,250" class="thin"/>
+  <text x="550" y="292" class="b">10 m pixels</text>
+  <text x="550" y="312" class="small">10 pixels across.</text>
+  <text x="550" y="330" class="small">One pixel is 0.01 ha.</text>
+  <rect x="30" y="352" width="740" height="62" class="tint"/>
+  <text x="44" y="376">Your camera at 60 m: 1.77 cm pixels. The same clearing is about 5,650 pixels across.</text>
+  <text x="44" y="400" class="small">Pixels across = width of the thing / width of one pixel. The same rule as ground sample distance.</text>
+  <text x="30" y="440" class="small">Green: the clearing. Grey lines: pixel edges. Each panel is drawn to its own scale.</text>
+</svg>

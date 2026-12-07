@@ -1,6 +1,6 @@
 # Survey Drone Course
 
-A 12-week course in how small aircraft are built, wired, controlled and tested. You learn it by building one aircraft and flying one survey with it: a map of invasive reed (Phragmites) on a stretch of Charles River marsh.
+A course in how small aircraft are built, wired, controlled, tested and designed. The first 12 weeks build one aircraft and fly one survey with it: a map of invasive reed (Phragmites) on a stretch of Charles River marsh. The modules after that use the same aircraft to teach aircraft design, radio mesh networks, flight through forests, and how these systems are used in South American jungle.
 
 This repository was built from the course spec "Building Machines That Sense, Decide and Move".
 
@@ -17,7 +17,7 @@ This repository was built from the course spec "Building Machines That Sense, De
 
 On 2026-12-06 the course was checked against official sources and corrected: the regulations in the eCFR and FAA pages, the ArduPilot documentation and Copter 4.7.3 source code, Holybro and Raspberry Pi documentation, NASA standards, and the seller pages that could be opened.
 
-Not everything could be checked. 40 of the 59 prices in [PARTS.md](PARTS.md) are estimates, Massachusetts land rules were not read at the source, and no code has run on the real aircraft, a Raspberry Pi or the ArduPilot simulator.
+Not everything could be checked. 40 of the 59 prices in [PARTS.md](PARTS.md) are estimates, as is every price for Modules 8 to 11, Massachusetts land rules were not read at the source, and no code has run on the real aircraft, a Raspberry Pi, a Meshtastic radio, a lidar or the ArduPilot simulator. Modules 8 to 11 were written on 2026-12-07 and most of their outside sources, including every source on South America, were read as search summaries only.
 
 - [VERIFY-FIRST.md](VERIFY-FIRST.md) gives the counts by area, the open items that matter for safety or money, and the lesson step that covers each one by a measurement, a label read or a ground test.
 - Each module has a `TO-VERIFY.md` with the full record. [faa-study/](faa-study/TO-VERIFY.md) has one too.
@@ -37,8 +37,12 @@ Three sessions a week, 90 minutes each. At least 60 minutes of each session is a
 | 9 to 10 | [5. Build quality and test](module-5-build-quality-test/README.md) | Inspection-ready aircraft, build record, one improvement study |
 | 11 to 12 | [6. Field mission and telling](module-6-field-mission/README.md) | The survey flown, data processed, field report, three videos |
 | 13 to 16 | [7. Stretch: NASA practice](module-7-nasa-practice/README.md) | Verification package, payload software on F Prime |
+| 17 to 18 | [8. Aircraft design](module-8-aircraft-design/README.md) | No new hardware on the aircraft. A sizing library, a fixed wing design for the same camera, a hand-thrown glider built to your numbers, and a VTOL design on paper |
+| 19 to 20 | [9. Radio and Meshtastic mesh](module-9-radio-mesh/README.md) | A Meshtastic relay node under the aircraft, in a three node mesh along the river |
+| 21 to 22 | [10. Autonomy in forests](module-10-forest-autonomy/README.md) | A forward lidar rangefinder (wire W10) and obstacle avoidance, a forest flight simulator, and a classifier that finds reed in your photos |
+| 23 to 24 | [11. Autonomous systems in South American forests](module-11-jungle-applications/README.md) | No hardware. A sourced survey of environmental, security and military uses, requirements for one environmental use, and a pilot proposal |
 
-Each two-week module runs in this order: Lesson 1, Lesson 2, Build Session A, Lesson 3, Lesson 4, Build Session B. One build session in each module is a fault hunt. Module 0 is one setup session plus homework. Module 7 runs four weeks, and each week is one lesson followed by two build sessions.
+Each two-week module runs in this order: Lesson 1, Lesson 2, Build Session A, Lesson 3, Lesson 4, Build Session B. One build session in each module is a fault hunt. Module 0 is one setup session plus homework. Module 7 runs four weeks, and each week is one lesson followed by two build sessions. Modules 7 to 11 are independent of each other: take them in any order after Module 6, except that Module 11 draws on 8, 9 and 10.
 
 Study for the FAA remote pilot exam runs alongside Modules 1 to 4. The plan is in [faa-study/](faa-study/README.md). Take the exam before Module 6.
 
@@ -60,7 +64,8 @@ Every lesson has the same seven parts: On the job, Concept, Bench demo, Build ta
 
 ## Limits
 
-- Civil research use only.
+- Civil research use only. Module 11 describes security and military uses from public sources so you understand the field. Nothing in the course teaches weapons, targeting or surveillance of people.
+- No flight among trees or beyond line of sight. Module 10 teaches forest flight in simulation, on the bench and in an open field.
 - Nothing above 24 V DC.
 - No outdoor flight without the FAA certificate, registration, Remote ID and site permission.
 - The wildlife limits in MR-10 of MISSION.md are applied on site before every flight and are never traded for better data.

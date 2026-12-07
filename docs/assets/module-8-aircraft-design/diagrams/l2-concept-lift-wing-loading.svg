@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Lift, weight, wing loading and aspect ratio</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">What sets how fast a wing must fly</text>
+  <text x="20" y="60" class="b">Side view, steady level flight</text>
+  <path d="M80,160 C120,130 220,132 300,160 C220,166 120,168 80,160 z" class="tint"/>
+  <path d="M190,140 L190,80" class="flow"/>
+  <text x="200" y="92" class="small">lift = 1/2 x air density x speed x speed</text>
+  <text x="200" y="110" class="small">x wing area x CL</text>
+  <path d="M190,170 L190,230" class="flow"/>
+  <text x="200" y="226" class="small">weight</text>
+  <path d="M300,160 L360,160" class="flow"/>
+  <text x="310" y="182" class="small">drag</text>
+  <path d="M80,160 L30,160" class="flow"/>
+  <text x="20" y="150" class="small">thrust</text>
+  <text x="20" y="262" class="small">CL (lift coefficient) rises as the wing is tilted to the air,</text>
+  <text x="20" y="280" class="small">up to CL max. Past that the flow lets go: the wing stalls.</text>
+  <text x="20" y="304" class="small">Stall speed is the speed at which CL max just carries the weight.</text>
+  <text x="470" y="60" class="b">Top view</text>
+  <rect x="470" y="90" width="300" height="50" class="tint"/>
+  <path d="M470,160 L770,160" class="dim"/>
+  <text x="590" y="180" class="small">span b</text>
+  <path d="M455,90 L455,140" class="dim"/>
+  <text x="400" y="120" class="small">chord c</text>
+  <text x="470" y="210" class="small">wing area S = b x c</text>
+  <text x="470" y="232" class="small">wing loading = weight / S</text>
+  <text x="470" y="254" class="small">aspect ratio = b / c = b x b / S</text>
+  <rect x="470" y="280" width="300" height="18" class="box"/>
+  <text x="470" y="318" class="small">same area, long and narrow: less induced drag</text>
+  <rect x="560" y="336" width="120" height="45" class="box"/>
+  <text x="470" y="400" class="small">same area, short and wide: more induced drag</text>
+  <text x="20" y="350" class="b">Two results to remember</text>
+  <text x="20" y="374" class="small">Higher wing loading: faster stall, faster cruise.</text>
+  <text x="20" y="396" class="small">Higher aspect ratio: better glide ratio, but a narrower</text>
+  <text x="20" y="414" class="small">chord and so a lower Reynolds number.</text>
+</svg>

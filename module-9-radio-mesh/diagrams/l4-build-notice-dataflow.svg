@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>Data flow of photo notices from the payload logger through the mesh node to a table on the laptop</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Photo notices: from the logger's CSV to a table on the laptop</text>
+  <rect x="20" y="60" width="370" height="250" rx="6" class="box"/>
+  <text x="34" y="84" class="b">Raspberry Pi 4 (payload)</text>
+  <rect x="40" y="100" width="160" height="52" rx="6" class="tint"/>
+  <text x="120.0" y="122" class="b mid">payload logger</text>
+  <text x="120.0" y="141" class="small mid">Module 2, unchanged</text>
+  <rect x="215" y="100" width="160" height="52" rx="6" class="box"/>
+  <text x="295.0" y="122" class="b mid">photos.csv</text>
+  <text x="295.0" y="141" class="small mid">one row per photo</text>
+  <path d="M200,126 L213,126" class="flow"/>
+  <rect x="215" y="190" width="160" height="52" rx="6" class="tint"/>
+  <text x="295.0" y="212" class="b mid">photo_notify.py</text>
+  <text x="295.0" y="231" class="small mid">reads, throttles</text>
+  <path d="M295,152 L295,188" class="flow"/>
+  <text x="40" y="215" class="small">one notice per</text>
+  <text x="40" y="233" class="small">minimum interval:</text>
+  <text x="40" y="251" class="small">5% airtime or less</text>
+  <path d="M295,242 L295,340" class="line" stroke-width="4"/>
+  <text x="30" y="334" class="small">USB (magnetic cable):</text>
+  <text x="30" y="352" class="small">bench and carry tests only</text>
+  <rect x="215" y="340" width="160" height="52" rx="6" class="tint"/>
+  <text x="295.0" y="362" class="b mid">Node M</text>
+  <text x="295.0" y="381" class="small mid">T1000-E</text>
+  <path d="M385,366 L385,326" class="line" stroke-width="4"/>
+  <path d="M375,366 L385,366" class="line"/>
+  <path d="M395,340 C450,300 500,380 560,340" class="dash"/>
+  <text x="380" y="412" class="small">LoRa text: PH,12,42.23012,-71.34012,60</text>
+  <rect x="570" y="340" width="150" height="52" rx="6" class="tint"/>
+  <text x="645.0" y="362" class="b mid">Node A</text>
+  <text x="645.0" y="381" class="small mid">T114</text>
+  <path d="M562,366 L562,326" class="line" stroke-width="4"/>
+  <path d="M562,366 L570,366" class="line"/>
+  <rect x="480" y="60" width="300" height="250" rx="6" class="box"/>
+  <text x="494" y="84" class="b">Laptop (ground)</text>
+  <rect x="560" y="190" width="170" height="52" rx="6" class="tint"/>
+  <text x="645.0" y="212" class="b mid">mesh_logger.py</text>
+  <text x="645.0" y="231" class="small mid">writes heard.csv</text>
+  <path d="M645,340 L645,244" class="line" stroke-width="4"/>
+  <text x="655" y="300" class="small">USB</text>
+  <rect x="560" y="100" width="170" height="52" rx="6" class="box"/>
+  <text x="645.0" y="122" class="b mid">notice_table.py</text>
+  <text x="645.0" y="141" class="small mid">seq, lat, lon, rssi</text>
+  <path d="M645,188 L645,154" class="flow"/>
+  <text x="20" y="444" class="small">The notice is a progress report for a person. It carries no command and no image,</text>
+  <text x="20" y="462" class="small">and nothing on the aircraft waits for an answer.</text>
+</svg>

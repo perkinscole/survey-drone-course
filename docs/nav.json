@@ -206,6 +206,100 @@
     "p-m7-tutor-lesson-4",
     "p-m7-tutor-review-board"
    ]
+  },
+  {
+   "label": "Module 8",
+   "name": "Aircraft design: multirotor, fixed wing, VTOL",
+   "overview": "p-m8-readme",
+   "sessions": [
+    "p-m8-lesson-1-choosing-the-family",
+    "p-m8-lesson-2-fixed-wing-sizing",
+    "p-m8-build-session-a",
+    "p-m8-lesson-3-stability-control",
+    "p-m8-lesson-4-multirotor-vtol",
+    "p-m8-build-session-b"
+   ],
+   "extras": [
+    "p-m8-photos-needed",
+    "p-m8-to-verify",
+    "p-m8-code-readme",
+    "p-m8-parts",
+    "p-m8-tutor-lesson-1",
+    "p-m8-tutor-lesson-2",
+    "p-m8-tutor-lesson-3",
+    "p-m8-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 9",
+   "name": "Radio and Meshtastic mesh",
+   "overview": "p-m9-readme",
+   "sessions": [
+    "p-m9-lesson-1-link-budget",
+    "p-m9-lesson-2-lora-meshtastic",
+    "p-m9-build-session-a",
+    "p-m9-lesson-3-mesh-networking",
+    "p-m9-lesson-4-airborne-relay",
+    "p-m9-build-session-b"
+   ],
+   "extras": [
+    "p-m9-photos-needed",
+    "p-m9-to-verify",
+    "p-m9-code-readme",
+    "p-m9-parts",
+    "p-m9-templates-test-card-relay-hover",
+    "p-m9-tutor-lesson-1",
+    "p-m9-tutor-lesson-2",
+    "p-m9-tutor-lesson-3",
+    "p-m9-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 10",
+   "name": "Autonomy in forests",
+   "overview": "p-m10-readme",
+   "sessions": [
+    "p-m10-lesson-1-forest-sensing",
+    "p-m10-lesson-2-no-gps-navigation",
+    "p-m10-build-session-a",
+    "p-m10-lesson-3-autopilot-avoidance",
+    "p-m10-lesson-4-plant-detection",
+    "p-m10-build-session-b"
+   ],
+   "extras": [
+    "p-m10-photos-needed",
+    "p-m10-to-verify",
+    "p-m10-code-readme",
+    "p-m10-parts",
+    "p-m10-tutor-lesson-1",
+    "p-m10-tutor-lesson-2",
+    "p-m10-tutor-lesson-3",
+    "p-m10-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 11",
+   "name": "Autonomous systems in South American forests",
+   "overview": "p-m11-readme",
+   "sessions": [
+    "p-m11-lesson-1-monitoring-stack",
+    "p-m11-lesson-2-security-and-military",
+    "p-m11-build-session-a",
+    "p-m11-lesson-3-why-jungle-breaks-things",
+    "p-m11-lesson-4-dual-use-consent-law",
+    "p-m11-build-session-b"
+   ],
+   "extras": [
+    "p-m11-photos-needed",
+    "p-m11-to-verify",
+    "p-m11-code-readme",
+    "p-m11-fault-hunt-briefing",
+    "p-m11-parts",
+    "p-m11-tutor-lesson-1",
+    "p-m11-tutor-lesson-2",
+    "p-m11-tutor-lesson-3",
+    "p-m11-tutor-lesson-4"
+   ]
   }
  ],
  "reference": [

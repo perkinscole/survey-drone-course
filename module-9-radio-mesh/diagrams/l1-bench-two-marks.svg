@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="425" viewBox="0 0 800 425">
+  <title>Bench demo: SiK signal strength at 1 m and 8 m, and with a person standing in the path</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="425" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three doublings of distance: 1 m, 2 m, 4 m, 8 m</text>
+  <rect x="0" y="300" width="800" height="40" rx="0" class="ground"/>
+  <rect x="60" y="250" width="70" height="50" rx="6" class="box"/>
+  <text x="62" y="290" class="small">box</text>
+  <rect x="50" y="215" width="90" height="35" rx="6" class="tint"/>
+  <text x="60" y="238" class="small">aircraft</text>
+  <path d="M140,228 L140,198" class="line" stroke-width="4"/>
+  <text x="40" y="195" class="small">SiK radio, props off</text>
+  <path d="M215,300 L215,312" class="line"/>
+  <text x="201" y="332" class="small">1 m</text>
+  <path d="M290,300 L290,312" class="line"/>
+  <text x="276" y="332" class="small">2 m</text>
+  <path d="M440,300 L440,312" class="line"/>
+  <text x="426" y="332" class="small">4 m</text>
+  <path d="M740,300 L740,312" class="line"/>
+  <text x="726" y="332" class="small">8 m</text>
+  <path d="M215,240 L215,210" class="line" stroke-width="4"/>
+  <rect x="200" y="240" width="30" height="16" rx="2" class="box"/>
+  <text x="232" y="262" class="small">laptop radio</text>
+  <path d="M740,240 L740,210" class="line" stroke-width="4"/>
+  <rect x="725" y="240" width="30" height="16" rx="2" class="box"/>
+  <path d="M150,212 L205,212" class="flow"/>
+  <path d="M230,212 L730,212" class="flow"/>
+  <text x="360" y="200">each doubling costs about 6 dB</text>
+  <text x="360" y="180" class="b">1 m to 8 m: about 18 dB</text>
+  <text x="20" y="372">Both antennas upright and at the same height. Hold the laptop radio at arm's length,</text>
+  <text x="20" y="392">not against your body. Then stand between the two radios at 8 m and read again:</text>
+  <text x="20" y="412">the drop is your body loss, one line of 'other losses' in the budget.</text>
+  <circle cx="480" cy="262" r="12" class="box"/>
+  <path d="M480,274 L480,300 M466,284 L494,284" class="line"/>
+  <text x="455" y="245" class="small">you</text>
+</svg>

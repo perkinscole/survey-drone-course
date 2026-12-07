@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="385" viewBox="0 0 800 385">
+  <title>Lesson 2 build: aircraft still on a level bench, props off, logging its IMU for drift_demo.py</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="385" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Logging the IMU with the aircraft still, props off</text>
+  <path d="M40,150 L500,150" class="line" stroke-width="4"/>
+  <text x="60" y="175" class="small">level bench, nothing touching the aircraft</text>
+  <rect x="170" y="100" width="200" height="30" class="tint" rx="6"/>
+  <text x="270" y="120" class="small" text-anchor="middle">aircraft, props off</text>
+  <path d="M190,130 L175,150 M350,130 L365,150" class="line"/>
+  <path d="M150,96 L210,96 M330,96 L390,96" class="dash"/>
+  <text x="270" y="85" class="small" text-anchor="middle">no propellers fitted</text>
+  <rect x="352" y="142" width="26" height="7" class="warn"/>
+  <text x="392" y="192" class="small">coin goes under one leg at 90 s</text>
+  <path d="M390,180 L370,152" class="thin"/>
+  <rect x="560" y="70" width="180" height="80" class="box" rx="6"/>
+  <text x="650" y="100" class="b" text-anchor="middle">laptop</text>
+  <text x="650" y="120" class="small" text-anchor="middle">ground station</text>
+  <path d="M370,115 L560,115" class="line"/>
+  <text x="465" y="107" class="small" text-anchor="middle">USB</text>
+  <rect x="40" y="220" width="220" height="110" class="box" rx="6"/>
+  <text x="150.0" y="252" class="b" text-anchor="middle">1  Set and restart</text>
+  <text x="150.0" y="270" class="small" text-anchor="middle">LOG_DISARMED = 1</text>
+  <text x="150.0" y="290" class="small" text-anchor="middle">USB power only,</text>
+  <text x="150.0" y="308" class="small" text-anchor="middle">battery disconnected</text>
+  <rect x="290" y="220" width="220" height="110" class="box" rx="6"/>
+  <text x="400.0" y="252" class="b" text-anchor="middle">2  Hands off</text>
+  <text x="400.0" y="270" class="small" text-anchor="middle">90 seconds untouched</text>
+  <text x="400.0" y="290" class="small" text-anchor="middle">at 90 s slide a coin under</text>
+  <text x="400.0" y="308" class="small" text-anchor="middle">one leg, wait 30 s more</text>
+  <rect x="540" y="220" width="220" height="110" class="box" rx="6"/>
+  <text x="650.0" y="252" class="b" text-anchor="middle">3  Export and run</text>
+  <text x="650.0" y="270" class="small" text-anchor="middle">export_log.py ... IMU</text>
+  <text x="650.0" y="290" class="small" text-anchor="middle">drift_demo.py --still</text>
+  <text x="650.0" y="308" class="small" text-anchor="middle">LOG_DISARMED back to 0</text>
+  <path d="M260,275 L288,275" class="flow"/>
+  <path d="M510,275 L538,275" class="flow"/>
+  <text x="400" y="362" class="small" text-anchor="middle">The aircraft did not move, so every meter the script reports is drift.</text>
+</svg>

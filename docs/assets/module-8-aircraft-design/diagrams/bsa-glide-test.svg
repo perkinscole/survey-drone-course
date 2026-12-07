@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Glide test layout and the center of gravity sweep</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build Session A: glide test and center of gravity sweep</text>
+  <line x1="40" y1="200" x2="770" y2="200" class="line"/>
+  <path d="M70,200 L70,90" class="dim"/>
+  <text x="20" y="80" class="small">release height H, measured</text>
+  <path d="M82,92 L118,88 L92,100 z" class="tint"/>
+  <path d="M118,94 C300,120 520,170 700,198" class="dash"/>
+  <path d="M82,220 L700,220" class="dim"/>
+  <text x="300" y="242" class="small">distance D, tape laid on the grass before you start</text>
+  <text x="250" y="72" class="small">time T from release to touchdown, counted in video frames</text>
+  <path d="M740,120 L690,120" class="flow"/>
+  <text x="690" y="108" class="small">any wind</text>
+  <text x="560" y="150" class="small">throw both ways in turn,</text>
+  <text x="560" y="168" class="small">nobody ahead of you</text>
+  <text x="20" y="282" class="b">The sweep: same glider, same clay, moved along the stick</text>
+  <rect x="60" y="310" width="430" height="10" class="wood"/>
+  <rect x="150" y="298" width="130" height="12" class="wood"/>
+  <line x1="182" y1="290" x2="182" y2="330" class="thin"/>
+  <line x1="202" y1="290" x2="202" y2="330" class="thin"/>
+  <line x1="222" y1="290" x2="222" y2="330" class="thin"/>
+  <line x1="242" y1="290" x2="242" y2="330" class="thin"/>
+  <text x="170" y="348" class="small">1</text>
+  <text x="198" y="348" class="small">2</text>
+  <text x="218" y="348" class="small">3</text>
+  <text x="238" y="348" class="small">4</text>
+  <text x="60" y="372" class="small">Balance stations marked on the wing, from nose-heavy (1) toward the tail (4).</text>
+  <text x="510" y="300" class="small">At each station: retrim with the tab,</text>
+  <text x="510" y="318" class="small">six throws, log every one.</text>
+  <text x="510" y="342" class="small">Stop at the first station where it will</text>
+  <text x="510" y="360" class="small">not settle into a steady glide.</text>
+</svg>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Lesson 4 concept: a random split mixes test tiles among training tiles, a location split holds out a whole stand</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The same tiles, split two ways</text>
+  <text x="30" y="76" class="b">Random split of tiles</text>
+  <text x="66" y="202" class="small" text-anchor="middle">stand A</text>
+  <rect x="30" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="55" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="80" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="30" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="55" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="80" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="30" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="55" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="80" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <text x="156" y="202" class="small" text-anchor="middle">stand B</text>
+  <rect x="120" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="145" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="170" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="120" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="145" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="170" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="120" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="145" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="170" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="246" y="202" class="small" text-anchor="middle">stand C</text>
+  <rect x="210" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="235" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="260" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="210" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="235" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="260" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="210" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="235" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="260" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="336" y="202" class="small" text-anchor="middle">stand D</text>
+  <rect x="300" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="325" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="350" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="300" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="325" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="350" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="300" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="325" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="350" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="430" y="76" class="b">Split by location</text>
+  <text x="466" y="202" class="small" text-anchor="middle">stand A</text>
+  <rect x="430" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="455" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="480" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="430" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="455" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="480" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="430" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="455" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="480" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="556" y="202" class="small" text-anchor="middle">stand B</text>
+  <rect x="520" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="545" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="570" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="520" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="545" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="570" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="520" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="545" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="570" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="646" y="202" class="small" text-anchor="middle">stand C</text>
+  <rect x="610" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="635" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="660" y="100" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="610" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="635" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="660" y="125" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="610" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="635" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <rect x="660" y="150" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="736" y="202" class="small" text-anchor="middle">stand D</text>
+  <rect x="700" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="725" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="750" y="100" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="700" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="725" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="750" y="125" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="700" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="725" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="750" y="150" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <rect x="30" y="222" width="21" height="21" class="box" style="fill:#eef3f8"/>
+  <text x="58" y="238" class="small">training tile</text>
+  <rect x="180" y="222" width="21" height="21" class="box" style="fill:#f3b23c"/>
+  <text x="208" y="238" class="small">test tile</text>
+  <rect x="20" y="265" width="370" height="110" class="warn" rx="6"/>
+  <text x="205.0" y="296" class="b" text-anchor="middle">Test tiles sit beside training tiles</text>
+  <text x="205.0" y="316" class="small" text-anchor="middle">same stand, same light, nearly the same plants.</text>
+  <text x="205.0" y="334" class="small" text-anchor="middle">The score answers: can it recognize</text>
+  <text x="205.0" y="354" class="small" text-anchor="middle">ground it has already seen?</text>
+  <rect x="410" y="265" width="370" height="110" class="tint" rx="6"/>
+  <text x="595.0" y="296" class="b" text-anchor="middle">A whole stand is held back</text>
+  <text x="595.0" y="316" class="small" text-anchor="middle">nothing from stand D was seen in training.</text>
+  <text x="595.0" y="334" class="small" text-anchor="middle">The score answers: can it find reed</text>
+  <text x="595.0" y="354" class="small" text-anchor="middle">on ground it has never seen?</text>
+  <text x="400" y="408" class="small" text-anchor="middle">Precision = reed tiles among those it called reed.   Recall = reed tiles it found among all reed tiles.</text>
+  <text x="400" y="430" class="small" text-anchor="middle">Report the location split. Photos that overlap by 75% show the same stand: give them one block name.</text>
+</svg>

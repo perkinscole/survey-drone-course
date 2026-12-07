@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <title>Lesson 3 bench: parameter chain from sensor through serial port, rangefinder and proximity to avoidance</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+  <text x="20" y="30" class="h">From a distance reading to a stop: each link is a parameter you can check</text>
+  <text x="95" y="62" class="b" text-anchor="middle">Link</text>
+  <text x="350" y="62" class="b" text-anchor="middle">Parameters</text>
+  <text x="655" y="62" class="b" text-anchor="middle">How to see it working</text>
+  <rect x="20" y="75" width="150" height="46" class="tint" rx="6"/>
+  <text x="95.0" y="103" class="b" text-anchor="middle">Sensor</text>
+  <rect x="185" y="75" width="330" height="46" class="box" rx="6"/>
+  <text x="350.0" y="103" class="small" text-anchor="middle">TFmini Plus on GPS2</text>
+  <rect x="530" y="75" width="250" height="46" class="box" rx="6"/>
+  <text x="655.0" y="103" class="small" text-anchor="middle">Nothing to see yet: it only sends</text>
+  <path d="M95,121 L95,136" class="flow"/>
+  <rect x="20" y="137" width="150" height="46" class="tint" rx="6"/>
+  <text x="95.0" y="165" class="b" text-anchor="middle">Serial port</text>
+  <rect x="185" y="137" width="330" height="46" class="box" rx="6"/>
+  <text x="350.0" y="165" class="small" text-anchor="middle">SERIAL4_PROTOCOL 9,  SERIAL4_BAUD 115</text>
+  <rect x="530" y="137" width="250" height="46" class="box" rx="6"/>
+  <text x="655.0" y="165" class="small" text-anchor="middle">A distance reading appears</text>
+  <path d="M95,183 L95,198" class="flow"/>
+  <rect x="20" y="199" width="150" height="46" class="tint" rx="6"/>
+  <text x="95.0" y="227" class="b" text-anchor="middle">Rangefinder</text>
+  <rect x="185" y="199" width="330" height="46" class="box" rx="6"/>
+  <text x="350.0" y="227" class="small" text-anchor="middle">RNGFND1_TYPE 20,  _ORIENT 0,  _MAX 6</text>
+  <rect x="530" y="199" width="250" height="46" class="box" rx="6"/>
+  <text x="655.0" y="227" class="small" text-anchor="middle">Reads in meters, blank past 6 m</text>
+  <path d="M95,245 L95,260" class="flow"/>
+  <rect x="20" y="261" width="150" height="46" class="tint" rx="6"/>
+  <text x="95.0" y="289" class="b" text-anchor="middle">Proximity</text>
+  <rect x="185" y="261" width="330" height="46" class="box" rx="6"/>
+  <text x="350.0" y="289" class="small" text-anchor="middle">PRX1_TYPE 4  (restart needed)</text>
+  <rect x="530" y="261" width="250" height="46" class="box" rx="6"/>
+  <text x="655.0" y="289" class="small" text-anchor="middle">Only the forward sector fills</text>
+  <path d="M95,307 L95,322" class="flow"/>
+  <rect x="20" y="323" width="150" height="46" class="tint" rx="6"/>
+  <text x="95.0" y="351" class="b" text-anchor="middle">Avoidance</text>
+  <rect x="185" y="323" width="330" height="46" class="box" rx="6"/>
+  <text x="350.0" y="351" class="small" text-anchor="middle">AVOID_ENABLE 3,  _BEHAVE 1,  _MARGIN 2</text>
+  <rect x="530" y="323" width="250" height="46" class="box" rx="6"/>
+  <text x="655.0" y="351" class="small" text-anchor="middle">In Loiter: stops 2 m short</text>
+  <rect x="20" y="395" width="370" height="84" class="warn" rx="6"/>
+  <text x="205.0" y="423" class="b" text-anchor="middle">Switch</text>
+  <text x="205.0" y="442" class="small" text-anchor="middle">RC7_OPTION 40 (example channel)</text>
+  <text x="205.0" y="461" class="small" text-anchor="middle">turns proximity avoidance on and off in flight</text>
+  <rect x="410" y="395" width="370" height="84" class="warn" rx="6"/>
+  <text x="595.0" y="423" class="b" text-anchor="middle">A wrong value in the middle is silent</text>
+  <text x="595.0" y="442" class="small" text-anchor="middle">orientation 25 (down) or range 600: the distance</text>
+  <text x="595.0" y="461" class="small" text-anchor="middle">reading still looks right, the picture is wrong</text>
+</svg>

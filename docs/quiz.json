@@ -609,6 +609,346 @@
      "key": false
     }
    ]
+  },
+  {
+   "id": "design",
+   "name": "Aircraft design",
+   "module": "Module 8",
+   "lessons": [
+    "p-m8-lesson-1-choosing-the-family",
+    "p-m8-lesson-2-fixed-wing-sizing",
+    "p-m8-lesson-3-stability-control",
+    "p-m8-lesson-4-multirotor-vtol"
+   ],
+   "always": "Build Session A (build and test the glider), the moment table and payload-off check in Lesson 3, the sector plan that keeps the hybrid in sight in Lesson 4, and the whole of Build Session B stay in full.",
+   "bridge": "Before Module 8, spend 20 minutes with your Module 3 thrust table and weight budget. Work out your takeoff weight in newtons (kilograms x 9.81), the thrust each motor makes in hover (takeoff mass / 4), and the watts one motor drew at that thrust. Then fold a paper dart, throw it gently from shoulder height five times, and divide the middle distance by the release height. You will use all four numbers in Lesson 1.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A wing flies at a fixed angle to the air. Its speed doubles. What happens to its lift?",
+     "options": [
+      "It stays the same",
+      "It doubles",
+      "It becomes four times as large",
+      "It halves"
+     ],
+     "answer": 2,
+     "why": "Lift goes with speed x speed. Twice the speed gives four times the lift at the same angle. This is why a heavier aircraft with the same wing has to fly faster, and why stall speed follows from weight and wing area.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "An aircraft weighs 12 N and has a wing area of 0.30 square meters. What is its wing loading?",
+     "answer": 40,
+     "tol": 0.5,
+     "unit": "N per square meter",
+     "why": "Wing loading is weight divided by wing area: 12 / 0.30 = 40 N per square meter. Wing loading sets how fast the aircraft must fly to stay up.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A glider is released in a steady glide from 2 m above flat ground and touches down 12 m further on. What is its glide ratio?",
+     "answer": 6,
+     "tol": 0.1,
+     "unit": "",
+     "why": "Glide ratio is distance forward divided by height lost: 12 / 2 = 6. In a steady glide this equals the lift to drag ratio.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A fixed wing aircraft is loaded so that its center of gravity is behind its neutral point. A gust lifts the nose. What happens next, with no pilot or autopilot input?",
+     "options": [
+      "The nose returns to where it was",
+      "The nose keeps rising",
+      "Nothing changes, because the weight is the same",
+      "The aircraft rolls level"
+     ],
+     "answer": 1,
+     "why": "The extra lift from the gust acts at the neutral point. If that is ahead of the center of gravity, the extra lift pushes the nose up further. The aircraft is unstable in pitch. With the center of gravity ahead of the neutral point the same lift pushes the nose back down.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Two wings have the same area and carry the same weight at the same speed. One is long and narrow, the other short and wide. Which has less induced drag (the drag that comes from making lift)?",
+     "options": [
+      "The short, wide wing",
+      "The long, narrow wing",
+      "They are the same, because the area is the same",
+      "It depends only on the color and finish"
+     ],
+     "answer": 1,
+     "why": "Induced drag comes from the loss of lift around the wing tips, and it falls as the aspect ratio (span divided by chord) rises. The long narrow wing has the higher aspect ratio. Sailplanes have long narrow wings for this reason.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A hybrid aircraft hovers at 300 W for 60 seconds and then cruises at 80 W for 900 seconds. How many watt-hours does the flight use?",
+     "answer": 25,
+     "tol": 0.3,
+     "unit": "Wh",
+     "why": "Hover: 300 W x 60 s = 18,000 watt-seconds. Cruise: 80 W x 900 s = 72,000 watt-seconds. Together 90,000 watt-seconds, and divided by 3600 that is 25 Wh. One minute of hover used a fifth of the energy.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "radiomesh",
+   "name": "Radio links and mesh networking",
+   "module": "Module 9",
+   "lessons": [
+    "p-m9-lesson-1-link-budget",
+    "p-m9-lesson-2-lora-meshtastic",
+    "p-m9-lesson-3-mesh-networking",
+    "p-m9-lesson-4-airborne-relay"
+   ],
+   "always": "The radio rules and settings record in Lesson 2 (region US, stock antenna, the FCC ID read off each board), the range walk in Build Session A, the integration test on the aircraft in Lesson 4, and all of Build Session B stay in full.",
+   "bridge": "Before Module 9, spend 20 minutes with your Module 2 Lesson 3 range table. Convert each SiK rssi reading to dBm with rssi / 1.9 - 127, write the drop in dB for each doubling of distance, and note which doublings were far from 6 dB and what was near the path.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A transmitter puts out 20 dBm. Both antennas have 0 dBi of gain. The path loss is 100 dB. The receiver can decode signals down to -110 dBm. What is the link margin?",
+     "options": [
+      "10 dB",
+      "30 dB",
+      "80 dB",
+      "130 dB"
+     ],
+     "answer": 1,
+     "why": "Received level = 20 + 0 + 0 - 100 = -80 dBm. Margin is the received level minus the weakest decodable level: -80 - (-110) = 30 dB.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "A radio's transmit power is given as 20 dBm (decibels relative to one milliwatt). How many milliwatts is that?",
+     "answer": 100,
+     "tol": 1,
+     "unit": "mW",
+     "why": "0 dBm is 1 mW and every 10 dB is ten times the power. 20 dB is ten times ten, so 20 dBm is 100 mW.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "In free space, with nothing near the path, the distance between two antennas is doubled. By how many decibels does the path loss rise? (Round to the nearest whole number.)",
+     "answer": 6,
+     "tol": 0.1,
+     "unit": "dB",
+     "why": "Free space loss grows with the square of distance. Doubling the distance is four times the loss, and a factor of four in power is 6 dB.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A LoRa radio is changed from spreading factor 9 to spreading factor 10, with the same bandwidth. What happens?",
+     "options": [
+      "Each packet takes about half as long to send and reaches less far",
+      "Each packet takes about twice as long to send and can be decoded at a weaker signal",
+      "Nothing changes except the frequency",
+      "The transmit power doubles"
+     ],
+     "answer": 1,
+     "why": "Each step up in spreading factor doubles the length of every chirp, so airtime about doubles. The receiver collects energy for longer, so it decodes a weaker signal. The cost of the extra reach is time on the air.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Two antennas are 500 m apart over flat open ground, both at head height, with nothing between them. Why does raising one of them to 30 m make the link stronger?",
+     "options": [
+      "Radio waves are stronger higher up",
+      "The path between the antennas becomes shorter",
+      "The space around the direct path clears the ground, so the ground reflection cancels less of the signal",
+      "A higher antenna has more gain"
+     ],
+     "answer": 2,
+     "why": "A radio path needs clear space around the straight line (the first Fresnel zone), not just the line. With both antennas low, the ground sits inside that space and the reflection off it partly cancels the direct signal. Height clears it. The path actually gets slightly longer.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "In a flooding mesh network every packet carries a hop limit that each relay lowers by one. A node receives a packet whose hop limit has reached 0. What does it do?",
+     "options": [
+      "Discards it without reading it",
+      "Uses the packet itself but does not repeat it",
+      "Repeats it once more and resets the limit",
+      "Sends it back to the original sender"
+     ],
+     "answer": 1,
+     "why": "The hop limit stops packets from circulating for ever. A packet at 0 has still arrived, so the node that hears it can use it. It just is not passed on again.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "forest-autonomy",
+   "name": "Forest autonomy and plant detection",
+   "module": "Module 10",
+   "lessons": [
+    "p-m10-lesson-1-forest-sensing",
+    "p-m10-lesson-2-no-gps-navigation",
+    "p-m10-lesson-3-autopilot-avoidance",
+    "p-m10-lesson-4-plant-detection"
+   ],
+   "always": "The lidar range table on real bark and sticks, the IMU drift measured on your own aircraft, the bench and cart checks of avoidance with the stated abort, the location split scored against your ground check, and the fault hunt stay in full.",
+   "bridge": "Before Module 10, spend 20 minutes on paper. For speeds of 2, 3, 4 and 5 m/s work out speed x 0.3 s plus speed squared divided by (2 x 2.5 m/s/s) plus a 2 m margin, and mark which speeds fit inside a 6 m sensor range. Then work out 1/2 x 0.05 x t squared for t = 10 s and 30 s, and write one sentence on what each result means for an aircraft with no GPS.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "An aircraft brakes at a fixed deceleration. Its speed is doubled. What happens to the distance it covers while braking to a stop?",
+     "options": [
+      "It stays the same",
+      "It doubles",
+      "It becomes four times as long",
+      "It becomes eight times as long"
+     ],
+     "answer": 2,
+     "why": "Braking distance is speed squared divided by twice the deceleration, so doubling the speed gives four times the distance. This is why sensor range sets a top speed among obstacles.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "An accelerometer has a constant bias of 0.05 m/s/s that nothing corrects. Position comes from adding up acceleration twice. How far out is the position after 20 seconds?",
+     "answer": 10,
+     "tol": 0.5,
+     "unit": "m",
+     "why": "Error is 1/2 x bias x time squared: 0.5 x 0.05 x 400 = 10 m. The error grows with the square of time, so an IMU alone cannot hold position for long.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Why does a GPS receiver give a worse position under a closed tree canopy than over open water?",
+     "options": [
+      "Trees are magnetic and bend the signal",
+      "Leaves and wood weaken the signals and trunks reflect them, so the receiver measures paths that are longer than the straight line",
+      "The satellites are below the horizon in a forest",
+      "GPS only works above a height of 30 m"
+     ],
+     "answer": 1,
+     "why": "Weakened signals and reflected signals (multipath) both corrupt the distance measurements the position is worked out from.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A classifier marks 40 image tiles as reed. 30 of those really are reed. The images hold 60 reed tiles in all. What are its precision and recall?",
+     "options": [
+      "Precision 0.75, recall 0.50",
+      "Precision 0.50, recall 0.75",
+      "Precision 0.67, recall 0.75",
+      "Precision 0.75, recall 0.67"
+     ],
+     "answer": 0,
+     "why": "Precision is correct calls over all calls: 30 / 40 = 0.75. Recall is correct calls over all real reed: 30 / 60 = 0.50.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You label tiles cut from overlapping photos of four reed stands, shuffle all the tiles, train on 80% and test on the other 20%. The score is very high. What is the main reason to distrust it?",
+     "options": [
+      "20% is too small a share for any test",
+      "Shuffling changes the labels",
+      "Test tiles come from the same stands and the same light as training tiles, so the test asks about ground the classifier has in effect already seen",
+      "A high score always means the code has a bug"
+     ],
+     "answer": 2,
+     "why": "Neighboring tiles are near copies of each other. An honest test holds out whole stands or whole flight lines, so the score describes ground the classifier has never seen.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A rangefinder with a beam 3.6 degrees wide points straight ahead. A thin tree trunk stands 10 degrees to the left of the nose, 3 m away. What does the sensor report?",
+     "options": [
+      "The trunk, at 3 m",
+      "The trunk, at a slightly longer distance",
+      "Nothing about the trunk: it is outside the beam",
+      "An error code"
+     ],
+     "answer": 2,
+     "why": "The beam covers 1.8 degrees either side of its axis. Anything outside that is not measured, however close it is.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "jungle",
+   "name": "Forest applications and the monitoring stack",
+   "module": "Module 11",
+   "lessons": [
+    "p-m11-lesson-1-monitoring-stack",
+    "p-m11-lesson-2-security-and-military",
+    "p-m11-lesson-3-why-jungle-breaks-things",
+    "p-m11-lesson-4-dual-use-consent-law"
+   ],
+   "always": "Opening and dating every source yourself, the requirements and compliance matrix in Build Session A, and the whole of Lesson 4 on consent, data and law stay in full.",
+   "bridge": "Before Module 11, spend 20 minutes with your Module 2 camera sheet. Work out how many of your 1.8 cm pixels fit across a 100 m clearing, how many 250 m satellite pixels fit across the same clearing, and write one sentence on which sensor should find a clearing and which should prove what it is.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A forest monitoring program uses satellites, aircraft and ground patrols together. Why not satellites alone?",
+     "options": [
+      "Satellites cannot see forest at all",
+      "Each layer trades coverage for detail: satellites cover a region coarsely, aircraft and people see a small area closely",
+      "Aircraft are always cheaper than satellite data",
+      "Ground patrols are only there to recover crashed aircraft"
+     ],
+     "answer": 1,
+     "why": "A satellite covers a whole region on a schedule but with coarse pixels. An aircraft or a patrol sees a small place in detail. Programs use the wide layer to say where to look and the close layer to show what is there.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "A satellite sensor has square pixels 250 m on a side. How many hectares of ground does one pixel cover? (One hectare is 10,000 square meters.)",
+     "answer": 6.25,
+     "tol": 0.05,
+     "unit": "ha",
+     "why": "250 m x 250 m = 62,500 square meters. Divided by 10,000 that is 6.25 hectares. A 1 hectare clearing is smaller than one pixel.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "An aircraft flies at a steady 5 m/s for 12 minutes. How many kilometers does it travel?",
+     "answer": 3.6,
+     "tol": 0.05,
+     "unit": "km",
+     "why": "12 minutes is 720 seconds. 5 m/s x 720 s = 3,600 m = 3.6 km. That is the most ground track one such flight can have, whatever the plan says.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "In the wet season an optical satellite (one that photographs reflected sunlight) returns little usable data over rainforest, while a radar satellite keeps working. Why?",
+     "options": [
+      "Radar satellites fly below the clouds",
+      "Optical sensors switch off in rain to protect themselves",
+      "Clouds block visible light, and radar's radio waves pass through cloud",
+      "Radar only works at night"
+     ],
+     "answer": 2,
+     "why": "An optical sensor needs a clear line of sight in visible light, and cloud blocks it. Radar sends its own radio pulses, which pass through cloud, so it can image the ground in any weather.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A camera pointing straight down gives 1.8 cm of ground per pixel from 60 m. Nothing else changes and the aircraft climbs to 120 m. What is the ground per pixel now?",
+     "options": [
+      "0.9 cm",
+      "1.8 cm",
+      "About 3.6 cm",
+      "About 7.2 cm"
+     ],
+     "answer": 2,
+     "why": "Ground per pixel is height x pixel width / focal length, so it grows in step with height. Twice the height gives twice the ground per pixel: about 3.6 cm.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "You hold a US remote pilot certificate and want to fly your drone in another country. Which statement is correct?",
+     "options": [
+      "The FAA certificate is valid worldwide",
+      "No rules apply to small drones outside the United States",
+      "Only the rules of the country where the drone was built apply",
+      "That country's own aviation rules apply, and you must find out what they require before flying"
+     ],
+     "answer": 3,
+     "why": "Each country regulates its own airspace. A US certificate is a US document. The aviation authority of the country you fly in sets the rules there, and its radio and wildlife rules apply as well.",
+     "key": false
+    }
+   ]
   }
  ]
 }

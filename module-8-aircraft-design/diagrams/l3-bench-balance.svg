@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330">
+  <title>Finding the balance point of the glider on a ruler edge</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo: find and mark the center of gravity</text>
+  <rect x="120" y="150" width="520" height="10" class="wood"/>
+  <rect x="200" y="140" width="110" height="10" class="wood"/>
+  <rect x="580" y="140" width="50" height="10" class="wood"/>
+  <ellipse cx="132" cy="155" rx="14" ry="9" class="tint"/>
+  <path d="M252,160 L240,230 L264,230 z" class="box"/>
+  <text x="274" y="222" class="small">steel ruler on edge, across the fuselage, under the wing</text>
+  <line x1="200" y1="110" x2="200" y2="140" class="thin"/>
+  <line x1="252" y1="110" x2="252" y2="140" class="thin"/>
+  <path d="M200,118 L252,118" class="dim"/>
+  <text x="150" y="102" class="small">x: leading edge to the balance line</text>
+  <text x="40" y="270" class="small">1. Slide the glider along the ruler until it sits level and stays there.</text>
+  <text x="40" y="292" class="small">2. Mark the line on the underside of the wing with a pencil. Measure x from the leading edge.</text>
+  <text x="40" y="314" class="small">3. Center of gravity as a fraction of the chord = x / chord. Do it three times and take the middle value.</text>
+</svg>

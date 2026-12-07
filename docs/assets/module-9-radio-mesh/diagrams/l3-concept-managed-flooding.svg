@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="478" viewBox="0 0 800 478">
+  <title>Managed flooding: the farthest node that hears a packet repeats it first and nearer nodes stay silent</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="478" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Managed flooding: repeat what you hear, unless someone already did</text>
+  <rect x="40" y="150" width="150" height="50" rx="6" class="tint"/>
+  <text x="115.0" y="172" class="b mid">A</text>
+  <text x="115.0" y="191" class="small mid">sends, hop limit 3</text>
+  <rect x="330" y="80" width="170" height="50" rx="6" class="box"/>
+  <text x="415.0" y="102" class="b mid">C</text>
+  <text x="415.0" y="121" class="small mid">near A, strong signal</text>
+  <rect x="330" y="220" width="170" height="50" rx="6" class="tint"/>
+  <text x="415.0" y="242" class="b mid">M</text>
+  <text x="415.0" y="261" class="small mid">far from A, weak signal</text>
+  <rect x="620" y="220" width="150" height="50" rx="6" class="box"/>
+  <text x="695.0" y="242" class="b mid">B</text>
+  <text x="695.0" y="261" class="small mid">out of A's reach</text>
+  <path d="M190,165 L328,112" class="flow"/>
+  <path d="M190,185 L328,240" class="flow"/>
+  <path d="M500,245 L618,245" class="flow"/>
+  <text x="205" y="128" class="b">1</text>
+  <text x="205" y="232" class="b">1</text>
+  <text x="545" y="236" class="b">2</text>
+  <path d="M415,218 L415,134" class="flow"/>
+  <text x="425" y="180" class="small">2: C hears M repeat it</text>
+  <text x="425" y="198" class="small">and cancels its own repeat</text>
+  <rect x="20" y="310" width="760" height="150" rx="6" class="tint"/>
+  <text x="36" y="334">1. A transmits. Every node in range hears it and starts a short random wait.</text>
+  <text x="36" y="358">2. The node that heard A most weakly (lowest SNR) waits the shortest time, so the farthest</text>
+  <text x="36" y="378">    node repeats first. It lowers the hop limit by one: 3 becomes 2.</text>
+  <text x="36" y="402">3. A node that hears the repeat before its own wait ends stays silent.</text>
+  <text x="36" y="426">4. A packet whose hop limit has reached 0 is delivered but never repeated.</text>
+  <text x="36" y="450" class="small">ROUTER nodes repeat even if another node already did. That is why the docs say to avoid the role.</text>
+</svg>

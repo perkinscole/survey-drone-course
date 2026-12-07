@@ -1,0 +1,57 @@
+{
+  "name": "My hand-launched mapping wing",
+  "notes": "Masses are course estimates carried over from the Module 3 weight budget template, plus guesses for the parts this design adds (airframe, servos, forward motor). Replace each one you can weigh. Every null is yours to fill in.",
+  "family": "fixed_wing",
+  "launch": "hand",
+  "mass_items_g": {
+    "airframe (foam wing, fuselage, tail)": 450,
+    "motor, speed controller and propeller": 90,
+    "servos (4)": 36,
+    "battery 4S 5000 mAh (the course pack)": 500,
+    "payload (Pi 4, Camera Module 3, BEC, pod)": 128,
+    "avionics (Pixhawk 6C, PM02, GPS, SiK radio, receiver, Remote ID)": 165,
+    "harness": 40
+  },
+  "takeoff_mass_g": null,
+  "mass_limit_g": 2000,
+  "wing": {
+    "span_m": null,
+    "area_m2": null,
+    "cl_max": null
+  },
+  "tail": {
+    "h_area_m2": null,
+    "h_span_m": null,
+    "h_arm_m": null,
+    "v_area_m2": null,
+    "v_arm_m": null
+  },
+  "cg_aft_of_le_m": null,
+  "drag": {
+    "cd0": 0.04,
+    "oswald_e": 0.8
+  },
+  "speeds": {
+    "stall_ms": null,
+    "cruise_ms": null
+  },
+  "power": {
+    "battery_wh": 74.0,
+    "reserve_fraction": 0.3,
+    "propulsion_efficiency": 0.5,
+    "other_w": 10.0,
+    "cruise_w": null
+  },
+  "mission": {
+    "height_m": null,
+    "site_ha": null,
+    "line_length_m": null,
+    "camera_long_side": null,
+    "capture_time_s": null,
+    "wind_ms": 8.0,
+    "turn_s": 15.0,
+    "overhead_s": 180.0,
+    "farthest_point_m": null,
+    "sight_limit_m": null
+  }
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <title>Rotor disc area and the air through it in hover</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo stage 1: the rotor disc</text>
+  <text x="20" y="56" class="small">Top view of one propeller lying on the bench</text>
+  <circle cx="170" cy="200" r="110" class="dash"/>
+  <path d="M60,200 C110,180 150,190 170,200 C190,210 230,220 280,200 C230,190 190,196 170,200 C150,204 110,212 60,200 z" class="tint"/>
+  <circle cx="170" cy="200" r="8" class="box"/>
+  <path d="M60,330 L280,330" class="dim"/>
+  <text x="96" y="350" class="small">diameter D, tip to tip</text>
+  <text x="96" y="92" class="small">disc: the circle the tips sweep</text>
+  <text x="330" y="80" class="b">By hand, then by code</text>
+  <text x="330" y="108" class="small">1. Disc area of one propeller = 3.1416 x (D / 2) x (D / 2)</text>
+  <text x="330" y="130" class="small">2. Total disc area A = 4 x that</text>
+  <text x="330" y="152" class="small">3. Weight in newtons = takeoff mass in kg x 9.81</text>
+  <text x="330" y="174" class="small">4. Disc loading = weight / A</text>
+  <text x="330" y="204" class="b">Side view in hover</text>
+  <ellipse cx="560" cy="240" rx="110" ry="10" class="tint"/>
+  <path d="M480,250 L490,340" class="thin"/>
+  <path d="M640,250 L630,340" class="thin"/>
+  <path d="M520,256 L522,330" class="flow"/>
+  <path d="M560,256 L560,330" class="flow"/>
+  <path d="M600,256 L598,330" class="flow"/>
+  <path d="M700,240 L700,205" class="flow"/>
+  <text x="690" y="198" class="small">thrust</text>
+  <text x="330" y="258" class="small">air speeds up</text>
+  <text x="330" y="276" class="small">through the disc</text>
+  <text x="330" y="308" class="small">ideal power =</text>
+  <text x="330" y="326" class="small">thrust x air speed</text>
+  <text x="330" y="344" class="small">through the disc</text>
+  <text x="20" y="372" class="small">A bigger disc moves more air more slowly, and needs less power for the same thrust.</text>
+</svg>

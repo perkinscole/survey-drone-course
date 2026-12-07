@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465">
+  <title>River reach concept: a launch point on the bank, an alerted clearing within sight, a base with a mesh node</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="465" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build Session A concept: check one alert at a time along a river reach</text>
+  <rect x="20" y="60" width="760" height="210" class="green"/>
+  <text x="720" y="82" class="small">forest</text>
+  <path d="M20,180 L780,180" class="dash"/>
+  <text x="520" y="172" class="small">corridor edge, 300 m from the bank</text>
+  <rect x="20" y="270" width="760" height="56" class="water"/>
+  <text x="30" y="296">river</text>
+  <text x="520" y="300" class="small">reach: 20 km (not to scale)</text>
+  <path d="M30,318 L770,318" class="line"/>
+  <path d="M30,312 L30,324 M770,312 L770,324" class="line"/>
+  <rect x="372" y="196" width="34" height="34" fill="#ffffff" stroke="#222" stroke-width="2"/>
+  <text x="500" y="206" class="small">alerted clearing,</text>
+  <text x="500" y="224" class="small">0.1 ha or larger (JR-1)</text>
+  <path d="M496,212 L410,212" class="flow"/>
+  <circle cx="330" cy="268" r="7" fill="#222"/>
+  <text x="342" y="292" class="small">launch point on the bank</text>
+  <path d="M330,268 L378,232" class="flow"/>
+  <text x="262" y="244" class="small">in sight</text>
+  <path d="M170,268 A160,160 0 0 1 490,268" class="dash"/>
+  <text x="30" y="84" class="small">sight distance from the launch point (JR-5)</text>
+  <path d="M200,92 L238,134" class="flow"/>
+  <path d="M750,180 L750,268" class="line"/>
+  <path d="M744,180 L756,180 M744,268 L756,268" class="line"/>
+  <text x="696" y="230" class="small">300 m</text>
+  <rect x="40" y="350" width="200" height="70" class="tint"/>
+  <text x="52" y="374" class="b">Base, no cell network</text>
+  <text x="52" y="394" class="small">mesh node (Module 9)</text>
+  <text x="52" y="412" class="small">receives a short text report</text>
+  <path d="M330,276 L330,385 L242,385" class="flow"/>
+  <text x="340" y="372" class="small">JR-6: alert number, position,</text>
+  <text x="340" y="390" class="small">confirmed or not confirmed</text>
+  <rect x="560" y="350" width="220" height="70" class="box"/>
+  <text x="572" y="374" class="b">Photographs</text>
+  <text x="572" y="394" class="small">stay on the memory card</text>
+  <text x="572" y="412" class="small">and travel by boat</text>
+  <text x="20" y="448" class="small">The aircraft never leaves the pilot's sight. It photographs the alert. It does not map the reach.</text>
+</svg>

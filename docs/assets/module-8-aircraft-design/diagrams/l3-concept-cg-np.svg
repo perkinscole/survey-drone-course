@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Center of gravity, neutral point and static margin</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Pitch stability: where the weight is against where the lift change acts</text>
+  <rect x="80" y="150" width="600" height="14" class="box"/>
+  <path d="M150,150 C190,128 280,128 330,150 z" class="tint"/>
+  <path d="M600,150 C615,140 650,140 670,150 z" class="tint"/>
+  <path d="M640,150 L650,100 L680,100 L680,150 z" class="box"/>
+  <line x1="150" y1="176" x2="150" y2="250" class="thin"/>
+  <line x1="330" y1="176" x2="330" y2="250" class="thin"/>
+  <path d="M150,240 L330,240" class="dim"/>
+  <text x="196" y="262" class="small">mean chord c</text>
+  <circle cx="216" cy="157" r="7" fill="#222"/>
+  <path d="M216,164 L216,215" class="flow"/>
+  <text x="170" y="232" class="small">CG: weight acts here</text>
+  <circle cx="234" cy="157" r="7" class="box"/>
+  <path d="M234,128 L234,82" class="flow"/>
+  <text x="244" y="92" class="small">NP: the lift added by a gust acts here</text>
+  <path d="M216,116 L234,116" class="line"/>
+  <text x="60" y="112" class="small">static margin =</text>
+  <text x="60" y="130" class="small">(NP - CG) / c</text>
+  <path d="M196,190 L618,190" class="dim"/>
+  <text x="400" y="210" class="small">tail arm</text>
+  <text x="560" y="92" class="small">tailplane and fin</text>
+  <text x="20" y="300" class="b">CG ahead of NP (positive margin)</text>
+  <text x="20" y="322" class="small">A gust lifts the nose. The extra lift acts behind the CG</text>
+  <text x="20" y="340" class="small">and pushes the nose back down. Stable.</text>
+  <text x="420" y="300" class="b">CG behind NP (negative margin)</text>
+  <text x="420" y="322" class="small">The extra lift acts ahead of the CG and lifts the nose</text>
+  <text x="420" y="340" class="small">further. It keeps going. Unstable.</text>
+  <text x="20" y="380" class="small">A bigger tail, or a longer tail arm, moves the NP aft. Tail volume = (tail area x tail arm) / (wing area x c).</text>
+  <text x="20" y="402" class="small">Wing alone: NP at about 25% of the chord. With a tail of volume 0.5: about 46%.</text>
+  <text x="20" y="424" class="small">Course rule: static margin 5% to 20% of the chord. Aim for 10% to 15% on a first design.</text>
+</svg>

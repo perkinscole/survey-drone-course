@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465">
+  <title>Fault hunt map: source check, arithmetic check and rule check for each statement</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="465" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three kinds of check for every statement in the briefing</text>
+  <rect x="260" y="50" width="280" height="44" class="tint"/>
+  <text x="284" y="78" class="b">One statement from the briefing</text>
+  <rect x="30" y="130" width="230" height="210" class="box"/>
+  <text x="42" y="154" class="b">Source check</text>
+  <text x="42" y="180" class="small">Is the organization the right one?</text>
+  <text x="42" y="200" class="small">Is there a source for the number?</text>
+  <text x="42" y="220" class="small">Does it carry a date?</text>
+  <text x="42" y="240" class="small">Is a disputed claim shown</text>
+  <text x="42" y="260" class="small">with both accounts?</text>
+  <text x="42" y="300" class="small">Check against: your monitoring</text>
+  <text x="42" y="320" class="small">map and three country table</text>
+  <path d="M400,94 L145,130" class="flow"/>
+  <path d="M145,340 L400,376" class="flow"/>
+  <rect x="285" y="130" width="230" height="210" class="box"/>
+  <text x="297" y="154" class="b">Arithmetic check</text>
+  <text x="297" y="180" class="small">Redo it by hand, with units.</text>
+  <text x="297" y="200" class="small">Then run coverage.py.</text>
+  <text x="297" y="220" class="small">Distance = speed x time.</text>
+  <text x="297" y="240" class="small">GSD = height x pixel / focal</text>
+  <text x="297" y="260" class="small">length.</text>
+  <text x="297" y="300" class="small">Check against: AIRCRAFT.md,</text>
+  <text x="297" y="320" class="small">MISSION.md, Build Session A</text>
+  <path d="M400,94 L400,130" class="flow"/>
+  <path d="M400,340 L400,376" class="flow"/>
+  <rect x="540" y="130" width="230" height="210" class="box"/>
+  <text x="552" y="154" class="b">Rule check</text>
+  <text x="552" y="180" class="small">Aircraft in sight (MR-9)?</text>
+  <text x="552" y="200" class="small">Wildlife (MR-10)? Legal (MR-11)?</text>
+  <text x="552" y="220" class="small">People and consent (JR-9)?</text>
+  <text x="552" y="240" class="small">Export and foreign rules</text>
+  <text x="552" y="260" class="small">(Lesson 4)?</text>
+  <text x="552" y="300" class="small">Check against: MISSION.md and</text>
+  <text x="552" y="320" class="small">your Lesson 4 reading sheet</text>
+  <path d="M400,94 L655,130" class="flow"/>
+  <path d="M655,340 L400,376" class="flow"/>
+  <rect x="250" y="378" width="300" height="44" class="tint"/>
+  <text x="266" y="406" class="b">Verdict: sound, or fault, and why</text>
+  <text x="30" y="448" class="small">A fault counts only if you can name the check that exposes it. A sound verdict needs a check too.</text>
+</svg>

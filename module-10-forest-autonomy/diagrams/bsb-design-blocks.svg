@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530">
+  <title>Build Session B: the nine headings of the under-canopy design and the measured numbers that feed them</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="530" fill="#ffffff"/>
+  <text x="20" y="30" class="h">What an under-canopy design has to connect, and what your numbers say about each</text>
+  <rect x="300" y="60" width="200" height="60" class="tint" rx="6"/>
+  <text x="400.0" y="86" class="b" text-anchor="middle">Mission and requirements</text>
+  <text x="400.0" y="104" class="small" text-anchor="middle">headings 1 and 2</text>
+  <rect x="20" y="170" width="181" height="100" class="box" rx="6"/>
+  <text x="110.5" y="196" class="b" text-anchor="middle">Sensing</text>
+  <text x="110.5" y="216" class="small" text-anchor="middle">heading 3</text>
+  <text x="110.5" y="234" class="small" text-anchor="middle">Lesson 1: range on bark,</text>
+  <text x="110.5" y="254" class="small" text-anchor="middle">stick miss rate</text>
+  <path d="M400,120 L110,168" class="flow"/>
+  <rect x="213" y="170" width="181" height="100" class="box" rx="6"/>
+  <text x="303.5" y="196" class="b" text-anchor="middle">Knowing where it is</text>
+  <text x="303.5" y="216" class="small" text-anchor="middle">heading 4</text>
+  <text x="303.5" y="234" class="small" text-anchor="middle">Lesson 2: seconds until</text>
+  <text x="303.5" y="254" class="small" text-anchor="middle">the IMU is 5 m out</text>
+  <path d="M400,120 L303,168" class="flow"/>
+  <rect x="406" y="170" width="181" height="100" class="box" rx="6"/>
+  <text x="496.5" y="196" class="b" text-anchor="middle">Planning and speed</text>
+  <text x="496.5" y="216" class="small" text-anchor="middle">heading 5</text>
+  <text x="496.5" y="234" class="small" text-anchor="middle">Session A: failing density,</text>
+  <text x="496.5" y="254" class="small" text-anchor="middle">top speed for the range</text>
+  <path d="M400,120 L496,168" class="flow"/>
+  <rect x="599" y="170" width="181" height="100" class="box" rx="6"/>
+  <text x="689.5" y="196" class="b" text-anchor="middle">Link</text>
+  <text x="689.5" y="216" class="small" text-anchor="middle">heading 6</text>
+  <text x="689.5" y="234" class="small" text-anchor="middle">Module 9: link budget</text>
+  <text x="689.5" y="254" class="small" text-anchor="middle">among trunks</text>
+  <path d="M400,120 L689,168" class="flow"/>
+  <rect x="20" y="320" width="370" height="84" class="box" rx="6"/>
+  <text x="205.0" y="348" class="b" text-anchor="middle">Beyond this course&#x27;s aircraft</text>
+  <text x="205.0" y="367" class="small" text-anchor="middle">heading 7: sensors, computer, propeller guards,</text>
+  <text x="205.0" y="386" class="small" text-anchor="middle">size, weight, cost</text>
+  <rect x="410" y="320" width="370" height="84" class="warn" rx="6"/>
+  <text x="595.0" y="348" class="b" text-anchor="middle">What would have to change first</text>
+  <text x="595.0" y="367" class="small" text-anchor="middle">heading 8: 14 CFR 107.31 and the waiver route,</text>
+  <text x="595.0" y="386" class="small" text-anchor="middle">Remote ID module, proposed rule, MR-10</text>
+  <rect x="20" y="425" width="760" height="60" class="tint" rx="6"/>
+  <text x="400.0" y="450" class="b" text-anchor="middle">First tests, heading 9</text>
+  <text x="400.0" y="470" class="small" text-anchor="middle">three test cards in build-up order, each on open ground, in sight</text>
+  <path d="M110,270 L110,318" class="thin"/>
+  <path d="M303,270 L303,318" class="thin"/>
+  <path d="M496,270 L496,318" class="thin"/>
+  <path d="M689,270 L689,318" class="thin"/>
+  <text x="400" y="510" class="small" text-anchor="middle">This is a paper design. Nothing in it is flown among trees in this course.</text>
+</svg>

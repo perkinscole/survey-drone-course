@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>The aircraft's radios placed on a frequency axis, with the wavelength of each band</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Every radio on the aircraft, by frequency</text>
+  <path d="M60,210 L760,210" class="line"/>
+  <path d="M99,204 L99,216" class="line"/>
+  <text x="80.88888888888889" y="236" class="small">900</text>
+  <path d="M216,204 L216,216" class="line"/>
+  <text x="197.55555555555554" y="236" class="small">1200</text>
+  <path d="M332,204 L332,216" class="line"/>
+  <text x="314.22222222222223" y="236" class="small">1500</text>
+  <path d="M449,204 L449,216" class="line"/>
+  <text x="430.8888888888889" y="236" class="small">1800</text>
+  <path d="M566,204 L566,216" class="line"/>
+  <text x="547.5555555555555" y="236" class="small">2100</text>
+  <path d="M682,204 L682,216" class="line"/>
+  <text x="664.2222222222222" y="236" class="small">2400</text>
+  <text x="735" y="236" class="small">MHz</text>
+  <rect x="95.66666666666666" y="120" width="14" height="90" rx="0" class="tint"/>
+  <text x="40" y="70" class="b">902 to 928 MHz</text>
+  <text x="40" y="90" class="small">SiK telemetry (W7)</text>
+  <text x="40" y="108" class="small">and the mesh node: same band</text>
+  <rect x="358.3888888888889" y="150" width="6" height="60" rx="0" class="box"/>
+  <text x="310" y="120" class="b">1575 MHz</text>
+  <text x="310" y="140" class="small">GPS, receive only</text>
+  <rect x="682.2222222222222" y="120" width="33" height="90" rx="0" class="tint"/>
+  <text x="560" y="50" class="b">2400 to 2483 MHz</text>
+  <text x="560" y="70" class="small">ExpressLRS receiver (W8)</text>
+  <text x="560" y="88" class="small">Remote ID module</text>
+  <text x="560" y="106" class="small">Pi Wi-Fi and Bluetooth</text>
+  <text x="20" y="280" class="b">Wavelength in meters is 300 divided by the frequency in MHz</text>
+  <path d="M60,320 L388,320" class="line" stroke-width="5"/>
+  <text x="400" y="325">915 MHz: 0.33 m</text>
+  <path d="M60,350 L250,350" class="line" stroke-width="5"/>
+  <text x="400" y="355">1575 MHz: 0.19 m</text>
+  <path d="M60,380 L185,380" class="line" stroke-width="5"/>
+  <text x="400" y="385">2400 MHz: 0.125 m</text>
+  <text x="60" y="410" class="small">(bars drawn to the same scale: 1 m is 1000 px)</text>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>One planted cause, several failed checks, and the review order</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build Session B: one cause, many symptoms</text>
+  <rect x="20" y="70" width="200" height="70" class="tint"/>
+  <text x="32" y="98" class="b">One wrong entry</text>
+  <text x="32" y="120" class="small">a unit, a position, a speed</text>
+  <path d="M220,90 L296,70" class="flow"/>
+  <path d="M220,105 L296,125" class="flow"/>
+  <path d="M220,120 L296,180" class="flow"/>
+  <rect x="300" y="50" width="220" height="40" class="box"/>
+  <text x="312" y="76" class="small">stall speed looks wrong</text>
+  <rect x="300" y="105" width="220" height="40" class="box"/>
+  <text x="312" y="131" class="small">cruise power looks wrong</text>
+  <rect x="300" y="160" width="220" height="40" class="box"/>
+  <text x="312" y="186" class="small">tail volume out of range</text>
+  <text x="540" y="76" class="small">Symptoms are what a</text>
+  <text x="540" y="94" class="small">check prints.</text>
+  <text x="540" y="131" class="small">The cause is the entry</text>
+  <text x="540" y="149" class="small">you would correct.</text>
+  <text x="20" y="240" class="b">Review order: work from what everything else depends on</text>
+  <rect x="20" y="260" width="140" height="60" class="box"/>
+  <text x="30" y="286" class="small">1. Units and</text>
+  <text x="30" y="304" class="small">sizes</text>
+  <path d="M160,290 L172,290" class="flow"/>
+  <rect x="175" y="260" width="140" height="60" class="box"/>
+  <text x="185" y="286" class="small">2. Mass adds</text>
+  <text x="185" y="304" class="small">up</text>
+  <path d="M315,290 L327,290" class="flow"/>
+  <rect x="330" y="260" width="140" height="60" class="box"/>
+  <text x="340" y="286" class="small">3. Stall and</text>
+  <text x="340" y="304" class="small">cruise speeds</text>
+  <path d="M470,290 L482,290" class="flow"/>
+  <rect x="485" y="260" width="140" height="60" class="box"/>
+  <text x="495" y="286" class="small">4. Tail and</text>
+  <text x="495" y="304" class="small">balance</text>
+  <path d="M625,290 L637,290" class="flow"/>
+  <rect x="640" y="260" width="140" height="60" class="box"/>
+  <text x="650" y="286" class="small">5. Power, energy</text>
+  <text x="650" y="304" class="small">and mission</text>
+  <text x="20" y="356" class="small">A wrong wing area spoils every later box. Fix the earliest failure first, then check again.</text>
+  <text x="20" y="378" class="small">In the fault table, write the cause once and list under it every symptom it produced.</text>
+</svg>

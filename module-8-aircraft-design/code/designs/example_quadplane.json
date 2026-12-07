@@ -1,0 +1,68 @@
+{
+  "name": "Example quadplane for a 30 hectare marsh, two flights of 15 hectares",
+  "notes": "Masses are course estimates carried over from the Module 3 weight budget template, plus guesses for the parts this design adds (airframe, servos, forward motor). Replace each one you can weigh.",
+  "family": "quadplane",
+  "launch": "vtol",
+  "mass_items_g": {
+    "airframe (foam wing, fuselage, tail, two motor booms)": 550,
+    "lift motors 2216 920 KV (4, from the X500 kit)": 256,
+    "lift speed controllers 20 A (4, from the kit)": 80,
+    "lift propellers 1045 (4)": 48,
+    "power distribution board": 20,
+    "forward motor, speed controller and propeller": 90,
+    "servos (4)": 36,
+    "battery 4S 5000 mAh (the course pack)": 500,
+    "payload (Pi 4, Camera Module 3, BEC, pod)": 128,
+    "avionics (Pixhawk 6C, PM02, GPS, SiK radio, receiver, Remote ID)": 165,
+    "harness": 60
+  },
+  "takeoff_mass_g": 1933,
+  "mass_limit_g": 2000,
+  "wing": {
+    "span_m": 1.4,
+    "area_m2": 0.28,
+    "cl_max": 1.1
+  },
+  "tail": {
+    "h_area_m2": 0.0452,
+    "h_span_m": 0.46,
+    "h_arm_m": 0.62,
+    "v_area_m2": 0.0221,
+    "v_arm_m": 0.62
+  },
+  "cg_aft_of_le_m": 0.075,
+  "drag": {
+    "cd0": 0.055,
+    "oswald_e": 0.8
+  },
+  "speeds": {
+    "stall_ms": 10.0,
+    "cruise_ms": 14.0
+  },
+  "power": {
+    "battery_wh": 74.0,
+    "reserve_fraction": 0.3,
+    "propulsion_efficiency": 0.5,
+    "other_w": 10.0,
+    "cruise_w": 79.0
+  },
+  "vtol": {
+    "rotor_count": 4,
+    "prop_diameter_m": 0.254,
+    "hover_g_per_w": 7.0,
+    "max_thrust_per_motor_g": 1000.0,
+    "hover_time_s": 90.0
+  },
+  "mission": {
+    "height_m": 90.0,
+    "site_ha": 15.0,
+    "line_length_m": 500.0,
+    "camera_long_side": "along",
+    "capture_time_s": 2.0,
+    "wind_ms": 8.0,
+    "turn_s": 15.0,
+    "overhead_s": 120.0,
+    "farthest_point_m": 391.0,
+    "sight_limit_m": 400.0
+  }
+}

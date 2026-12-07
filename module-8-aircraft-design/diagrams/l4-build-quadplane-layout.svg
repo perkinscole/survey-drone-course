@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>Quadplane layout with ArduPilot default outputs</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: quadplane layout and ArduPilot Plane default outputs</text>
+  <text x="20" y="54" class="small">Top view, nose up the page. Quad X lift motors on outputs 5 to 8, as the QuadPlane frame setup page lists them.</text>
+  <rect x="110" y="200" width="420" height="50" class="tint"/>
+  <rect x="300" y="110" width="40" height="290" class="box"/>
+  <rect x="250" y="370" width="140" height="28" class="tint"/>
+  <rect x="190" y="110" width="12" height="220" class="box"/>
+  <rect x="438" y="110" width="12" height="220" class="box"/>
+  <circle cx="444" cy="110" r="34" class="dash"/>
+  <circle cx="196" cy="110" r="34" class="dash"/>
+  <circle cx="196" cy="330" r="34" class="dash"/>
+  <circle cx="444" cy="330" r="34" class="dash"/>
+  <text x="484" y="100" class="small">Motor 1, output 5</text>
+  <text x="484" y="118" class="small">front right, counterclockwise</text>
+  <text x="20" y="318" class="small">Motor 2, output 6</text>
+  <text x="20" y="336" class="small">rear left,</text>
+  <text x="20" y="354" class="small">counterclockwise</text>
+  <text x="20" y="100" class="small">Motor 3, output 7</text>
+  <text x="20" y="118" class="small">front left, clockwise</text>
+  <text x="484" y="356" class="small">Motor 4, output 8</text>
+  <text x="484" y="374" class="small">rear right, clockwise</text>
+  <rect x="306" y="402" width="28" height="10" class="tint"/>
+  <text x="344" y="424" class="small">forward motor: output 3 (throttle)</text>
+  <text x="560" y="190" class="small">output 1: ailerons</text>
+  <text x="560" y="210" class="small">output 2: elevator</text>
+  <text x="560" y="230" class="small">output 3: throttle</text>
+  <text x="560" y="250" class="small">output 4: rudder</text>
+  <circle cx="320" cy="222" r="6" fill="#222"/>
+  <text x="560" y="286" class="small">Black dot: the CG. It sits at</text>
+  <text x="560" y="304" class="small">your Lesson 3 target and at the</text>
+  <text x="560" y="322" class="small">middle of the four rotors.</text>
+  <text x="20" y="450" class="small">Lift rotors need clear air above and below the whole disc. Fore and aft booms use X mixing (Q_FRAME_TYPE 1).</text>
+</svg>

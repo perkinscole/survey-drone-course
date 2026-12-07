@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="385" viewBox="0 0 800 385">
+  <title>Reading the hover point off a thrust table and measuring motor tilt</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="385" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo: the hover point, and motor alignment</text>
+  <line x1="60" y1="280" x2="380" y2="280" class="line"/>
+  <line x1="60" y1="280" x2="60" y2="70" class="line"/>
+  <text x="150" y="304" class="small">thrust per motor, g</text>
+  <text x="20" y="62" class="small">watts per motor</text>
+  <path d="M60,278 C140,262 240,220 370,90" class="line"/>
+  <line x1="200" y1="280" x2="200" y2="232" class="dash"/>
+  <line x1="60" y1="232" x2="200" y2="232" class="dash"/>
+  <circle cx="200" cy="232" r="5" fill="#222"/>
+  <text x="124" y="324" class="small">takeoff mass / motors</text>
+  <text x="70" y="226" class="small">hover watts</text>
+  <line x1="370" y1="280" x2="370" y2="90" class="dash"/>
+  <text x="300" y="324" class="small">full thrust</text>
+  <text x="20" y="348" class="small">Hover should sit at half of full thrust or less</text>
+  <text x="20" y="366" class="small">(thrust to weight 2 or more).</text>
+  <text x="430" y="62" class="b">Motor alignment, battery out</text>
+  <line x1="430" y1="250" x2="770" y2="250" class="line"/>
+  <text x="640" y="270" class="small">flat table</text>
+  <rect x="585" y="150" width="30" height="34" class="box"/>
+  <line x1="470" y1="140" x2="730" y2="152" class="line"/>
+  <path d="M470,146 L470,250" class="dim"/>
+  <path d="M730,158 L730,250" class="dim"/>
+  <text x="440" y="130" class="small">h1</text>
+  <text x="740" y="146" class="small">h2</text>
+  <text x="430" y="296" class="small">tilt in degrees = 57.3 x (h1 - h2) / diameter</text>
+  <text x="430" y="318" class="small">Measure fore and aft, then side to side.</text>
+  <text x="430" y="340" class="small">A degree or two matters for yaw (ArduPilot tips).</text>
+</svg>

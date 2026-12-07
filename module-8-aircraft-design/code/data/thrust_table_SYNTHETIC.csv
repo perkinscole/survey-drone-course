@@ -1,0 +1,13 @@
+# SYNTHETIC EXAMPLE DATA. Copied from Module 3's made-up sample table, not measured on any motor.
+# One motor. thrust_g and motor watts (the idle draw already taken off).
+# Replace with your own Module 3 Lesson 2 table: the thrust_g and motor_W columns.
+thrust_g,watts
+15,1.3
+56,4.9
+110,11.1
+188,20.4
+285,33.5
+406,51.3
+544,74.8
+794,124.6
+1095,199.2

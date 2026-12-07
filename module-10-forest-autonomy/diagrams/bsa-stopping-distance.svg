@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465">
+  <title>Build Session A: delay, braking and margin distances at 2 to 5 m/s against a 6 m sensor range</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="465" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three distances must fit inside the sensor range (6 m here)</text>
+  <text x="20" y="94" class="b">2 m/s</text>
+  <rect x="110" y="70" width="42.0" height="36" class="box" style="fill:#cfe0f3"/>
+  <rect x="152.0" y="70" width="56.0" height="36" class="box" style="fill:#f3d9a4"/>
+  <rect x="208.0" y="70" width="140.0" height="36" class="box" style="fill:#e7e7e7"/>
+  <text x="356.0" y="94" class="small">3.40 m</text>
+  <text x="20" y="154" class="b">3 m/s</text>
+  <rect x="110" y="130" width="63.0" height="36" class="box" style="fill:#cfe0f3"/>
+  <rect x="173.0" y="130" width="126.0" height="36" class="box" style="fill:#f3d9a4"/>
+  <rect x="299.0" y="130" width="140.0" height="36" class="box" style="fill:#e7e7e7"/>
+  <text x="447.0" y="154" class="small">4.70 m</text>
+  <text x="20" y="214" class="b">4 m/s</text>
+  <rect x="110" y="190" width="84.0" height="36" class="box" style="fill:#cfe0f3"/>
+  <rect x="194.0" y="190" width="224.0" height="36" class="box" style="fill:#f3d9a4"/>
+  <rect x="418.0" y="190" width="140.0" height="36" class="box" style="fill:#e7e7e7"/>
+  <text x="566.0" y="214" class="small">6.40 m</text>
+  <text x="20" y="274" class="b">5 m/s</text>
+  <rect x="110" y="250" width="105.0" height="36" class="box" style="fill:#cfe0f3"/>
+  <rect x="215.0" y="250" width="350.0" height="36" class="box" style="fill:#f3d9a4"/>
+  <rect x="565.0" y="250" width="140.0" height="36" class="box" style="fill:#e7e7e7"/>
+  <text x="713.0" y="274" class="small">8.50 m</text>
+  <path d="M530.0,50 L530.0,320" class="dash"/>
+  <text x="538.0" y="62" class="small">sensor range 6 m</text>
+  <path d="M110,320 L740.0,320" class="line"/>
+  <path d="M110.0,320 L110.0,327" class="thin"/>
+  <text x="110.0" y="345" class="small" text-anchor="middle">0 m</text>
+  <path d="M180.0,320 L180.0,327" class="thin"/>
+  <text x="180.0" y="345" class="small" text-anchor="middle">1 m</text>
+  <path d="M250.0,320 L250.0,327" class="thin"/>
+  <text x="250.0" y="345" class="small" text-anchor="middle">2 m</text>
+  <path d="M320.0,320 L320.0,327" class="thin"/>
+  <text x="320.0" y="345" class="small" text-anchor="middle">3 m</text>
+  <path d="M390.0,320 L390.0,327" class="thin"/>
+  <text x="390.0" y="345" class="small" text-anchor="middle">4 m</text>
+  <path d="M460.0,320 L460.0,327" class="thin"/>
+  <text x="460.0" y="345" class="small" text-anchor="middle">5 m</text>
+  <path d="M530.0,320 L530.0,327" class="thin"/>
+  <text x="530.0" y="345" class="small" text-anchor="middle">6 m</text>
+  <path d="M600.0,320 L600.0,327" class="thin"/>
+  <text x="600.0" y="345" class="small" text-anchor="middle">7 m</text>
+  <path d="M670.0,320 L670.0,327" class="thin"/>
+  <text x="670.0" y="345" class="small" text-anchor="middle">8 m</text>
+  <path d="M740.0,320 L740.0,327" class="thin"/>
+  <text x="740.0" y="345" class="small" text-anchor="middle">9 m</text>
+  <rect x="110" y="375" width="24" height="16" class="box" style="fill:#cfe0f3"/>
+  <text x="142" y="389" class="small">speed x delay (0.3 s)</text>
+  <rect x="320" y="375" width="24" height="16" class="box" style="fill:#f3d9a4"/>
+  <text x="352" y="389" class="small">speed x speed / (2 x 2.5 m/s/s)</text>
+  <rect x="600" y="375" width="24" height="16" class="box" style="fill:#e7e7e7"/>
+  <text x="632" y="389" class="small">margin 2 m</text>
+  <text x="400" y="425" class="small" text-anchor="middle">2 and 3 m/s fit. 4 m/s needs 6.4 m and 5 m/s, your survey speed, needs 8.5 m.</text>
+  <text x="400" y="446" class="small" text-anchor="middle">Braking distance grows with the square of speed: double the speed, four times the distance.</text>
+</svg>

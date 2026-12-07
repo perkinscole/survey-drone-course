@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="492" viewBox="0 0 800 492">
+  <title>Relay test with node M on the ground, on a 3 m mast and on the hovering aircraft at 30 m</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="492" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Relay test: the same probes, three heights of node M</text>
+  <rect x="30" y="55" width="235" height="300" rx="6" class="box"/>
+  <text x="148" y="80" class="b mid">down</text>
+  <text x="148" y="100" class="small mid">on the ground</text>
+  <rect x="31" y="320" width="233" height="34" rx="0" class="ground"/>
+  <path d="M60,320 L60,306" class="line" stroke-width="4"/>
+  <text x="46" y="344" class="b">A</text>
+  <path d="M180,320 C190,285 205,285 215,320 z" class="tint"/>
+  <path d="M240,320 L240,310" class="line" stroke-width="4"/>
+  <text x="233" y="344" class="b">B</text>
+  <rect x="88" y="300" width="24" height="12" rx="2" class="warn"/>
+  <text x="118" y="311" class="b">M</text>
+  <path d="M112,308 L236,308" class="dash"/>
+  <rect x="285" y="55" width="235" height="300" rx="6" class="box"/>
+  <text x="403" y="80" class="b mid">mast</text>
+  <text x="403" y="100" class="small mid">pole, 3 m</text>
+  <rect x="286" y="320" width="233" height="34" rx="0" class="ground"/>
+  <path d="M315,320 L315,306" class="line" stroke-width="4"/>
+  <text x="301" y="344" class="b">A</text>
+  <path d="M435,320 C445,285 460,285 470,320 z" class="tint"/>
+  <path d="M495,320 L495,310" class="line" stroke-width="4"/>
+  <text x="488" y="344" class="b">B</text>
+  <path d="M355,320 L355,270" class="line" stroke-width="3"/>
+  <rect x="343" y="270" width="24" height="12" rx="2" class="warn"/>
+  <text x="373" y="281" class="b">M</text>
+  <path d="M367,278 L491,308" class="flow"/>
+  <rect x="540" y="55" width="235" height="300" rx="6" class="box"/>
+  <text x="658" y="80" class="b mid">up</text>
+  <text x="658" y="100" class="small mid">hover, 30 m</text>
+  <rect x="541" y="320" width="233" height="34" rx="0" class="ground"/>
+  <path d="M570,320 L570,306" class="line" stroke-width="4"/>
+  <text x="556" y="344" class="b">A</text>
+  <path d="M690,320 C700,285 715,285 725,320 z" class="tint"/>
+  <path d="M750,320 L750,310" class="line" stroke-width="4"/>
+  <text x="743" y="344" class="b">B</text>
+  <path d="M590,129 L630,129" class="line"/>
+  <path d="M610,149 L610,316" class="dash"/>
+  <rect x="598" y="135" width="24" height="12" rx="2" class="warn"/>
+  <text x="628" y="146" class="b">M</text>
+  <path d="M622,143 L746,308" class="flow"/>
+  <rect x="20" y="372" width="760" height="104" rx="6" class="tint"/>
+  <text x="36" y="396" class="b">Same node positions, same power, same preset, 15 probes from A to B in each condition.</text>
+  <text x="36" y="418">Laptop and node A stay with you, 10 m or more from the aircraft. Start the probes before takeoff.</text>
+  <text x="36" y="440">The aircraft climbs and descends over the launch spot and goes nowhere else.</text>
+  <text x="36" y="462" class="small">Not yet legal to fly? Do down and mast only. The mast is the substitute, not a lesser test.</text>
+</svg>

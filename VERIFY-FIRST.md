@@ -63,3 +63,14 @@ The tests pass on a laptop. None of the following has happened yet. Your first r
 - **Whether to trust the research behind the mission.** The research sources in [MISSION.md](MISSION.md) were read as search summaries only, not as full pages. The claim that Massachusetts state parks (DCR) land needs a special use permit for takeoff and landing comes from secondary sources. Open each source yourself before you cite it or rely on it.
 - **The site and its written permission.** That includes state and local rules, which only the office that manages the land can settle.
 - **The budget margin.** The expected total is $1,839.19, which is $39.19 over the $1,800 ceiling. The range is $1,568.76 to $2,211.13, because 40 of 59 prices are estimates. The reserve list in [PARTS.md](PARTS.md) says where to save first. It never saves on the safety rows.
+
+## Modules 8 to 11
+
+Written on 2026-12-07. Their tests pass, but:
+
+- **Nothing was run on real hardware**: no Meshtastic radio, no lidar rangefinder, no glider.
+- **Every price is an estimate.** Read the seller's page before you order.
+- **Module 9**: no board's FCC certification was checked. Lesson 2 has you read the FCC ID off each board. Transmit power and weights are measured by you, not taken from the lessons.
+- **Module 10**: the lidar's supply voltage and wire colors came from the PX4 project's documentation, not the maker's. Lesson 1 has you read the datasheet and use the meter before connecting it. The research papers were read as search summaries.
+- **Module 11**: every claim about a state, force or organization was read as a search summary, except one NASA page. Lessons 1 and 2 have you open each source before you rely on it. Brazil's drone rules and the US export control history were also summaries only. Nothing in that module is legal advice.
+- **Module 8**: treating a hand-thrown balsa glider as outside Part 107 is the course's reading. No FAA page was found that names it.

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="570" viewBox="0 0 800 570">
+  <title>Chuck glider plan with the dimensions to take from your own sizing</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="570" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build Session A: chuck glider plan</text>
+  <text x="20" y="54" class="small">Letters are your own numbers from tools/size_wing.py. Write them on this plan before you cut.</text>
+  <text x="20" y="82" class="b">Top view</text>
+  <rect x="60" y="175" width="560" height="10" class="wood"/>
+  <rect x="150" y="80" width="62" height="200" class="wood"/>
+  <line x1="150" y1="180" x2="212" y2="180" class="dash"/>
+  <rect x="560" y="140" width="46" height="80" class="wood"/>
+  <ellipse cx="72" cy="180" rx="14" ry="9" class="tint"/>
+  <text x="30" y="210" class="small">nose clay</text>
+  <path d="M130,80 L130,280" class="dim"/>
+  <text x="40" y="120" class="small">A: wing span</text>
+  <path d="M150,296 L212,296" class="dim"/>
+  <text x="140" y="316" class="small">B: chord</text>
+  <path d="M624,140 L624,220" class="dim"/>
+  <text x="634" y="176" class="small">C: tailplane span</text>
+  <path d="M560,236 L606,236" class="dim"/>
+  <text x="540" y="256" class="small">D: tailplane chord</text>
+  <line x1="165" y1="60" x2="165" y2="80" class="thin"/>
+  <line x1="571" y1="60" x2="571" y2="140" class="thin"/>
+  <path d="M165,68 L571,68" class="dim"/>
+  <text x="270" y="90" class="small">E: tail arm, quarter chord to quarter chord</text>
+  <circle cx="176" cy="180" r="5" fill="#222"/>
+  <text x="222" y="206" class="small">G: balance point, on the wing center line</text>
+  <text x="222" y="150" class="small">wing in two halves, joined on the dashed line</text>
+  <text x="20" y="346" class="small">Grain of the wing and tail runs along the span. Sand the leading edge round and the trailing edge thin.</text>
+  <text x="20" y="386" class="b">Side view</text>
+  <rect x="60" y="430" width="560" height="10" class="wood"/>
+  <rect x="150" y="424" width="62" height="6" class="wood"/>
+  <rect x="560" y="424" width="46" height="6" class="wood"/>
+  <path d="M566,424 L574,392 L606,392 L606,424 z" class="wood"/>
+  <text x="620" y="404" class="small">F: fin</text>
+  <path d="M606,424 L622,416" class="line"/>
+  <text x="630" y="428" class="small">card trim tab,</text>
+  <text x="630" y="446" class="small">bent up 1 to 2 mm</text>
+  <ellipse cx="72" cy="435" rx="14" ry="9" class="tint"/>
+  <text x="20" y="486" class="b">Front view</text>
+  <path d="M120,520 L300,540 L480,520" class="line"/>
+  <path d="M300,540 L300,550" class="line"/>
+  <line x1="120" y1="540" x2="480" y2="540" class="thin"/>
+  <path d="M100,520 L100,540" class="dim"/>
+  <text x="500" y="524" class="small">each tip raised about 25 mm above the</text>
+  <text x="500" y="542" class="small">center. This is the dihedral (Lesson 3).</text>
+</svg>

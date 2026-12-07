@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="435" viewBox="0 0 800 435">
+  <title>Four counts on one time line</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .green { fill: #e3efe0; stroke: #222222; stroke-width: 2; }
+      .water { fill: #d9e8f5; stroke: #222222; stroke-width: 1.5; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="435" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Four published counts of drone attacks in Colombia, each over its own period</text>
+  <path d="M150,330 L750,330" class="line"/>
+  <path d="M150,330 L150,344" class="line"/>
+  <path d="M175,330 L175,338" class="line"/>
+  <path d="M200,330 L200,338" class="line"/>
+  <path d="M225,330 L225,338" class="line"/>
+  <path d="M250,330 L250,338" class="line"/>
+  <path d="M275,330 L275,338" class="line"/>
+  <path d="M300,330 L300,344" class="line"/>
+  <path d="M325,330 L325,338" class="line"/>
+  <path d="M350,330 L350,338" class="line"/>
+  <path d="M375,330 L375,338" class="line"/>
+  <path d="M400,330 L400,338" class="line"/>
+  <path d="M425,330 L425,338" class="line"/>
+  <path d="M450,330 L450,344" class="line"/>
+  <path d="M475,330 L475,338" class="line"/>
+  <path d="M500,330 L500,338" class="line"/>
+  <path d="M525,330 L525,338" class="line"/>
+  <path d="M550,330 L550,338" class="line"/>
+  <path d="M575,330 L575,338" class="line"/>
+  <path d="M600,330 L600,344" class="line"/>
+  <path d="M625,330 L625,338" class="line"/>
+  <path d="M650,330 L650,338" class="line"/>
+  <path d="M675,330 L675,338" class="line"/>
+  <path d="M700,330 L700,338" class="line"/>
+  <path d="M725,330 L725,338" class="line"/>
+  <path d="M750,330 L750,344" class="line"/>
+  <text x="120" y="362" class="small">Jan 2024</text>
+  <text x="270" y="362" class="small">Jul 2024</text>
+  <text x="420" y="362" class="small">Jan 2025</text>
+  <text x="570" y="362" class="small">Jul 2025</text>
+  <text x="720" y="362" class="small">Jan 2026</text>
+  <rect x="150" y="70" width="300" height="36" class="tint"/>
+  <text x="30" y="94" class="b">Source A</text>
+  <text x="158" y="94">119 attacks</text>
+  <rect x="450" y="132" width="200" height="36" class="tint"/>
+  <text x="30" y="156" class="b">Source B</text>
+  <text x="458" y="156">180 attacks</text>
+  <rect x="450" y="194" width="175" height="36" class="tint"/>
+  <text x="30" y="218" class="b">Source C</text>
+  <text x="458" y="218">252 attacks</text>
+  <rect x="225" y="256" width="450" height="36" class="tint"/>
+  <text x="30" y="280" class="b">Source D</text>
+  <text x="233" y="280">more than 320 attacks</text>
+  <text x="30" y="395" class="small">A bar is the period the count covers. The counts cannot be compared until each is divided by</text>
+  <text x="30" y="414" class="small">the length of its bar. Then ask: are B and C counting the same thing, and who did the counting?</text>
+</svg>

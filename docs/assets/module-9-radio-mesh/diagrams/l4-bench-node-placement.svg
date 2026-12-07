@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>Top view of the quadcopter showing the mesh node position relative to the GPS, telemetry and control antennas</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Where the mesh node goes: top view, nose up the page</text>
+  <path d="M300,250 L150,100" class="line" stroke-width="8" stroke="#888888"/>
+  <circle cx="150" cy="100" r="34" class="box"/>
+  <path d="M300,250 L450,100" class="line" stroke-width="8" stroke="#888888"/>
+  <circle cx="450" cy="100" r="34" class="box"/>
+  <path d="M300,250 L150,400" class="line" stroke-width="8" stroke="#888888"/>
+  <circle cx="150" cy="400" r="34" class="box"/>
+  <path d="M300,250 L450,400" class="line" stroke-width="8" stroke="#888888"/>
+  <circle cx="450" cy="400" r="34" class="box"/>
+  <rect x="240" y="175" width="120" height="150" rx="6" class="box"/>
+  <circle cx="300" cy="240" r="16" class="tint"/>
+  <text x="322" y="244" class="small">GPS mast (W6)</text>
+  <rect x="280" y="280" width="40" height="22" rx="3" class="tint"/>
+  <text x="326" y="296" class="small">Remote ID</text>
+  <circle cx="252" cy="346" r="7" class="tint"/>
+  <text x="110" y="362" class="small">SiK antenna (W7)</text>
+  <circle cx="348" cy="346" r="7" class="tint"/>
+  <text x="362" y="362" class="small">ExpressLRS (W8)</text>
+  <rect x="272" y="128" width="56" height="34" rx="4" class="warn"/>
+  <text x="336" y="146" class="small">mesh node M, under the</text>
+  <text x="336" y="164" class="small">front of the rails</text>
+  <path d="M280,162 L254,338" class="dash"/>
+  <text x="204" y="256" class="b">d1</text>
+  <path d="M300,162 L300,222" class="dash"/>
+  <text x="306" y="200" class="b">d2</text>
+  <text x="278" y="62" class="small">front</text>
+  <path d="M300,70 L300,90" class="flow"/>
+  <rect x="530" y="60" width="255" height="330" rx="6" class="tint"/>
+  <text x="544" y="86" class="b">Measure and draw:</text>
+  <text x="544" y="107" class="small">d1  node to SiK antenna</text>
+  <text x="544" y="128" class="small">d2  node to GPS mast</text>
+  <text x="544" y="149" class="small">d3  node to ExpressLRS</text>
+  <text x="544" y="170" class="small"></text>
+  <text x="544" y="191" class="b">Rules, in order:</text>
+  <text x="544" y="212" class="small">1. Nothing above the GPS.</text>
+  <text x="544" y="233" class="small">2. Node as far from the SiK</text>
+  <text x="544" y="254" class="small">    antenna as the frame allows:</text>
+  <text x="544" y="275" class="small">    they share 902 to 928 MHz.</text>
+  <text x="544" y="296" class="small">3. Not in the camera's view.</text>
+  <text x="544" y="317" class="small">4. Clear of props, legs and</text>
+  <text x="544" y="338" class="small">    the battery strap.</text>
+  <text x="544" y="359" class="small">5. Held by a strap AND a</text>
+  <text x="544" y="380" class="small">    lanyard to the rail.</text>
+  <text x="20" y="472" class="small">The node hangs below the plates, so the carbon is between it and the GPS, like the Pi and camera.</text>
+</svg>

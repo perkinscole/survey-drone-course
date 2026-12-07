@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Survey site, flight lines, pilot position and sight limit</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: what the trade study counts</text>
+  <rect x="60" y="70" width="330" height="260" class="tint"/>
+  <text x="70" y="62" class="small">square site, side = square root of its area</text>
+  <path d="M90,320 L90,85 L125,85 L125,315 L160,315 L160,85 L195,85 L195,315 L230,315 L230,85 L265,85 L265,315 L300,315 L300,85 L335,85 L335,315 L370,315 L370,85" class="line"/>
+  <path d="M90,345 L125,345" class="dim"/>
+  <text x="60" y="366" class="small">line spacing</text>
+  <circle cx="225" cy="352" r="7" class="box"/>
+  <text x="238" y="372" class="small">pilot, on dry ground at the</text>
+  <text x="238" y="390" class="small">middle of one edge (MR-10)</text>
+  <path d="M225,345 L388,72" class="dash"/>
+  <text x="300" y="215" class="small" transform="rotate(-59 300 215)">farthest point</text>
+  <text x="420" y="84" class="b">Time for one flight</text>
+  <text x="420" y="108" class="small">= lines x line length / speed</text>
+  <text x="420" y="128" class="small">+ turns x seconds per turn</text>
+  <text x="420" y="148" class="small">+ overhead (climb, legs out and home, landing)</text>
+  <text x="420" y="180" class="b">Flights needed</text>
+  <text x="420" y="204" class="small">= time on the lines / (minutes to the 30%</text>
+  <text x="420" y="222" class="small">reserve, less the overhead), rounded up</text>
+  <text x="420" y="254" class="b">Two limits that are not about energy</text>
+  <text x="420" y="278" class="small">1. Speed over the ground must not pass</text>
+  <text x="420" y="296" class="small">distance between photos / capture time (MR-5)</text>
+  <text x="420" y="320" class="small">2. The farthest point must be closer than the</text>
+  <text x="420" y="338" class="small">distance at which you can still see which way</text>
+  <text x="420" y="356" class="small">the aircraft points (MR-9, 14 CFR 107.31)</text>
+  <text x="20" y="418" class="small">More flights than packs means going home to charge. That is where the quadcopter stops being the right tool.</text>
+</svg>

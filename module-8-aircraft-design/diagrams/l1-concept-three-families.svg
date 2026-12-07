@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Three families of aircraft and where their power goes</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three families, three ways to pay for lift</text>
+  <rect x="20" y="50" width="245" height="300" class="box"/>
+  <text x="32" y="76" class="b">Multirotor</text>
+  <line x1="70" y1="130" x2="215" y2="130" class="line"/>
+  <ellipse cx="70" cy="122" rx="38" ry="6" class="tint"/>
+  <ellipse cx="215" cy="122" rx="38" ry="6" class="tint"/>
+  <rect x="120" y="126" width="45" height="18" class="box"/>
+  <path d="M70,140 L70,185" class="flow"/>
+  <path d="M215,140 L215,185" class="flow"/>
+  <text x="95" y="205" class="small">air pushed down</text>
+  <text x="32" y="240" class="small">Lift: rotors, all the time</text>
+  <text x="32" y="262" class="small">Pays: power to hold its weight,</text>
+  <text x="32" y="280" class="small">moving or not</text>
+  <text x="32" y="306" class="small">Key number: disc loading</text>
+  <text x="32" y="324" class="small">(weight / rotor disc area)</text>
+  <text x="32" y="342" class="small">Can stop and land on a small spot</text>
+  <rect x="278" y="50" width="245" height="300" class="box"/>
+  <text x="290" y="76" class="b">Fixed wing</text>
+  <path d="M320,135 L480,135 L470,122 L330,122 z" class="tint"/>
+  <rect x="385" y="100" width="30" height="80" class="box"/>
+  <path d="M400,95 L400,60" class="flow"/>
+  <text x="408" y="72" class="small">lift</text>
+  <path d="M430,170 L490,170" class="flow"/>
+  <text x="436" y="190" class="small">drag</text>
+  <text x="290" y="240" class="small">Lift: the wing, only while moving</text>
+  <text x="290" y="262" class="small">Pays: power to beat drag, a small</text>
+  <text x="290" y="280" class="small">part of its weight</text>
+  <text x="290" y="306" class="small">Key numbers: wing loading</text>
+  <text x="290" y="324" class="small">(weight / wing area) and L/D</text>
+  <text x="290" y="342" class="small">Cannot stop. Needs room to land</text>
+  <rect x="536" y="50" width="245" height="300" class="box"/>
+  <text x="548" y="76" class="b">VTOL hybrid (quadplane)</text>
+  <path d="M580,135 L740,135 L730,122 L590,122 z" class="tint"/>
+  <rect x="645" y="100" width="30" height="80" class="box"/>
+  <line x1="615" y1="95" x2="615" y2="170" class="line"/>
+  <line x1="705" y1="95" x2="705" y2="170" class="line"/>
+  <ellipse cx="615" cy="95" rx="22" ry="5" class="tint"/>
+  <ellipse cx="705" cy="95" rx="22" ry="5" class="tint"/>
+  <ellipse cx="615" cy="170" rx="22" ry="5" class="tint"/>
+  <ellipse cx="705" cy="170" rx="22" ry="5" class="tint"/>
+  <text x="548" y="240" class="small">Lift: rotors to take off and land,</text>
+  <text x="548" y="258" class="small">the wing in between</text>
+  <text x="548" y="280" class="small">Pays: carries both systems, so it</text>
+  <text x="548" y="298" class="small">is heavier and has more drag</text>
+  <text x="548" y="324" class="small">Lands on a small spot and still</text>
+  <text x="548" y="342" class="small">covers a large site</text>
+  <text x="20" y="380" class="small">One number to compare them: weight x speed / battery power. A higher number means more ground per watt-hour.</text>
+  <text x="20" y="402" class="small">With the course's starting guesses the survey quadcopter scores about 0.3 and a small fixed wing about 3.</text>
+  <text x="20" y="424" class="small">Your own measurements replace both numbers in the build task.</text>
+</svg>

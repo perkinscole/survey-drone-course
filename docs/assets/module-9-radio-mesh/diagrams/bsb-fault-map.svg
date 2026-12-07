@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="462" viewBox="0 0 800 462">
+  <title>Map of the mesh faults in Build Session B and the node or script each one lives in</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="462" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Where mesh faults live</text>
+  <rect x="40" y="70" width="170" height="56" rx="6" class="tint"/>
+  <text x="125.0" y="92" class="b mid">Node A</text>
+  <text x="125.0" y="111" class="small mid">laptop</text>
+  <rect x="315" y="70" width="170" height="56" rx="6" class="tint"/>
+  <text x="400.0" y="92" class="b mid">Node M</text>
+  <text x="400.0" y="111" class="small mid">relay</text>
+  <rect x="590" y="70" width="170" height="56" rx="6" class="tint"/>
+  <text x="675.0" y="92" class="b mid">Node B</text>
+  <text x="675.0" y="111" class="small mid">far end</text>
+  <path d="M210,98 L313,98" class="flow"/>
+  <path d="M485,98 L588,98" class="flow"/>
+  <rect x="20" y="160" width="760" height="30" rx="0" class="tint"/>
+  <text x="32" y="181" class="b">Fault</text>
+  <text x="190" y="181" class="b">What it does</text>
+  <text x="620" y="181" class="b">Where</text>
+  <rect x="20" y="190" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="211">region_unset</text>
+  <text x="190" y="211" class="small">lora.region UNSET: the node never transmits</text>
+  <text x="620" y="211" class="small">any node</text>
+  <rect x="20" y="220" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="241">preset_mismatch</text>
+  <text x="190" y="241" class="small">lora.modem_preset differs: deaf to the others</text>
+  <text x="620" y="241" class="small">any node</text>
+  <rect x="20" y="250" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="271">wrong_key</text>
+  <text x="190" y="271" class="small">new channel key: heard but not understood</text>
+  <text x="620" y="271" class="small">A or B</text>
+  <rect x="20" y="280" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="301">relay_muted</text>
+  <text x="190" y="301" class="small">device.role CLIENT_MUTE: hears, never repeats</text>
+  <text x="620" y="301" class="small">M only</text>
+  <rect x="20" y="310" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="331">tx_off</text>
+  <text x="190" y="331" class="small">lora.tx_enabled false: hears, never speaks</text>
+  <text x="620" y="331" class="small">any node</text>
+  <rect x="20" y="340" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="361">hop limit 0</text>
+  <text x="190" y="361" class="small">notices sent with --hop-limit 0: never repeated</text>
+  <text x="620" y="361" class="small">the sending script</text>
+  <rect x="20" y="370" width="760" height="30" rx="0" class="warn"/>
+  <text x="32" y="391">antenna off</text>
+  <text x="190" y="391" class="small">DESCRIBED ONLY. Never planted, never powered</text>
+  <text x="620" y="391" class="small">any node</text>
+  <text x="20" y="428" class="small">First five: planted blind by tools/plant_fault.py. Sixth: you plant it yourself and predict it.</text>
+  <text x="20" y="446" class="small">Every fault leaves the antennas on, the region inside the US band and the power untouched.</text>
+</svg>

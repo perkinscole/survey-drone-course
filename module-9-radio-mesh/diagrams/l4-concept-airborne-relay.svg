@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="488" viewBox="0 0 800 488">
+  <title>Side view of two ground nodes separated by a bank and an aircraft relay hovering above the launch spot</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="488" fill="#ffffff"/>
+  <text x="20" y="30" class="h">A relay overhead sees both nodes when they cannot see each other</text>
+  <rect x="0" y="390" width="800" height="50" rx="0" class="ground"/>
+  <path d="M330,390 C360,330 380,300 410,300 C440,300 470,340 500,390 z" class="tint"/>
+  <text x="372" y="360" class="small">bank, trees</text>
+  <path d="M90,390 L90,372" class="line" stroke-width="4"/>
+  <text x="70" y="414" class="b">Node A</text>
+  <text x="40" y="432" class="small">launch spot</text>
+  <path d="M700,390 L700,378" class="line" stroke-width="4"/>
+  <text x="680" y="414" class="b">Node B</text>
+  <path d="M96,374 L694,380" class="dash"/>
+  <path d="M380,362 L420,392 M420,362 L380,392" class="line" stroke-width="3"/>
+  <rect x="64" y="96" width="56" height="16" rx="2" class="tint"/>
+  <path d="M52,92 L132,92 M52,88 L72,88 M112,88 L132,88" class="line"/>
+  <text x="140" y="92" class="small">aircraft, node M under the frame</text>
+  <text x="140" y="110" class="small">hover at 30 m over the launch spot</text>
+  <path d="M92,114 L92,366" class="flow"/>
+  <path d="M100,116 L694,374" class="flow"/>
+  <path d="M40,390 L40,104" class="flow"/>
+  <path d="M40,104 L40,390" class="flow"/>
+  <text x="48" y="250" class="small">30 m</text>
+  <rect x="430" y="90" width="350" height="150" rx="6" class="box"/>
+  <text x="444" y="114" class="b">Height in the flat ground model</text>
+  <text x="444" y="140">each doubling of one antenna height: +6 dB</text>
+  <text x="444" y="164">1.5 m to 3 m (mast): +6 dB</text>
+  <text x="444" y="188">1.5 m to 30 m (hover): about +26 dB,</text>
+  <text x="444" y="208">capped at free space</text>
+  <text x="444" y="230" class="small">and it looks over the bank as well</text>
+  <text x="20" y="470" class="small">The aircraft stays over the launch spot, in sight, the whole time. Only the radio path gets longer.</text>
+</svg>

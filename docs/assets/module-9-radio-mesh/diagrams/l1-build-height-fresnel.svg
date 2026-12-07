@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+  <title>Fresnel zone between two low nodes cut by the ground, and between a high relay and a low node clearing it</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Why height matters: the path needs clear space around it, not only a clear line</text>
+  <text x="20" y="62" class="b">Both nodes at 1.5 m, 500 m apart</text>
+  <ellipse cx="400" cy="150" rx="330" ry="46" class="dash"/>
+  <path d="M70,150 L730,150" class="thin"/>
+  <rect x="0" y="160" width="800" height="50" rx="0" class="ground"/>
+  <path d="M70,160 L70,150" class="line" stroke-width="4"/>
+  <path d="M730,160 L730,150" class="line" stroke-width="4"/>
+  <text x="50" y="182" class="b">A</text>
+  <text x="722" y="182" class="b">B</text>
+  <text x="250" y="136" class="small">first Fresnel zone: 6.4 m radius at the middle</text>
+  <text x="200" y="196" class="small">the ground cuts the zone in half: loss grows 12 dB per doubling</text>
+  <text x="20" y="250" class="b">Relay at 30 m over the launch spot, node B at 1.5 m, 500 m away</text>
+  <rect x="0" y="430" width="800" height="40" rx="0" class="ground"/>
+  <path d="M70,290 L730,420" class="thin"/>
+  <ellipse cx="400" cy="355" rx="336" ry="30" class="dash" transform="rotate(11.14 400 355)"/>
+  <rect x="45" y="278" width="50" height="16" rx="2" class="tint"/>
+  <text x="20" y="272" class="small">relay, 30 m up</text>
+  <path d="M70,300 L70,430" class="dash"/>
+  <text x="80" y="380" class="small">30 m</text>
+  <path d="M730,430 L730,420" class="line" stroke-width="4"/>
+  <text x="722" y="452" class="b">B</text>
+  <text x="330" y="292" class="small">the zone clears the ground for most of the path</text>
+  <text x="300" y="452" class="small">loss stays near free space: 6 dB per doubling</text>
+  <text x="20" y="500">Break distance (where flat ground starts to hurt) is 4 x pi x height x height / wavelength.</text>
+  <text x="20" y="522" class="b">1.5 m and 1.5 m: about 86 m.     30 m and 1.5 m: about 1700 m.</text>
+</svg>

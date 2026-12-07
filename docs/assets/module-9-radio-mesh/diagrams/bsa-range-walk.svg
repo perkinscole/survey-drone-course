@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="505" viewBox="0 0 800 505">
+  <title>Range walk layout: a node on a pole at the launch spot and marks along the river trail</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="505" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Range walk: node M on a pole at the launch spot, you walk node A along the trail</text>
+  <text x="20" y="60" class="b">Plan view</text>
+  <path d="M20,120 C200,90 420,150 780,105" class="line" stroke-width="14" stroke="#cfdcea"/>
+  <text x="600" y="96" class="small">river</text>
+  <path d="M70,170 C250,150 430,190 770,160" class="dash"/>
+  <text x="600" y="196" class="small">trail or bank you may walk</text>
+  <circle cx="70" cy="170" r="9" class="tint"/>
+  <text x="40" y="200" class="small">pole, node M</text>
+  <text x="40" y="218" class="small">launch spot</text>
+  <circle cx="110" cy="168" r="4" class="box"/>
+  <text x="98" y="154" class="small">25</text>
+  <circle cx="150" cy="168" r="4" class="box"/>
+  <text x="138" y="154" class="small">50</text>
+  <circle cx="215" cy="172" r="4" class="box"/>
+  <text x="203" y="158" class="small">100</text>
+  <circle cx="330" cy="172" r="4" class="box"/>
+  <text x="318" y="158" class="small">200</text>
+  <circle cx="520" cy="176" r="4" class="box"/>
+  <text x="508" y="162" class="small">400</text>
+  <circle cx="760" cy="160" r="4" class="box"/>
+  <text x="748" y="146" class="small">800</text>
+  <text x="150" y="240" class="small">marks in meters from the pole, measured on a map or with the wheel</text>
+  <text x="20" y="280" class="b">Side view</text>
+  <rect x="0" y="420" width="800" height="40" rx="0" class="ground"/>
+  <path d="M90,420 L90,330" class="line" stroke-width="4"/>
+  <rect x="78" y="318" width="24" height="14" rx="2" class="tint"/>
+  <text x="110" y="312">node M, 2.0 m up</text>
+  <path d="M60,420 L60,330" class="flow"/>
+  <path d="M60,330 L60,420" class="flow"/>
+  <circle cx="640" cy="352" r="11" class="box"/>
+  <path d="M640,363 L640,400 L630,420 M640,400 L650,420 M640,372 L672,366" class="line"/>
+  <rect x="672" y="352" width="34" height="22" rx="2" class="box"/>
+  <path d="M700,352 L700,330" class="line" stroke-width="4"/>
+  <text x="560" y="320">laptop and node A, held at 1.3 m</text>
+  <path d="M110,326 L690,336" class="dash"/>
+  <text x="180" y="380" class="small">at each mark: 6 probes, 20 s apart, labelled with the distance</text>
+  <text x="20" y="488" class="small">Second pass at two marks with node M at 0.3 m: the flat ground model predicts about 16 dB less.</text>
+</svg>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>Lesson 3 concept: eight 45 degree proximity sectors, a 3.6 degree beam in sector 0, and a trunk the beam misses</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One narrow beam fills one 45 degree sector of the proximity picture</text>
+  <circle cx="270" cy="270" r="190" class="box"/>
+  <path d="M270,270 L342.7,94.5" class="thin"/>
+  <path d="M270,270 L445.5,197.3" class="thin"/>
+  <path d="M270,270 L445.5,342.7" class="thin"/>
+  <path d="M270,270 L342.7,445.5" class="thin"/>
+  <path d="M270,270 L197.3,445.5" class="thin"/>
+  <path d="M270,270 L94.5,342.7" class="thin"/>
+  <path d="M270,270 L94.5,197.3" class="thin"/>
+  <path d="M270,270 L197.3,94.5" class="thin"/>
+  <text x="385" y="160" class="small" text-anchor="middle">45</text>
+  <text x="432" y="275" class="small" text-anchor="middle">90</text>
+  <text x="385" y="390" class="small" text-anchor="middle">135</text>
+  <text x="270" y="437" class="small" text-anchor="middle">180</text>
+  <text x="155" y="390" class="small" text-anchor="middle">225</text>
+  <text x="108" y="275" class="small" text-anchor="middle">270</text>
+  <text x="155" y="160" class="small" text-anchor="middle">315</text>
+  <path d="M270,270 L197.3,94.5 A190,190 0 0 1 342.7,94.5 z" class="thin" style="fill:#eef3f8"/>
+  <path d="M270,270 L264.0,80.1 L276.0,80.1 z" class="thin" style="fill:#f3b23c"/>
+  <text x="248" y="113" class="small" text-anchor="middle">0</text>
+  <circle cx="293.1" cy="139.0" r="7" class="box" style="fill:#6b5b45"/>
+  <rect x="254" y="260" width="32" height="20" class="tint"/>
+  <rect x="182" y="290" width="176" height="20" class="box" style="fill:#ffffff;stroke:none"/>
+  <text x="270" y="305" class="small" text-anchor="middle">aircraft, nose up the page</text>
+  <text x="270" y="60" class="small" text-anchor="middle">forward</text>
+  <path d="M274,150 L492,118" class="thin"/>
+  <text x="500" y="112" class="small">Beam: 3.6 degrees wide.</text>
+  <text x="500" y="131" class="small">This is all the sensor measures.</text>
+  <path d="M301,139 L492,190" class="thin"/>
+  <text x="500" y="184" class="small">Trunk 10 degrees off the nose:</text>
+  <text x="500" y="203" class="small">inside sector 0, outside the beam.</text>
+  <text x="500" y="222" class="small">The autopilot believes the</text>
+  <text x="500" y="241" class="small">sector is clear.</text>
+  <text x="500" y="290" class="small">Sectors 45 to 315: no sensor.</text>
+  <text x="500" y="309" class="small">To the sides and behind,</text>
+  <text x="500" y="328" class="small">the aircraft is blind.</text>
+  <rect x="480" y="370" width="310" height="84" class="tint" rx="6"/>
+  <text x="635.0" y="398" class="b" text-anchor="middle">PRX1_TYPE = 4</text>
+  <text x="635.0" y="417" class="small" text-anchor="middle">builds this picture from rangefinders.</text>
+  <text x="635.0" y="436" class="small" text-anchor="middle">RNGFND1_ORIENT = 0: yours is sector 0.</text>
+</svg>

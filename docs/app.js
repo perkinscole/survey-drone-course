@@ -112,8 +112,8 @@
 
   function renderHome() {
     var total = order.length, d = order.filter(function (id) { return state.done[id]; }).length, nx = nextUp();
-    var h = '<div class="hero"><div class="eyebrow">A 12 week build</div><h1>Build a survey drone. Map invasive plants on the Charles.</h1>' +
-      "<p>You build a small quadcopter to aerospace practice, pass the FAA remote pilot exam, and fly a survey of invasive reed on a river marsh. Each session ends with something you can measure.</p>" +
+    var h = '<div class="hero"><div class="eyebrow">Build, fly, then design</div><h1>Build a survey drone. Map invasive plants on the Charles.</h1>' +
+      "<p>You build a small quadcopter to aerospace practice, pass the FAA remote pilot exam, and fly a survey of invasive reed on a river marsh. Then you learn to design fixed wing and VTOL aircraft, build a Meshtastic radio mesh, study flight through forests, and look at how these systems are used in South American jungle. Each session ends with something you can measure.</p>" +
       '<div class="row">';
     if (nx) h += '<a class="btn go" href="#' + nx + '">' + (d ? "Continue" : "Start") + ": " + esc(nx === QUIZ_PAGE ? "Placement quiz" : pages[nx].short) + "</a>";
     else h += "<strong>Every session is done.</strong>";
@@ -123,7 +123,7 @@
       .forEach(function (c) { if (pages[c[0]]) h += '<a class="chip" href="#' + c[0] + '">' + c[1] + "</a>"; });
     h += "</div>";
     if (quiz && state.quiz) h += '<section class="plan"><h2>Your plan from the placement quiz</h2>' + planTable() + "</section>";
-    else if (quiz) h += '<a class="card quiz-card" href="#' + QUIZ_PAGE + '"><span class="label">Start here</span><span class="name">Take the placement quiz</span><span class="frac">42 questions, about 20 minutes. Your score decides which lessons are shortened and which get extra groundwork.</span></a>';
+    else if (quiz) h += '<a class="card quiz-card" href="#' + QUIZ_PAGE + '"><span class="label">Start here</span><span class="name">Take the placement quiz</span><span class="frac">' + qCount() + ' questions, about ' + Math.round(qCount() / 2) + ' minutes. Your score decides which lessons are shortened and which get extra groundwork.</span></a>';
     h += '<div class="cards">';
     nav.modules.forEach(function (m) {
       var md = modDone(m), n = m.sessions.length;
@@ -198,6 +198,7 @@
 
 
   // ---------- placement quiz ----------
+  function qCount() { return quiz.areas.reduce(function (n, a) { return n + a.questions.length; }, 0); }
   function isRight(q, v) {
     if (v == null || v === "") return false;
     if (q.type === "number") { var x = parseFloat(String(v).replace(",", ".")); return !isNaN(x) && Math.abs(x - q.answer) <= q.tol + 1e-9; }
@@ -221,7 +222,7 @@
   }
   function areaFor(id) {
     if (!quiz || !state.quiz) return null;
-    for (var i = 0; i < quiz.areas.length; i++) if (quiz.areas[i].lessons.indexOf(id) >= 0) return quiz.areas[i];
+    for (var i = 0; i < quiz.areas.length; i++) if (quiz.areas[i].lessons.indexOf(id) >= 0) return state.quiz.results[quiz.areas[i].id] ? quiz.areas[i] : null;
     return null;
   }
   function pill(mark) { return '<span class="pill ' + MARKS[mark].cls + '">' + MARKS[mark].label + "</span>"; }
@@ -229,6 +230,7 @@
     var h = '<div class="tablewrap"><table><thead><tr><th>Area</th><th>Score</th><th>Result</th><th>What changes</th></tr></thead><tbody>';
     quiz.areas.forEach(function (a) {
       var r = state.quiz.results[a.id], what;
+      if (!r) { h += "<tr><td><strong>" + esc(a.name) + '</strong><br><span class="note">' + esc(a.module) + '</span></td><td colspan="3">New since you took the quiz. Retake it to place this area.</td></tr>'; return; }
       var links = a.lessons.map(function (id) { return '<a href="#' + id + '">' + esc(pages[id] ? pages[id].short.split(":")[0] : id) + "</a>"; }).join(", ");
       if (a.id === "rules") what = r.mark === "skip" ? "Skip the study plan. Still read the rules for this mission." : r.mark === "shorten" ? "Do the study plan, moving faster through Weeks 1 and 2." : r.mark === "extend" ? esc(a.bridge) : "Do the study plan as written, starting this week.";
       else what = r.mark === "skip" ? "Concept folded away in " + links + "." : r.mark === "shorten" ? "Concept in 5 minutes in " + links + "." : r.mark === "extend" ? "Bridge first: " + esc(a.bridge) : "No change. " + links + " as written.";
@@ -240,7 +242,7 @@
     var t = "| Gap | Score | Diagnostic result | Change to the course |\n| --- | --- | --- | --- |\n";
     var word = { skip: "not a gap", shorten: "partly true", keep: "confirmed", extend: "confirmed" };
     quiz.areas.forEach(function (a) {
-      var r = state.quiz.results[a.id];
+      var r = state.quiz.results[a.id]; if (!r) return;
       t += "| " + a.name + " | " + r.right + "/" + r.scored + " | " + word[r.mark] + " | " + MARKS[r.mark].label + (r.mark === "extend" ? ": " + a.bridge : "") + " |\n";
     });
     return t;
@@ -252,12 +254,12 @@
       h += '<section class="plan"><h2>Your plan</h2><p>Each lesson named below now opens with your result and is adjusted to match. No build task is ever skipped.</p>' + planTable() +
         '<div class="row"><button class="btn ghost" type="button" id="copy-plan">Copy results for PROGRESS.md</button><button class="btn ghost" type="button" id="retake">Retake the quiz</button><span class="note" id="plan-msg" role="status"></span></div></section>';
     } else {
-      h += '<p><strong>42 questions, about 20 minutes.</strong> Answer from what you know now. Do not look anything up: a looked-up answer hides the gap and you get a worse plan. If you do not know, pick the answer marked I don\'t know. Do not guess: a lucky guess hides a gap, and an honest answer gets you the groundwork for it.</p>' +
+      h += '<p><strong>' + qCount() + ' questions, about ' + Math.round(qCount() / 2) + ' minutes.</strong> Answer from what you know now. Do not look anything up: a looked-up answer hides the gap and you get a worse plan. If you do not know, pick the answer marked I don\'t know. Do not guess: a lucky guess hides a gap, and an honest answer gets you the groundwork for it.</p>' +
         "<p>Your score in each area decides how the lessons for that area are shown: concept folded away, concept shortened, full lesson, or a 20 minute bridge added first.</p>";
     }
     h += '<form id="quiz-form" novalidate>';
     quiz.areas.forEach(function (a, ai) {
-      h += '<fieldset class="q-area"><legend>' + (ai + 1) + ". " + esc(a.name) + (done ? " " + pill(state.quiz.results[a.id].mark) : "") + "</legend>";
+      h += '<fieldset class="q-area"><legend>' + (ai + 1) + ". " + esc(a.name) + (done && state.quiz.results[a.id] ? " " + pill(state.quiz.results[a.id].mark) : "") + "</legend>";
       a.questions.forEach(function (q, i) {
         var id = a.id + "-" + i, v = ans[id], ok = done && isRight(q, v);
         var unscored = a.id === "rules" && (i === 0 || i === 5);

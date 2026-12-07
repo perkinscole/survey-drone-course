@@ -37,6 +37,10 @@ MODULES = [
     ("module-5-build-quality-test", "Module 5", "Build quality and test"),
     ("module-6-field-mission", "Module 6", "Field mission"),
     ("module-7-nasa-practice", "Module 7", "NASA practice (stretch)"),
+    ("module-8-aircraft-design", "Module 8", "Aircraft design: multirotor, fixed wing, VTOL"),
+    ("module-9-radio-mesh", "Module 9", "Radio and Meshtastic mesh"),
+    ("module-10-forest-autonomy", "Module 10", "Autonomy in forests"),
+    ("module-11-jungle-applications", "Module 11", "Autonomous systems in South American forests"),
 ]
 REFERENCE = [
     "MISSION.md", "AIRCRAFT.md", "SAFETY.md", "PARTS.md", "VERIFY-FIRST.md",
@@ -53,7 +57,7 @@ def tracked(pattern):
 
 def slug(path):
     s = path[:-3] if path.endswith(".md") else path
-    s = re.sub(r"^module-(\d)-[a-z-]+?/", r"m\1-", s)
+    s = re.sub(r"^module-(\d+)-[a-z-]+?/", r"m\1-", s)
     s = re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower()
     return "p-" + s
 
@@ -64,8 +68,7 @@ def title_of(text, fallback):
 
 
 def short_title(title):
-    t = re.sub(r"^Module \d+,?\s*", "", title)
-    t = re.sub(r"^Module \d+:\s*", "", t)
+    t = re.sub(r"^Module \d+[,:]?\s*", "", title)
     return t[:1].upper() + t[1:]
 
 
@@ -117,10 +120,13 @@ def main():
         pages.append(page)
         return page["id"]
 
+    quiz = json.loads((SRC / "quiz.json").read_text())
     for folder, label, name in MODULES:
+        if not (ROOT / folder / "README.md").is_file():
+            continue
         files = [p for p in all_md if p.startswith(folder + "/")]
         readme = (ROOT / folder / "README.md").read_text()
-        top = [p for p in files if p.count("/") == 1 and not p.endswith(("README.md", "TO-VERIFY.md", "PHOTOS-NEEDED.md"))]
+        top = [p for p in files if p.count("/") == 1 and not p.endswith(("README.md", "TO-VERIFY.md", "PHOTOS-NEEDED.md", "/parts.md"))]
         order = []
         for m in re.finditer(r"\]\(([^)#]+\.md)", readme):
             p = posixpath.normpath(posixpath.join(folder, m.group(1)))
@@ -134,6 +140,12 @@ def main():
                  "sessions": [add(p, label, "session") for p in order],
                  "extras": [add(p, label, "extra") for p in extras]}
         nav.append(entry)
+        area_file = ROOT / folder / "quiz-area.json"
+        if area_file.is_file():
+            area = json.loads(area_file.read_text())
+            area["module"] = label
+            area["lessons"] = [slugs[p] for p in order if re.search(r"/lesson-\d", p)]
+            quiz["areas"].append(area)
 
     reference = [add(p, "Reference", "reference") for p in REFERENCE]
     done = {p["path"] for p in pages}
@@ -151,8 +163,9 @@ def main():
             dest = OUT / "assets" / p
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / p, dest)
-    for name in ("index.html", "style.css", "app.js", "quiz.json"):
+    for name in ("index.html", "style.css", "app.js"):
         shutil.copyfile(SRC / name, OUT / name)
+    (OUT / "quiz.json").write_text(json.dumps(quiz, ensure_ascii=False, indent=1))
     (OUT / ".nojekyll").write_text("")
     with open(OUT / "pages.json", "w") as f:
         f.write("[\n" + ",\n".join(json.dumps(p, ensure_ascii=False) for p in pages) + "\n]\n")

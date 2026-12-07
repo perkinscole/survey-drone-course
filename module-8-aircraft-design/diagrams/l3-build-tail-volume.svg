@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>Tail volumes and the moment table for the center of gravity</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <marker id="arrowb" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto">
+      <path d="M10,0 L0,4 L10,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .wood { fill: #f4ead8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dim { fill: none; stroke: #222222; stroke-width: 1.5; marker-end: url(#arrow); marker-start: url(#arrowb); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: tail volumes and where the battery goes</text>
+  <rect x="60" y="80" width="300" height="60" class="tint"/>
+  <text x="70" y="116" class="small">wing area S</text>
+  <rect x="196" y="60" width="28" height="270" class="box"/>
+  <rect x="150" y="280" width="120" height="34" class="tint"/>
+  <text x="280" y="302" class="small">tailplane area Sh</text>
+  <line x1="60" y1="95" x2="40" y2="95" class="thin"/>
+  <line x1="150" y1="288" x2="40" y2="288" class="thin"/>
+  <path d="M46,95 L46,288" class="dim"/>
+  <text x="52" y="200" class="small">arm lh</text>
+  <path d="M60,154 L360,154" class="dim"/>
+  <text x="250" y="174" class="small">span b</text>
+  <path d="M374,80 L374,140" class="dim"/>
+  <text x="382" y="114" class="small">chord c</text>
+  <rect x="200" y="186" width="20" height="40" fill="#222"/>
+  <text x="232" y="212" class="small">battery: the part you can move</text>
+  <text x="470" y="70" class="b">Tail volumes</text>
+  <text x="470" y="94" class="small">horizontal Vh = (Sh x lh) / (S x c)</text>
+  <text x="470" y="116" class="small">vertical Vv = (Sv x lv) / (S x b)</text>
+  <text x="470" y="138" class="small">Course rule: Vh 0.30 to 0.80,</text>
+  <text x="470" y="156" class="small">Vv 0.02 to 0.08</text>
+  <text x="470" y="194" class="b">Moment table</text>
+  <text x="470" y="218" class="small">For each item: mass x station</text>
+  <text x="470" y="236" class="small">(station = distance aft of the</text>
+  <text x="470" y="254" class="small">wing leading edge, in mm)</text>
+  <text x="470" y="278" class="small">CG = sum of (mass x station)</text>
+  <text x="470" y="296" class="small">/ sum of mass</text>
+  <text x="470" y="330" class="small">Slide the battery until the CG</text>
+  <text x="470" y="348" class="small">lands on your target.</text>
+  <text x="20" y="380" class="small">Arms run from the quarter chord of the wing to the quarter chord of the tail surface.</text>
+  <text x="20" y="402" class="small">Then take the payload off the table and work the CG out again. It must stay between your forward and aft limits.</text>
+</svg>

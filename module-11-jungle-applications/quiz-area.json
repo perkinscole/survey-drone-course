@@ -1,0 +1,80 @@
+{
+  "id": "jungle",
+  "name": "Forest applications and the monitoring stack",
+  "module": "Module 11",
+  "lessons": [],
+  "always": "Opening and dating every source yourself, the requirements and compliance matrix in Build Session A, and the whole of Lesson 4 on consent, data and law stay in full.",
+  "bridge": "Before Module 11, spend 20 minutes with your Module 2 camera sheet. Work out how many of your 1.8 cm pixels fit across a 100 m clearing, how many 250 m satellite pixels fit across the same clearing, and write one sentence on which sensor should find a clearing and which should prove what it is.",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "A forest monitoring program uses satellites, aircraft and ground patrols together. Why not satellites alone?",
+      "options": [
+        "Satellites cannot see forest at all",
+        "Each layer trades coverage for detail: satellites cover a region coarsely, aircraft and people see a small area closely",
+        "Aircraft are always cheaper than satellite data",
+        "Ground patrols are only there to recover crashed aircraft"
+      ],
+      "answer": 1,
+      "why": "A satellite covers a whole region on a schedule but with coarse pixels. An aircraft or a patrol sees a small place in detail. Programs use the wide layer to say where to look and the close layer to show what is there.",
+      "key": true
+    },
+    {
+      "type": "number",
+      "q": "A satellite sensor has square pixels 250 m on a side. How many hectares of ground does one pixel cover? (One hectare is 10,000 square meters.)",
+      "answer": 6.25,
+      "tol": 0.05,
+      "unit": "ha",
+      "why": "250 m x 250 m = 62,500 square meters. Divided by 10,000 that is 6.25 hectares. A 1 hectare clearing is smaller than one pixel.",
+      "key": false
+    },
+    {
+      "type": "number",
+      "q": "An aircraft flies at a steady 5 m/s for 12 minutes. How many kilometers does it travel?",
+      "answer": 3.6,
+      "tol": 0.05,
+      "unit": "km",
+      "why": "12 minutes is 720 seconds. 5 m/s x 720 s = 3,600 m = 3.6 km. That is the most ground track one such flight can have, whatever the plan says.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "In the wet season an optical satellite (one that photographs reflected sunlight) returns little usable data over rainforest, while a radar satellite keeps working. Why?",
+      "options": [
+        "Radar satellites fly below the clouds",
+        "Optical sensors switch off in rain to protect themselves",
+        "Clouds block visible light, and radar's radio waves pass through cloud",
+        "Radar only works at night"
+      ],
+      "answer": 2,
+      "why": "An optical sensor needs a clear line of sight in visible light, and cloud blocks it. Radar sends its own radio pulses, which pass through cloud, so it can image the ground in any weather.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "A camera pointing straight down gives 1.8 cm of ground per pixel from 60 m. Nothing else changes and the aircraft climbs to 120 m. What is the ground per pixel now?",
+      "options": [
+        "0.9 cm",
+        "1.8 cm",
+        "About 3.6 cm",
+        "About 7.2 cm"
+      ],
+      "answer": 2,
+      "why": "Ground per pixel is height x pixel width / focal length, so it grows in step with height. Twice the height gives twice the ground per pixel: about 3.6 cm.",
+      "key": false
+    },
+    {
+      "type": "choice",
+      "q": "You hold a US remote pilot certificate and want to fly your drone in another country. Which statement is correct?",
+      "options": [
+        "The FAA certificate is valid worldwide",
+        "No rules apply to small drones outside the United States",
+        "Only the rules of the country where the drone was built apply",
+        "That country's own aviation rules apply, and you must find out what they require before flying"
+      ],
+      "answer": 3,
+      "why": "Each country regulates its own airspace. A US certificate is a US document. The aviation authority of the country you fly in sets the rules there, and its radio and wildlife rules apply as well.",
+      "key": false
+    }
+  ]
+}

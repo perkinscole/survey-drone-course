@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Lesson 3 bench: a board walked from 3 m to 0.5 m in front of the sensor with props off</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench check, props off: walk a board in and watch the proximity display</text>
+  <rect x="40" y="150" width="90" height="60" class="tint" rx="6"/>
+  <text x="85" y="176" class="small" text-anchor="middle">aircraft</text>
+  <text x="85" y="194" class="small" text-anchor="middle">props off</text>
+  <rect x="130" y="172" width="18" height="16" class="box"/>
+  <text x="100" y="232" class="small" text-anchor="middle">sensor at the nose</text>
+  <path d="M148,180 L640,165 L640,195 z" class="thin" style="fill:#fdf1dc"/>
+  <path d="M223,250 L223,262" class="line"/>
+  <text x="223" y="282" class="small" text-anchor="middle">0.5</text>
+  <path d="M298,250 L298,262" class="line"/>
+  <text x="298" y="282" class="small" text-anchor="middle">1</text>
+  <path d="M448,250 L448,262" class="line"/>
+  <text x="448" y="282" class="small" text-anchor="middle">2</text>
+  <path d="M598,250 L598,262" class="line"/>
+  <text x="598" y="282" class="small" text-anchor="middle">3 m</text>
+  <path d="M148,256 L598,256" class="line"/>
+  <path d="M598,120 L598,240" class="line" stroke-width="7"/>
+  <text x="598" y="108" class="small" text-anchor="middle">board, start at 3 m</text>
+  <path d="M585,140 L330,140" class="flow"/>
+  <text x="455" y="130" class="small" text-anchor="middle">walk it in to 0.5 m</text>
+  <path d="M300,92 L330,170" class="dash"/>
+  <text x="180" y="84" class="small">then hold it 30 degrees to one side: outside the beam</text>
+  <rect x="40" y="310" width="230" height="120" class="box" rx="6"/>
+  <text x="155.0" y="346" class="b" text-anchor="middle">Rangefinder distance</text>
+  <text x="155.0" y="366" class="small" text-anchor="middle">follows the board from</text>
+  <text x="155.0" y="384" class="small" text-anchor="middle">3 m down to 0.5 m</text>
+  <text x="155.0" y="404" class="small" text-anchor="middle">blank outside 0.1 to 6 m</text>
+  <rect x="285" y="310" width="230" height="120" class="tint" rx="6"/>
+  <text x="400.0" y="346" class="b" text-anchor="middle">Proximity display</text>
+  <text x="400.0" y="366" class="small" text-anchor="middle">only the forward sector</text>
+  <text x="400.0" y="384" class="small" text-anchor="middle">shows a distance</text>
+  <text x="400.0" y="404" class="small" text-anchor="middle">all others stay empty</text>
+  <rect x="530" y="310" width="240" height="120" class="box" rx="6"/>
+  <text x="650.0" y="346" class="b" text-anchor="middle">Board to the side</text>
+  <text x="650.0" y="366" class="small" text-anchor="middle">no reading: the sector</text>
+  <text x="650.0" y="384" class="small" text-anchor="middle">is 45 degrees wide but</text>
+  <text x="650.0" y="404" class="small" text-anchor="middle">the beam is 3.6</text>
+</svg>
