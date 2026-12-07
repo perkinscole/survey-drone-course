@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 2: voltage drop along thin and thick wire</title>
+  <desc>The Pixhawk 5 V pin through T1 feeds the 10 ohm resistor through one meter out and one meter back of wire. The meter reads volts at the source end, then at the load end. The difference is the drop.</desc>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 2: voltage drop along thin and thick wire</text>
+  <rect x="20" y="110" width="150" height="110" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="95.0" y="150.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">T1-1 and T1-6</text>
+  <text x="95.0" y="169.9" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V source</text>
+  <text x="95.0" y="188.9" font-size="14" text-anchor="middle" fill="#1a1a1a">(Pixhawk TELEM2)</text>
+  <rect x="630" y="110" width="150" height="110" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="705.0" y="150.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">R-LOAD</text>
+  <text x="705.0" y="169.9" font-size="14" text-anchor="middle" fill="#1a1a1a">10 ohm</text>
+  <text x="705.0" y="188.9" font-size="14" text-anchor="middle" fill="#1a1a1a">about 0.5 A</text>
+  <line x1="170" y1="135" x2="630" y2="135" stroke="#c62828" stroke-width="2"/>
+  <line x1="170" y1="195" x2="630" y2="195" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="400" y="125" font-size="14" text-anchor="middle" fill="#1a1a1a">1 m of wire under test, out</text>
+  <text x="400" y="215" font-size="14" text-anchor="middle" fill="#1a1a1a">1 m of wire under test, back</text>
+  <circle cx="210" cy="290" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="210" y="297" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <text x="210" y="334" font-size="14" text-anchor="middle" fill="#1a1a1a">V source</text>
+  <polyline points="198,270 190,135" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="222,270 230,195" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="590" cy="290" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="590" y="297" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <text x="590" y="334" font-size="14" text-anchor="middle" fill="#1a1a1a">V load</text>
+  <polyline points="578,270 570,135" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="602,270 610,195" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="400" y="285" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">drop = V source minus V load</text>
+  <rect x="20" y="350" width="760" height="65" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="373" font-size="14" text-anchor="start" fill="#1a1a1a">28 AWG: 0.213 ohm per meter x 2 m = 0.43 ohm.   Predicted drop = 0.5 A x 0.43 ohm = 0.21 V.</text>
+  <text x="35" y="395" font-size="14" text-anchor="start" fill="#1a1a1a">20 AWG: 0.033 ohm per meter x 2 m = 0.067 ohm.   Predicted drop = 0.5 A x 0.067 ohm = 0.03 V.</text>
+</svg>

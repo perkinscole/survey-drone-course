@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif">
+<title>ArduPilot QUAD X motor numbers, spin directions and Motor Test letters</title>
+<defs><marker id="a0b4f9e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b4f9e"/></marker><marker id="a1b6e2d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b6e2d"/></marker></defs>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">ArduPilot QUAD X, seen from above</text>
+<path d="M250,75 L234,105 L266,105 z" stroke="#222222" stroke-width="2" fill="#222222"/>
+<text x="250" y="68" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">FRONT (nose)</text>
+<line x1="250" y1="280" x2="375" y2="155" stroke="#444444" stroke-width="10"/>
+<line x1="250" y1="280" x2="375" y2="405" stroke="#444444" stroke-width="10"/>
+<line x1="250" y1="280" x2="125" y2="405" stroke="#444444" stroke-width="10"/>
+<line x1="250" y1="280" x2="125" y2="155" stroke="#444444" stroke-width="10"/>
+<circle cx="375" cy="155" r="58" fill="#ffffff" stroke="#0b4f9e" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="375" cy="155" r="22" fill="#f3f3f3" stroke="#222222" stroke-width="2"/>
+<text x="375" y="162" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">1</text>
+<path d="M425.229,126 A58,58 0 0 0 324.771,126" stroke="#0b4f9e" stroke-width="4" fill="none" marker-end="url(#a0b4f9e)"/>
+<text x="375" y="203" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">CCW</text>
+<text x="375" y="121" font-size="14" text-anchor="middle" font-weight="bold" fill="#b00020">test A</text>
+<circle cx="375" cy="405" r="58" fill="#ffffff" stroke="#1b6e2d" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="375" cy="405" r="22" fill="#f3f3f3" stroke="#222222" stroke-width="2"/>
+<text x="375" y="412" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">4</text>
+<path d="M324.771,376 A58,58 0 0 1 425.229,376" stroke="#1b6e2d" stroke-width="4" fill="none" marker-end="url(#a1b6e2d)"/>
+<text x="375" y="453" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b6e2d">CW</text>
+<text x="375" y="371" font-size="14" text-anchor="middle" font-weight="bold" fill="#b00020">test B</text>
+<circle cx="125" cy="405" r="58" fill="#ffffff" stroke="#0b4f9e" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="125" cy="405" r="22" fill="#f3f3f3" stroke="#222222" stroke-width="2"/>
+<text x="125" y="412" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">2</text>
+<path d="M175.229,376 A58,58 0 0 0 74.7705,376" stroke="#0b4f9e" stroke-width="4" fill="none" marker-end="url(#a0b4f9e)"/>
+<text x="125" y="453" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">CCW</text>
+<text x="125" y="371" font-size="14" text-anchor="middle" font-weight="bold" fill="#b00020">test C</text>
+<circle cx="125" cy="155" r="58" fill="#ffffff" stroke="#1b6e2d" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="125" cy="155" r="22" fill="#f3f3f3" stroke="#222222" stroke-width="2"/>
+<text x="125" y="162" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">3</text>
+<path d="M74.7705,126 A58,58 0 0 1 175.229,126" stroke="#1b6e2d" stroke-width="4" fill="none" marker-end="url(#a1b6e2d)"/>
+<text x="125" y="203" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b6e2d">CW</text>
+<text x="125" y="121" font-size="14" text-anchor="middle" font-weight="bold" fill="#b00020">test D</text>
+<rect x="210" y="240" width="80" height="80" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="250" y="285" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Pixhawk</text>
+<text x="20" y="520" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Motor Test runs A, B, C, D: front right first, then clockwise round the frame.</text>
+<text x="20" y="538" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">So the order by motor number is 1, 4, 2, 3.</text>
+<text x="500" y="60" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Record sheet</text>
+<rect x="500" y="80" width="290" height="34" rx="0" fill="#f3f3f3" stroke="#222222" stroke-width="1"/>
+<text x="508" y="102" font-size="14" text-anchor="start" font-weight="bold" fill="#111111">Motor</text>
+<text x="562" y="102" font-size="14" text-anchor="start" font-weight="bold" fill="#111111">Position</text>
+<text x="650" y="102" font-size="14" text-anchor="start" font-weight="bold" fill="#111111">Spin</text>
+<text x="696" y="102" font-size="14" text-anchor="start" font-weight="bold" fill="#111111">Output</text>
+<text x="752" y="102" font-size="14" text-anchor="start" font-weight="bold" fill="#111111">Test</text>
+<rect x="500" y="114" width="290" height="34" rx="0" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="508" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">1</text>
+<text x="562" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">front right</text>
+<text x="650" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">CCW</text>
+<text x="696" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">main 1</text>
+<text x="752" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">A</text>
+<rect x="500" y="148" width="290" height="34" rx="0" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="508" y="170" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">2</text>
+<text x="562" y="170" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">rear left</text>
+<text x="650" y="170" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">CCW</text>
+<text x="696" y="170" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">main 2</text>
+<text x="752" y="170" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">C</text>
+<rect x="500" y="182" width="290" height="34" rx="0" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="508" y="204" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">3</text>
+<text x="562" y="204" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">front left</text>
+<text x="650" y="204" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">CW</text>
+<text x="696" y="204" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">main 3</text>
+<text x="752" y="204" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">D</text>
+<rect x="500" y="216" width="290" height="34" rx="0" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="508" y="238" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">4</text>
+<text x="562" y="238" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">rear right</text>
+<text x="650" y="238" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">CW</text>
+<text x="696" y="238" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">main 4</text>
+<text x="752" y="238" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">B</text>
+<text x="500" y="280" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">W9: ESC signal lead of motor N</text>
+<text x="500" y="298" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">goes to Pixhawk main output N.</text>
+<text x="500" y="334" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Blue dashed circle: CCW propeller.</text>
+<text x="500" y="352" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Green dashed circle: CW propeller.</text>
+<text x="500" y="388" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Wrong spin: swap any two of that</text>
+<text x="500" y="406" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">motor's three phase wires.</text>
+<text x="500" y="424" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Wrong order: move the W9 leads.</text>
+</svg>

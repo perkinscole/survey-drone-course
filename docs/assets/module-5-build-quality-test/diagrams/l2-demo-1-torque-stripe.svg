@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" font-family="Arial, Helvetica, sans-serif">
+<title>Torque stripe (witness mark): intact, broken and missing</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Reading a torque stripe</text>
+<circle cx="120" cy="130" r="48" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<polygon points="136,130 128,144 112,144 104,130 112,116 128,116" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<line x1="168" y1="130" x2="230" y2="130" stroke="#e0661f" stroke-width="7"/>
+<line x1="140" y1="130" x2="168" y2="130" stroke="#e0661f" stroke-width="7"/>
+<text x="135" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Intact</text>
+<text x="135" y="240" text-anchor="middle" font-size="14" fill="#222222">Line runs unbroken from</text>
+<text x="135" y="260" text-anchor="middle" font-size="14" fill="#222222">screw head onto the part.</text>
+<text x="135" y="280" text-anchor="middle" font-size="14" fill="#222222">Still where it was torqued.</text>
+<circle cx="390" cy="130" r="48" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<polygon points="402,120 405,135 393,146 378,140 375,125 387,114" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<line x1="438" y1="130" x2="500" y2="130" stroke="#e0661f" stroke-width="7"/>
+<line x1="405" y1="117" x2="427" y2="99" stroke="#e0661f" stroke-width="7"/>
+<text x="405" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Broken</text>
+<text x="405" y="240" text-anchor="middle" font-size="14" fill="#222222">The two halves no longer</text>
+<text x="405" y="260" text-anchor="middle" font-size="14" fill="#222222">line up. The screw turned.</text>
+<text x="405" y="280" text-anchor="middle" font-size="14" fill="#222222">Raise an NCR, re-torque.</text>
+<circle cx="650" cy="130" r="48" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<polygon points="666,130 658,144 642,144 634,130 642,116 658,116" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="665" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Missing</text>
+<text x="665" y="240" text-anchor="middle" font-size="14" fill="#222222">Not torqued, or torqued</text>
+<text x="665" y="260" text-anchor="middle" font-size="14" fill="#222222">and never marked. Treat</text>
+<text x="665" y="280" text-anchor="middle" font-size="14" fill="#222222">as not torqued.</text>
+<text x="20" y="315" text-anchor="start" font-size="14" fill="#222222">The stripe goes on only after the fastener is at final torque. It shows movement. It does not lock anything.</text>
+</svg>

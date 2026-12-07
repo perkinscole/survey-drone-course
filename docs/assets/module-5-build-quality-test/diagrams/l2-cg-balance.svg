@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif">
+<title>Finding the center of gravity by two balance lines and comparing it with the motor center</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Center of gravity against the center of the motors</text>
+<line x1="370" y1="130" x2="90" y2="410" stroke="#222222" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="90" y1="130" x2="370" y2="410" stroke="#222222" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="370" cy="130" r="26" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<circle cx="90" cy="410" r="26" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<circle cx="90" cy="130" r="26" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<circle cx="370" cy="410" r="26" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<circle cx="230" cy="270" r="6" fill="#222222" stroke="#222222" stroke-width="2"/>
+<rect x="195" y="195" width="70" height="170" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="188" y="215" text-anchor="end" font-size="14" fill="#222222">battery</text>
+<circle cx="230" cy="270" r="6" fill="#222222" stroke="#222222" stroke-width="2"/>
+<line x1="60" y1="292" x2="410" y2="292" stroke="#cc0000" stroke-width="3"/>
+<line x1="236" y1="90" x2="236" y2="470" stroke="#cc0000" stroke-width="3"/>
+<circle cx="236" cy="292" r="7" fill="#cc0000" stroke="#cc0000" stroke-width="2"/>
+<text x="415" y="297" text-anchor="start" font-size="14" fill="#cc0000">balance line 1</text>
+<text x="244" y="485" text-anchor="start" font-size="14" fill="#cc0000">balance line 2</text>
+<line x1="250" y1="358" x2="250" y2="320" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="250" y1="320" x2="250" y2="358" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<text x="185" y="330" text-anchor="end" font-size="14" fill="#222222">slide battery</text>
+<text x="185" y="348" text-anchor="end" font-size="14" fill="#222222">front or back</text>
+<line x1="230" y1="90" x2="230" y2="62" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<text x="238" y="72" text-anchor="start" font-size="14" font-weight="bold" fill="#222222">front</text>
+<text x="520" y="90" text-anchor="start" font-size="14" fill="#222222">1. Stretch two strings between</text>
+<text x="520" y="112" text-anchor="start" font-size="14" fill="#222222">   opposite motor shafts. Where they</text>
+<text x="520" y="134" text-anchor="start" font-size="14" fill="#222222">   cross is the motor center.</text>
+<text x="520" y="156" text-anchor="start" font-size="14" fill="#222222">2. Balance the aircraft on a dowel</text>
+<text x="520" y="178" text-anchor="start" font-size="14" fill="#222222">   lying left to right. Mark the line.</text>
+<text x="520" y="200" text-anchor="start" font-size="14" fill="#222222">3. Turn the dowel front to back.</text>
+<text x="520" y="222" text-anchor="start" font-size="14" fill="#222222">   Balance again. Mark the line.</text>
+<text x="520" y="244" text-anchor="start" font-size="14" fill="#222222">4. The red lines cross at the center</text>
+<text x="520" y="266" text-anchor="start" font-size="14" fill="#222222">   of gravity (CG).</text>
+<text x="520" y="288" text-anchor="start" font-size="14" fill="#222222">5. Measure the gap between the two</text>
+<text x="520" y="310" text-anchor="start" font-size="14" fill="#222222">   points, front to back and left to</text>
+<text x="520" y="332" text-anchor="start" font-size="14" fill="#222222">   right. Slide the battery to close</text>
+<text x="520" y="354" text-anchor="start" font-size="14" fill="#222222">   the front to back gap.</text>
+<text x="520" y="440" text-anchor="start" font-size="14" fill="#222222">Black dot: motor center. Red dot: CG.</text>
+<text x="520" y="400" text-anchor="start" font-size="14" font-weight="bold" fill="#222222">Shift of CG = battery shift x</text>
+<text x="520" y="420" text-anchor="start" font-size="14" font-weight="bold" fill="#222222">(battery mass / total mass)</text>
+</svg>

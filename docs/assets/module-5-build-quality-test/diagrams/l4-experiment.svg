@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif">
+<title>Shape of a one-variable experiment with two groups</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">One question, one variable, one measurement</text>
+<rect x="20" y="60" width="220" height="70" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="130" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Question</text>
+<text x="130" y="100" text-anchor="middle" font-size="14" fill="#222222">Does technique B beat A</text>
+<text x="130" y="118" text-anchor="middle" font-size="14" fill="#222222">on this measurement?</text>
+<rect x="290" y="50" width="220" height="45" rx="6" fill="#dce9fb" stroke="#222222" stroke-width="2"/>
+<text x="400" y="77" text-anchor="middle" font-size="14" fill="#222222">Group A: current technique</text>
+<rect x="290" y="105" width="220" height="45" rx="6" fill="#fde3d3" stroke="#222222" stroke-width="2"/>
+<text x="400" y="132" text-anchor="middle" font-size="14" fill="#222222">Group B: alternative</text>
+<line x1="240" y1="95" x2="288" y2="75" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="240" y1="95" x2="288" y2="125" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="560" y="60" width="220" height="70" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="670" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Same measurement</text>
+<text x="670" y="100" text-anchor="middle" font-size="14" fill="#222222">same fixture, same steps,</text>
+<text x="670" y="118" text-anchor="middle" font-size="14" fill="#222222">order mixed by a draw</text>
+<line x1="510" y1="72" x2="558" y2="90" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="510" y1="128" x2="558" y2="100" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="400" y="175" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Everything else held the same: wire, contact lot, operator, day, fixture</text>
+<line x1="80" y1="330" x2="560" y2="330" stroke="#222222" stroke-width="1.5"/>
+<text x="60" y="250" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">A</text>
+<text x="60" y="300" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">B</text>
+<circle cx="400" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="420" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="430" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="445" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="455" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="470" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="480" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="500" cy="245" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="144" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="224" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="264" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="294" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="324" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="354" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="384" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="434" y="289" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="450" y1="228" x2="450" y2="262" stroke="#222222" stroke-width="3"/>
+<line x1="309" y1="278" x2="309" y2="312" stroke="#222222" stroke-width="3"/>
+<text x="450" y="222" text-anchor="middle" font-size="14" fill="#222222">mean</text>
+<text x="309" y="272" text-anchor="middle" font-size="14" fill="#222222">mean</text>
+<line x1="400" y1="350" x2="500" y2="350" stroke="#222222" stroke-width="1.5"/>
+<text x="450" y="368" text-anchor="middle" font-size="14" fill="#222222">range of A</text>
+<line x1="150" y1="385" x2="440" y2="385" stroke="#222222" stroke-width="1.5"/>
+<text x="295" y="403" text-anchor="middle" font-size="14" fill="#222222">range of B</text>
+<rect x="590" y="215" width="195" height="190" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="688" y="261" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Read it like this</text>
+<text x="688" y="279" text-anchor="middle" font-size="14" fill="#222222">Means differ.</text>
+<text x="688" y="297" text-anchor="middle" font-size="14" fill="#222222">Ranges overlap a little.</text>
+<text x="688" y="315" text-anchor="middle" font-size="14" fill="#222222">B is less consistent.</text>
+<text x="688" y="333" text-anchor="middle" font-size="14" fill="#222222">With 8 per group, say</text>
+<text x="688" y="351" text-anchor="middle" font-size="14" fill="#222222">what you saw and</text>
+<text x="688" y="369" text-anchor="middle" font-size="14" fill="#222222">what you cannot claim.</text>
+<text x="20" y="430" text-anchor="start" font-size="14" font-style="italic" fill="#222222">Sketch only. The marks are not measurements.</text>
+</svg>

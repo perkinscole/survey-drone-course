@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif">
+<title>Thrust, weight and the energy budget of the survey quadcopter</title>
+<defs><marker id="a0b4f9e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b4f9e"/></marker><marker id="ab00020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b00020"/></marker></defs>
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Hover: thrust equals weight</text>
+<line x1="60" y1="170" x2="340" y2="170" stroke="#222222" stroke-width="6"/>
+<rect x="160" y="150" width="80" height="50" rx="4" fill="#e8e8e8" stroke="#222222" stroke-width="2"/>
+<text x="200" y="180" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">body</text>
+<rect x="46" y="150" width="28" height="20" rx="4" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<line x1="15" y1="146" x2="105" y2="146" stroke="#222222" stroke-width="3"/>
+<line x1="60" y1="140" x2="60" y2="70" stroke="#0b4f9e" stroke-width="4" marker-end="url(#a0b4f9e)"/>
+<rect x="326" y="150" width="28" height="20" rx="4" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<line x1="295" y1="146" x2="385" y2="146" stroke="#222222" stroke-width="3"/>
+<line x1="340" y1="140" x2="340" y2="70" stroke="#0b4f9e" stroke-width="4" marker-end="url(#a0b4f9e)"/>
+<text x="60" y="58" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">thrust</text>
+<text x="340" y="58" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">thrust</text>
+<line x1="200" y1="200" x2="200" y2="290" stroke="#b00020" stroke-width="4" marker-end="url(#ab00020)"/>
+<text x="200" y="312" font-size="14" text-anchor="middle" font-weight="normal" fill="#b00020">weight W (takeoff weight)</text>
+<text x="20" y="345" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Each of the 4 motors lifts W / 4 in hover.</text>
+<text x="20" y="363" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">MR-8: W is 2000 g or less, so 500 g or less per motor.</text>
+<line x1="400" y1="20" x2="400" y2="450" stroke="#bbbbbb" stroke-width="1"/>
+<text x="420" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Thrust to weight target: 2 to 1</text>
+<rect x="430" y="60" width="300" height="30" rx="4" fill="#f6c6cc" stroke="#222222" stroke-width="2"/>
+<text x="440" y="80" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">weight W</text>
+<rect x="430" y="100" width="300" height="30" rx="4" fill="#c6d8f2" stroke="#222222" stroke-width="2"/>
+<text x="440" y="120" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">hover thrust = W</text>
+<rect x="430" y="140" width="300" height="30" rx="4" fill="#c6d8f2" stroke="#222222" stroke-width="2"/>
+<rect x="730" y="140" width="50" height="30" rx="4" fill="#c6d8f2" stroke="#222222" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="440" y="160" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">full thrust = 2 x W or more</text>
+<text x="420" y="196" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">The spare half climbs, fights wind (MR-9)</text>
+<text x="420" y="214" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">and corrects tilt. Hover thrust is then</text>
+<text x="420" y="232" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">50% or less of full thrust.</text>
+<text x="420" y="290" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Battery energy and the 30% reserve (MR-7)</text>
+<rect x="430" y="310" width="238" height="40" rx="4" fill="#cfe8d2" stroke="#222222" stroke-width="2"/>
+<rect x="668" y="310" width="102" height="40" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="549" y="335" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">usable 70%: 51.8 Wh</text>
+<text x="719" y="335" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">reserve 30%</text>
+<text x="420" y="376" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">14.8 V x 5.0 Ah = 74 Wh in a full pack.</text>
+<text x="420" y="394" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">minutes = 60 x usable Wh / hover watts</text>
+</svg>

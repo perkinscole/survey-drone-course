@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Build task: photo footprints along the survey line and the trigger distance for 75 percent overlap</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Trigger distance: how far apart photo centers can be</text>
+  <path d="M40,100 L760,100" class="flow"/>
+  <text x="560" y="90" class="small">flight direction, 5 m/s, 60 m up</text>
+  <rect x="80" y="150" width="360" height="130" class="box"/>
+  <rect x="170" y="165" width="360" height="130" class="dash"/>
+  <rect x="260" y="180" width="360" height="130" class="dash"/>
+  <circle cx="260" cy="100" r="5" fill="#222"/><circle cx="350" cy="100" r="5" fill="#222"/><circle cx="440" cy="100" r="5" fill="#222"/>
+  <text x="235" y="125" class="small">photo 1</text><text x="325" y="125" class="small">photo 2</text><text x="415" y="125" class="small">photo 3</text>
+  <path d="M80,335 L440,335" class="line"/>
+  <path d="M80,328 L80,342 M440,328 L440,342" class="line"/>
+  <text x="140" y="355" class="small">footprint along the line (short side of the image)</text>
+  <path d="M80,375 L170,375" class="line"/>
+  <path d="M80,368 L80,382 M170,368 L170,382" class="line"/>
+  <text x="180" y="380" class="small">trigger distance = footprint x (1 - overlap). MR-5: overlap 0.75.</text>
+  <rect x="560" y="135" width="225" height="120" class="box" fill="#ffffff"/>
+  <text x="570" y="158" class="small">The trigger fires on the first</text>
+  <text x="570" y="176" class="small">position message at or past</text>
+  <text x="570" y="194" class="small">the distance, so real spacing</text>
+  <text x="570" y="212" class="small">is a little longer. Messages</text>
+  <text x="570" y="230" class="small">come 10 a second. How far</text>
+  <text x="570" y="248" class="small">does 5 m/s go in between?</text>
+</svg>

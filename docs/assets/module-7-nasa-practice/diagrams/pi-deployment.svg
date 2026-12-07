@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Build Session 4B: the F Prime deployment on the Raspberry Pi in the aircraft, props off, with the laptop ground system over Wi-Fi</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Session 4B. F Prime on the Pi, in the aircraft. PROPS OFF</text>
+<rect x="20" y="80" width="170" height="90" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="105.0" y="112" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Pixhawk 6C</text>
+<text x="105.0" y="130" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="105.0" y="148" text-anchor="middle" font-size="14" fill="#111">TELEM2</text>
+<rect x="280" y="60" width="330" height="260" rx="6" fill="#ffffff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="445.0" y="195" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="295" y="82" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Raspberry Pi 4</text>
+<rect x="300" y="100" width="290" height="60" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="445.0" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">PayloadDeployment (F Prime)</text>
+<text x="445.0" y="144" text-anchor="middle" font-size="14" fill="#111">reads /dev/serial0</text>
+<rect x="300" y="200" width="290" height="50" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="445.0" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">camera_helper.py (picamera2)</text>
+<rect x="300" y="265" width="290" height="40" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="445.0" y="290" text-anchor="middle" font-size="14" fill="#111">Photo log CSV and photos on the SD card</text>
+<line x1="190" y1="125" x2="298" y2="125" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="240" y="115" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">W3</text>
+<line x1="445" y1="160" x2="445" y2="198" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="445" y1="198" x2="445" y2="162" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="455" y="185" text-anchor="start" font-size="14" fill="#111">UDP 127.0.0.1</text>
+<rect x="660" y="200" width="120" height="50" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="720.0" y="221" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Camera</text>
+<text x="720.0" y="239" text-anchor="middle" font-size="14" fill="#111">Module 3</text>
+<line x1="590" y1="225" x2="658" y2="225" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="625" y="215" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">W4</text>
+<rect x="660" y="100" width="120" height="60" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="720.0" y="126" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Laptop</text>
+<text x="720.0" y="144" text-anchor="middle" font-size="14" fill="#111">fprime-gds</text>
+<polyline points="590,130 660,130" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="625" y="120" text-anchor="middle" font-size="14" fill="#111">Wi-Fi</text>
+<rect x="20" y="230" width="170" height="60" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="105.0" y="265" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Battery, fuse, BEC</text>
+<line x1="190" y1="260" x2="278" y2="260" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="235" y="250" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">W2</text>
+<text x="20" y="350" text-anchor="start" font-size="14" fill="#111">No wire changes in this session. W2, W3 and W4 are used as built and as drawn in Module 1.</text>
+<text x="20" y="374" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Only one program can read /dev/serial0 at a time: stop the Python logger service before starting F Prime.</text>
+<text x="20" y="398" text-anchor="start" font-size="14" fill="#111">The deployment connects out to fprime-gds on the laptop, TCP port 50000 (the TcpClient choice).</text>
+</svg>

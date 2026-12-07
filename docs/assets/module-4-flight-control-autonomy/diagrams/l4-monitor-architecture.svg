@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Command path from photo to autopilot through the detector, state machine and safety monitor, with pilot override</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="465" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">Who is allowed to command what</text>
+  <rect x="20" y="80" width="130" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="85.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">Photo</text>
+  <text x="85.0" y="129.0" text-anchor="middle" font-size="14">from the logger</text>
+  <rect x="180" y="80" width="130" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="245.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">Detector</text>
+  <text x="245.0" y="129.0" text-anchor="middle" font-size="14">brown, right size?</text>
+  <rect x="340" y="80" width="140" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="410.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">State machine</text>
+  <text x="410.0" y="129.0" text-anchor="middle" font-size="14">pause, burst, resume</text>
+  <rect x="510" y="80" width="130" height="70" rx="6" fill="#dddddd" stroke="#111" stroke-width="2"/>
+  <text x="575.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">Safety monitor</text>
+  <text x="575.0" y="129.0" text-anchor="middle" font-size="14">allow list + limits</text>
+  <rect x="670" y="80" width="110" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="725.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">Autopilot</text>
+  <text x="725.0" y="129.0" text-anchor="middle" font-size="14">over W3</text>
+  <line x1="150" y1="115" x2="178" y2="115" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="310" y1="115" x2="338" y2="115" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="115" x2="508" y2="115" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="640" y1="115" x2="668" y2="115" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="575" y="175" text-anchor="middle" font-size="14" fill="#111">passes only:</text>
+  <text x="575" y="195" text-anchor="middle" font-size="14" fill="#111">BRAKE from AUTO</text>
+  <text x="575" y="215" text-anchor="middle" font-size="14" fill="#111">AUTO from its own BRAKE</text>
+  <rect x="600" y="270" width="180" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="690.0" y="297.0" text-anchor="middle" font-size="14" font-weight="bold">Pilot</text>
+  <text x="690.0" y="315.0" text-anchor="middle" font-size="14">mode switch (W8)</text>
+  <text x="690.0" y="333.0" text-anchor="middle" font-size="14">enable switch, channel 8</text>
+  <line x1="725" y1="270" x2="725" y2="152" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="735" y="215" text-anchor="start" font-size="14" font-weight="bold" fill="#111">always</text>
+  <text x="735" y="233" text-anchor="start" font-size="14" fill="#111">wins</text>
+  <line x1="600" y1="330" x2="420" y2="152" stroke="#111" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+  <text x="330" y="260" text-anchor="middle">enable switch read by the Pi</text>
+  <rect x="20" y="270" width="260" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="150.0" y="297.0" text-anchor="middle" font-size="14" font-weight="bold">Autopilot failsafes</text>
+  <text x="150.0" y="315.0" text-anchor="middle" font-size="14">radio, battery, fence, ground station</text>
+  <text x="150.0" y="333.0" text-anchor="middle" font-size="14">act whatever the Pi is doing</text>
+  <text x="20" y="400" text-anchor="start" font-size="14" fill="#111">The complex part (detector and state machine) can be wrong. The monitor is 60 lines and checks only</text>
+  <text x="20" y="422" text-anchor="start" font-size="14" fill="#111">the command itself: is it on the list, is the aircraft armed, in the right mode, high enough, and</text>
+  <text x="20" y="444" text-anchor="start" font-size="14" fill="#111">has the per-flight command limit been reached. Anything else is dropped and logged.</text>
+</svg>

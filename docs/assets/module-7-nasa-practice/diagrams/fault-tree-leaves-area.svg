@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Fault tree for the top event: aircraft leaves the survey area</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Fault tree. Top event: the aircraft leaves the survey area</text>
+<rect x="250" y="45" width="300" height="50" rx="6" fill="#fde4e1" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="66" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">TOP EVENT</text>
+<text x="400.0" y="84" text-anchor="middle" font-size="14" fill="#111">Aircraft leaves the survey area</text>
+<rect x="365" y="115" width="70" height="34" rx="17" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="137" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">AND</text>
+<polyline points="400,95 400,115" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="60" y="185" width="300" height="50" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="210.0" y="215" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">A. Aircraft heads out of the area</text>
+<rect x="440" y="185" width="300" height="50" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="590.0" y="215" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">B. Geofence does not bring it back</text>
+<polyline points="400,149 400,168 210,168 210,185" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="400,168 590,168 590,185" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="175" y="255" width="70" height="34" rx="17" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="210.0" y="277" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">OR</text>
+<polyline points="210,235 210,255" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="555" y="255" width="70" height="34" rx="17" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="590.0" y="277" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">OR</text>
+<polyline points="590,235 590,255" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="5" y="335" width="395" height="140" rx="6" fill="#ffffff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="15" y="345" width="375" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="202.5" y="363" text-anchor="middle" font-size="14" fill="#111">A1. Wrong mission or home uploaded</text>
+<rect x="15" y="377" width="375" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="202.5" y="395" text-anchor="middle" font-size="14" fill="#111">A2. Position wrong: GPS lost or compass error</text>
+<rect x="15" y="409" width="375" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="202.5" y="427" text-anchor="middle" font-size="14" fill="#111">A3. Cannot hold position: wind, motor, prop</text>
+<rect x="15" y="441" width="375" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="202.5" y="459" text-anchor="middle" font-size="14" fill="#111">A4. Pilot flies it out by hand</text>
+<polyline points="210,289 210,335" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="410" y="335" width="385" height="108" rx="6" fill="#ffffff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="420" y="345" width="365" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="602.5" y="363" text-anchor="middle" font-size="14" fill="#111">B1. Fence not enabled, or action set to report only</text>
+<rect x="420" y="377" width="365" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="602.5" y="395" text-anchor="middle" font-size="14" fill="#111">B2. Fence drawn in the wrong place or too large</text>
+<rect x="420" y="409" width="365" height="26" rx="3" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="602.5" y="427" text-anchor="middle" font-size="14" fill="#111">B3. No position, so the fence cannot act</text>
+<polyline points="590,289 590,335" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="390,390 405,390 405,422 420,422" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="505" text-anchor="start" font-size="14" fill="#111">Read it top down: the top event needs A AND B. A happens if any one of A1 to A4 happens (OR).</text>
+<text x="20" y="527" text-anchor="start" font-size="14" fill="#111">The dashed link is the finding: GPS loss (A2) also causes B3. One cause defeats both branches,</text>
+<text x="20" y="547" text-anchor="start" font-size="14" fill="#111">so the fence is not an independent barrier against it. Something else must be: the pilot, in a</text>
+<text x="20" y="567" text-anchor="start" font-size="14" fill="#111">manual mode, with the aircraft in sight (MR-9).</text>
+<text x="20" y="600" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Your tree: replace the leaves with the causes in your own FMEA, by row ID.</text>
+</svg>

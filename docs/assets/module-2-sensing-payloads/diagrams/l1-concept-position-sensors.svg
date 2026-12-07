@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Four sensors feed one position estimate</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Four sensors, one position estimate</text>
+  <rect x="20" y="55" width="250" height="70" class="box"/>
+  <text x="32" y="80">Accelerometer and gyroscope</text>
+  <text x="32" y="102" class="small">fast (hundreds of times a second)</text>
+  <text x="32" y="119" class="small">drifts within seconds if used alone</text>
+  <rect x="20" y="140" width="250" height="70" class="box"/>
+  <text x="32" y="165">Barometer (air pressure)</text>
+  <text x="32" y="187" class="small">height, smooth</text>
+  <text x="32" y="204" class="small">drifts with weather over minutes</text>
+  <rect x="20" y="225" width="250" height="70" class="box"/>
+  <text x="32" y="250">GPS receiver (on the mast)</text>
+  <text x="32" y="272" class="small">position on Earth, a few times a second</text>
+  <text x="32" y="289" class="small">wanders by a few meters, does not drift</text>
+  <rect x="20" y="310" width="250" height="70" class="box"/>
+  <text x="32" y="335">Compass (in the GPS puck)</text>
+  <text x="32" y="357" class="small">which way is north</text>
+  <text x="32" y="374" class="small">upset by nearby current and steel</text>
+  <path d="M270,90 L360,200" class="flow"/>
+  <path d="M270,175 L360,210" class="flow"/>
+  <path d="M270,260 L360,225" class="flow"/>
+  <path d="M270,345 L360,235" class="flow"/>
+  <rect x="365" y="160" width="170" height="115" class="tint"/>
+  <text x="380" y="190" class="h">Estimator</text>
+  <text x="380" y="214" class="small">(ArduPilot EKF3)</text>
+  <text x="380" y="238" class="small">weighs each sensor by</text>
+  <text x="380" y="256" class="small">how far it can be trusted</text>
+  <path d="M535,217 L605,217" class="flow"/>
+  <rect x="610" y="150" width="170" height="135" class="box"/>
+  <text x="622" y="176">Position estimate</text>
+  <text x="622" y="200" class="small">latitude, longitude</text>
+  <text x="622" y="218" class="small">height above takeoff</text>
+  <text x="622" y="236" class="small">speed, heading</text>
+  <text x="622" y="262" class="small">sent as MAVLink</text>
+  <text x="622" y="279" class="small">GLOBAL_POSITION_INT</text>
+  <text x="20" y="412" class="small">The payload logger stamps each photo with the estimate on the right. MR-6 allows it 5 m of error.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="500" viewBox="0 0 800 500">
+<title>Field site layout: takeoff point, crew positions, bystander line, reed stands in the survey box and the nest check</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
+<rect width="800" height="500" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Site layout: who stands where</text>
+<rect x="400" y="60" width="370" height="250" fill="#eef4f8" stroke="#111" stroke-width="2"/>
+<text x="410" y="82">Survey box over the marsh</text>
+<ellipse cx="540" cy="190" rx="46" ry="22" fill="#d2b48c" stroke="#5b3a1a" stroke-width="2"/><text x="596" y="195">reed stand</text>
+<ellipse cx="660" cy="260" rx="26" ry="13" fill="#d2b48c" stroke="#5b3a1a" stroke-width="2"/>
+<text x="400" y="335" fill="#a00">No flight with an active nest of a large bird</text>
+<text x="400" y="355" fill="#a00">within 200 m of the flight lines (MR-10)</text>
+<text x="258" y="415" font-size="14">pad on dry ground, not in the marsh</text>
+<rect x="180" y="360" width="20" height="20" fill="#111"/><text x="120" y="352">Takeoff pad</text>
+<circle cx="190" cy="370" r="60" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="258" y="375" font-size="14">10 m: nobody inside</text><text x="258" y="393" font-size="14">with props on</text>
+<circle cx="150" cy="445" r="9" fill="#1f4e79"/><text x="166" y="450">Pilot, facing the box, transmitter in hand</text>
+<circle cx="110" cy="475" r="9" fill="#2e7d32"/><text x="126" y="480">Laptop and anyone else: behind the pilot</text>
+<circle cx="350" cy="250" r="9" fill="#b85c00"/><text x="210" y="232" fill="#7a3d00">Observer: clear view of the</text><text x="210" y="250" fill="#7a3d00">aircraft and the marsh</text>
+<path d="M342,256 L165,438" stroke="#b85c00" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+<text x="218" y="330" font-size="14" fill="#7a3d00">in voice or radio contact</text>
+<path d="M40,90 H130" stroke="#111" stroke-width="2.5" marker-end="url(#a)"/><text x="40" y="80">wind</text>
+<text x="40" y="115" font-size="14">Take off and land</text><text x="40" y="133" font-size="14">pointing into it</text>
+<rect x="36" y="160" width="26" height="18" fill="#fff" stroke="#111" stroke-width="2"/><text x="70" y="175" font-size="14">Battery box: in shade or</text><text x="70" y="193" font-size="14">in an insulated cooler,</text><text x="70" y="211" font-size="14">15 m from the pad</text>
+</svg>

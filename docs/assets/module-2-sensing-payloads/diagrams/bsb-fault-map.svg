@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Build Session B: where each payload fault lives and which measurement exposes it</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Fault map: where each fault lives, what exposes it</text>
+  <rect x="20" y="170" width="130" height="80" class="tint"/><text x="32" y="205" class="small">Pixhawk 6C</text><text x="32" y="223" class="small">TELEM2</text>
+  <rect x="330" y="150" width="150" height="120" class="tint"/><text x="345" y="200" class="h">Pi 4</text><text x="345" y="224" class="small">logger service</text><text x="345" y="242" class="small">SD card</text>
+  <rect x="650" y="170" width="130" height="80" class="tint"/><text x="662" y="205" class="small">Camera</text><text x="662" y="223" class="small">Module 3</text>
+  <rect x="330" y="350" width="150" height="60" class="tint"/><text x="345" y="385" class="small">5 V BEC, W2</text>
+  <path d="M150,210 L330,210" class="line"/><text x="215" y="202" class="small">W3</text>
+  <path d="M480,210 L650,210" class="line"/><text x="545" y="202" class="small">W4</text>
+  <path d="M405,350 L405,270" class="line"/>
+  <rect x="20" y="55" width="270" height="84" class="box"/>
+  <text x="30" y="78" class="small">W3 contact backed out, TX and RX</text>
+  <text x="30" y="96" class="small">swapped, wrong baud, wrong device:</text>
+  <text x="30" y="114" class="small">continuity (power off), link_check.py,</text>
+  <text x="30" y="132" class="small">journalctl "no heartbeat"</text>
+  <path d="M200,139 L240,205" class="dash"/>
+  <rect x="510" y="55" width="270" height="84" class="box"/>
+  <text x="520" y="78" class="small">Ribbon not seated:</text>
+  <text x="520" y="96" class="small">rpicam-hello --list-cameras,</text>
+  <text x="520" y="114" class="small">journalctl "cannot start the camera",</text>
+  <text x="520" y="132" class="small">your eyes on both flaps</text>
+  <path d="M600,139 L565,205" class="dash"/>
+  <rect x="20" y="300" width="270" height="110" class="box"/>
+  <text x="30" y="323" class="small">Weak supply:</text>
+  <text x="30" y="341" class="small">meter on Pi pin 2 to pin 9,</text>
+  <text x="30" y="359" class="small">vcgencmd get_throttled,</text>
+  <text x="30" y="377" class="small">dmesg undervoltage lines,</text>
+  <text x="30" y="395" class="small">reading sags when the camera fires</text>
+  <path d="M290,370 L330,378" class="dash"/>
+  <rect x="510" y="300" width="270" height="110" class="box"/>
+  <text x="520" y="323" class="small">Card full, clock, trigger distance,</text>
+  <text x="520" y="341" class="small">exposure (software faults):</text>
+  <text x="520" y="359" class="small">df -h, journalctl, the CSV columns</text>
+  <text x="520" y="377" class="small">time_source and exposure_us,</text>
+  <text x="520" y="395" class="small">check_log.py</text>
+  <path d="M510,330 L480,260" class="dash"/>
+</svg>

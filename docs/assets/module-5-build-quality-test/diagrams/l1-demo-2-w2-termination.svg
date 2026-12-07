@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif">
+<title>W2 payload power wire: where the re-terminated crimp sits and what to inspect</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">W2 payload power, and the crimp this work instruction remakes</text>
+<rect x="15" y="70" width="150" height="110" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="90" y="112" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Power distribution</text>
+<text x="90" y="130" text-anchor="middle" font-size="14" fill="#222222">board (PDB)</text>
+<text x="90" y="148" text-anchor="middle" font-size="14" fill="#222222">output</text>
+<rect x="250" y="72" width="110" height="46" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="305" y="91" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Inline fuse</text>
+<text x="305" y="109" text-anchor="middle" font-size="14" fill="#222222">3 A</text>
+<rect x="455" y="70" width="140" height="110" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="525" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">5 V BEC</text>
+<text x="525" y="139" text-anchor="middle" font-size="14" fill="#222222">(regulator)</text>
+<rect x="690" y="70" width="95" height="110" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="738" y="121" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Raspberry</text>
+<text x="738" y="139" text-anchor="middle" font-size="14" fill="#222222">Pi 4</text>
+<line x1="165" y1="95" x2="250" y2="95" stroke="#cc0000" stroke-width="4"/>
+<line x1="360" y1="95" x2="455" y2="95" stroke="#cc0000" stroke-width="4"/>
+<line x1="165" y1="160" x2="455" y2="160" stroke="#222222" stroke-width="4"/>
+<line x1="595" y1="95" x2="690" y2="95" stroke="#cc0000" stroke-width="4"/>
+<line x1="595" y1="160" x2="690" y2="160" stroke="#222222" stroke-width="4"/>
+<text x="170" y="86" text-anchor="start" font-size="14" fill="#222222">PDB +</text>
+<text x="170" y="154" text-anchor="start" font-size="14" fill="#222222">PDB GND</text>
+<text x="450" y="86" text-anchor="end" font-size="14" fill="#222222">IN+</text>
+<text x="450" y="151" text-anchor="end" font-size="14" fill="#222222">IN-</text>
+<text x="600" y="86" text-anchor="start" font-size="14" fill="#222222">OUT 5V</text>
+<text x="600" y="151" text-anchor="start" font-size="14" fill="#222222">OUT GND</text>
+<text x="170" y="131" text-anchor="start" font-size="14" fill="#222222">W2 red: battery positive, up to 16.8 V</text>
+<text x="170" y="182" text-anchor="start" font-size="14" fill="#222222">W2 black: ground</text>
+<text x="642" y="125" text-anchor="middle" font-size="14" fill="#222222">W2 5 V</text>
+<text x="690" y="205" text-anchor="middle" font-size="14" fill="#222222">to Pi power input</text>
+<circle cx="395" cy="95" r="16" fill="none" stroke="#cc0000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="310" y="205" text-anchor="middle" font-size="14" fill="#cc0000">Dashed circle: the crimp being remade</text>
+<text x="20" y="240" text-anchor="start" font-size="14" font-style="italic" fill="#222222">Wire gauge, connector type and the Pi power pins are the ones on your Module 1 wire list.</text>
+<text x="20" y="260" text-anchor="start" font-size="14" font-style="italic" fill="#222222">Copy them into the work instruction. Do not take them from this picture.</text>
+<text x="20" y="300" text-anchor="start" font-size="16" font-weight="bold" fill="#222222">The crimp, cut open view</text>
+<rect x="60" y="340" width="250" height="36" fill="#cc0000" stroke="#222222" stroke-width="2"/>
+<rect x="310" y="348" width="150" height="20" fill="#d9a441" stroke="#222222" stroke-width="2"/>
+<path d="M250,330 L330,330 L330,386 L250,386 z" fill="none" stroke="#222222" stroke-width="3"/>
+<path d="M350,338 L440,338 L440,378 L350,378 z" fill="none" stroke="#222222" stroke-width="3"/>
+<path d="M440,345 L560,345 L560,371 L440,371 z" fill="#cccccc" stroke="#222222" stroke-width="2"/>
+<text x="150" y="363" text-anchor="middle" font-size="14" fill="#ffffff">insulation</text>
+<line x1="280" y1="420" x2="280" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="210" y="438" text-anchor="middle" font-size="14" fill="#222222">Insulation grip holds</text>
+<text x="210" y="456" text-anchor="middle" font-size="14" fill="#222222">the insulation, not bare wire</text>
+<line x1="395" y1="300" x2="395" y2="334" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="400" y="300" text-anchor="start" font-size="14" fill="#222222">Conductor crimp: all strands inside</text>
+<line x1="452" y1="420" x2="452" y2="372" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="560" y="438" text-anchor="middle" font-size="14" fill="#222222">Strand ends just visible</text>
+<text x="560" y="456" text-anchor="middle" font-size="14" fill="#222222">past the conductor crimp</text>
+<line x1="338" y1="490" x2="338" y2="372" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="338" y="508" text-anchor="middle" font-size="14" fill="#222222">Gap: insulation end visible between the two crimps</text>
+</svg>

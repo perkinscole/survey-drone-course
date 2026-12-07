@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 2: measuring resistance (battery unplugged)</title>
+  <desc>Left: the meter on ohms across the 10 ohm load resistor. Right: the meter between the ground pin of an ESC signal lead and the ESC black power lead, reading under 1 ohm.</desc>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 2: measuring resistance (battery unplugged)</text>
+  <text x="200" y="70" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">A. A known resistor</text>
+  <rect x="120" y="110" width="160" height="50" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="200.0" y="139.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">R-LOAD 10 ohm 10 W</text>
+  <circle cx="200" cy="250" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="200" y="255" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ohm</text>
+  <polyline points="184,232 100,200 100,135 120,135" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="216,232 300,200 300,135 280,135" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="200" y="310" font-size="14" text-anchor="middle" fill="#1a1a1a">Expect 9.5 to 10.5 ohm</text>
+  <text x="200" y="330" font-size="14" text-anchor="middle" fill="#1a1a1a">after subtracting the lead reading</text>
+  <line x1="400" y1="60" x2="400" y2="340" stroke="#777777" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="600" y="70" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">B. ESC signal lead ground</text>
+  <rect x="520" y="100" width="160" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="600.0" y="130.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 1</text>
+  <text x="600.0" y="149.4" font-size="14" text-anchor="middle" fill="#1a1a1a">(unplugged from PDB)</text>
+  <line x1="520" y1="120" x2="440" y2="120" stroke="#c62828" stroke-width="4"/>
+  <line x1="520" y1="150" x2="440" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="420" y="96" font-size="14" text-anchor="start" fill="#1a1a1a">XT30 power leads</text>
+  <line x1="680" y1="125" x2="760" y2="125" stroke="#cccccc" stroke-width="4"/>
+  <line x1="680" y1="145" x2="760" y2="145" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="770" y="96" font-size="14" text-anchor="end" fill="#1a1a1a">signal lead</text>
+  <text x="770" y="192" font-size="14" text-anchor="end" fill="#1a1a1a">white = signal, black = ground</text>
+  <circle cx="600" cy="250" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="600" y="255" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ohm</text>
+  <polyline points="584,232 450,205 450,152" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="616,232 750,205 750,147" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="600" y="310" font-size="14" text-anchor="middle" fill="#1a1a1a">Black power lead to signal-lead ground pin:</text>
+  <text x="600" y="330" font-size="14" text-anchor="middle" fill="#1a1a1a">expect under 1 ohm (same ground)</text>
+  <rect x="20" y="350" width="760" height="40" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="375" font-size="14" text-anchor="start" fill="#1a1a1a">First touch the probes together. Write that reading (often 0.1 to 0.5 ohm) and subtract it from every low reading.</text>
+</svg>

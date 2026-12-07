@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="535" viewBox="0 0 800 535" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Battery voltage ladder for a 4S pack with low and critical failsafe levels</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="535" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">4S pack voltage and what happens at each level</text>
+  <rect x="80" y="70.0" width="70" height="240.0" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <rect x="80" y="310.0" width="70" height="40.00000000000006" fill="#cccccc" stroke="#111" stroke-width="2"/>
+  <rect x="80" y="350.00000000000006" width="70" height="80.00000000000006" fill="#777777" stroke="#111" stroke-width="2"/>
+  <line x1="70" y1="70.0" x2="170" y2="70.0" stroke="#111" stroke-width="2"/>
+  <text x="185" y="75.0" text-anchor="start" font-size="14" fill="#111">16.8 V  full (4.20 V per cell)</text>
+  <line x1="70" y1="230.00000000000014" x2="170" y2="230.00000000000014" stroke="#111" stroke-width="2"/>
+  <text x="185" y="235.00000000000014" text-anchor="start" font-size="14" fill="#111">15.2 V  storage (3.80 V per cell)</text>
+  <line x1="70" y1="310.0" x2="170" y2="310.0" stroke="#111" stroke-width="2"/>
+  <text x="185" y="315.0" text-anchor="start" font-size="14" font-weight="bold" fill="#111">14.4 V  LOW: return to launch (3.60 V per cell under load)</text>
+  <line x1="70" y1="350.00000000000006" x2="170" y2="350.00000000000006" stroke="#111" stroke-width="2"/>
+  <text x="185" y="355.00000000000006" text-anchor="start" font-size="14" font-weight="bold" fill="#111">14.0 V  CRITICAL: land now (3.50 V per cell, AIRCRAFT.md)</text>
+  <line x1="70" y1="430.0000000000001" x2="170" y2="430.0000000000001" stroke="#111" stroke-width="2"/>
+  <text x="185" y="435.0000000000001" text-anchor="start" font-size="14" fill="#111">13.2 V  never below (3.30 V per cell)</text>
+  <text x="115" y="190.0000000000001" text-anchor="middle" font-size="14" fill="#111">fly</text>
+  <text x="115" y="335.0000000000001" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">RTL</text>
+  <text x="115" y="390.0000000000001" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">LAND</text>
+  <text x="20" y="470" text-anchor="start" font-size="14" fill="#111">Voltage sags under load and recovers at rest, so the autopilot waits for the voltage to stay low</text>
+  <text x="20" y="492" text-anchor="start" font-size="14" fill="#111">for a set time before it acts. A second trigger counts charge used: 1,500 mAh left is 30% of 5,000 mAh (MR-7).</text>
+  <text x="20" y="514" text-anchor="start" font-size="14" fill="#111">14.4 V is this module's starting value. Module 3 thrust stand data and Module 5 flights refine it.</text>
+</svg>

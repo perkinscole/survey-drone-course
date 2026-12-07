@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="550" viewBox="0 0 800 550" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Checking the PM02 battery monitor voltage against a multimeter and correcting the multiplier</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="550" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">Battery monitor check: the autopilot's voltage against the multimeter</text>
+  <rect x="30" y="80" width="130" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="95.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">4S battery</text>
+  <text x="95.0" y="129.0" text-anchor="middle" font-size="14">XT60</text>
+  <rect x="230" y="80" width="150" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="305.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">PM02</text>
+  <text x="305.0" y="129.0" text-anchor="middle" font-size="14">power module, W1</text>
+  <rect x="450" y="80" width="150" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="525.0" y="111.0" text-anchor="middle" font-size="14" font-weight="bold">Power board</text>
+  <text x="525.0" y="129.0" text-anchor="middle" font-size="14">to ESCs</text>
+  <line x1="160" y1="115" x2="230" y2="115" stroke="#111" stroke-width="5"/>
+  <line x1="380" y1="115" x2="450" y2="115" stroke="#111" stroke-width="5"/>
+  <rect x="230" y="220" width="150" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="305.0" y="251.0" text-anchor="middle" font-size="14" font-weight="bold">Pixhawk 6C</text>
+  <text x="305.0" y="269.0" text-anchor="middle" font-size="14">POWER1 port</text>
+  <line x1="305" y1="150" x2="305" y2="218" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="400" y="180" text-anchor="start">6 pin cable: 5 V, voltage</text>
+  <text x="400" y="198" text-anchor="start" font-size="14" fill="#111">and current signals</text>
+  <rect x="230" y="350" width="150" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="305.0" y="381.0" text-anchor="middle" font-size="14" font-weight="bold">Ground station</text>
+  <text x="305.0" y="399.0" text-anchor="middle" font-size="14">reads 15.92 V</text>
+  <line x1="305" y1="290" x2="305" y2="348" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="315" y="325" text-anchor="start">telemetry</text>
+  <rect x="20" y="230" width="180" height="90" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="110.0" y="253.0" text-anchor="middle" font-size="14" font-weight="bold">Multimeter, DC volts</text>
+  <text x="110.0" y="271.0" text-anchor="middle" font-size="14">probes on the two end</text>
+  <text x="110.0" y="289.0" text-anchor="middle" font-size="14">pins of the balance lead</text>
+  <text x="110.0" y="307.0" text-anchor="middle" font-size="14">reads 16.04 V</text>
+  <line x1="95" y1="150" x2="95" y2="230" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="105" y="185" text-anchor="start" font-size="14" fill="#111">balance lead:</text>
+  <text x="105" y="203" text-anchor="start" font-size="14" fill="#111">total pack voltage</text>
+  <text x="420" y="470" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">new multiplier = old multiplier x multimeter volts / autopilot volts</text>
+  <text x="420" y="495" text-anchor="middle" font-size="14" fill="#111">Example: 18.182 x 16.04 / 15.92 = 18.319</text>
+  <text x="20" y="530" text-anchor="start" font-size="14" fill="#111">Done when the two readings agree within 0.1 V. Props off. Do not short the balance pins with the probes.</text>
+</svg>

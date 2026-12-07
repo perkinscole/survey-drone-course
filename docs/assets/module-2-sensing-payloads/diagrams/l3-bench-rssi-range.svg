@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>Bench stage 2: measure SiK radio signal strength against distance and antenna orientation</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Stage 2: walk the laptop radio away, write RSSI at each mark</text>
+  <rect x="40" y="110" width="120" height="70" class="tint"/>
+  <text x="52" y="140" class="small">aircraft on a</text>
+  <text x="52" y="158" class="small">box, props off</text>
+  <path d="M160,100 L160,60" class="line" stroke-width="4"/>
+  <text x="170" y="75" class="small">aircraft SiK antenna, upright</text>
+  <path d="M40,220 L760,220" class="line" stroke-width="3"/>
+  <g class="line">
+    <path d="M160,212 L160,228"/><path d="M200,212 L200,228"/><path d="M240,212 L240,228"/><path d="M320,212 L320,228"/><path d="M480,212 L480,228"/><path d="M740,212 L740,228"/>
+  </g>
+  <g class="small">
+    <text x="150" y="246">0</text><text x="186" y="246">1 m</text><text x="228" y="246">2 m</text><text x="308" y="246">4 m</text><text x="468" y="246">8 m</text><text x="700" y="246">16 m, 32 m ...</text>
+  </g>
+  <rect x="560" y="120" width="130" height="60" class="box"/>
+  <text x="572" y="146" class="small">laptop with</text>
+  <text x="572" y="164" class="small">ground SiK radio</text>
+  <path d="M700,110 L700,70" class="line" stroke-width="4"/>
+  <path d="M170,85 L690,85" class="dash"/>
+  <rect x="40" y="275" width="720" height="125" class="box"/>
+  <text x="54" y="300">At the 8 m mark, three antenna positions for the laptop radio:</text>
+  <path d="M110,330 L110,380" class="line" stroke-width="4"/>
+  <text x="125" y="350" class="small">A. upright, the same</text>
+  <text x="125" y="368" class="small">way as the aircraft's</text>
+  <path d="M320,355 L370,355" class="line" stroke-width="4"/>
+  <text x="385" y="350" class="small">B. lying flat,</text>
+  <text x="385" y="368" class="small">side on to the aircraft</text>
+  <circle cx="570" cy="355" r="5" fill="#222"/>
+  <text x="590" y="350" class="small">C. tip pointing</text>
+  <text x="590" y="368" class="small">straight at the aircraft</text>
+</svg>

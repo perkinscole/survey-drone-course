@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Build task: measuring current (meter in the loop)</title>
+  <desc>The Pixhawk 5 V pin on TELEM2, reached through breakout T1, feeds the 10 ohm resistor through the meter set to amps. The meter is in series.</desc>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Build task: measuring current (meter in the loop)</text>
+  <rect x="20" y="100" width="150" height="120" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="95.0" y="145.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pixhawk 6C</text>
+  <text x="95.0" y="164.9" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM2</text>
+  <text x="95.0" y="183.9" font-size="14" text-anchor="middle" fill="#1a1a1a">(powered by PM02)</text>
+  <rect x="210" y="100" width="110" height="120" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="265.0" y="155.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Breakout</text>
+  <text x="265.0" y="174.4" font-size="14" text-anchor="middle" fill="#1a1a1a">T1</text>
+  <line x1="170" y1="130" x2="210" y2="130" stroke="#c62828" stroke-width="3"/>
+  <line x1="170" y1="190" x2="210" y2="190" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="325" y="116" font-size="14" text-anchor="start" fill="#c62828">lead 1: VCC 5 V</text>
+  <text x="325" y="212" font-size="14" text-anchor="start" fill="#1a1a1a">lead 6: GND</text>
+  <line x1="320" y1="130" x2="440" y2="130" stroke="#c62828" stroke-width="3"/>
+  <circle cx="470" cy="130" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="470" y="137" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">A</text>
+  <text x="470" y="92" font-size="14" text-anchor="middle" fill="#1a1a1a">DC amps, 10 A jack</text>
+  <line x1="500" y1="130" x2="600" y2="130" stroke="#c62828" stroke-width="3"/>
+  <rect x="600" y="100" width="150" height="120" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="675.0" y="145.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">R-LOAD</text>
+  <text x="675.0" y="164.9" font-size="14" text-anchor="middle" fill="#1a1a1a">10 ohm 10 W</text>
+  <text x="675.0" y="183.9" font-size="14" text-anchor="middle" fill="#1a1a1a">gets warm</text>
+  <polyline points="600,190 320,190" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="350" y1="150" x2="420" y2="150" stroke="#1565c0" stroke-width="3"/>
+  <polygon points="420,150 410.8,153.9 410.8,146.1" fill="#1565c0" stroke="#1565c0" stroke-width="1"/>
+  <text x="385" y="172" font-size="16" text-anchor="middle" fill="#1565c0" font-weight="bold">I</text>
+  <circle cx="675" cy="290" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="675" y="297" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <text x="675" y="334" font-size="14" text-anchor="middle" fill="#1a1a1a">then: volts across R-LOAD</text>
+  <polyline points="660,270 640,240 640,220" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="690,270 710,240 710,220" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="20" y="250" width="560" height="150" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="274" font-size="14" text-anchor="start" fill="#1a1a1a">1. Power off. Move the red meter lead to the 10 A jack. Dial on DC amps.</text>
+  <text x="35" y="295" font-size="14" text-anchor="start" fill="#1a1a1a">2. Break the red path and put the meter in the gap, as drawn.</text>
+  <text x="35" y="316" font-size="14" text-anchor="start" fill="#1a1a1a">3. Power on through the smoke stopper. Read amps. Expect about 0.5 A.</text>
+  <text x="35" y="337" font-size="14" text-anchor="start" fill="#1a1a1a">4. Power off. Move the red lead BACK to the V jack before anything else.</text>
+  <text x="35" y="358" font-size="14" text-anchor="start" fill="#1a1a1a">5. Close the gap. Power on. Read volts across R-LOAD. Expect about 5 V.</text>
+  <text x="35" y="379" font-size="14" text-anchor="start" fill="#1a1a1a">A meter left on amps is a short circuit when you next measure volts.</text>
+</svg>

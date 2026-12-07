@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 1: from the pinout page to the real connector</title>
+  <desc>A 6 pin JST-GH cable plug with pins numbered 1 to 6, pin 1 on the red wire, beside the TELEM2 table to confirm on the manufacturer page, and the two meter checks that prove pin 1 and pin 6.</desc>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 1: from the pinout page to the real connector</text>
+  <text x="160" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Kit cable plug, wire side up</text>
+  <rect x="60" y="150" width="200" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2.5"/>
+  <line x1="77" y1="90" x2="77" y2="150" stroke="#c62828" stroke-width="4"/>
+  <text x="77" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <line x1="110" y1="90" x2="110" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="110" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <line x1="143" y1="90" x2="143" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="143" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <line x1="176" y1="90" x2="176" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="176" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <line x1="209" y1="90" x2="209" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="209" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <line x1="242" y1="90" x2="242" y2="150" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="242" y="190" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="77" y="232" font-size="14" text-anchor="middle" fill="#c62828">pin 1</text>
+  <text x="77" y="250" font-size="14" text-anchor="middle" fill="#c62828">red wire</text>
+  <text x="242" y="232" font-size="14" text-anchor="middle" fill="#1a1a1a">pin 6</text>
+  <text x="560" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">TELEM2 on the pinout page</text>
+  <rect x="360" y="85" width="400" height="26" rx="0" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="103" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Pin</text>
+  <text x="430" y="103" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Signal</text>
+  <text x="680" y="103" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">Level</text>
+  <rect x="360" y="111" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="129" font-size="14" text-anchor="start" fill="#1a1a1a">1</text>
+  <text x="430" y="129" font-size="14" text-anchor="start" fill="#1a1a1a">VCC</text>
+  <text x="680" y="129" font-size="14" text-anchor="start" fill="#1a1a1a">+5 V</text>
+  <rect x="360" y="137" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="155" font-size="14" text-anchor="start" fill="#1a1a1a">2</text>
+  <text x="430" y="155" font-size="14" text-anchor="start" fill="#1a1a1a">TX (out of Pixhawk)</text>
+  <text x="680" y="155" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <rect x="360" y="163" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="181" font-size="14" text-anchor="start" fill="#1a1a1a">3</text>
+  <text x="430" y="181" font-size="14" text-anchor="start" fill="#1a1a1a">RX (into Pixhawk)</text>
+  <text x="680" y="181" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <rect x="360" y="189" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="207" font-size="14" text-anchor="start" fill="#1a1a1a">4</text>
+  <text x="430" y="207" font-size="14" text-anchor="start" fill="#1a1a1a">CTS (in)</text>
+  <text x="680" y="207" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <rect x="360" y="215" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="233" font-size="14" text-anchor="start" fill="#1a1a1a">5</text>
+  <text x="430" y="233" font-size="14" text-anchor="start" fill="#1a1a1a">RTS (out)</text>
+  <text x="680" y="233" font-size="14" text-anchor="start" fill="#1a1a1a">+3.3 V</text>
+  <rect x="360" y="241" width="400" height="26" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="375" y="259" font-size="14" text-anchor="start" fill="#1a1a1a">6</text>
+  <text x="430" y="259" font-size="14" text-anchor="start" fill="#1a1a1a">GND</text>
+  <text x="680" y="259" font-size="14" text-anchor="start" fill="#1a1a1a">0 V</text>
+  <rect x="20" y="290" width="760" height="125" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="314" font-size="14" text-anchor="start" fill="#1a1a1a">Prove it with T1 on the powered Pixhawk before you draw it:</text>
+  <text x="35" y="335" font-size="14" text-anchor="start" fill="#1a1a1a">  T1-1 to T1-6 reads 4.9 to 5.4 V. That fixes pin 1 and pin 6.</text>
+  <text x="35" y="356" font-size="14" text-anchor="start" fill="#1a1a1a">  T1-2 to T1-6 reads 3.2 to 3.4 V. A serial transmit pin rests high. That fixes pin 2 and the logic level.</text>
+  <text x="35" y="377" font-size="14" text-anchor="start" fill="#1a1a1a">  T1-3 to T1-6: write what you read. It is an input, so the reading depends on the board.</text>
+  <text x="35" y="398" font-size="14" text-anchor="start" fill="#1a1a1a">If the page and the meter disagree, stop. Do not connect the Pi.</text>
+</svg>

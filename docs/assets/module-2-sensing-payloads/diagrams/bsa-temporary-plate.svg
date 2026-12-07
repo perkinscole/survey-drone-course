@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Build Session A: layout of the temporary payload plate, seen from below</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Temporary payload plate, seen from below (the side the camera looks out of)</text>
+  <rect x="150" y="80" width="500" height="250" class="box"/>
+  <text x="160" y="72" class="small">flat scrap plate, about 150 x 100 mm, tied under the frame. Module 3 replaces it with the pod.</text>
+  <path d="M400,60 L400,20" class="flow"/>
+  <text x="410" y="50" class="small">aircraft nose</text>
+  <rect x="190" y="120" width="200" height="130" class="tint"/>
+  <text x="205" y="150" class="h">Raspberry Pi 4</text>
+  <text x="205" y="174" class="small">on four standoffs</text>
+  <text x="205" y="192" class="small">GPIO header toward</text>
+  <text x="205" y="210" class="small">the middle, SD card</text>
+  <text x="205" y="228" class="small">slot reachable</text>
+  <rect x="470" y="140" width="96" height="60" class="tint"/>
+  <circle cx="518" cy="170" r="13" class="box" stroke-width="3"/>
+  <text x="455" y="128" class="small">Camera Module 3</text>
+  <text x="455" y="222" class="small">long side across the</text>
+  <text x="455" y="240" class="small">flight direction,</text>
+  <text x="455" y="258" class="small">lens straight down</text>
+  <path d="M390,170 L470,170" class="line" stroke-width="6" stroke="#888888"/>
+  <text x="408" y="160" class="small">W4</text>
+  <rect x="190" y="268" width="110" height="46" class="tint"/>
+  <text x="200" y="296" class="small">5 V BEC</text>
+  <path d="M300,290 L340,290 L340,250" class="line" stroke="#b02020" stroke-width="3"/>
+  <text x="350" y="296" class="small">W2 to plug P-PI</text>
+  <path d="M470,155 L470,185" class="line"/>
+  <path d="M566,330 L566,370 M470,330 L470,370" class="dash"/>
+  <path d="M470,360 L566,360" class="line"/>
+  <text x="150" y="395" class="small">Check: nothing (landing legs, wires, plate edge) shows in the corners of a test photo.</text>
+  <text x="150" y="415" class="small">Record the plate's weight with everything on it. Module 3 needs it for the weight budget.</text>
+</svg>

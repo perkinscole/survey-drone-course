@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Build Session B: the blind fault kit and where each part goes</title>
+  <desc>Three blind draws. Fuse: one good and one opened fuse, both taped, one goes in holder F1. W3: the two signal contacts are pulled from P-PI, shuffled out of sight and pushed back. Link: one short link and one long coiled link, both wrapped, one goes between P-PI position 1 and R-LOAD.</desc>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Build Session B: the blind fault kit and where each part goes</text>
+  <rect x="20" y="60" width="245" height="330" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="142" y="84" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Draw 1: fuse</text>
+  <rect x="60" y="110" width="60" height="50" rx="4" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="170" y="110" width="60" height="50" rx="4" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="90" y="195" font-size="14" text-anchor="middle" fill="#1a1a1a">taped</text>
+  <text x="200" y="195" font-size="14" text-anchor="middle" fill="#1a1a1a">taped</text>
+  <line x1="72" y1="160" x2="72" y2="175" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="100" y1="160" x2="100" y2="175" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="182" y1="160" x2="182" y2="175" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="210" y1="160" x2="210" y2="175" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="35" y="225" font-size="14" text-anchor="start" fill="#1a1a1a">One is good. One has its</text>
+  <text x="35" y="246" font-size="14" text-anchor="start" fill="#1a1a1a">link cut and reads open.</text>
+  <text x="35" y="267" font-size="14" text-anchor="start" fill="#1a1a1a">Shuffle in a cup. Fit one</text>
+  <text x="35" y="288" font-size="14" text-anchor="start" fill="#1a1a1a">in F1 without checking.</text>
+  <text x="35" y="309" font-size="14" text-anchor="start" fill="#1a1a1a">Find by: voltage on each</text>
+  <text x="35" y="330" font-size="14" text-anchor="start" fill="#1a1a1a">side of F1, power on.</text>
+  <rect x="277" y="60" width="245" height="330" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="399" y="84" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Draw 2: W3 at P-PI</text>
+  <rect x="330" y="110" width="140" height="40" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="330.0" y1="110" x2="330.0" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="342.0" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">1</text>
+  <line x1="353.3" y1="110" x2="353.3" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="365.3" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">2</text>
+  <line x1="376.6" y1="110" x2="376.6" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="388.6" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">3</text>
+  <line x1="399.9" y1="110" x2="399.9" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="411.9" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">4</text>
+  <line x1="423.2" y1="110" x2="423.2" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="435.2" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">5</text>
+  <line x1="446.5" y1="110" x2="446.5" y2="150" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="458.5" y="136" font-size="14" text-anchor="middle" fill="#1a1a1a">6</text>
+  <line x1="388" y1="150" x2="388" y2="185" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="412" y1="150" x2="412" y2="185" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="400" y="204" font-size="14" text-anchor="middle" fill="#1a1a1a">3 and 4, sleeved black</text>
+  <text x="292" y="235" font-size="14" text-anchor="start" fill="#1a1a1a">Pull contacts 3 and 4.</text>
+  <text x="292" y="256" font-size="14" text-anchor="start" fill="#1a1a1a">Shuffle the two wires</text>
+  <text x="292" y="277" font-size="14" text-anchor="start" fill="#1a1a1a">behind your back. Push</text>
+  <text x="292" y="298" font-size="14" text-anchor="start" fill="#1a1a1a">them back unseen.</text>
+  <text x="292" y="319" font-size="14" text-anchor="start" fill="#1a1a1a">Find by: continuity, pin</text>
+  <text x="292" y="340" font-size="14" text-anchor="start" fill="#1a1a1a">to pin, and R-TEST.</text>
+  <rect x="534" y="60" width="245" height="330" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="656" y="84" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Draw 3: 5 V link</text>
+  <rect x="560" y="110" width="80" height="50" rx="4" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="670" y="110" width="80" height="50" rx="4" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="600" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">wrapped</text>
+  <text x="710" y="180" font-size="14" text-anchor="middle" fill="#1a1a1a">wrapped</text>
+  <text x="549" y="215" font-size="14" text-anchor="start" fill="#1a1a1a">One hides 5 cm of wire.</text>
+  <text x="549" y="236" font-size="14" text-anchor="start" fill="#1a1a1a">One hides 2 m of 28 AWG,</text>
+  <text x="549" y="257" font-size="14" text-anchor="start" fill="#1a1a1a">about 0.43 ohm.</text>
+  <text x="549" y="278" font-size="14" text-anchor="start" fill="#1a1a1a">Fit one between P-PI</text>
+  <text x="549" y="299" font-size="14" text-anchor="start" fill="#1a1a1a">position 1 and R-LOAD.</text>
+  <text x="549" y="320" font-size="14" text-anchor="start" fill="#1a1a1a">Find by: volts under load.</text>
+  <rect x="20" y="415" width="90" height="50" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="65.0" y="444.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <line x1="110" y1="430" x2="200" y2="430" stroke="#c62828" stroke-width="3"/>
+  <line x1="110" y1="450" x2="200" y2="450" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="200" y="415" width="90" height="50" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="245.0" y="444.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">P-PI</text>
+  <line x1="290" y1="430" x2="360" y2="430" stroke="#c62828" stroke-width="3"/>
+  <rect x="360" y="410" width="110" height="40" rx="4" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="415.0" y="434.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">link ?</text>
+  <line x1="470" y1="430" x2="560" y2="430" stroke="#c62828" stroke-width="3"/>
+  <rect x="560" y="415" width="130" height="50" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="625.0" y="444.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">R-LOAD 10 ohm</text>
+  <polyline points="690,450 720,450 720,480 250,480 250,465" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="325" y="422" font-size="14" text-anchor="middle" fill="#1a1a1a">pos 1</text>
+  <text x="300" y="498" font-size="14" text-anchor="start" fill="#1a1a1a">pos 2</text>
+  <text x="625" y="510" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">meter: volts across R-LOAD</text>
+  <text x="20" y="545" font-size="14" text-anchor="start" fill="#1a1a1a">A beep test passes both links. Only the voltage across R-LOAD under load tells them apart.</text>
+</svg>

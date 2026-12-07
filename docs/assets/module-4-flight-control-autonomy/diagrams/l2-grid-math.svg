@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Two overlapping photo footprints on neighboring flight lines showing how spacing comes from footprint and side overlap</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">Line spacing from footprint and side overlap (MR-5), at 60 m</text>
+  <rect x="80" y="110" width="405" height="230" fill="#dddddd" fill-opacity="0.6" stroke="#111" stroke-width="2"/>
+  <rect x="222" y="110" width="405" height="230" fill="#bbbbbb" fill-opacity="0.5" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="282" y1="80" x2="282" y2="400" stroke="#111" stroke-width="3"/>
+  <line x1="424" y1="80" x2="424" y2="400" stroke="#111" stroke-width="3"/>
+  <text x="282" y="72" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">line 1</text>
+  <text x="424" y="72" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">line 2</text>
+  <line x1="282" y1="395" x2="282" y2="360" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="424" y1="360" x2="424" y2="395" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="80" y1="360" x2="485" y2="360" stroke="#111" stroke-width="1"/>
+  <text x="180" y="380" text-anchor="middle" font-size="14" fill="#111">footprint across, planned as 81 m</text>
+  <line x1="282" y1="420" x2="424" y2="420" stroke="#111" stroke-width="2"/>
+  <line x1="282" y1="412" x2="282" y2="428" stroke="#111" stroke-width="2"/>
+  <line x1="424" y1="412" x2="424" y2="428" stroke="#111" stroke-width="2"/>
+  <text x="353" y="445" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">spacing = 28.35 m</text>
+  <text x="353" y="200" text-anchor="middle" font-size="14" fill="#111">shared strip</text>
+  <text x="353" y="220" text-anchor="middle" font-size="14" fill="#111">65% of 81 m</text>
+  <text x="353" y="240" text-anchor="middle" font-size="14" fill="#111">= 52.65 m</text>
+  <text x="650" y="130" text-anchor="start" font-size="14" font-weight="bold" fill="#111">spacing =</text>
+  <text x="650" y="152" text-anchor="start" font-size="14" fill="#111">footprint x (1 - overlap)</text>
+  <text x="650" y="182" text-anchor="start" font-size="14" fill="#111">81 x (1 - 0.65)</text>
+  <text x="650" y="204" text-anchor="start" font-size="14" fill="#111">= 28.35 m</text>
+  <text x="650" y="250" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Along the line:</text>
+  <text x="650" y="272" text-anchor="start" font-size="14" fill="#111">46 x (1 - 0.75)</text>
+  <text x="650" y="294" text-anchor="start" font-size="14" fill="#111">= 11.5 m per photo</text>
+  <text x="650" y="316" text-anchor="start" font-size="14" fill="#111">= 2.3 s at 5 m/s</text>
+  <text x="20" y="480" text-anchor="start" font-size="14" fill="#111">The long side of the photo (about 82 m, planned as 81 m) lies across the flight line. Module 2 mounted the camera that way.</text>
+  <text x="20" y="502" text-anchor="start" font-size="14" fill="#111">Width 200 m / 28.35 m = 7.05, so 8 gaps are needed: 9 lines, 25 m apart.</text>
+</svg>

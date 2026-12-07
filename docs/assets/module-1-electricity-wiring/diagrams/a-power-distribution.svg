@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Build Session A: power distribution and its test nodes</title>
+  <desc>Battery, smoke stopper, PM02, power distribution board with four ESC sockets, the Pixhawk fed from the PM02, and the W2 source leg with fuse and BEC. Test nodes N1 to N7 are marked where the meter goes.</desc>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Build Session A: power distribution and its test nodes</text>
+  <rect x="20" y="90" width="110" height="70" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="75.0" y="129.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4S pack</text>
+  <rect x="170" y="90" width="100" height="70" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="220.0" y="120.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Smoke</text>
+  <text x="220.0" y="139.4" font-size="14" text-anchor="middle" fill="#1a1a1a">stopper</text>
+  <rect x="320" y="90" width="110" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="375.0" y="129.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PM02</text>
+  <rect x="490" y="90" width="130" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="555.0" y="129.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB</text>
+  <line x1="130" y1="112" x2="170" y2="112" stroke="#c62828" stroke-width="4"/>
+  <line x1="130" y1="138" x2="170" y2="138" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="270" y1="112" x2="320" y2="112" stroke="#c62828" stroke-width="4"/>
+  <line x1="270" y1="138" x2="320" y2="138" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="430" y1="112" x2="490" y2="112" stroke="#c62828" stroke-width="4"/>
+  <line x1="430" y1="138" x2="490" y2="138" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="150" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <text x="460" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <rect x="680" y="60" width="100" height="34" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="730.0" y="81.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 1</text>
+  <polyline points="620,125 650,125 650,77 680,77" fill="none" stroke="#c62828" stroke-width="2"/>
+  <rect x="680" y="102" width="100" height="34" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="730.0" y="123.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 2</text>
+  <polyline points="620,125 650,125 650,119 680,119" fill="none" stroke="#c62828" stroke-width="2"/>
+  <rect x="680" y="144" width="100" height="34" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="730.0" y="165.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 3</text>
+  <polyline points="620,125 650,125 650,161 680,161" fill="none" stroke="#c62828" stroke-width="2"/>
+  <rect x="680" y="186" width="100" height="34" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="730.0" y="207.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 4</text>
+  <polyline points="620,125 650,125 650,203 680,203" fill="none" stroke="#c62828" stroke-width="2"/>
+  <text x="780" y="245" font-size="14" text-anchor="end" fill="#1a1a1a">XT30 each</text>
+  <text x="780" y="265" font-size="14" text-anchor="end" fill="#1a1a1a">W9 signal leads</text>
+  <text x="780" y="285" font-size="14" text-anchor="end" fill="#1a1a1a" font-weight="bold">NOT connected</text>
+  <line x1="375" y1="160" x2="375" y2="230" stroke="#777777" stroke-width="3"/>
+  <rect x="310" y="230" width="130" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="375.0" y="255.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pixhawk 6C</text>
+  <text x="375.0" y="274.4" font-size="14" text-anchor="middle" fill="#1a1a1a">POWER1</text>
+  <text x="385" y="200" font-size="14" text-anchor="start" fill="#1a1a1a">6 pin cable</text>
+  <rect x="310" y="330" width="130" height="50" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="375.0" y="359.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">T1 on TELEM2</text>
+  <line x1="375" y1="290" x2="375" y2="330" stroke="#777777" stroke-width="2"/>
+  <polyline points="555,160 555,420 500,420" fill="none" stroke="#c62828" stroke-width="3"/>
+  <polyline points="575,160 575,460 310,460" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="410" y="400" width="90" height="40" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="455.0" y="424.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">F1 3 A</text>
+  <line x1="410" y1="420" x2="310" y2="420" stroke="#c62828" stroke-width="3"/>
+  <rect x="190" y="400" width="120" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="250.0" y="444.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <line x1="190" y1="420" x2="110" y2="420" stroke="#c62828" stroke-width="3"/>
+  <line x1="190" y1="460" x2="110" y2="460" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="100" y="425" font-size="14" text-anchor="end" fill="#1a1a1a">VOUT</text>
+  <text x="100" y="465" font-size="14" text-anchor="end" fill="#1a1a1a">GND</text>
+  <text x="585" y="300" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">W2 source leg</text>
+  <text x="585" y="320" font-size="14" text-anchor="start" fill="#1a1a1a">20 AWG</text>
+  <circle cx="150" cy="125" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="150" y="130" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N1</text>
+  <circle cx="295" cy="125" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="295" y="130" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N2</text>
+  <circle cx="460" cy="125" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="460" y="130" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N3</text>
+  <circle cx="650" cy="190" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="650" y="195" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N4</text>
+  <circle cx="375" cy="310" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="375" y="315" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N5</text>
+  <circle cx="360" cy="420" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="360" y="425" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N6</text>
+  <circle cx="150" cy="440" r="14" fill="#1565c0" stroke="#1565c0" stroke-width="2"/>
+  <text x="150" y="445" font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">N7</text>
+  <rect x="20" y="500" width="760" height="58" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="524" font-size="14" text-anchor="start" fill="#1a1a1a">Blue circles are test nodes. Write the predicted voltage for each before you connect the battery.</text>
+  <text x="35" y="545" font-size="14" text-anchor="start" fill="#1a1a1a">N1 pack, N2 after the stopper, N3 PDB input, N4 each ESC socket, N5 Pixhawk 5 V, N6 after the fuse, N7 BEC output.</text>
+</svg>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif">
+<title>Bend rig stages: measure, load in steps, record</title>
+<defs><marker id="a222222" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<rect x="20" y="20" width="240" height="320" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="140" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 1: set up</text>
+<text x="34" y="250" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Two bench edges or blocks,</text>
+<text x="34" y="268" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">round bars on top, 100 mm</text>
+<text x="34" y="286" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">apart. Bucket hangs 30 mm</text>
+<text x="34" y="304" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">above a tray on the floor.</text>
+<rect x="60" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<rect x="180" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<circle cx="90" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<circle cx="190" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<path d="M70,96 Q140,96 210,96" stroke="#888888" stroke-width="5" fill="none"/>
+<line x1="140" y1="100" x2="140" y2="150" stroke="#222222" stroke-width="2"/>
+<path d="M118,150 L162,150 L156,200 L124,200 z" stroke="#222222" stroke-width="2" fill="#ffffff"/>
+<line x1="80" y1="228" x2="200" y2="228" stroke="#666666" stroke-width="3"/>
+<text x="140" y="82" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">span 100 mm</text>
+<rect x="282" y="20" width="240" height="320" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="402" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 2: load in steps</text>
+<text x="296" y="250" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Pour 250 mL, wait 10 s,</text>
+<text x="296" y="268" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">look and listen. Repeat.</text>
+<text x="296" y="286" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Feet and hands clear.</text>
+<text x="296" y="304" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Glasses on.</text>
+<rect x="322" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<rect x="442" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<circle cx="352" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<circle cx="452" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<path d="M332,96 Q402,110 472,96" stroke="#888888" stroke-width="5" fill="none"/>
+<line x1="402" y1="106" x2="402" y2="150" stroke="#222222" stroke-width="2"/>
+<path d="M380,150 L424,150 L418,200 L386,200 z" stroke="#222222" stroke-width="2" fill="#c6d8f2"/>
+<line x1="342" y1="228" x2="462" y2="228" stroke="#666666" stroke-width="3"/>
+<text x="402" y="82" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">span 100 mm</text>
+<rect x="544" y="20" width="240" height="320" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="664" y="46" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 3: record</text>
+<text x="558" y="250" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">At the break: weigh bucket</text>
+<text x="558" y="268" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">and water (in two parts if over</text>
+<text x="558" y="286" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">5 kg). Photograph the break.</text>
+<text x="558" y="304" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Note where and how.</text>
+<rect x="584" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<rect x="704" y="110" width="40" height="14" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<circle cx="614" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<circle cx="714" cy="104" r="5" fill="#888888" stroke="#222222" stroke-width="2"/>
+<path d="M594,96 L662,118" stroke="#888888" stroke-width="5" fill="none"/>
+<path d="M734,96 L668,118" stroke="#888888" stroke-width="5" fill="none"/>
+<path d="M642,180 L686,180 L680,226 L648,226 z" stroke="#222222" stroke-width="2" fill="#c6d8f2"/>
+<line x1="604" y1="228" x2="724" y2="228" stroke="#666666" stroke-width="3"/>
+<text x="664" y="82" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">span 100 mm</text>
+<line x1="262" y1="180" x2="280" y2="180" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
+<line x1="524" y1="180" x2="542" y2="180" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
+</svg>

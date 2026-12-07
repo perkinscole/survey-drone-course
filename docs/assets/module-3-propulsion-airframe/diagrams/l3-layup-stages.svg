@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" font-family="Arial, Helvetica, sans-serif">
+<title>Wet layup stages for the fiberglass plate</title>
+<defs><marker id="a222222" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Wet layup of the 220 x 160 mm plate</text>
+<rect x="20" y="45" width="240" height="170" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="140" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 1: prepare</text>
+<text x="34" y="100" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Cut 6 pieces of cloth.</text>
+<text x="34" y="118" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Wax the glass or tape</text>
+<text x="34" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">plastic film over it.</text>
+<text x="34" y="154" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Gloves, glasses, moving air.</text>
+<rect x="282" y="45" width="240" height="170" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="402" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 2: wet out</text>
+<text x="296" y="100" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Weigh resin and hardener</text>
+<text x="296" y="118" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">to the maker's ratio. Mix 2 min.</text>
+<text x="296" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">One layer at a time: resin,</text>
+<text x="296" y="154" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">cloth, squeegee until clear.</text>
+<rect x="544" y="45" width="240" height="170" rx="4" fill="#fafafa" stroke="#222222" stroke-width="2"/>
+<text x="664" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Stage 3: press and cure</text>
+<text x="558" y="100" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Film on top, flat board,</text>
+<text x="558" y="118" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">2 kg of weight. Leave for</text>
+<text x="558" y="136" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">the full cure time on the</text>
+<text x="558" y="154" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">label. Keep the mixing cup.</text>
+<line x1="262" y1="130" x2="280" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
+<line x1="524" y1="130" x2="542" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
+<text x="20" y="250" font-size="15" text-anchor="start" font-weight="bold" fill="#111111">The stack, seen from the side (thickness drawn large)</text>
+<rect x="200" y="270" width="200" height="28" rx="4" fill="#bbbbbb" stroke="#222222" stroke-width="1.5"/>
+<text x="560" y="289" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">2 kg weight</text>
+<rect x="90" y="302" width="420" height="18" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="1.5"/>
+<text x="560" y="316" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">flat board</text>
+<rect x="70" y="324" width="460" height="8" rx="4" fill="#cfe8d2" stroke="#222222" stroke-width="1.5"/>
+<text x="560" y="333" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">plastic film (release)</text>
+<rect x="80" y="336" width="440" height="44" rx="4" fill="#fde9c9" stroke="#222222" stroke-width="1.5"/>
+<text x="560" y="363" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">6 layers of glass cloth, wet with epoxy</text>
+<rect x="60" y="384" width="480" height="16" rx="4" fill="#c6d8f2" stroke="#222222" stroke-width="1.5"/>
+<text x="560" y="397" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">waxed glass or film on a flat board</text>
+<text x="20" y="430" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Alternate the cloth: 0/90 degrees, then 45 degrees, so the plate is strong in more than one direction.</text>
+</svg>

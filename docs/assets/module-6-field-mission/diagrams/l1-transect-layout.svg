@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111" width="800" height="520" viewBox="0 0 800 520">
+<title>Survey transect layout at 60 m: line spacing, photo spacing, reed stands, ground check points and the takeoff point on dry ground outside the marsh</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker></defs>
+<rect width="800" height="520" fill="#fff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Transect layout for a 300 m x 200 m site (6 hectares, two MR-4 flights)</text>
+<rect x="250" y="70" width="450" height="300" fill="#eef4f8" stroke="#111" stroke-width="2"/>
+<text x="258" y="64">Survey box over the marsh: 300 m long, 200 m wide</text>
+<g fill="none" stroke="#1f4e79" stroke-width="2.5">
+<path d="M250,90 H700 V132 H250 V174 H700 V216 H250 V258 H700 V300 H250 V342 H700" marker-end="url(#a)"/>
+</g>
+<text x="712" y="94" fill="#1f4e79">line 1</text>
+<text x="712" y="346" fill="#1f4e79">line 8</text>
+<line x1="725" y1="132" x2="725" y2="174" stroke="#111" stroke-width="1.5"/>
+<line x1="718" y1="132" x2="732" y2="132" stroke="#111"/><line x1="718" y1="174" x2="732" y2="174" stroke="#111"/>
+<text x="712" y="200">28 m</text><text x="712" y="218" font-size="14">between</text><text x="712" y="235" font-size="14">lines</text>
+<rect x="330" y="111" width="69" height="122" fill="#f6c36a" fill-opacity="0.45" stroke="#b85c00" stroke-width="2"/>
+<rect x="347" y="111" width="69" height="122" fill="none" stroke="#b85c00" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="330" y="252" fill="#7a3d00" font-size="14">one photo: 46 m along, 82 m across</text>
+<text x="330" y="270" fill="#7a3d00" font-size="14">next photo 11.5 m on (75% overlap)</text>
+<ellipse cx="560" cy="200" rx="42" ry="20" fill="#d2b48c" stroke="#5b3a1a" stroke-width="2"/><text x="610" y="205">reed stand</text>
+<ellipse cx="470" cy="320" rx="24" ry="12" fill="#d2b48c" stroke="#5b3a1a" stroke-width="2"/><text x="500" y="325">reed stand</text>
+<line x1="250" y1="385" x2="700" y2="385" stroke="#5b3a1a" stroke-width="3"/><text x="560" y="405" font-size="14">bank and trail</text>
+<circle cx="470" cy="385" r="7" fill="#2e7d32"/><circle cx="640" cy="385" r="7" fill="#2e7d32"/>
+<text x="330" y="425" fill="#2e7d32">ground check points: you can see a stand from here</text>
+<text x="330" y="447" fill="#a00">Active nest of a large bird within 200 m of any</text>
+<text x="330" y="466" fill="#a00">flight line: no flight (MR-10)</text>
+<rect x="90" y="410" width="22" height="22" fill="#111"/><text x="60" y="455">Takeoff and landing point</text>
+<text x="60" y="474" font-size="14">dry open ground, owner agreed</text>
+<path d="M112,415 L246,96" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="40" y="250" font-size="14">climb to 60 m at the</text><text x="40" y="268" font-size="14">takeoff point, then</text><text x="40" y="286" font-size="14">cross to line 1</text>
+<text x="20" y="505" font-size="14">Height 60 m on every line (MR-3). Speed 5 m/s. Never below 50 m over the marsh.</text>
+</svg>

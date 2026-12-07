@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>SITL architecture: ArduCopter SITL, MAVProxy, ground station and scripts with their ports</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">SITL on your laptop: who talks to whom</text>
+  <rect x="20" y="70" width="230" height="150" rx="6" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
+  <text x="135.0" y="123.0" text-anchor="middle" font-size="14" font-weight="bold">ArduCopter SITL</text>
+  <text x="135.0" y="141.0" text-anchor="middle" font-size="14">the real autopilot code</text>
+  <text x="135.0" y="159.0" text-anchor="middle" font-size="14">plus a simulated quadcopter,</text>
+  <text x="135.0" y="177.0" text-anchor="middle" font-size="14">sensors, battery and wind</text>
+  <rect x="430" y="60" width="150" height="60" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="505.0" y="86.0" text-anchor="middle" font-size="14" font-weight="bold">MAVProxy</text>
+  <text x="505.0" y="104.0" text-anchor="middle" font-size="14">console and map</text>
+  <line x1="250" y1="95" x2="428" y2="90" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="340" y="78" text-anchor="middle">TCP 5760 (SERIAL0)</text>
+  <rect x="615" y="60" width="170" height="60" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="700.0" y="86.0" text-anchor="middle" font-size="14" font-weight="bold">Ground station</text>
+  <text x="700.0" y="104.0" text-anchor="middle" font-size="14">Mission Planner or QGC</text>
+  <line x1="580" y1="90" x2="613" y2="90" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="780" y="140" text-anchor="end" font-size="14" fill="#111">UDP 14550. inject_failure.py: UDP 14551</text>
+  <rect x="430" y="150" width="350" height="60" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="605.0" y="176.0" text-anchor="middle" font-size="14" font-weight="bold">fly_mission.py</text>
+  <text x="605.0" y="194.0" text-anchor="middle" font-size="14">a second ground station. One client per TCP port</text>
+  <line x1="250" y1="160" x2="428" y2="175" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="340" y="152" text-anchor="middle">TCP 5762 (SERIAL1)</text>
+  <rect x="430" y="250" width="350" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="605.0" y="281.0" text-anchor="middle" font-size="14" font-weight="bold">Payload logger and detector/companion.py</text>
+  <text x="605.0" y="299.0" text-anchor="middle" font-size="14">stand in for the Pi on TELEM2 (W3)</text>
+  <line x1="250" y1="205" x2="428" y2="280" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="350" y="222" text-anchor="middle">TCP 5763 (SERIAL2)</text>
+  <rect x="20" y="270" width="250" height="60" rx="6" fill="#ffffff" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="145.0" y="296.0" text-anchor="middle" font-size="14" font-weight="bold">SIM_ parameters</text>
+  <text x="145.0" y="314.0" text-anchor="middle" font-size="14">wind, GPS glitch, RC loss, battery</text>
+  <line x1="135" y1="270" x2="135" y2="222" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="20" y="370" text-anchor="start" font-size="14" fill="#111">SERIAL2 in SITL plays the part of TELEM2 on the Pixhawk. The same Python that runs on the laptop</text>
+  <text x="20" y="392" text-anchor="start" font-size="14" fill="#111">against TCP 5763 later runs on the Pi against /dev/serial0 at the SERIAL2 baud rate.</text>
+  <text x="20" y="422" text-anchor="start" font-size="14" fill="#111">Only the simulated aircraft is fake. Modes, failsafes, mission logic and parameters are the flight code.</text>
+</svg>

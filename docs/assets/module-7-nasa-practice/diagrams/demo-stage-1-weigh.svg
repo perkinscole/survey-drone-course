@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Stage 1: verify MR-8 by test, weighing the flight-ready aircraft on the bench scale</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Stage 1. MR-8 by test: weigh the aircraft as it will fly</text>
+<rect x="230" y="230" width="340" height="40" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="255" text-anchor="middle" font-size="14" fill="#111">Bench scale, zeroed, on a level surface</text>
+<rect x="300" y="150" width="200" height="60" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="176" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Aircraft</text>
+<text x="400.0" y="194" text-anchor="middle" font-size="14" fill="#111">props fitted, not spinning</text>
+<polyline points="300,180 180,150" fill="none" stroke="#222" stroke-width="4"/>
+<polyline points="500,180 620,150" fill="none" stroke="#222" stroke-width="4"/>
+<ellipse cx="170" cy="146" rx="60" ry="6" fill="none" stroke="#222" stroke-width="2"/><ellipse cx="630" cy="146" rx="60" ry="6" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="320" y="95" width="160" height="40" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="120" text-anchor="middle" font-size="14" fill="#111">Battery, unplugged</text>
+<rect x="350" y="212" width="100" height="18" rx="2" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="226" text-anchor="middle" font-size="14" fill="#111">Payload pod</text>
+<text x="20" y="80" text-anchor="start" font-size="14" fill="#111">On the scale: frame, 4 motors, 4 props,</text>
+<text x="20" y="100" text-anchor="start" font-size="14" fill="#111">payload pod with Pi and camera,</text>
+<text x="20" y="120" text-anchor="start" font-size="14" fill="#111">one battery, Remote ID module.</text>
+<text x="590" y="80" text-anchor="start" font-size="14" fill="#111">Battery lead NOT connected.</text>
+<text x="590" y="100" text-anchor="start" font-size="14" fill="#111">This is a weighing, not a</text>
+<text x="590" y="120" text-anchor="start" font-size="14" fill="#111">power-up.</text>
+<rect x="230" y="295" width="340" height="45" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="322" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Read kilograms to 0.01. Pass if 2.00 or less.</text>
+</svg>

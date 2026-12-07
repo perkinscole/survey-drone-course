@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif">
+<title>Clamp load: a tightened screw is a stretched spring squeezing the joint</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Clamp load: the screw stretches, the joint is squeezed</text>
+<rect x="120" y="170" width="360" height="50" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<rect x="120" y="220" width="360" height="50" fill="#bbbbbb" stroke="#222222" stroke-width="2"/>
+<rect x="285" y="150" width="30" height="170" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<rect x="260" y="125" width="80" height="45" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<rect x="255" y="270" width="90" height="35" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="300" y="152" text-anchor="middle" font-size="14" fill="#222222">head</text>
+<text x="300" y="293" text-anchor="middle" font-size="14" fill="#222222">nut</text>
+<text x="130" y="200" text-anchor="start" font-size="14" fill="#222222">motor mount or plate</text>
+<text x="130" y="250" text-anchor="start" font-size="14" fill="#222222">arm or plate</text>
+<line x1="300" y1="215" x2="300" y2="180" stroke="#cc0000" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="300" y1="225" x2="300" y2="262" stroke="#cc0000" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="190" y1="110" x2="190" y2="166" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="410" y1="110" x2="410" y2="166" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="190" y1="330" x2="190" y2="274" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="410" y1="330" x2="410" y2="274" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<text x="300" y="100" text-anchor="middle" font-size="14" fill="#222222">clamp load squeezes the parts together</text>
+<text x="300" y="345" text-anchor="middle" font-size="14" fill="#cc0000">screw in tension (red arrows)</text>
+<rect x="520" y="90" width="265" height="110" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="652" y="123" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Too little clamp load</text>
+<text x="652" y="141" text-anchor="middle" font-size="14" fill="#222222">Parts slide under vibration.</text>
+<text x="652" y="159" text-anchor="middle" font-size="14" fill="#222222">Sliding lets the screw</text>
+<text x="652" y="177" text-anchor="middle" font-size="14" fill="#222222">turn loose.</text>
+<rect x="520" y="215" width="265" height="110" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="652" y="248" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Too much</text>
+<text x="652" y="266" text-anchor="middle" font-size="14" fill="#222222">Threads strip, the screw yields,</text>
+<text x="652" y="284" text-anchor="middle" font-size="14" fill="#222222">or the carbon plate crushes</text>
+<text x="652" y="302" text-anchor="middle" font-size="14" fill="#222222">under the head.</text>
+<text x="20" y="375" text-anchor="start" font-size="14" fill="#222222">Torque is the turning effort on the tool: force times the length of the handle.</text>
+<text x="20" y="397" text-anchor="start" font-size="14" fill="#222222">Most of it is used up by friction under the head and in the threads. What is left stretches the screw.</text>
+<text x="20" y="419" text-anchor="start" font-size="14" fill="#222222">So the same torque gives a different clamp load on dry, oiled or thread-locked threads.</text>
+</svg>

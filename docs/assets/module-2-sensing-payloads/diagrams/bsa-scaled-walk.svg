@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Build Session A: scaled walking test, camera sideways at a wall 12 m away</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Scaled walk: 1 m/s at 12 m looks the same to the camera as 5 m/s at 60 m</text>
+  <path d="M60,90 L740,90" class="line" stroke-width="6" stroke="#666666"/>
+  <text x="60" y="78" class="small">wall, fence or hedge with fine detail. Tape a ruler or a printed target on it.</text>
+  <path d="M60,300 L740,300" class="dash"/>
+  <path d="M120,300 L680,300" class="flow"/>
+  <text x="250" y="325">walk this measured 12 m line in 12 seconds</text>
+  <rect x="360" y="270" width="70" height="40" class="tint"/>
+  <circle cx="395" cy="270" r="6" fill="#222"/>
+  <path d="M395,264 L330,96 M395,264 L460,96" class="dash"/>
+  <text x="440" y="262" class="small">aircraft held on its side, props off,</text>
+  <text x="440" y="280" class="small">camera facing the wall</text>
+  <path d="M770,90 L770,300" class="line"/>
+  <path d="M762,90 L778,90 M762,300 L778,300" class="line"/>
+  <text x="700" y="200">12 m</text>
+  <rect x="60" y="340" width="680" height="46" class="box"/>
+  <text x="72" y="360" class="small">Why it works: image motion depends on speed divided by distance. 1 / 12 = 5 / 60.</text>
+  <text x="72" y="378" class="small">One pixel covers 12 m x 1.4 micrometers / 4.74 mm = 3.5 mm of wall.</text>
+</svg>

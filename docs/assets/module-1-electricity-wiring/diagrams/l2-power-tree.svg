@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Power tree: battery to every load, with expected voltages</title>
+  <desc>The battery feeds W1 to the PM02 and the power distribution board. The board feeds four ESCs and W2. The PM02 feeds the Pixhawk at 5.2 V. W2 passes a 3 A fuse and the BEC to give 5 V to the Raspberry Pi.</desc>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Power tree: battery to every load, with expected voltages</text>
+  <rect x="20" y="60" width="150" height="70" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="95.0" y="90.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4S pack 5000 mAh</text>
+  <text x="95.0" y="109.4" font-size="14" text-anchor="middle" fill="#1a1a1a">14.0 to 16.8 V</text>
+  <line x1="170" y1="95" x2="230" y2="95" stroke="#c62828" stroke-width="5"/>
+  <text x="200" y="85" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <rect x="230" y="60" width="130" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="295.0" y="90.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PM02</text>
+  <text x="295.0" y="109.4" font-size="14" text-anchor="middle" fill="#1a1a1a">senses V and A</text>
+  <line x1="360" y1="95" x2="420" y2="95" stroke="#c62828" stroke-width="5"/>
+  <text x="390" y="85" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <rect x="420" y="60" width="150" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="495.0" y="90.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB</text>
+  <text x="495.0" y="109.4" font-size="14" text-anchor="middle" fill="#1a1a1a">battery voltage</text>
+  <rect x="640" y="60" width="140" height="42" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="710.0" y="85.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 1 and motor</text>
+  <polyline points="570,95 605,95 605,81 640,81" fill="none" stroke="#c62828" stroke-width="3"/>
+  <rect x="640" y="112" width="140" height="42" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="710.0" y="137.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 2 and motor</text>
+  <polyline points="570,95 605,95 605,133 640,133" fill="none" stroke="#c62828" stroke-width="3"/>
+  <rect x="640" y="164" width="140" height="42" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="710.0" y="189.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 3 and motor</text>
+  <polyline points="570,95 605,95 605,185 640,185" fill="none" stroke="#c62828" stroke-width="3"/>
+  <rect x="640" y="216" width="140" height="42" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="710.0" y="241.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 4 and motor</text>
+  <polyline points="570,95 605,95 605,237 640,237" fill="none" stroke="#c62828" stroke-width="3"/>
+  <text x="780" y="285" font-size="14" text-anchor="end" fill="#1a1a1a">battery voltage</text>
+  <text x="780" y="305" font-size="14" text-anchor="end" fill="#1a1a1a">about 4.2 A each, hover</text>
+  <text x="780" y="325" font-size="14" text-anchor="end" fill="#1a1a1a">20 A limit each</text>
+  <polyline points="295,130 295,190" fill="none" stroke="#c62828" stroke-width="3"/>
+  <text x="305" y="165" font-size="14" text-anchor="start" fill="#1a1a1a">6 pin cable, 5.2 V, 3 A max</text>
+  <rect x="230" y="190" width="130" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="295.0" y="215.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pixhawk 6C</text>
+  <text x="295.0" y="234.4" font-size="14" text-anchor="middle" fill="#1a1a1a">POWER1</text>
+  <polyline points="295,250 295,290" fill="none" stroke="#c62828" stroke-width="2"/>
+  <line x1="60" y1="290" x2="540" y2="290" stroke="#c62828" stroke-width="2"/>
+  <line x1="80" y1="290" x2="80" y2="320" stroke="#c62828" stroke-width="2"/>
+  <rect x="20" y="320" width="120" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80.0" y="340.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W6</text>
+  <text x="80.0" y="359.9" font-size="14" text-anchor="middle" fill="#1a1a1a">M10 GPS</text>
+  <text x="80.0" y="378.9" font-size="14" text-anchor="middle" fill="#1a1a1a">GPS1</text>
+  <line x1="215" y1="290" x2="215" y2="320" stroke="#c62828" stroke-width="2"/>
+  <rect x="155" y="320" width="120" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="215.0" y="340.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W7</text>
+  <text x="215.0" y="359.9" font-size="14" text-anchor="middle" fill="#1a1a1a">SiK radio</text>
+  <text x="215.0" y="378.9" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM1</text>
+  <line x1="350" y1="290" x2="350" y2="320" stroke="#c62828" stroke-width="2"/>
+  <rect x="290" y="320" width="120" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="350.0" y="340.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W8</text>
+  <text x="350.0" y="359.9" font-size="14" text-anchor="middle" fill="#1a1a1a">ELRS receiver</text>
+  <text x="350.0" y="378.9" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM3</text>
+  <line x1="485" y1="290" x2="485" y2="320" stroke="#c62828" stroke-width="2"/>
+  <rect x="425" y="320" width="120" height="70" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="485.0" y="340.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W3</text>
+  <text x="485.0" y="359.9" font-size="14" text-anchor="middle" fill="#1a1a1a">pin 1 not used</text>
+  <text x="485.0" y="378.9" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM2</text>
+  <text x="575" y="350" font-size="14" text-anchor="start" fill="#1a1a1a">5 V from Pixhawk ports</text>
+  <text x="575" y="370" font-size="14" text-anchor="start" fill="#1a1a1a">(1.5 A limit, shared)</text>
+  <polyline points="555,130 555,430 470,430" fill="none" stroke="#c62828" stroke-width="3"/>
+  <text x="565" y="420" font-size="14" text-anchor="start" fill="#1a1a1a">W2, battery voltage</text>
+  <rect x="380" y="440" width="90" height="60" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="425.0" y="465.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Fuse F1</text>
+  <text x="425.0" y="484.4" font-size="14" text-anchor="middle" fill="#1a1a1a">3 A</text>
+  <polyline points="470,430 425,430 425,440" fill="none" stroke="#c62828" stroke-width="3"/>
+  <line x1="380" y1="470" x2="330" y2="470" stroke="#c62828" stroke-width="3"/>
+  <rect x="200" y="440" width="130" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="265.0" y="465.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <text x="265.0" y="484.4" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V, 3 A max</text>
+  <line x1="200" y1="470" x2="150" y2="470" stroke="#c62828" stroke-width="3"/>
+  <text x="175" y="460" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V</text>
+  <rect x="20" y="440" width="130" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="85.0" y="465.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Raspberry Pi 4</text>
+  <text x="85.0" y="484.4" font-size="14" text-anchor="middle" fill="#1a1a1a">0.6 to 1.2 A</text>
+  <line x1="85" y1="500" x2="85" y2="530" stroke="#777777" stroke-width="2"/>
+  <rect x="20" y="530" width="130" height="50" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="85.0" y="550.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Camera</text>
+  <text x="85.0" y="569.4" font-size="14" text-anchor="middle" fill="#1a1a1a">W4 ribbon</text>
+  <rect x="200" y="520" width="580" height="62" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="215" y="544" font-size="14" text-anchor="start" fill="#1a1a1a">Red lines are positive paths. Every load also has a black return to battery minus.</text>
+  <text x="215" y="565" font-size="14" text-anchor="start" fill="#1a1a1a">Dashed box: W3 is data only. Its 5 V pin is left empty.</text>
+</svg>

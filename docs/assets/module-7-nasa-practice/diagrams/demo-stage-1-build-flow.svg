@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Stage 1: how the FPP model, the generated code and your C++ files become a unit test and a library</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Stage 1. What fprime-util does with the model</text>
+<rect x="20" y="80" width="170" height="70" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="105.0" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">DistanceTrigger.fpp</text>
+<text x="105.0" y="120" text-anchor="middle" font-size="14" fill="#111">ports, commands,</text>
+<text x="105.0" y="138" text-anchor="middle" font-size="14" fill="#111">events, telemetry</text>
+<rect x="240" y="80" width="150" height="70" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="315.0" y="102" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">FPP autocoder</text>
+<text x="315.0" y="120" text-anchor="middle" font-size="14" fill="#111">(runs inside</text>
+<text x="315.0" y="138" text-anchor="middle" font-size="14" fill="#111">the build)</text>
+<rect x="440" y="60" width="340" height="50" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">DistanceTriggerComponentAc.hpp and .cpp</text>
+<text x="610.0" y="99" text-anchor="middle" font-size="14" fill="#111">base class: handlers to fill, log_ and tlmWrite_ calls</text>
+<rect x="440" y="125" width="340" height="50" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">DistanceTriggerGTestBase and TesterBase</text>
+<text x="610.0" y="164" text-anchor="middle" font-size="14" fill="#111">test harness: send commands, read histories</text>
+<line x1="190" y1="115" x2="238" y2="115" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="390" y1="105" x2="438" y2="88" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="390" y1="125" x2="438" y2="148" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="220" width="260" height="60" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="246" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">DistanceTrigger.hpp and .cpp</text>
+<text x="150.0" y="264" text-anchor="middle" font-size="14" fill="#111">hand-written: the behavior</text>
+<rect x="20" y="295" width="260" height="50" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="150.0" y="316" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">test/ut/DistanceTriggerTester.cpp</text>
+<text x="150.0" y="334" text-anchor="middle" font-size="14" fill="#111">hand-written: the tests</text>
+<rect x="440" y="220" width="340" height="50" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="241" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Library, linked into the deployment</text>
+<text x="610.0" y="259" text-anchor="middle" font-size="14" fill="#111">fprime-util build</text>
+<rect x="440" y="295" width="340" height="50" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="316" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Unit test program</text>
+<text x="610.0" y="334" text-anchor="middle" font-size="14" fill="#111">fprime-util check</text>
+<line x1="280" y1="250" x2="438" y2="245" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="280" y1="320" x2="438" y2="320" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="610,110 610,125" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="610" y1="175" x2="610" y2="218" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="20" y="200" text-anchor="start" font-size="14" fill="#111">Yellow: files you edit. Blue: generated, never edited.</text>
+</svg>

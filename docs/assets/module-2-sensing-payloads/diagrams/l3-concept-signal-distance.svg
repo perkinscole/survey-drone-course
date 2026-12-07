@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Signal strength falls with distance and depends on which way the antennas point</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Two things set how strong a radio signal arrives</text>
+  <text x="20" y="62">1. Distance: each doubling costs about 6 dB (one quarter of the power)</text>
+  <path d="M60,250 L60,90 M60,250 L400,250" class="line"/>
+  <text x="14" y="86" class="small">signal</text>
+  <text x="330" y="272" class="small">distance</text>
+  <path d="M75,100 C110,180 190,222 390,238" class="line" stroke-width="3"/>
+  <path d="M60,238 L400,238" class="dash"/>
+  <text x="250" y="232" class="small">noise floor</text>
+  <g class="small">
+    <text x="85" y="268">1 m</text><text x="130" y="268">2 m</text><text x="190" y="268">4 m</text><text x="262" y="268">8 m</text>
+  </g>
+  <text x="120" y="130" class="small">gap between signal and noise</text>
+  <text x="120" y="148" class="small">is the fade margin</text>
+  <text x="440" y="62">2. Direction: an antenna is not equally</text>
+  <text x="440" y="82">good in every direction</text>
+  <path d="M560,110 L560,210" class="line" stroke-width="5"/>
+  <ellipse cx="505" cy="160" rx="52" ry="34" class="dash"/>
+  <ellipse cx="615" cy="160" rx="52" ry="34" class="dash"/>
+  <text x="440" y="235" class="small">Straight wire antenna, seen from the side:</text>
+  <text x="440" y="253" class="small">strong out to the sides, weak off the two ends.</text>
+  <path d="M60,340 L330,340" class="line" stroke-width="4"/>
+  <path d="M90,315 L90,365 M140,310 L140,370 M190,312 L190,368 M240,316 L240,364 M290,320 L290,360" class="line" stroke-width="3"/>
+  <path d="M330,340 L420,340" class="flow"/>
+  <ellipse cx="520" cy="340" rx="100" ry="26" class="dash"/>
+  <text x="60" y="400" class="small">Yagi antenna (a row of rods on a boom): strongest along the boom, toward the short rods.</text>
+  <text x="60" y="420" class="small">Turn it until the signal peaks and the boom points at the transmitter. That is direction finding.</text>
+  <text x="640" y="345" class="small">strongest here</text>
+</svg>
