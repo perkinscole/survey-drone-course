@@ -159,3 +159,9 @@ details.folded[open] > summary { margin-bottom: 12px; }
 .q .tag { font: 600 11px var(--display); color: var(--skip); border: 1px solid; border-radius: 99px; padding: 1px 8px; white-space: nowrap; }
 .q .why { margin: 8px 0 0; color: var(--ink-2); font-size: 15px; }
 .quiz-card { margin-bottom: 20px; border-color: var(--accent); background: var(--accent-soft); }
+.savefile { border-top: 2px solid var(--line); margin-top: 28px; }
+.savefile h2 { border: 0; padding: 0; margin-top: 24px; font-size: 20px; }
+.savefile .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.savefile label.btn { cursor: pointer; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.savefile label.btn:has(+ input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }

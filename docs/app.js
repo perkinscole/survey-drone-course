@@ -130,8 +130,14 @@
       h += '<a class="card" href="#' + m.overview + '"><span class="label">' + esc(m.label) + '</span><span class="name">' + esc(m.name) +
         '</span><span class="meter"><div style="width:' + (n ? 100 * md / n : 0) + '%"></div></span><span class="frac">' + md + " of " + n + " sessions</span></a>";
     });
-    main.innerHTML = h + '</div><p class="note" id="sync-note"></p>';
+    main.innerHTML = h + '</div><p class="note" id="sync-note"></p>' +
+      '<section class="savefile"><h2>Save file</h2><p>Download your progress, checklists and quiz results as one file. Upload it here, on any device or browser, to restore them.</p>' +
+      '<div class="row"><button class="btn ghost" type="button" id="export-btn">Download save file</button>' +
+      '<label class="btn ghost" for="import-file">Restore from a save file</label><input type="file" id="import-file" accept=".json,application/json" class="visually-hidden">' +
+      '<button class="btn ghost" type="button" id="copy-save">Copy save data instead</button></div>' +
+      '<p class="note" id="save-msg" role="status"></p><div id="import-confirm"></div></section>';
     document.getElementById("sync-note").textContent = syncNote();
+    wireSaveFile();
   }
 
   function renderPage(id, anchor) {
@@ -323,6 +329,67 @@
       while (n && !(n.nodeType === 1 && n.tagName === "H2")) { var nx = n.nextSibling; d.appendChild(n); n = nx; }
       concept.parentNode.insertBefore(d, concept.nextSibling);
     }
+  }
+
+
+  // ---------- save file ----------
+  function saveFileText() {
+    return JSON.stringify({ app: "survey-drone-course", version: 1, exported: new Date().toISOString(), state: state }, null, 1);
+  }
+  function wireSaveFile() {
+    var msg = document.getElementById("save-msg"), box = document.getElementById("import-confirm");
+    function say(t) { msg.textContent = t; }
+    document.getElementById("export-btn").addEventListener("click", function () {
+      var text = saveFileText(), name = "survey-drone-course-save-" + new Date().toISOString().slice(0, 10) + ".json";
+      function plain() {
+        try {
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(new Blob([text], { type: "application/json" })); a.download = name;
+          document.body.appendChild(a); a.click(); a.remove();
+          say("Save file downloaded as " + name + ". If nothing downloaded, use Copy save data instead.");
+        } catch (e) { say("The download was blocked. Use Copy save data instead and paste it into a text file."); }
+      }
+      if (window.claude && typeof window.claude.use === "function") {
+        window.claude.use("downloads").then(function (d) {
+          if (!d) return plain();
+          return d.save({ filename: name, data: text }).then(function () { say("Save file downloaded as " + name + "."); },
+            function () { say("The download did not go through. Use Copy save data instead and paste it into a text file."); });
+        }, plain);
+      } else plain();
+    });
+    document.getElementById("copy-save").addEventListener("click", function () {
+      navigator.clipboard.writeText(saveFileText()).then(function () { say("Copied. Paste it into a file ending in .json to keep it."); },
+        function () { say("Copy was blocked by the browser."); });
+    });
+    document.getElementById("import-file").addEventListener("change", function (e) {
+      var f = e.target.files && e.target.files[0]; box.innerHTML = ""; if (!f) return;
+      var r = new FileReader();
+      r.onerror = function () { say("That file could not be read."); };
+      r.onload = function () {
+        var data = null;
+        try { data = JSON.parse(String(r.result)); } catch (err) {}
+        var st = data && data.app === "survey-drone-course" && data.state;
+        if (!st || typeof st !== "object" || typeof st.done !== "object" || st.done === null) {
+          say("That is not a save file from this course. Nothing was changed."); e.target.value = ""; return;
+        }
+        var n = order.filter(function (id) { return st.done[id]; }).length;
+        var cur = order.filter(function (id) { return state.done[id]; }).length;
+        say("");
+        var p = el("p"); p.textContent = "This save file is from " + String(data.exported || "an unknown date").slice(0, 10) + " with " + n + " of " + order.length +
+          " sessions done" + (st.quiz ? " and quiz results" : " and no quiz results") + ". You now have " + cur + " done. Restoring replaces what is here.";
+        var yes = el("button", { "class": "btn go", type: "button" }, "Restore this save"), no = el("button", { "class": "btn ghost", type: "button" }, "Cancel");
+        var row = el("div", { "class": "row" }); row.appendChild(yes); row.appendChild(no);
+        box.appendChild(p); box.appendChild(row);
+        no.addEventListener("click", function () { box.innerHTML = ""; e.target.value = ""; });
+        yes.addEventListener("click", function () {
+          state = { done: st.done || {}, checks: (st.checks && typeof st.checks === "object") ? st.checks : {}, last: typeof st.last === "string" ? st.last : "",
+            quiz: (st.quiz && st.quiz.answers && st.quiz.results) ? st.quiz : null };
+          save(); route();
+          var m = document.getElementById("save-msg"); if (m) m.textContent = "Restored. " + n + " of " + order.length + " sessions done.";
+        });
+      };
+      r.readAsText(f);
+    });
   }
 
   var pendingAnchor = null;
