@@ -1,0 +1,225 @@
+{
+ "modules": [
+  {
+   "label": "Module 0",
+   "name": "Setup",
+   "overview": "p-m0-readme",
+   "sessions": [
+    "p-m0-bench-setup",
+    "p-m0-diagnostic",
+    "p-m0-mission-brief",
+    "p-m0-build-record-setup",
+    "p-m0-homework"
+   ],
+   "extras": [
+    "p-m0-photos-needed",
+    "p-m0-to-verify",
+    "p-m0-tutor-setup"
+   ]
+  },
+  {
+   "label": "Module 1",
+   "name": "Electricity and wiring",
+   "overview": "p-m1-readme",
+   "sessions": [
+    "p-m1-lesson-1-measure",
+    "p-m1-lesson-2-power-and-batteries",
+    "p-m1-build-session-a",
+    "p-m1-lesson-3-schematics",
+    "p-m1-lesson-4-harness",
+    "p-m1-build-session-b"
+   ],
+   "extras": [
+    "p-m1-photos-needed",
+    "p-m1-to-verify",
+    "p-m1-code-readme",
+    "p-m1-tutor-lesson-1",
+    "p-m1-tutor-lesson-2",
+    "p-m1-tutor-lesson-3",
+    "p-m1-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 2",
+   "name": "Sensing and payloads",
+   "overview": "p-m2-readme",
+   "sessions": [
+    "p-m2-lesson-1-position-sensors",
+    "p-m2-lesson-2-cameras",
+    "p-m2-build-session-a",
+    "p-m2-lesson-3-radio-telemetry",
+    "p-m2-lesson-4-position-stamped-logging",
+    "p-m2-build-session-b"
+   ],
+   "extras": [
+    "p-m2-photos-needed",
+    "p-m2-to-verify",
+    "p-m2-code-readme",
+    "p-m2-code-payload-logger-readme",
+    "p-m2-tutor-lesson-1",
+    "p-m2-tutor-lesson-2",
+    "p-m2-tutor-lesson-3",
+    "p-m2-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 3",
+   "name": "Propulsion and airframe",
+   "overview": "p-m3-readme",
+   "sessions": [
+    "p-m3-lesson-1-weight-budget",
+    "p-m3-lesson-2-thrust-stand",
+    "p-m3-build-session-a",
+    "p-m3-lesson-3-structures",
+    "p-m3-lesson-4-load-to-failure",
+    "p-m3-build-session-b"
+   ],
+   "extras": [
+    "p-m3-photos-needed",
+    "p-m3-to-verify",
+    "p-m3-code-readme",
+    "p-m3-tutor-lesson-1",
+    "p-m3-tutor-lesson-2",
+    "p-m3-tutor-lesson-3",
+    "p-m3-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 4",
+   "name": "Flight control and autonomy",
+   "overview": "p-m4-readme",
+   "sessions": [
+    "p-m4-lesson-1-autopilot-setup",
+    "p-m4-lesson-2-simulation",
+    "p-m4-build-session-a",
+    "p-m4-lesson-3-tuning-failsafes",
+    "p-m4-lesson-4-onboard-autonomy",
+    "p-m4-build-session-b"
+   ],
+   "extras": [
+    "p-m4-photos-needed",
+    "p-m4-to-verify",
+    "p-m4-code-readme",
+    "p-m4-tutor-lesson-1",
+    "p-m4-tutor-lesson-2",
+    "p-m4-tutor-lesson-3",
+    "p-m4-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 5",
+   "name": "Build quality and test",
+   "overview": "p-m5-readme",
+   "sessions": [
+    "p-m5-lesson-1-work-instructions",
+    "p-m5-lesson-2-torque-weight-balance",
+    "p-m5-build-session-a",
+    "p-m5-lesson-3-test-cards",
+    "p-m5-lesson-4-improvement-study",
+    "p-m5-build-session-b"
+   ],
+   "extras": [
+    "p-m5-photos-needed",
+    "p-m5-to-verify",
+    "p-m5-code-readme",
+    "p-m5-templates-improvement-study",
+    "p-m5-templates-inspection-checklist",
+    "p-m5-templates-nonconformance-report",
+    "p-m5-templates-test-card",
+    "p-m5-templates-torque-signoff",
+    "p-m5-templates-weight-and-balance",
+    "p-m5-templates-work-instruction",
+    "p-m5-test-cards-readme",
+    "p-m5-test-cards-tc-01-ground-power",
+    "p-m5-test-cards-tc-02-motor-run-props-off",
+    "p-m5-test-cards-tc-03-failsafes-ground",
+    "p-m5-test-cards-tc-04-sitl-rehearsal",
+    "p-m5-test-cards-tc-05-first-low-hover",
+    "p-m5-test-cards-tc-06-hover-endurance",
+    "p-m5-test-cards-tc-07-slow-translation",
+    "p-m5-test-cards-tc-08-altitude-steps",
+    "p-m5-test-cards-tc-09-rtl-on-switch",
+    "p-m5-test-cards-tc-10-geofence",
+    "p-m5-test-cards-tc-11-small-survey",
+    "p-m5-tutor-lesson-1",
+    "p-m5-tutor-lesson-2",
+    "p-m5-tutor-lesson-3",
+    "p-m5-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 6",
+   "name": "Field mission",
+   "overview": "p-m6-readme",
+   "sessions": [
+    "p-m6-lesson-1-mission-planning",
+    "p-m6-lesson-2-flying-the-survey",
+    "p-m6-build-session-a",
+    "p-m6-lesson-3-data-to-counts",
+    "p-m6-lesson-4-report-and-videos",
+    "p-m6-build-session-b"
+   ],
+   "extras": [
+    "p-m6-photos-needed",
+    "p-m6-to-verify",
+    "p-m6-code-readme",
+    "p-m6-templates-capstone-checklist",
+    "p-m6-templates-crew-brief",
+    "p-m6-templates-field-report",
+    "p-m6-templates-go-no-go",
+    "p-m6-templates-publication-checklist",
+    "p-m6-templates-survey-protocol",
+    "p-m6-templates-video-shot-lists",
+    "p-m6-tutor-lesson-1",
+    "p-m6-tutor-lesson-2",
+    "p-m6-tutor-lesson-3",
+    "p-m6-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Module 7",
+   "name": "NASA practice (stretch)",
+   "overview": "p-m7-readme",
+   "sessions": [
+    "p-m7-lesson-1-requirements-verification",
+    "p-m7-build-session-1a",
+    "p-m7-build-session-1b",
+    "p-m7-lesson-2-failure-analysis",
+    "p-m7-build-session-2a",
+    "p-m7-build-session-2b",
+    "p-m7-lesson-3-workmanship-inspection",
+    "p-m7-build-session-3a",
+    "p-m7-build-session-3b",
+    "p-m7-lesson-4-flight-software-fprime",
+    "p-m7-build-session-4a",
+    "p-m7-build-session-4b"
+   ],
+   "extras": [
+    "p-m7-photos-needed",
+    "p-m7-to-verify",
+    "p-m7-code-readme",
+    "p-m7-templates-harness-inspection-findings",
+    "p-m7-templates-review-agenda",
+    "p-m7-tutor-lesson-1",
+    "p-m7-tutor-lesson-2",
+    "p-m7-tutor-lesson-3",
+    "p-m7-tutor-lesson-4",
+    "p-m7-tutor-review-board"
+   ]
+  }
+ ],
+ "reference": [
+  "p-mission",
+  "p-aircraft",
+  "p-safety",
+  "p-parts",
+  "p-verify-first",
+  "p-faa-study-readme",
+  "p-faa-study-study-plan",
+  "p-faa-study-rules-for-this-mission",
+  "p-build-record-readme",
+  "p-progress",
+  "p-build-log",
+  "p-faa-study-to-verify"
+ ]
+}

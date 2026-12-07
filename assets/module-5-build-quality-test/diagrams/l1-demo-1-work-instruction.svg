@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Arial, Helvetica, sans-serif">
+<title>Parts of a work instruction page</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">Parts of a work instruction</text>
+<rect x="200" y="50" width="400" height="490" rx="2" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<rect x="210" y="60" width="380" height="50" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="81" text-anchor="middle" font-size="14" fill="#222222">WI-001  Rev A  date</text>
+<text x="400" y="99" text-anchor="middle" font-size="14" fill="#222222">Re-terminate W2 at BEC input</text>
+<text x="190" y="90" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="120" width="380" height="50" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="150" text-anchor="middle" font-size="14" fill="#222222">Reference: wire list rev __, drawing __</text>
+<text x="190" y="150" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="180" width="380" height="60" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="206" text-anchor="middle" font-size="14" fill="#222222">Tools: crimp tool (setting __), stripper,</text>
+<text x="400" y="224" text-anchor="middle" font-size="14" fill="#222222">multimeter. Parts: contact lot __</text>
+<text x="190" y="215" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="250" width="380" height="90" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="282" text-anchor="middle" font-size="14" fill="#222222">1. Strip 0.0 mm (one action per step)</text>
+<text x="400" y="300" text-anchor="middle" font-size="14" fill="#222222">2. Crimp, full ratchet cycle</text>
+<text x="400" y="318" text-anchor="middle" font-size="14" fill="#222222">3. Tug test by hand</text>
+<text x="190" y="300" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="350" width="380" height="60" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="376" text-anchor="middle" font-size="14" fill="#222222">Accept: no strands outside barrel,</text>
+<text x="400" y="394" text-anchor="middle" font-size="14" fill="#222222">insulation gripped, resistance __</text>
+<text x="190" y="385" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="420" width="380" height="50" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="1"/>
+<text x="400" y="450" text-anchor="middle" font-size="14" fill="#222222">HOLD: inspect before heat shrink</text>
+<text x="190" y="450" text-anchor="end" font-size="14" fill="#222222"></text>
+<rect x="210" y="480" width="380" height="50" rx="6" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="400" y="510" text-anchor="middle" font-size="14" fill="#222222">Done by ____  Inspected by ____  Date</text>
+<text x="190" y="510" text-anchor="end" font-size="14" fill="#222222"></text>
+<text x="185" y="90" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Header</text>
+<line x1="600" y1="85" x2="625" y2="85" stroke="#222222" stroke-width="2"/>
+<text x="185" y="150" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Reference</text>
+<line x1="600" y1="145" x2="625" y2="145" stroke="#222222" stroke-width="2"/>
+<text x="185" y="215" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Tools and parts</text>
+<line x1="600" y1="210" x2="625" y2="210" stroke="#222222" stroke-width="2"/>
+<text x="185" y="300" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Steps</text>
+<line x1="600" y1="295" x2="625" y2="295" stroke="#222222" stroke-width="2"/>
+<text x="185" y="385" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Accept criteria</text>
+<line x1="600" y1="380" x2="625" y2="380" stroke="#222222" stroke-width="2"/>
+<text x="185" y="450" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Inspection point</text>
+<line x1="600" y1="445" x2="625" y2="445" stroke="#222222" stroke-width="2"/>
+<text x="185" y="510" text-anchor="end" font-size="14" font-weight="bold" fill="#222222">Sign-off</text>
+<line x1="600" y1="505" x2="625" y2="505" stroke="#222222" stroke-width="2"/>
+<text x="632" y="81" text-anchor="start" font-size="14" fill="#222222">Number and revision,</text>
+<text x="632" y="99" text-anchor="start" font-size="14" fill="#222222">so a change is visible</text>
+<text x="632" y="141" text-anchor="start" font-size="14" fill="#222222">Which drawing</text>
+<text x="632" y="159" text-anchor="start" font-size="14" fill="#222222">revision it builds to</text>
+<text x="632" y="206" text-anchor="start" font-size="14" fill="#222222">Tool settings and</text>
+<text x="632" y="224" text-anchor="start" font-size="14" fill="#222222">part lot numbers</text>
+<text x="632" y="291" text-anchor="start" font-size="14" fill="#222222">One action per step,</text>
+<text x="632" y="309" text-anchor="start" font-size="14" fill="#222222">a number in each</text>
+<text x="632" y="376" text-anchor="start" font-size="14" fill="#222222">Something you can</text>
+<text x="632" y="394" text-anchor="start" font-size="14" fill="#222222">measure or see</text>
+<text x="632" y="441" text-anchor="start" font-size="14" fill="#222222">Work stops here</text>
+<text x="632" y="459" text-anchor="start" font-size="14" fill="#222222">until it is looked at</text>
+<text x="632" y="501" text-anchor="start" font-size="14" fill="#222222">Who did it, who</text>
+<text x="632" y="519" text-anchor="start" font-size="14" fill="#222222">checked it, when</text>
+</svg>

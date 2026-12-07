@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>An open-barrel crimp: side view and cross-sections</title>
+  <desc>Side view of a good crimp showing the conductor crimp, insulation crimp, strands visible at both ends, and the flared bellmouth. Below, three cross-sections of the conductor crimp: good, under-crimped with gaps, and over-crimped with cut strands.</desc>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">An open-barrel crimp: side view and cross-sections</text>
+  <text x="20" y="70" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">Side view, good crimp</text>
+  <rect x="40" y="120" width="250" height="26" rx="10" fill="#c62828" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="290" y="126" width="170" height="14" rx="3" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="230" y="108" width="50" height="50" rx="6" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="330" y="114" width="90" height="38" rx="3" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="420,114 432,108 432,158 420,152" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="330,114 318,108 318,158 330,152" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="470" y="118" width="250" height="30" rx="3" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="595" y="138" font-size="14" text-anchor="middle" fill="#1a1a1a">contact body (mates with the pin)</text>
+  <line x1="255" y1="108" x2="255" y2="88" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="255" y="84" font-size="14" text-anchor="middle" fill="#1a1a1a">insulation crimp</text>
+  <line x1="375" y1="114" x2="375" y2="94" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="385" y="90" font-size="14" text-anchor="middle" fill="#1a1a1a">conductor crimp</text>
+  <line x1="305" y1="140" x2="290" y2="185" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="200" y="202" font-size="14" text-anchor="middle" fill="#1a1a1a">insulation ends in this gap,</text>
+  <text x="200" y="220" font-size="14" text-anchor="middle" fill="#1a1a1a">strands visible</text>
+  <line x1="446" y1="140" x2="470" y2="185" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="480" y="202" font-size="14" text-anchor="middle" fill="#1a1a1a">strand ends show 0.5 mm past the crimp</text>
+  <line x1="324" y1="158" x2="324" y2="232" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="426" y="246" font-size="14" text-anchor="middle" fill="#1a1a1a">bellmouth: small flare, no sharp edge on the strands</text>
+  <text x="20" y="290" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">Cross-sections through the conductor crimp</text>
+  <polygon points="98,350 134,346 140,358 146,346 182,350 188,406 92,406" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="106,360 136,358 140,368 144,358 174,360 178,396 102,396" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="114" y1="364" x2="119" y2="394" stroke="#a87820" stroke-width="1"/>
+  <line x1="127" y1="364" x2="132" y2="394" stroke="#a87820" stroke-width="1"/>
+  <line x1="140" y1="364" x2="145" y2="394" stroke="#a87820" stroke-width="1"/>
+  <line x1="153" y1="364" x2="158" y2="394" stroke="#a87820" stroke-width="1"/>
+  <line x1="166" y1="364" x2="171" y2="394" stroke="#a87820" stroke-width="1"/>
+  <text x="140" y="440" font-size="14" text-anchor="middle" fill="#2e7d32" font-weight="bold">Good</text>
+  <text x="140" y="460" font-size="14" text-anchor="middle" fill="#1a1a1a">wings closed and symmetric,</text>
+  <text x="140" y="478" font-size="14" text-anchor="middle" fill="#1a1a1a">strands pressed into one</text>
+  <text x="140" y="496" font-size="14" text-anchor="middle" fill="#1a1a1a">solid mass, no gaps</text>
+  <polygon points="354,344 390,340 398,350 402,350 410,340 446,344 450,410 350,410" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="362,354 438,354 442,400 358,400" fill="#ffffff" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="376" cy="370" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="394" cy="368" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="412" cy="370" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="428" cy="374" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="372" cy="388" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="390" cy="386" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="408" cy="388" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <circle cx="426" cy="390" r="8" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="400" y="440" font-size="14" text-anchor="middle" fill="#c62828" font-weight="bold">Under-crimped</text>
+  <text x="400" y="460" font-size="14" text-anchor="middle" fill="#1a1a1a">round strands, air gaps,</text>
+  <text x="400" y="478" font-size="14" text-anchor="middle" fill="#1a1a1a">wire pulls out, resistance</text>
+  <text x="400" y="496" font-size="14" text-anchor="middle" fill="#1a1a1a">rises with vibration</text>
+  <polygon points="610,364 656,362 660,370 664,362 710,364 722,398 710,394 610,394 598,398" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="618,371 702,371 704,387 616,387" fill="#d9a441" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="640" y1="371" x2="646" y2="387" stroke="#c62828" stroke-width="2"/>
+  <line x1="674" y1="371" x2="680" y2="387" stroke="#c62828" stroke-width="2"/>
+  <text x="660" y="440" font-size="14" text-anchor="middle" fill="#c62828" font-weight="bold">Over-crimped</text>
+  <text x="660" y="460" font-size="14" text-anchor="middle" fill="#1a1a1a">crushed flat, metal squeezed</text>
+  <text x="660" y="478" font-size="14" text-anchor="middle" fill="#1a1a1a">out at the sides, strands cut,</text>
+  <text x="660" y="496" font-size="14" text-anchor="middle" fill="#1a1a1a">wire breaks at the crimp</text>
+</svg>

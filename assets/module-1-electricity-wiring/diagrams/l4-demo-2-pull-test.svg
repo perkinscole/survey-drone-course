@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 2: pull test on sample crimps with a hanging weight</title>
+  <desc>A crimped contact is held in pliers clamped to the bench edge. The wire hangs straight down to a bag holding water bottles of known mass. The pull is in line with the wire.</desc>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 2: pull test on sample crimps with a hanging weight</text>
+  <rect x="40" y="90" width="320" height="30" rx="0" fill="#d7c7a8" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="200" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a">bench edge</text>
+  <rect x="300" y="120" width="90" height="28" rx="4" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="400" y="139" font-size="14" text-anchor="start" fill="#1a1a1a">pliers or small vise holding the contact body</text>
+  <rect x="336" y="148" width="18" height="26" rx="2" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="345" y1="174" x2="345" y2="300" stroke="#c62828" stroke-width="3"/>
+  <text x="332" y="225" font-size="14" text-anchor="end" fill="#1a1a1a">sample wire, 15 cm,</text>
+  <text x="332" y="245" font-size="14" text-anchor="end" fill="#1a1a1a">pull in line with it</text>
+  <polygon points="310,300 380,300 395,390 295,390" fill="#e3f2fd" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="345" y="350" font-size="14" text-anchor="middle" fill="#1a1a1a">water</text>
+  <text x="345" y="370" font-size="14" text-anchor="middle" fill="#1a1a1a">1 L = 1 kg</text>
+  <line x1="250" y1="310" x2="250" y2="380" stroke="#1565c0" stroke-width="3"/>
+  <polygon points="250,380 246.1,370.8 253.9,370.8" fill="#1565c0" stroke="#1565c0" stroke-width="1"/>
+  <text x="240" y="350" font-size="14" text-anchor="end" fill="#1565c0">load</text>
+  <rect x="450" y="180" width="330" height="215" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="465" y="204" font-size="14" text-anchor="start" fill="#1a1a1a">Hold test, 10 seconds:</text>
+  <text x="465" y="224" font-size="14" text-anchor="start" fill="#1a1a1a">  28 AWG contact: 0.75 kg</text>
+  <text x="465" y="244" font-size="14" text-anchor="start" fill="#1a1a1a">  22 AWG contact: 3.0 kg</text>
+  <text x="465" y="264" font-size="14" text-anchor="start" fill="#1a1a1a">Then add water until it fails.</text>
+  <text x="465" y="284" font-size="14" text-anchor="start" fill="#1a1a1a">Write the mass at failure and where</text>
+  <text x="465" y="304" font-size="14" text-anchor="start" fill="#1a1a1a">it failed: wire pulled out, wire</text>
+  <text x="465" y="324" font-size="14" text-anchor="start" fill="#1a1a1a">broke at the crimp, or wire broke</text>
+  <text x="465" y="344" font-size="14" text-anchor="start" fill="#1a1a1a">away from the crimp.</text>
+  <text x="465" y="364" font-size="14" text-anchor="start" fill="#1a1a1a">These are course values. The tables</text>
+  <text x="465" y="384" font-size="14" text-anchor="start" fill="#1a1a1a">in the standards set the real ones.</text>
+  <text x="40" y="425" font-size="14" text-anchor="start" fill="#1a1a1a">Glasses on. Keep feet clear of the bag. Samples are scrap after the test. Never pull-test a flight wire to failure.</text>
+</svg>

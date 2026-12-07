@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="610" viewBox="0 0 800 610" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Table of failsafe triggers and actions with a cylinder geofence under the legal height ceiling</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">Three failsafes and a fence: what triggers each and what the aircraft does</text>
+  <rect x="20" y="60" width="760" height="38" fill="#dddddd" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Trigger</text>
+  <text x="200" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#111">What the autopilot sees</text>
+  <text x="560" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Action set in this lesson</text>
+  <rect x="20" y="98" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="123" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Radio link lost</text>
+  <text x="200" y="123" text-anchor="start" font-size="14" fill="#111">no valid frames from the ExpressLRS receiver</text>
+  <text x="560" y="123" text-anchor="start" font-size="14" fill="#111">Return to launch (RTL)</text>
+  <rect x="20" y="136" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="161" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Ground station lost</text>
+  <text x="200" y="161" text-anchor="start" font-size="14" fill="#111">no heartbeat from the laptop for the timeout</text>
+  <text x="560" y="161" text-anchor="start" font-size="14" fill="#111">Return to launch (RTL)</text>
+  <rect x="20" y="174" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="199" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Battery low</text>
+  <text x="200" y="199" text-anchor="start" font-size="14" fill="#111">pack below 14.4 V, or 1,500 mAh left</text>
+  <text x="560" y="199" text-anchor="start" font-size="14" fill="#111">Return to launch (RTL)</text>
+  <rect x="20" y="212" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="237" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Battery critical</text>
+  <text x="200" y="237" text-anchor="start" font-size="14" fill="#111">pack below 14.0 V</text>
+  <text x="560" y="237" text-anchor="start" font-size="14" fill="#111">Land where it is</text>
+  <rect x="20" y="250" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="275" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Fence: height</text>
+  <text x="200" y="275" text-anchor="start" font-size="14" fill="#111">above 100 m over home</text>
+  <text x="560" y="275" text-anchor="start" font-size="14" fill="#111">RTL, or land if it cannot</text>
+  <rect x="20" y="288" width="760" height="38" fill="#ffffff" stroke="#111" stroke-width="1.5"/>
+  <text x="30" y="313" text-anchor="start" font-size="14" font-weight="bold" fill="#111">Fence: radius</text>
+  <text x="200" y="313" text-anchor="start" font-size="14" fill="#111">further from home than the radius you set</text>
+  <text x="560" y="313" text-anchor="start" font-size="14" fill="#111">RTL, or land if it cannot</text>
+  <line x1="190" y1="60" x2="190" y2="326" stroke="#111" stroke-width="1.5"/>
+  <line x1="550" y1="60" x2="550" y2="326" stroke="#111" stroke-width="1.5"/>
+  <ellipse cx="250" cy="390" rx="170" ry="26" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <ellipse cx="250" cy="520" rx="170" ry="26" fill="#f2f2f2" stroke="#111" stroke-width="2"/>
+  <line x1="80" y1="390" x2="80" y2="520" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="420" y1="390" x2="420" y2="520" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="250" cy="520" r="6" fill="#111"/>
+  <text x="240" y="512" text-anchor="end" font-size="14" fill="#111">home</text>
+  <line x1="250" y1="520" x2="420" y2="520" stroke="#111" stroke-width="1.5"/>
+  <text x="335" y="512" text-anchor="middle" font-size="14" fill="#111">radius</text>
+  <text x="435" y="395" text-anchor="start" font-size="14" fill="#111">fence ceiling 100 m</text>
+  <text x="435" y="440" text-anchor="start" font-size="14" fill="#111">survey height 60 m (MR-3)</text>
+  <text x="435" y="360" text-anchor="start" font-size="14" font-weight="bold" fill="#111">legal ceiling 120 m (MR-3)</text>
+  <line x1="80" y1="435" x2="420" y2="435" stroke="#111" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="60" y1="350" x2="425" y2="350" stroke="#111" stroke-width="3"/>
+  <text x="435" y="490" text-anchor="start" font-size="14" fill="#111">The fence is a cylinder centered</text>
+  <text x="435" y="510" text-anchor="start" font-size="14" fill="#111">on home. It sits 20 m under the</text>
+  <text x="435" y="530" text-anchor="start" font-size="14" fill="#111">legal ceiling so a breach is caught</text>
+  <text x="435" y="550" text-anchor="start" font-size="14" fill="#111">before the law is.</text>
+  <text x="20" y="590" text-anchor="start" font-size="14" fill="#111">The pilot can retake control from any failsafe action with the mode switch once the link is back.</text>
+</svg>

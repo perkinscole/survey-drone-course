@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <title>Build Session B: walk test along a measured 100 m line with the aircraft carried level</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Walk test: 100 m measured line, aircraft carried level, props off</text>
+  <path d="M80,200 L720,200" class="line" stroke-width="3"/>
+  <circle cx="80" cy="200" r="8" class="box"/><circle cx="720" cy="200" r="8" class="box"/>
+  <text x="50" y="240">point A</text><text x="690" y="240">point B</text>
+  <text x="50" y="258" class="small">coordinates from</text><text x="50" y="276" class="small">a published map</text>
+  <path d="M80,300 L720,300" class="line"/>
+  <path d="M80,292 L80,308 M720,292 L720,308" class="line"/>
+  <text x="330" y="322">100 m by tape or measuring wheel</text>
+  <g fill="#555555">
+    <circle cx="82" cy="192" r="5"/><circle cx="152" cy="206" r="5"/><circle cx="222" cy="196" r="5"/><circle cx="292" cy="188" r="5"/>
+    <circle cx="362" cy="204" r="5"/><circle cx="432" cy="212" r="5"/><circle cx="502" cy="198" r="5"/><circle cx="572" cy="190" r="5"/>
+    <circle cx="642" cy="205" r="5"/><circle cx="712" cy="196" r="5"/>
+  </g>
+  <text x="250" y="170" class="small">dots: where the log says each photo was taken</text>
+  <path d="M432,212 L432,200" class="line"/>
+  <text x="440" y="232" class="small">distance from the line: MR-6 allows 5 m</text>
+  <path d="M152,150 L222,150" class="line"/>
+  <path d="M152,143 L152,157 M222,143 L222,157" class="line"/>
+  <text x="130" y="135" class="small">spacing: MR-5 sets the most it can be</text>
+  <rect x="80" y="60" width="640" height="44" class="box"/>
+  <text x="92" y="80" class="small">Predict before walking: how many photos will the log hold? Which run_NNN folder will they be in?</text>
+  <text x="92" y="98" class="small">Wait at A for a 3D fix and GPS time before you start, and stand still at B for 10 seconds.</text>
+</svg>

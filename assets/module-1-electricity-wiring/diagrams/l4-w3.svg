@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>W3: MAVLink serial, Pixhawk TELEM2 to Pi header</title>
+  <desc>W3 pin to pin. TELEM2 pin 2 TX, yellow 28 AWG, to P-PI position 4, Pi pin 10 RXD. TELEM2 pin 3 RX, green 28 AWG, to P-PI position 3, Pi pin 8 TXD. TELEM2 pin 6 GND, black 28 AWG, to P-PI position 6, Pi pin 14 GND. TELEM2 pins 1, 4, 5 and P-PI position 5 are empty.</desc>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">W3: MAVLink serial, Pixhawk TELEM2 to Pi header</text>
+  <text x="110" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W3-P1: JST-GH 6 position</text>
+  <text x="110" y="88" font-size="14" text-anchor="middle" fill="#1a1a1a">to Pixhawk TELEM2</text>
+  <text x="660" y="70" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">P-PI: 0.1 inch 1 x 6</text>
+  <text x="660" y="88" font-size="14" text-anchor="middle" fill="#1a1a1a">to Pi header pins 4 to 14</text>
+  <rect x="170" y="106" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="125" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <text x="160" y="125" font-size="14" text-anchor="end" fill="#1a1a1a">VCC 5 V (empty)</text>
+  <rect x="170" y="146" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="165" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="160" y="165" font-size="14" text-anchor="end" fill="#1a1a1a">TX out, 3.3 V</text>
+  <rect x="170" y="186" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="205" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <text x="160" y="205" font-size="14" text-anchor="end" fill="#1a1a1a">RX in, 3.3 V</text>
+  <rect x="170" y="226" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="245" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <text x="160" y="245" font-size="14" text-anchor="end" fill="#1a1a1a">CTS (empty)</text>
+  <rect x="170" y="266" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="285" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <text x="160" y="285" font-size="14" text-anchor="end" fill="#1a1a1a">RTS (empty)</text>
+  <rect x="170" y="306" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="188" y="325" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="160" y="325" font-size="14" text-anchor="end" fill="#1a1a1a">GND</text>
+  <rect x="560" y="106" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="125" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">1</text>
+  <text x="606" y="125" font-size="14" text-anchor="start" fill="#1a1a1a">pin 4, 5V (W2 red)</text>
+  <rect x="560" y="146" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="165" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">2</text>
+  <text x="606" y="165" font-size="14" text-anchor="start" fill="#1a1a1a">pin 6, GND (W2 black)</text>
+  <rect x="560" y="186" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="205" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">3</text>
+  <text x="606" y="205" font-size="14" text-anchor="start" fill="#1a1a1a">pin 8, GPIO14 TXD</text>
+  <rect x="560" y="226" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="245" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4</text>
+  <text x="606" y="245" font-size="14" text-anchor="start" fill="#1a1a1a">pin 10, GPIO15 RXD</text>
+  <rect x="560" y="266" width="36" height="28" rx="0" fill="#eeeeee" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="285" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">5</text>
+  <text x="606" y="285" font-size="14" text-anchor="start" fill="#1a1a1a">pin 12 (empty)</text>
+  <rect x="560" y="306" width="36" height="28" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="578" y="325" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">6</text>
+  <text x="606" y="325" font-size="14" text-anchor="start" fill="#1a1a1a">pin 14, GND</text>
+  <polyline points="206,160 330,160 440,240 560,240" fill="none" stroke="#d4a000" stroke-width="3"/>
+  <text x="268" y="152" font-size="14" text-anchor="middle" fill="#1a1a1a">yellow 28 AWG</text>
+  <polyline points="206,200 560,200" fill="none" stroke="#2e7d32" stroke-width="3"/>
+  <text x="268" y="218" font-size="14" text-anchor="middle" fill="#1a1a1a">green 28 AWG</text>
+  <polyline points="206,320 560,320" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="383" y="312" font-size="14" text-anchor="middle" fill="#1a1a1a">black 28 AWG</text>
+  <line x1="560" y1="120" x2="520" y2="120" stroke="#c62828" stroke-width="3"/>
+  <line x1="560" y1="160" x2="520" y2="160" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="215" y="345" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="270" y="363" font-size="14" text-anchor="middle" fill="#1a1a1a">W3 TELEM2</text>
+  <rect x="440" y="345" width="110" height="26" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="495" y="363" font-size="14" text-anchor="middle" fill="#1a1a1a">W3 PI</text>
+  <rect x="20" y="385" width="760" height="100" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="409" font-size="14" text-anchor="start" fill="#1a1a1a">Pixhawk transmits on yellow. The Pi receives on pin 10. Pixhawk receives on green. The Pi transmits on pin 8.</text>
+  <text x="35" y="430" font-size="14" text-anchor="start" fill="#1a1a1a">Both sides are 3.3 V logic, so no level converter. No wire on TELEM2 pin 1: W3 never carries power.</text>
+  <text x="35" y="451" font-size="14" text-anchor="start" fill="#1a1a1a">GH end: pre-crimped leads pushed into the housing until each clicks. Pi end: 0.1 inch contacts you crimp.</text>
+  <text x="35" y="472" font-size="14" text-anchor="start" fill="#1a1a1a">Length 20 cm to start. Twist the three wires loosely. Confirm the TELEM2 pin order on the Holybro page first.</text>
+</svg>

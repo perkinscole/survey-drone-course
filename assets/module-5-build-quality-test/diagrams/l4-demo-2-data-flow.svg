@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" font-family="Arial, Helvetica, sans-serif">
+<title>From measurement sheet to CSV to summary table and plot</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222222"/></marker></defs>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#222222">From samples to a result</text>
+<rect x="20" y="70" width="170" height="110" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="105" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Sample tags</text>
+<text x="105" y="121" text-anchor="middle" font-size="14" fill="#222222">A01 to A08, B01 to B08</text>
+<text x="105" y="139" text-anchor="middle" font-size="14" fill="#222222">test order from a</text>
+<text x="105" y="157" text-anchor="middle" font-size="14" fill="#222222">random draw</text>
+<rect x="225" y="70" width="170" height="110" rx="6" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="310" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">CSV file</text>
+<text x="310" y="121" text-anchor="middle" font-size="14" fill="#222222">sample_id, group,</text>
+<text x="310" y="139" text-anchor="middle" font-size="14" fill="#222222">value, unit, note</text>
+<text x="310" y="157" text-anchor="middle" font-size="14" fill="#222222">one row per sample</text>
+<rect x="430" y="70" width="170" height="110" rx="6" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="515" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">study_summary.py</text>
+<text x="515" y="121" text-anchor="middle" font-size="14" fill="#222222">n, mean, min, max,</text>
+<text x="515" y="139" text-anchor="middle" font-size="14" fill="#222222">range per group,</text>
+<text x="515" y="157" text-anchor="middle" font-size="14" fill="#222222">dot plot PNG</text>
+<rect x="635" y="70" width="150" height="110" rx="6" fill="#fff4cc" stroke="#222222" stroke-width="2"/>
+<text x="710" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#222222">Write-up</text>
+<text x="710" y="121" text-anchor="middle" font-size="14" fill="#222222">result, limits,</text>
+<text x="710" y="139" text-anchor="middle" font-size="14" fill="#222222">what a shop</text>
+<text x="710" y="157" text-anchor="middle" font-size="14" fill="#222222">would still need</text>
+<line x1="190" y1="125" x2="223" y2="125" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="395" y1="125" x2="428" y2="125" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="600" y1="125" x2="633" y2="125" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="20" y="225" text-anchor="start" font-size="16" font-weight="bold" fill="#222222">Rules that keep the result honest</text>
+<text x="30" y="252" text-anchor="start" font-size="14" fill="#222222">1. Write the question and the expected result before the first sample is tested.</text>
+<text x="30" y="276" text-anchor="start" font-size="14" fill="#222222">2. Keep every sample in the table. A sample you spoiled stays in, with a note saying why.</text>
+<text x="30" y="300" text-anchor="start" font-size="14" fill="#222222">3. A reading past the fixture limit is recorded as greater than the limit, not as the limit.</text>
+<text x="30" y="324" text-anchor="start" font-size="14" fill="#222222">4. Report the range next to the mean. The weakest sample matters more than the average.</text>
+</svg>

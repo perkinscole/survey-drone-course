@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Payload logger data flow from autopilot and camera to the CSV file</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">What the payload logger does with each position message</text>
+  <rect x="20" y="70" width="170" height="120" class="tint"/>
+  <text x="32" y="96" class="h">Pixhawk 6C</text>
+  <text x="32" y="120" class="small">GLOBAL_POSITION_INT</text>
+  <text x="32" y="138" class="small">10 a second</text>
+  <text x="32" y="158" class="small">GPS_RAW_INT (fix)</text>
+  <text x="32" y="176" class="small">SYSTEM_TIME (GPS time)</text>
+  <path d="M190,130 L270,130" class="flow"/>
+  <text x="196" y="120" class="small">W3</text>
+  <text x="196" y="150" class="small">MAVLink</text>
+  <rect x="275" y="60" width="330" height="270" class="box"/>
+  <text x="290" y="84" class="h">Raspberry Pi 4: payload_logger</text>
+  <rect x="290" y="100" width="130" height="56" class="tint"/>
+  <text x="300" y="124" class="small">MAVLink reader</text>
+  <text x="300" y="142" class="small">stamps arrival time</text>
+  <path d="M420,128 L455,128" class="flow"/>
+  <rect x="460" y="100" width="130" height="56" class="tint"/>
+  <text x="470" y="124" class="small">distance trigger</text>
+  <text x="470" y="142" class="small">moved far enough?</text>
+  <path d="M525,156 L525,190" class="flow"/>
+  <text x="535" y="178" class="small">yes</text>
+  <rect x="460" y="195" width="130" height="50" class="tint"/>
+  <text x="470" y="225" class="small">camera: take photo</text>
+  <path d="M460,222 L425,262" class="flow"/>
+  <rect x="290" y="265" width="170" height="50" class="tint"/>
+  <text x="300" y="287" class="small">CSV writer: one row,</text>
+  <text x="300" y="305" class="small">forced to the SD card</text>
+  <path d="M355,156 L355,265" class="flow"/>
+  <text x="300" y="215" class="small">position,</text>
+  <text x="300" y="233" class="small">fix, time</text>
+  <path d="M590,220 L650,220" class="line"/>
+  <text x="602" y="210" class="small">W4</text>
+  <rect x="650" y="190" width="130" height="60" class="tint"/>
+  <text x="662" y="216" class="small">Camera Module 3</text>
+  <text x="662" y="234" class="small">pointing down</text>
+  <rect x="650" y="275" width="130" height="60" class="box"/>
+  <text x="662" y="300" class="small">SD card:</text>
+  <text x="662" y="318" class="small">photos.csv, JPEGs</text>
+  <path d="M605,300 L645,300" class="flow"/>
+  <text x="20" y="372" class="small">The time on each row comes from the GPS through the autopilot, never from the Pi's own clock.</text>
+</svg>

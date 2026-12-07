@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Fuse F1 on W2: at the source end of the wire</title>
+  <desc>Top: correct. The 3 A fuse sits within 10 cm of the tap on the power distribution board, so the whole wire run is protected. Bottom: wrong. The fuse is at the BEC end, and a short along the run is fed by the battery with no fuse in the path.</desc>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Fuse F1 on W2: at the source end of the wire</text>
+  <text x="20" y="70" font-size="16" text-anchor="start" fill="#2e7d32" font-weight="bold">Correct</text>
+  <rect x="20" y="100" width="120" height="90" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80.0" y="130.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB tap</text>
+  <text x="80.0" y="149.9" font-size="14" text-anchor="middle" fill="#1a1a1a">battery</text>
+  <text x="80.0" y="168.9" font-size="14" text-anchor="middle" fill="#1a1a1a">voltage</text>
+  <line x1="140" y1="165" x2="620" y2="165" stroke="#1a1a1a" stroke-width="4"/>
+  <rect x="620" y="100" width="140" height="90" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="690.0" y="140.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <text x="690.0" y="159.4" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V out to Pi</text>
+  <line x1="140" y1="125" x2="190" y2="125" stroke="#c62828" stroke-width="4"/>
+  <rect x="190" y="105" width="90" height="40" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="235.0" y="129.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">F1 3 A</text>
+  <line x1="280" y1="125" x2="620" y2="125" stroke="#c62828" stroke-width="4"/>
+  <line x1="140" y1="88" x2="190" y2="88" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="140" y1="82" x2="140" y2="94" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="190" y1="82" x2="190" y2="94" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="200" y="92" font-size="14" text-anchor="start" fill="#1a1a1a">10 cm or less</text>
+  <text x="450" y="115" font-size="14" text-anchor="middle" fill="#1a1a1a">protected run: a short here blows F1</text>
+  <text x="20" y="265" font-size="16" text-anchor="start" fill="#c62828" font-weight="bold">Wrong</text>
+  <rect x="20" y="285" width="120" height="90" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80.0" y="315.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PDB tap</text>
+  <text x="80.0" y="334.9" font-size="14" text-anchor="middle" fill="#1a1a1a">battery</text>
+  <text x="80.0" y="353.9" font-size="14" text-anchor="middle" fill="#1a1a1a">voltage</text>
+  <line x1="140" y1="350" x2="620" y2="350" stroke="#1a1a1a" stroke-width="4"/>
+  <rect x="620" y="285" width="140" height="90" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="690.0" y="325.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">BEC</text>
+  <text x="690.0" y="344.4" font-size="14" text-anchor="middle" fill="#1a1a1a">5 V out to Pi</text>
+  <line x1="140" y1="310" x2="480" y2="310" stroke="#c62828" stroke-width="4"/>
+  <rect x="480" y="290" width="90" height="40" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="525.0" y="314.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">F1 3 A</text>
+  <line x1="570" y1="310" x2="620" y2="310" stroke="#c62828" stroke-width="4"/>
+  <line x1="310" y1="320" x2="330" y2="340" stroke="#c62828" stroke-width="3"/>
+  <line x1="310" y1="340" x2="330" y2="320" stroke="#c62828" stroke-width="3"/>
+  <line x1="320" y1="310" x2="320" y2="350" stroke="#c62828" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="330" y="385" font-size="14" text-anchor="middle" fill="#c62828">short here: battery current, no fuse in the path</text>
+  <rect x="20" y="400" width="740" height="55" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="423" font-size="14" text-anchor="start" fill="#1a1a1a">W2 source leg: 20 AWG red and black. F1 is a mini blade fuse in an inline holder on the red wire only.</text>
+  <text x="35" y="444" font-size="14" text-anchor="start" fill="#1a1a1a">A fuse protects the wire downstream of it. It does not protect the Pi from a wrong voltage.</text>
+</svg>

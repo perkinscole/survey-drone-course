@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Side view of an open-barrel crimp terminal on a wire, with the features an inspector checks</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">An open-barrel crimp, side view, and what the inspector looks at</text>
+<rect x="40" y="170" width="230" height="44" rx="22" fill="#d9d9d9" stroke="#222" stroke-width="2"/>
+<text x="155.0" y="197" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="120" y="160" text-anchor="middle" font-size="14" fill="#111">Wire insulation</text>
+<rect x="270" y="182" width="230" height="20" rx="0" fill="#f0c36d" stroke="#222" stroke-width="2"/>
+<text x="385.0" y="197" text-anchor="middle" font-size="14" fill="#111"></text>
+<rect x="230" y="158" width="90" height="68" rx="8" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="275.0" y="197" text-anchor="middle" font-size="14" fill="#111"></text>
+<rect x="360" y="166" width="110" height="52" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="415.0" y="197" text-anchor="middle" font-size="14" fill="#111"></text>
+<rect x="520" y="176" width="220" height="32" rx="4" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="630.0" y="197" text-anchor="middle" font-size="14" fill="#111"></text>
+<polyline points="470,176 520,176" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="470,208 520,208" fill="none" stroke="#222" stroke-width="2"/>
+<text x="630" y="197" text-anchor="middle" font-size="14" fill="#111">Contact (mates with the pin)</text>
+<line x1="275" y1="100" x2="275" y2="156" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="275" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Insulation grip</text>
+<line x1="415" y1="100" x2="415" y2="164" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="415" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Conductor crimp</text>
+<line x1="495" y1="270" x2="495" y2="206" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="495" y="290" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Conductor end, visible</text>
+<line x1="340" y1="270" x2="340" y2="204" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="330" y="290" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Gap: bare strands</text>
+<text x="330" y="308" text-anchor="middle" font-size="14" fill="#111">between the two crimps</text>
+<text x="20" y="345" text-anchor="start" font-size="14" fill="#111">C1 deformation: both crimps formed evenly by the tool, terminal not bent or cracked.</text>
+<text x="20" y="367" text-anchor="start" font-size="14" fill="#111">C2 conductor: strands visible at the conductor end, every strand inside the crimp.</text>
+<text x="20" y="389" text-anchor="start" font-size="14" fill="#111">C3 insulation: none under the conductor crimp.    C4 support: grip holds the insulation, does not cut it.</text>
+<text x="20" y="411" text-anchor="start" font-size="14" font-weight="bold" fill="#111">JST-GH and similar terminals are this type. The limits come from the standard and the maker, not from this sketch.</text>
+</svg>

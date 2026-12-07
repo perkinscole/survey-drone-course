@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Schematic symbols used on the aircraft drawing</title>
+  <desc>Nine symbols: battery, fuse, resistor, ground, connector with numbered pins, joined wires with a dot, crossing wires with no dot, net label, and no-connect mark.</desc>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Schematic symbols used on the aircraft drawing</text>
+  <rect x="20" y="60" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="142" y="160" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Battery</text>
+  <text x="142" y="177" font-size="14" text-anchor="middle" fill="#1a1a1a">long plate is plus</text>
+  <line x1="60" y1="105" x2="125" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="125" y1="82" x2="125" y2="128" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="137" y1="93" x2="137" y2="117" stroke="#1a1a1a" stroke-width="5"/>
+  <line x1="149" y1="82" x2="149" y2="128" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="161" y1="93" x2="161" y2="117" stroke="#1a1a1a" stroke-width="5"/>
+  <line x1="161" y1="105" x2="225" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="112" y="90" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">+</text>
+  <rect x="280" y="60" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="402" y="160" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Fuse F1</text>
+  <text x="402" y="177" font-size="14" text-anchor="middle" fill="#1a1a1a">rating written beside it</text>
+  <line x1="320" y1="105" x2="370" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="370" y="93" width="65" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="370" y1="105" x2="435" y2="105" stroke="#1a1a1a" stroke-width="1.5"/>
+  <line x1="435" y1="105" x2="485" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="402" y="85" font-size="14" text-anchor="middle" fill="#1a1a1a">3 A</text>
+  <rect x="540" y="60" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="662" y="160" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Resistor</text>
+  <text x="662" y="177" font-size="14" text-anchor="middle" fill="#1a1a1a">value in ohms</text>
+  <line x1="580" y1="105" x2="630" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="630" y="93" width="65" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="695" y1="105" x2="745" y2="105" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="662" y="85" font-size="14" text-anchor="middle" fill="#1a1a1a">10 ohm</text>
+  <rect x="20" y="195" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="142" y="295" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Ground (GND)</text>
+  <text x="142" y="312" font-size="14" text-anchor="middle" fill="#1a1a1a">the shared 0 V return</text>
+  <line x1="142" y1="210" x2="142" y2="240" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="117" y1="240" x2="167" y2="240" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="126" y1="250" x2="158" y2="250" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="135" y1="260" x2="149" y2="260" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="280" y="195" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="402" y="295" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Connector</text>
+  <text x="402" y="312" font-size="14" text-anchor="middle" fill="#1a1a1a">one box per pin, numbered</text>
+  <rect x="340" y="207" width="40" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="360" y="224" font-size="14" text-anchor="middle" fill="#1a1a1a">1</text>
+  <line x1="380" y1="219" x2="460" y2="219" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="340" y="231" width="40" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="360" y="248" font-size="14" text-anchor="middle" fill="#1a1a1a">2</text>
+  <line x1="380" y1="243" x2="460" y2="243" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="340" y="255" width="40" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="360" y="272" font-size="14" text-anchor="middle" fill="#1a1a1a">3</text>
+  <line x1="380" y1="267" x2="460" y2="267" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="310" y="225" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">J1</text>
+  <rect x="540" y="195" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="662" y="295" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Joined wires</text>
+  <text x="662" y="312" font-size="14" text-anchor="middle" fill="#1a1a1a">a dot means connected</text>
+  <line x1="590" y1="240" x2="735" y2="240" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="662" y1="207" x2="662" y2="273" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="662" cy="240" r="4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1"/>
+  <rect x="20" y="330" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="142" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Crossing wires</text>
+  <text x="142" y="447" font-size="14" text-anchor="middle" fill="#1a1a1a">no dot, not connected</text>
+  <line x1="70" y1="375" x2="215" y2="375" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="142" y1="342" x2="142" y2="408" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="280" y="330" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="402" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Net label</text>
+  <text x="402" y="447" font-size="14" text-anchor="middle" fill="#1a1a1a">same name, same wire</text>
+  <line x1="310" y1="375" x2="370" y2="375" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="370,363 470,363 485,375 470,387 370,387" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="423" y="380" font-size="14" text-anchor="middle" fill="#1a1a1a">PI_RXD</text>
+  <rect x="540" y="330" width="245" height="122" rx="4" fill="#fafafa" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="662" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">No connect</text>
+  <text x="662" y="447" font-size="14" text-anchor="middle" fill="#1a1a1a">pin left empty on purpose</text>
+  <rect x="600" y="363" width="40" height="24" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="620" y="380" font-size="14" text-anchor="middle" fill="#1a1a1a">1</text>
+  <line x1="640" y1="375" x2="690" y2="375" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="682" y1="367" x2="698" y2="383" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="682" y1="383" x2="698" y2="367" stroke="#1a1a1a" stroke-width="2"/>
+</svg>

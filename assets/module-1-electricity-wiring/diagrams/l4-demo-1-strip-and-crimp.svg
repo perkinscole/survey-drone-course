@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 1: strip, place, crimp in two squeezes</title>
+  <desc>Three steps: a stripped wire laid in an open contact with the insulation edge between the two pairs of wings; the conductor crimp closed in the die; the insulation crimp closed in the next larger die.</desc>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 1: strip, place, crimp in two squeezes</text>
+  <text x="20" y="70" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">1. Place</text>
+  <rect x="120" y="84" width="150" height="18" rx="8" fill="#c62828" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="270" y="88" width="85" height="10" rx="2" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="355" y="82" width="60" height="22" rx="2" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="225" y1="106" x2="259" y2="106" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="225" y1="106" x2="219" y2="66" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="259" y1="106" x2="265" y2="66" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="290" y1="106" x2="340" y2="106" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="290" y1="106" x2="284" y2="66" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="340" y1="106" x2="346" y2="66" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="440" y="85" font-size="14" text-anchor="start" fill="#1a1a1a">Bare strands fill the front wings and</text>
+  <text x="440" y="105" font-size="14" text-anchor="start" fill="#1a1a1a">show just past them. Insulation edge</text>
+  <text x="440" y="125" font-size="14" text-anchor="start" fill="#1a1a1a">sits between the two pairs of wings.</text>
+  <text x="20" y="180" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">2. Conductor</text>
+  <rect x="120" y="194" width="150" height="18" rx="8" fill="#c62828" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="270" y="198" width="85" height="10" rx="2" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="355" y="192" width="60" height="22" rx="2" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="225" y1="216" x2="259" y2="216" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="225" y1="216" x2="219" y2="176" stroke="#1a1a1a" stroke-width="3"/>
+  <line x1="259" y1="216" x2="265" y2="176" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="290" y="186" width="50" height="34" rx="4" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="440" y="195" font-size="14" text-anchor="start" fill="#1a1a1a">Front wings in the die that matches the</text>
+  <text x="440" y="215" font-size="14" text-anchor="start" fill="#1a1a1a">wire gauge. Squeeze fully once.</text>
+  <text x="20" y="290" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">3. Insulation</text>
+  <rect x="120" y="304" width="150" height="18" rx="8" fill="#c62828" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="270" y="308" width="85" height="10" rx="2" fill="#d9a441" stroke="#1a1a1a" stroke-width="1.5"/>
+  <rect x="355" y="302" width="60" height="22" rx="2" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="225" y="296" width="34" height="34" rx="4" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="290" y="296" width="50" height="34" rx="4" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="440" y="305" font-size="14" text-anchor="start" fill="#1a1a1a">Rear wings in the next larger die. They</text>
+  <text x="440" y="325" font-size="14" text-anchor="start" fill="#1a1a1a">grip the insulation. They do not cut it.</text>
+  <rect x="20" y="350" width="760" height="36" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="373" font-size="14" text-anchor="start" fill="#1a1a1a">Strip length comes from the contact: lay the wire on it and mark where the insulation must end.</text>
+</svg>

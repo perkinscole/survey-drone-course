@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#111">
+  <title>Autopilot control loop: sensors, estimator, controller, mixer and the inputs that set the target</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#111"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="18" font-weight="bold" fill="#111">What the autopilot does, 400 times a second</text>
+  <rect x="20" y="60" width="170" height="90" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="105.0" y="92.0" text-anchor="middle" font-size="14" font-weight="bold">Sensors</text>
+  <text x="105.0" y="110.0" text-anchor="middle" font-size="14">gyro, accelerometer,</text>
+  <text x="105.0" y="128.0" text-anchor="middle" font-size="14">compass, barometer, GPS</text>
+  <rect x="240" y="60" width="150" height="90" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="315.0" y="92.0" text-anchor="middle" font-size="14" font-weight="bold">Estimator</text>
+  <text x="315.0" y="110.0" text-anchor="middle" font-size="14">works out attitude,</text>
+  <text x="315.0" y="128.0" text-anchor="middle" font-size="14">position, height</text>
+  <rect x="440" y="60" width="150" height="90" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="515.0" y="92.0" text-anchor="middle" font-size="14" font-weight="bold">Controller</text>
+  <text x="515.0" y="110.0" text-anchor="middle" font-size="14">compares estimate</text>
+  <text x="515.0" y="128.0" text-anchor="middle" font-size="14">with the target</text>
+  <rect x="630" y="60" width="160" height="90" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="710.0" y="92.0" text-anchor="middle" font-size="14" font-weight="bold">Mixer</text>
+  <text x="710.0" y="110.0" text-anchor="middle" font-size="14">QUAD X: splits the</text>
+  <text x="710.0" y="128.0" text-anchor="middle" font-size="14">correction to 4 motors</text>
+  <line x1="190" y1="105" x2="238" y2="105" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="390" y1="105" x2="438" y2="105" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="590" y1="105" x2="628" y2="105" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="630" y="200" width="160" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="710.0" y="231.0" text-anchor="middle" font-size="14" font-weight="bold">4 ESCs and motors</text>
+  <text x="710.0" y="249.0" text-anchor="middle" font-size="14">W9, outputs 1 to 4</text>
+  <line x1="710" y1="150" x2="710" y2="198" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="440" y="200" width="150" height="70" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="515.0" y="231.0" text-anchor="middle" font-size="14" font-weight="bold">Flight mode</text>
+  <text x="515.0" y="249.0" text-anchor="middle" font-size="14">decides the target</text>
+  <line x1="515" y1="200" x2="515" y2="152" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="240" y="300" width="150" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="315.0" y="327.0" text-anchor="middle" font-size="14" font-weight="bold">Pilot</text>
+  <text x="315.0" y="345.0" text-anchor="middle" font-size="14">ExpressLRS, W8</text>
+  <text x="315.0" y="363.0" text-anchor="middle" font-size="14">sticks and mode switch</text>
+  <rect x="440" y="300" width="150" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="515.0" y="327.0" text-anchor="middle" font-size="14" font-weight="bold">Mission</text>
+  <text x="515.0" y="345.0" text-anchor="middle" font-size="14">waypoints stored</text>
+  <text x="515.0" y="363.0" text-anchor="middle" font-size="14">in the autopilot</text>
+  <rect x="40" y="195" width="170" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+  <text x="125.0" y="222.0" text-anchor="middle" font-size="14" font-weight="bold">Ground station</text>
+  <text x="125.0" y="240.0" text-anchor="middle" font-size="14">laptop, SiK radio, W7</text>
+  <text x="125.0" y="258.0" text-anchor="middle" font-size="14">mode and mission upload</text>
+  <rect x="640" y="300" width="140" height="80" rx="6" fill="#ffffff" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="710.0" y="327.0" text-anchor="middle" font-size="14" font-weight="bold">Companion</text>
+  <text x="710.0" y="345.0" text-anchor="middle" font-size="14">Raspberry Pi, W3</text>
+  <text x="710.0" y="363.0" text-anchor="middle" font-size="14">mode requests only</text>
+  <line x1="315" y1="300" x2="470" y2="272" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="515" y1="300" x2="515" y2="272" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="210" y1="235" x2="438" y2="235" stroke="#111" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+  <line x1="700" y1="300" x2="580" y2="272" stroke="#111" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 4"/>
+  <text x="20" y="420" text-anchor="start" font-size="14" fill="#111">The aircraft moves, the sensors read the change, and the loop runs again.</text>
+  <text x="20" y="445" text-anchor="start" font-size="14" fill="#111">Calibration in this lesson makes the Sensors box tell the truth. Frame class and type set up the Mixer box.</text>
+  <text x="20" y="470" text-anchor="start" font-size="14" fill="#111">Dashed lines: links that may only ask. The pilot's mode switch always decides.</text>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif">
+<title>Thrust stand power and signal chain with wire IDs</title>
+<defs><marker id="a222222" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="ab59a00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b59a00"/></marker></defs>
+<rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">One arm on the stand. The other three ESCs are unplugged.</text>
+<rect x="20" y="70" width="100" height="60" rx="4" fill="#fde9c9" stroke="#222222" stroke-width="2"/>
+<text x="70" y="95.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Battery</text>
+<text x="70" y="113.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">4S</text>
+<rect x="160" y="70" width="110" height="60" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="215" y="95.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Inline</text>
+<text x="215" y="113.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">watt meter</text>
+<rect x="310" y="70" width="100" height="60" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="360" y="104.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">PM02</text>
+<rect x="450" y="70" width="120" height="60" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="510" y="95.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Power dist.</text>
+<text x="510" y="113.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">board</text>
+<rect x="620" y="70" width="150" height="60" rx="4" fill="#e3ecfa" stroke="#222222" stroke-width="2"/>
+<text x="695" y="95.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">ESC + motor</text>
+<text x="695" y="113.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">on the stand</text>
+<line x1="120" y1="90" x2="160" y2="90" stroke="#b00020" stroke-width="3"/>
+<line x1="120" y1="110" x2="160" y2="110" stroke="#222222" stroke-width="3"/>
+<text x="140" y="62" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">XT60</text>
+<line x1="270" y1="90" x2="310" y2="90" stroke="#b00020" stroke-width="3"/>
+<line x1="270" y1="110" x2="310" y2="110" stroke="#222222" stroke-width="3"/>
+<text x="290" y="62" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">XT60</text>
+<line x1="410" y1="90" x2="450" y2="90" stroke="#b00020" stroke-width="3"/>
+<line x1="410" y1="110" x2="450" y2="110" stroke="#222222" stroke-width="3"/>
+<text x="430" y="62" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">W1</text>
+<line x1="570" y1="90" x2="620" y2="90" stroke="#b00020" stroke-width="3"/>
+<line x1="570" y1="110" x2="620" y2="110" stroke="#222222" stroke-width="3"/>
+<text x="595" y="62" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">XT30</text>
+<text x="20" y="160" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">W1 and the kit leads: red is battery positive, black is negative, 14 AWG. Meter rated 60 V, 100 A or more.</text>
+<rect x="310" y="220" width="160" height="70" rx="4" fill="#dff0e1" stroke="#222222" stroke-width="2"/>
+<text x="390" y="259.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Pixhawk 6C</text>
+<line x1="360" y1="130" x2="360" y2="220" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
+<text x="372" y="196" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">PM02 cable to POWER1</text>
+<path d="M470,240 L695,240 L695,130" stroke="#b59a00" stroke-width="3" fill="none" marker-end="url(#ab59a00)"/>
+<text x="480" y="232" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">W9: main out 1, signal and ground</text>
+<rect x="100" y="220" width="150" height="70" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>
+<text x="175" y="259.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">SiK radio</text>
+<line x1="310" y1="255" x2="250" y2="255" stroke="#222222" stroke-width="2"/>
+<text x="280" y="247" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">W7</text>
+<rect x="100" y="340" width="150" height="60" rx="4" fill="#222222" stroke="#222222" stroke-width="2"/>
+<text x="175" y="374.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Laptop, 2 m back</text>
+<text x="175" y="375" font-size="14" text-anchor="middle" fill="#ffffff">Laptop, 2 m back</text>
+<line x1="175" y1="290" x2="175" y2="340" stroke="#222222" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="185" y="320" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">radio link</text>
+<rect x="450" y="340" width="150" height="60" rx="4" fill="#dff0e1" stroke="#222222" stroke-width="2"/>
+<text x="525" y="374.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Pico + HX711</text>
+<line x1="450" y1="370" x2="250" y2="370" stroke="#222222" stroke-width="2"/>
+<text x="350" y="362" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">USB cable, 2 m or more</text>
+<text x="620" y="300" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Spare XT30 outputs on</text>
+<text x="620" y="318" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">the board: nothing</text>
+<text x="620" y="336" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">plugged in.</text>
+</svg>

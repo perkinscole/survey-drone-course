@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>Build task: ten minutes of GPS positions from a fixed point, drawn as a scatter plot</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Ten minutes at one fixed point: where the GPS says you were</text>
+  <circle cx="250" cy="230" r="150" class="dash"/>
+  <text x="318" y="100" class="small">MR-6 limit: 5 m circle</text>
+  <path d="M90,230 L410,230" class="line" stroke-width="1"/>
+  <path d="M250,70 L250,390" class="line" stroke-width="1"/>
+  <text x="414" y="235" class="small">east</text>
+  <text x="235" y="62" class="small">north</text>
+  <circle cx="250" cy="230" r="5" fill="#222"/>
+  <text x="258" y="252" class="small">mean of all samples</text>
+  <g fill="#555555">
+    <circle cx="270" cy="200" r="4"/><circle cx="282" cy="210" r="4"/><circle cx="262" cy="188" r="4"/>
+    <circle cx="240" cy="205" r="4"/><circle cx="228" cy="222" r="4"/><circle cx="215" cy="240" r="4"/>
+    <circle cx="232" cy="258" r="4"/><circle cx="255" cy="262" r="4"/><circle cx="275" cy="250" r="4"/>
+    <circle cx="295" cy="232" r="4"/><circle cx="302" cy="215" r="4"/><circle cx="288" cy="190" r="4"/>
+    <circle cx="246" cy="178" r="4"/><circle cx="222" cy="196" r="4"/><circle cx="205" cy="262" r="4"/>
+    <circle cx="262" cy="280" r="4"/><circle cx="310" cy="258" r="4"/><circle cx="330" cy="205" r="4"/>
+  </g>
+  <path d="M250,230 L330,205" class="line"/>
+  <text x="335" y="200" class="small">largest distance</text>
+  <text x="335" y="218" class="small">from the mean</text>
+  <rect x="480" y="120" width="300" height="200" class="box"/>
+  <text x="494" y="146">Write down:</text>
+  <text x="494" y="172" class="small">number of samples</text>
+  <text x="494" y="194" class="small">mean latitude and longitude</text>
+  <text x="494" y="216" class="small">distance 95% of samples are inside</text>
+  <text x="494" y="238" class="small">largest distance</text>
+  <text x="494" y="260" class="small">satellites and HDOP at start and end</text>
+  <text x="494" y="290" class="small">Scatter is not accuracy. The whole</text>
+  <text x="494" y="308" class="small">cloud can sit off the true point.</text>
+  <text x="90" y="412" class="small">Scale in this sketch: 30 px is 1 m.</text>
+</svg>

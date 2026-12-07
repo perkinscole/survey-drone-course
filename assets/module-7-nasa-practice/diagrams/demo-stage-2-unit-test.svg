@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Stage 2: the unit test harness around the DistanceTrigger component</title>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="800" height="340" fill="#ffffff"/>
+<text x="20" y="28" text-anchor="start" font-size="16" font-weight="bold" fill="#111">Stage 2. The test harness wraps one component</text>
+<rect x="20" y="60" width="760" height="260" rx="6" fill="#ffffff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="400.0" y="195" text-anchor="middle" font-size="14" fill="#111"></text>
+<text x="40" y="84" text-anchor="start" font-size="14" font-weight="bold" fill="#111">DistanceTriggerTester (your test class)</text>
+<rect x="300" y="120" width="200" height="150" rx="6" fill="#eef3f8" stroke="#222" stroke-width="2"/>
+<text x="400.0" y="182" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">DistanceTrigger</text>
+<text x="400.0" y="200" text-anchor="middle" font-size="14" fill="#111">component</text>
+<text x="400.0" y="218" text-anchor="middle" font-size="14" fill="#111">under test</text>
+<rect x="40" y="110" width="200" height="40" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="140.0" y="135" text-anchor="middle" font-size="14" fill="#111">invoke_to_positionIn(...)</text>
+<rect x="40" y="165" width="200" height="40" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="140.0" y="190" text-anchor="middle" font-size="14" fill="#111">invoke_to_schedIn(...)</text>
+<rect x="40" y="220" width="200" height="40" rx="6" fill="#fff6d6" stroke="#222" stroke-width="2"/>
+<text x="140.0" y="245" text-anchor="middle" font-size="14" fill="#111">sendCmd_START_SURVEY</text>
+<line x1="240" y1="130" x2="298" y2="130" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="240" y1="185" x2="298" y2="185" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="240" y1="240" x2="298" y2="240" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="560" y="110" width="200" height="40" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="660.0" y="135" text-anchor="middle" font-size="14" fill="#111">photoRequestOut history</text>
+<rect x="560" y="165" width="200" height="40" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="660.0" y="190" text-anchor="middle" font-size="14" fill="#111">event history</text>
+<rect x="560" y="220" width="200" height="40" rx="6" fill="#ffffff" stroke="#222" stroke-width="2"/>
+<text x="660.0" y="245" text-anchor="middle" font-size="14" fill="#111">telemetry history</text>
+<line x1="500" y1="130" x2="558" y2="130" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500" y1="185" x2="558" y2="185" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500" y1="240" x2="558" y2="240" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="300" text-anchor="middle" font-size="14" fill="#111">No autopilot, no camera, no ground system. Inputs on the left, recorded outputs on the right.</text>
+</svg>

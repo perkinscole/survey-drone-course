@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif">
+<title>Thrust stand layout: calibration lying down, test standing up</title>
+<defs><marker id="a0b4f9e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b4f9e"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Stage A: calibrate lying down</text>
+<rect x="20" y="200" width="300" height="24" rx="4" fill="#d9c7a3" stroke="#222222" stroke-width="2"/>
+<text x="170" y="246" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">bench, upright board clamped flat on it</text>
+<rect x="60" y="176" width="200" height="24" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<rect x="200" y="150" width="180" height="22" rx="4" fill="#cccccc" stroke="#222222" stroke-width="2"/>
+<text x="300" y="142" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">load cell</text>
+<rect x="200" y="172" width="50" height="4" rx="4" fill="#888888" stroke="#222222" stroke-width="2"/>
+<rect x="350" y="128" width="40" height="22" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<circle cx="370" cy="116" r="13" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="350" y="108" font-size="14" text-anchor="end" font-weight="normal" fill="#111111">arm in wood clamp</text>
+<line x1="370" y1="129" x2="370" y2="300" stroke="#222222" stroke-width="1.5" stroke-dasharray="4,3"/>
+<rect x="345" y="300" width="50" height="44" rx="4" fill="#c6d8f2" stroke="#222222" stroke-width="2"/>
+<text x="370" y="326" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">500 g</text>
+<text x="20" y="290" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Known weight hangs from the</text>
+<text x="20" y="308" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">motor mount, past the bench</text>
+<text x="20" y="326" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">edge. It pulls the way thrust</text>
+<text x="20" y="344" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">will push.</text>
+<line x1="420" y1="20" x2="420" y2="450" stroke="#bbbbbb" stroke-width="1"/>
+<text x="440" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Stage B: test standing up</text>
+<rect x="440" y="400" width="340" height="24" rx="4" fill="#d9c7a3" stroke="#222222" stroke-width="2"/>
+<text x="610" y="446" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">bench, base held by two clamps</text>
+<rect x="470" y="380" width="220" height="20" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<text x="700" y="395" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">base</text>
+<rect x="500" y="180" width="24" height="200" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<text x="446" y="290" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">upright</text>
+<rect x="530" y="150" width="22" height="180" rx="4" fill="#cccccc" stroke="#222222" stroke-width="2"/>
+<rect x="524" y="300" width="6" height="30" rx="4" fill="#888888" stroke="#222222" stroke-width="2"/>
+<text x="560" y="320" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">load cell, fixed at</text>
+<text x="560" y="338" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">the bottom end</text>
+<rect x="524" y="126" width="34" height="24" rx="4" fill="#e8d8b8" stroke="#222222" stroke-width="2"/>
+<circle cx="541" cy="112" r="13" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="446" y="140" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">arm tube</text>
+<rect x="554" y="100" width="34" height="24" rx="4" fill="#dddddd" stroke="#222222" stroke-width="2"/>
+<text x="616" y="150" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">motor, shaft level</text>
+<line x1="604" y1="50" x2="604" y2="174" stroke="#222222" stroke-width="4"/>
+<text x="612" y="44" font-size="14" text-anchor="start" font-weight="normal" fill="#b00020">propeller plane</text>
+<line x1="604" y1="30" x2="604" y2="400" stroke="#b00020" stroke-width="1.5" stroke-dasharray="6,4"/>
+<line x1="588" y1="78" x2="470" y2="78" stroke="#0b4f9e" stroke-width="3" marker-end="url(#a0b4f9e)"/>
+<text x="452" y="66" font-size="14" text-anchor="start" font-weight="normal" fill="#0b4f9e">thrust</text>
+<line x1="640" y1="112" x2="740" y2="112" stroke="#666666" stroke-width="2" marker-end="url(#a666666)"/>
+<text x="690" y="104" font-size="14" text-anchor="middle" font-weight="normal" fill="#666666">air blows this way</text>
+</svg>

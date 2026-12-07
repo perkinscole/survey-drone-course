@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490" font-family="Arial, Helvetica, sans-serif">
+<title>Load paths in the quadcopter frame</title>
+<defs><marker id="a0b4f9e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b4f9e"/></marker><marker id="ab35c00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b35c00"/></marker></defs>
+<rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Load paths: how thrust at the motors reaches the weight at the center</text>
+<line x1="230" y1="250" x2="350.208" y2="370.208" stroke="#444444" stroke-width="10"/>
+<circle cx="350.208" cy="370.208" r="20" fill="#c6d8f2" stroke="#0b4f9e" stroke-width="2"/>
+<text x="350.208" y="375.208" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">T</text>
+<line x1="334.652" y1="354.652" x2="266.77" y2="286.77" stroke="#b35c00" stroke-width="3" marker-end="url(#ab35c00)"/>
+<line x1="230" y1="250" x2="109.792" y2="370.208" stroke="#444444" stroke-width="10"/>
+<circle cx="109.792" cy="370.208" r="20" fill="#c6d8f2" stroke="#0b4f9e" stroke-width="2"/>
+<text x="109.792" y="375.208" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">T</text>
+<line x1="125.348" y1="354.652" x2="193.23" y2="286.77" stroke="#b35c00" stroke-width="3" marker-end="url(#ab35c00)"/>
+<line x1="230" y1="250" x2="109.792" y2="129.792" stroke="#444444" stroke-width="10"/>
+<circle cx="109.792" cy="129.792" r="20" fill="#c6d8f2" stroke="#0b4f9e" stroke-width="2"/>
+<text x="109.792" y="134.792" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">T</text>
+<line x1="125.348" y1="145.348" x2="193.23" y2="213.23" stroke="#b35c00" stroke-width="3" marker-end="url(#ab35c00)"/>
+<line x1="230" y1="250" x2="350.208" y2="129.792" stroke="#444444" stroke-width="10"/>
+<circle cx="350.208" cy="129.792" r="20" fill="#c6d8f2" stroke="#0b4f9e" stroke-width="2"/>
+<text x="350.208" y="134.792" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b4f9e">T</text>
+<line x1="334.652" y1="145.348" x2="266.77" y2="213.23" stroke="#b35c00" stroke-width="3" marker-end="url(#ab35c00)"/>
+<rect x="185" y="205" width="90" height="90" rx="4" fill="#f6c6cc" stroke="#b00020" stroke-width="2"/>
+<text x="230" y="246" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">plates</text>
+<text x="230" y="264" font-size="14" text-anchor="middle" font-weight="bold" fill="#b00020">W</text>
+<text x="20" y="474" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Seen from above. T: thrust, up. W: weight, down. Orange: load flowing along each arm.</text>
+<line x1="470" y1="50" x2="470" y2="440" stroke="#bbbbbb" stroke-width="1"/>
+<text x="490" y="70" font-size="15" text-anchor="start" font-weight="bold" fill="#111111">One arm, seen from the side</text>
+<rect x="500" y="150" width="60" height="40" rx="4" fill="#f6c6cc" stroke="#b00020" stroke-width="2"/>
+<text x="530" y="214" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">clamped</text>
+<text x="530" y="232" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">in plates</text>
+<path d="M560,170 Q670,168 760,140" stroke="#444444" stroke-width="8" fill="none"/>
+<line x1="760" y1="130" x2="760" y2="84" stroke="#0b4f9e" stroke-width="4" marker-end="url(#a0b4f9e)"/>
+<text x="760" y="74" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b4f9e">thrust</text>
+<text x="490" y="270" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">The arm bends like a diving board.</text>
+<text x="490" y="288" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Bending is largest at the plates,</text>
+<text x="490" y="306" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">so that joint and its 4 screws carry</text>
+<text x="490" y="324" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">the most load.</text>
+<circle cx="530" cy="390" r="26" fill="#ffffff" stroke="#444444" stroke-width="6"/>
+<text x="570" y="378" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">Tube: the material sits far</text>
+<text x="570" y="396" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">from the middle, where</text>
+<text x="570" y="414" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">bending stress is. Stiff and</text>
+<text x="570" y="432" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">light. 16 mm carbon tube.</text>
+</svg>

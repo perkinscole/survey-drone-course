@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <title>Bench stage 2: photograph a ruler at a measured 2.00 m to check the ground sample distance math</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .small { font-size: 14px; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Stage 2: a ruler at 2.00 m stands in for the ground at 60 m</text>
+  <rect x="60" y="150" width="90" height="70" class="tint"/>
+  <text x="70" y="180" class="small">camera on</text>
+  <text x="70" y="198" class="small">its plate</text>
+  <circle cx="150" cy="185" r="7" fill="#222"/>
+  <path d="M150,185 L640,90 M150,185 L640,280" class="dash"/>
+  <path d="M640,70 L640,300" class="line" stroke-width="6" stroke="#666666"/>
+  <text x="655" y="120" class="small">wall with a</text>
+  <text x="655" y="138" class="small">300 mm ruler</text>
+  <text x="655" y="156" class="small">taped flat,</text>
+  <text x="655" y="174" class="small">in the middle</text>
+  <text x="655" y="192" class="small">of the picture</text>
+  <path d="M632,150 L632,220" class="line" stroke-width="4"/>
+  <path d="M150,330 L640,330" class="line"/>
+  <path d="M150,322 L150,338 M640,322 L640,338" class="line"/>
+  <text x="290" y="322">2.00 m, lens to wall, by tape measure</text>
+  <rect x="30" y="50" width="420" height="66" class="box"/>
+  <text x="42" y="72" class="small">Camera square to the wall. Lens position 0.5 (focus at 2 m).</text>
+  <text x="42" y="91" class="small">Predict first: how many pixels long will the 300 mm ruler be?</text>
+  <text x="42" y="110" class="small">Then count them in the photo.</text>
+  <text x="150" y="362" class="small">Same triangles as the concept diagram, with H = 2.00 m.</text>
+</svg>

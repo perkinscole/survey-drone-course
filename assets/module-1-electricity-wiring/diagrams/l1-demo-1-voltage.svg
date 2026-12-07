@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
+  <title>Stage 1: measuring voltage (meter across, nothing disconnected)</title>
+  <desc>Battery through smoke stopper to PM02 to power distribution board. The meter probes touch plus and minus at an open XT30 socket. The cell checker is on the balance lead.</desc>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 1: measuring voltage (meter across, nothing disconnected)</text>
+  <rect x="20" y="90" width="120" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80.0" y="125.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">4S pack</text>
+  <text x="80.0" y="144.4" font-size="14" text-anchor="middle" fill="#1a1a1a">XT60</text>
+  <rect x="180" y="90" width="120" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="240.0" y="125.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Smoke</text>
+  <text x="240.0" y="144.4" font-size="14" text-anchor="middle" fill="#1a1a1a">stopper</text>
+  <rect x="340" y="90" width="120" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="400.0" y="125.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">PM02</text>
+  <text x="400.0" y="144.4" font-size="14" text-anchor="middle" fill="#1a1a1a">power module</text>
+  <rect x="500" y="90" width="150" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="575.0" y="115.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Power</text>
+  <text x="575.0" y="134.9" font-size="14" text-anchor="middle" fill="#1a1a1a">distribution</text>
+  <text x="575.0" y="153.9" font-size="14" text-anchor="middle" fill="#1a1a1a">board (PDB)</text>
+  <line x1="140" y1="118" x2="180" y2="118" stroke="#c62828" stroke-width="4"/>
+  <line x1="140" y1="142" x2="180" y2="142" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="300" y1="118" x2="340" y2="118" stroke="#c62828" stroke-width="4"/>
+  <line x1="300" y1="142" x2="340" y2="142" stroke="#1a1a1a" stroke-width="4"/>
+  <line x1="460" y1="118" x2="500" y2="118" stroke="#c62828" stroke-width="4"/>
+  <line x1="460" y1="142" x2="500" y2="142" stroke="#1a1a1a" stroke-width="4"/>
+  <text x="160" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <text x="480" y="82" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">W1</text>
+  <rect x="20" y="230" width="120" height="60" rx="4" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="80.0" y="264.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Cell checker</text>
+  <line x1="80" y1="170" x2="80" y2="230" stroke="#777777" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="90" y="205" font-size="14" text-anchor="start" fill="#1a1a1a">balance lead (5 pins)</text>
+  <rect x="340" y="230" width="120" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="400.0" y="255.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pixhawk 6C</text>
+  <text x="400.0" y="274.4" font-size="14" text-anchor="middle" fill="#1a1a1a">POWER1</text>
+  <line x1="400" y1="170" x2="400" y2="230" stroke="#777777" stroke-width="3"/>
+  <text x="410" y="205" font-size="14" text-anchor="start" fill="#1a1a1a">6 pin cable, 5 V</text>
+  <rect x="690" y="100" width="70" height="60" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="780" y="78" font-size="14" text-anchor="end" fill="#1a1a1a">open XT30 socket</text>
+  <line x1="650" y1="118" x2="690" y2="118" stroke="#c62828" stroke-width="4"/>
+  <line x1="650" y1="142" x2="690" y2="142" stroke="#1a1a1a" stroke-width="4"/>
+  <circle cx="712" cy="130" r="6" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+  <circle cx="740" cy="130" r="6" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="725" cy="270" r="24" fill="#fff8e1" stroke="#1a1a1a" stroke-width="2.5"/>
+  <text x="725" y="277" font-size="20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">V</text>
+  <text x="725" y="314" font-size="14" text-anchor="middle" fill="#1a1a1a">DC volts</text>
+  <polyline points="715,248 712,136" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <polyline points="735,248 740,136" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="20" y="320" width="620" height="95" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="35" y="344" font-size="14" text-anchor="start" fill="#1a1a1a">Meter: dial on DC volts. Red lead in the V jack, black lead in COM.</text>
+  <text x="35" y="364" font-size="14" text-anchor="start" fill="#1a1a1a">Red probe on plus, black probe on minus. Hold the probes so they cannot touch each other.</text>
+  <text x="35" y="384" font-size="14" text-anchor="start" fill="#1a1a1a">ESCs are not plugged into the PDB yet. Props are off.</text>
+  <text x="35" y="404" font-size="14" text-anchor="start" fill="#1a1a1a">Expected: pack voltage from the checker, less the drop across the smoke stopper.</text>
+</svg>
