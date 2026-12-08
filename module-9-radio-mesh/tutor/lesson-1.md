@@ -27,6 +27,12 @@ Real readings near the ground will differ by several dB either way: the ground r
 
 Useful numbers: free space loss at 915 MHz is about 32 dB at 1 m and 92 dB at 1 km. Flat ground (two-ray) loss beyond the break distance is 40 log10(d) - 20 log10(h1 x h2), which is 12 dB per doubling of distance and 6 dB per doubling of either height. Break distance is 4 x pi x h1 x h2 / wavelength: about 86 m for two antennas at 1.5 m, about 1,700 m with one at 30 m. Raising one antenna from 1.5 m to 30 m at 500 m is worth about 15 dB.
 
+## The picture
+
+The lesson's physical picture, in one line: reading a page by a bare bulb across a dark field, where wattage is transmit power, a reflector is antenna gain, twice the distance gives a quarter of the light (6 dB), the dimmest readable light is sensitivity and the spare brightness is margin. It breaks because lamp light off the ground only adds, while a radio wave off the ground can cancel the direct wave.
+
+After the predict step and before the three probing questions, ask the learner to explain the link budget line and what margin is using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

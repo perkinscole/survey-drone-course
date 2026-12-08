@@ -46,6 +46,8 @@ What the relay costs the aircraft:
 
 The notice link uses a USB cable held by magnets. That is not a flight connector. **In flight the node rides alone and only relays.**
 
+**Picture it.** Think of two people on opposite sides of a tall hedge who cannot hear each other, and a third person on a stepladder between them who repeats what each one calls out. The person on the ladder is Node M on the aircraft and the ladder is the hover height: nobody moves closer, the path just clears the hedge. Now put a second person on the same ladder talking loudly into a megaphone, which is the SiK radio: the relayer's ears are swamped and faint calls are missed even though they are at a different pitch, and that is desensitization. The cure is the same in both cases, more distance between the two, and the proof is to listen with the megaphone on and then off. Where the picture breaks: the ladder shows only the looking over part of height, and the 6 dB for each doubling of height over flat ground comes from the ground reflection in Lesson 1, which the hedge does not show.
+
 ## 3. Bench demo (20 min)
 
 ### Weigh, place, hold (battery disconnected)

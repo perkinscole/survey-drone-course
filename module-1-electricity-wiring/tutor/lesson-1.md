@@ -29,6 +29,10 @@ Before measuring, the learner had to commit in writing to:
 
 Ask for the written predictions first. If a prediction was written after the measurement, say so plainly and have the learner predict something not yet measured, for example the current if two 10 ohm resistors were used in series.
 
+## Picture it
+
+The lesson's physical picture: water pumped round a loop of pipe, where voltage is the pressure difference between two points, current is liters per second past one point, and resistance is a narrow section (the 10 ohm R-LOAD). This is not one of the three probing questions. After them, ask the learner to explain how voltage, current and resistance relate using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

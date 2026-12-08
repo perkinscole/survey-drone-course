@@ -38,6 +38,12 @@ Build Session A:
 4. Flights to map the whole reach. Sound guesses are in the dozens to hundreds. A guess under 10 means they have not multiplied lines by length.
 5. Launch points: 20,000 / (2 x sight distance), rounded up. With 400 m, 25.
 
+## The picture
+
+The lesson's physical picture, in one line: buying a house from four accounts (seller's listing, builder's brochure, a neighbor, an independent inspector), each with its own reason to describe it as it does; the disagreement between them is where you learn most, and each line of your notes carries a confidence mark. It breaks because you can walk through a house yourself, while most records of a security program are closed and the claims concern people's safety.
+
+After the predict step and before the three probing questions, ask the learner to explain why the same claim carries different weight from different claimants, and what a confidence mark records using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time and wait.

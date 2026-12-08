@@ -1,0 +1,17 @@
+SEQ 2
+# Taped course A to B to C to D to A. It waits 15 s at each corner so you can
+# mark the floor under the rover. Meters, degrees, seconds.
+DRIVE 1.5
+WAIT 15
+TURN 90
+DRIVE 1.0
+WAIT 15
+SCAN 12
+TURN 90
+DRIVE 1.5
+WAIT 15
+TURN 90
+DRIVE 1.0
+WAIT 15
+TURN 90
+END

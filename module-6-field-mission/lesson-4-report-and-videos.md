@@ -47,6 +47,8 @@ For this mission the standing limits are: the map shows stands **visible from ab
 
 **Publishing the repository** makes the autopilot parameters, the mission files and the payload code public and permanent. You sort every file into one of three bins first. Git keeps history, so cleaning happens before the first public push.
 
+**Picture it.** Think of an expense claim. Every line has a receipt stapled behind it, and a line with no receipt is struck out, however sure you are that you spent the money. Each line is a sentence in Results, the receipt is the output file it points to, and the person who approves the claim is the reader who will decide where to send people. A receipt also shows what it does not cover, and that is the limit that goes with each result. Where the picture breaks: a receipt proves an amount exactly, while the patch table proves only what was visible from above on one day, so a result with its file attached is still uncertain and has to carry its limit.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1: beat sheet for the fault-finding video (10 min)**

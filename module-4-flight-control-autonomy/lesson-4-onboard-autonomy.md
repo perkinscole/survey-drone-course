@@ -40,6 +40,8 @@ It will be wrong sometimes. Anything brown, compact and tarp-sized passes: bare 
 
 At the survey site you enable the pause and burst only after your own MR-10 check finds no active nest within 200 m. The target is a reed stand, which does not react to a hovering aircraft. Design rule 5.
 
+**Picture it.** Think of a locked door with a letter slot between two rooms. The detector and the state machine are in one room and can only push cards through the slot to the autopilot, which is in the other room and does all the flying. The slot is the safety monitor: it is cut so that only two cards fit, Brake and Auto, and a flap shuts it unless the aircraft is armed, above the height floor, enabled on channel 8 and under the command limit. The pilot stands in the autopilot's room with a hand on the controls, so nothing coming through the slot can outrank the mode switch. Where the picture breaks: a slot checks only the shape of a card, while the monitor also checks order, passing Auto only after its own Brake, and once the pilot changes mode the program stands down for the rest of the flight.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: the detector on image files

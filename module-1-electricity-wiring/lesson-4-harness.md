@@ -47,6 +47,8 @@ A **pull test** loads sample crimps until they hold a set force or fail. It is d
 
 The JST-GH contact is tiny, is listed for 30 to 26 AWG wire and is made for machine crimping. So the JST-GH ends use factory-crimped leads, and you crimp the larger 0.1 inch contacts.
 
+**Picture it.** Think of a single thin plank laid across a stream. One person can walk over it, so a path exists, but a loaded cart would bend it to the water. The plank is a poor crimp where only a few strands touch the contact, the walker is the meter's tiny test current that gives the beep, and the cart is the real current the Pi draws. The sag under the cart is the voltage lost across the joint, which is why the loaded voltage measurement comes after the continuity check. Where the picture breaks: a plank snaps at once, while a poor crimp usually keeps conducting, runs warm, drops a little voltage and gets worse slowly with vibration.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1. Six sample crimps (12 min)**

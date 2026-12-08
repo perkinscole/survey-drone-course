@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Fault protection as a table: monitors on the left, persistence in the middle, two responses on the right</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">Fault protection: monitors, persistence, responses</text>
+  <text x="140" y="58" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Monitor</text>
+  <text x="395" y="58" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Trips when</text>
+  <text x="555" y="58" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Held for</text>
+  <rect x="20" y="68" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="92.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">STALL</text>
+  <rect x="270" y="68" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="92.0" font-size="14" text-anchor="middle" fill="#111">wheel commanded, no ticks</text>
+  <rect x="530" y="68" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="92.0" font-size="14" text-anchor="middle" fill="#111">1.0 s</text>
+  <line x1="580" y1="87" x2="640" y2="150" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="116" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="140.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">OFF_COURSE</text>
+  <rect x="270" y="116" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="140.0" font-size="14" text-anchor="middle" fill="#111">heading 30° off while driving</text>
+  <rect x="530" y="116" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="140.0" font-size="14" text-anchor="middle" fill="#111">0.5 s</text>
+  <line x1="580" y1="135" x2="640" y2="156" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="164" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="188.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">TILT</text>
+  <rect x="270" y="164" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="188.0" font-size="14" text-anchor="middle" fill="#111">tilt over 25°</text>
+  <rect x="530" y="164" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="188.0" font-size="14" text-anchor="middle" fill="#111">0.3 s</text>
+  <line x1="580" y1="183" x2="640" y2="162" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="212" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="236.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">BATTERY_LOW</text>
+  <rect x="270" y="212" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="236.0" font-size="14" text-anchor="middle" fill="#111">motor pack under 4.4 V</text>
+  <rect x="530" y="212" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="236.0" font-size="14" text-anchor="middle" fill="#111">2.0 s</text>
+  <line x1="580" y1="231" x2="640" y2="168" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="260" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="284.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">CMD_TIMEOUT</text>
+  <rect x="270" y="260" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="284.0" font-size="14" text-anchor="middle" fill="#111">command took 3 × its estimate</text>
+  <rect x="530" y="260" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="284.0" font-size="14" text-anchor="middle" fill="#111">0</text>
+  <line x1="580" y1="279" x2="640" y2="174" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="308" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="332.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">SONAR_LOST</text>
+  <rect x="270" y="308" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="332.0" font-size="14" text-anchor="middle" fill="#111">no range reading while driving</text>
+  <rect x="530" y="308" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="332.0" font-size="14" text-anchor="middle" fill="#111">0.5 s</text>
+  <line x1="580" y1="327" x2="640" y2="330" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="356" width="240" height="38" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="140.0" y="380.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">HAZARD_STOP / NO_PATH</text>
+  <rect x="270" y="356" width="250" height="38" rx="6" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="395.0" y="380.0" font-size="14" text-anchor="middle" fill="#111">something in the way</text>
+  <rect x="530" y="356" width="50" height="38" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="555.0" y="380.0" font-size="14" text-anchor="middle" fill="#111">0</text>
+  <line x1="580" y1="375" x2="640" y2="340" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="640" y="100" width="145" height="130" rx="6" fill="#f8dede" stroke="#222" stroke-width="2"/>
+  <text x="712.5" y="134.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">SAFE MODE</text>
+  <text x="712.5" y="152.0" font-size="14" text-anchor="middle" fill="#111">motors off</text>
+  <text x="712.5" y="170.0" font-size="14" text-anchor="middle" fill="#111">drop the sequence</text>
+  <text x="712.5" y="188.0" font-size="14" text-anchor="middle" fill="#111">report, wait</text>
+  <text x="712.5" y="206.0" font-size="14" text-anchor="middle" fill="#111">for RESUME</text>
+  <rect x="640" y="290" width="145" height="110" rx="6" fill="#e6f2e6" stroke="#222" stroke-width="2"/>
+  <text x="712.5" y="323.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">DRIVE INHIBIT</text>
+  <text x="712.5" y="341.0" font-size="14" text-anchor="middle" fill="#111">motors off</text>
+  <text x="712.5" y="359.0" font-size="14" text-anchor="middle" fill="#111">skip driving,</text>
+  <text x="712.5" y="377.0" font-size="14" text-anchor="middle" fill="#111">keep science</text>
+  <text x="20" y="430" font-size="14" text-anchor="start" fill="#111">Blind distance while a monitor waits = speed × time: 0.24 m/s × 1.0 s = 0.24 m for STALL.</text>
+  <text x="20" y="452" font-size="14" text-anchor="start" fill="#111">Longer persistence: fewer false trips, more distance driven with a fault present.</text>
+</svg>

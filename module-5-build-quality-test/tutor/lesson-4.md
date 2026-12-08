@@ -23,6 +23,10 @@ Before testing, the learner must have written: which group has the higher mean a
 
 Sound predictions depend on the design. (a): a proper crimp tool usually gives a more consistent joint than pliers, so a narrower range for the tool is a reasonable expectation. A soldered joint may pull strong but tends to break where the solder ends and the wire stiffens. Which mean is higher is a fair open question. (b): thread locker and nylon lock nuts should both show higher breakaway torque than a plain nut at the same install torque. (c): depends on the two methods. In every case the important thing is that a ratio and a range were committed to. Do not tell the learner what the answer should be. If the result contradicts common expectation, that is interesting, and the first thing to examine is the method.
 
+## Picture it
+
+The lesson's physical picture: one die rolled 8 times, then 8 more, where the two means differ by chance alone although the die (one unchanged technique) never changed. This is not one of the three probing questions. After them, ask the learner to explain why two groups of 8 samples from the same process show different means and what that means for calling a difference real using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

@@ -1,0 +1,76 @@
+{
+ "id": "spacecomms",
+ "name": "Radio links and satellite communication",
+ "module": "Space 3",
+ "lessons": [],
+ "always": "The radio rules and settings record in Lesson 2 (region US, stock antenna, the FCC ID read off each board), the fault hunt in Build Session A, the target status check and antenna build in Lesson 4, and all of Build Session B stay in full.",
+ "bridge": "Before Space 3, spend 20 minutes with decibels. Write the dBm value of 1 mW, 10 mW, 100 mW and 1 W, then work out by hand how many dB are lost when a distance grows from 1 km to 8 km in free space (6 dB for each doubling).",
+ "questions": [
+  {
+   "type": "choice",
+   "q": "A transmitter puts out 20 dBm. Both antennas have 0 dBi of gain. The path loss is 100 dB. The receiver can decode signals down to -110 dBm. What is the link margin?",
+   "options": [
+    "10 dB",
+    "30 dB",
+    "80 dB",
+    "130 dB"
+   ],
+   "answer": 1,
+   "why": "Received level = 20 + 0 + 0 - 100 = -80 dBm. Margin is the received level minus the weakest decodable level: -80 - (-110) = 30 dB.",
+   "key": true
+  },
+  {
+   "type": "number",
+   "q": "A radio's transmit power is given as 30 dBm (decibels relative to one milliwatt). How many milliwatts is that?",
+   "answer": 1000,
+   "tol": 1,
+   "unit": "mW",
+   "why": "0 dBm is 1 mW and every 10 dB is ten times the power. 30 dB is ten times ten times ten, so 30 dBm is 1,000 mW, which is 1 W.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "In free space, with nothing near the path, the distance between two antennas is doubled. By how many decibels does the path loss rise? (Round to the nearest whole number.)",
+   "answer": 6,
+   "tol": 0.1,
+   "unit": "dB",
+   "why": "Free space loss grows with the square of distance. Doubling the distance is four times the loss, and a factor of four in power is 6 dB.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A satellite in a low orbit passes directly over you while sending on a fixed frequency. What does your receiver see?",
+   "options": [
+    "The same frequency for the whole pass",
+    "A frequency slightly higher than the one sent while the satellite approaches, and slightly lower while it moves away",
+    "A frequency slightly lower than the one sent while the satellite approaches, and slightly higher while it moves away",
+    "A frequency that rises steadily for the whole pass"
+   ],
+   "answer": 1,
+   "why": "This is the Doppler shift. While the distance to the satellite is shrinking, the waves arrive bunched up and the received frequency is higher. While the distance is growing it is lower. At the closest point the distance is not changing and there is no shift.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "From one place on the ground, a satellite about 800 km up can be received for roughly how long on a single pass?",
+   "options": [
+    "A few seconds",
+    "About 10 to 15 minutes at most",
+    "About 6 hours",
+    "All the time, because it stays over the same spot"
+   ],
+   "answer": 1,
+   "why": "At that height a satellite circles the Earth in about 100 minutes and is above any one observer's horizon for only a small part of each orbit: about 15 minutes for a pass straight overhead, less for a pass off to one side. Only a geostationary satellite, about 36,000 km up, stays over one spot.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A simple dipole antenna works best when each of its two legs is about a quarter of a wavelength long. The wavelength in meters is about 300 divided by the frequency in megahertz. For a signal at 150 MHz, how long is a quarter wavelength, in centimeters?",
+   "answer": 50,
+   "tol": 1,
+   "unit": "cm",
+   "why": "Wavelength = 300 / 150 = 2 m. A quarter of 2 m is 0.5 m, which is 50 cm. Real legs are cut a few percent shorter.",
+   "key": false
+  }
+ ]
+}

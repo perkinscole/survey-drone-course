@@ -54,6 +54,8 @@ That is the **electronic speed controller (ESC)**. It takes battery DC on two th
 
 Swapping any two of the three phase wires reverses a motor.
 
+**Picture it.** Hold your flat hand out of a car window. At 30 km/h the air pushes gently, and at 60 km/h it pushes about four times as hard, not twice. Your hand is a propeller blade, the car's speed is the blade's speed through the air, and the push is the thrust. Run it backwards: a propeller turning at half its full speed makes about a quarter of full thrust, which is why 50% throttle on the stand gives well under half. Where the picture breaks: the air pushes your hand straight back, while a blade is shaped and angled to turn that push sideways into thrust along the shaft, and throttle sets how hard the ESC drives, not an exact share of full speed.
+
 ## 3. Bench demo (20 min)
 
 Build the weighing part of the stand and prove it with known weights. No battery yet.

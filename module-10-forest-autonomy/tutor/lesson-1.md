@@ -26,6 +26,12 @@ The learner must have written four predictions before running the script. Ask fo
 
 Compare each with the measurement. Where they differ, ask why before offering anything.
 
+## The picture
+
+The lesson's physical picture, in one line: a narrow flashlight beam on a shed wall, whose spot grows with distance (about 0.3 m at 5 m), and a pencil held in it: far away the pencil blocks a sliver of the spot and the wall dominates the return, close up it blocks most of it. It breaks because eyes form an image and the lidar gives one number.
+
+After the predict step and before the three probing questions, ask the learner to explain why a rangefinder can miss a thin branch that would stop a propeller using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to measure.

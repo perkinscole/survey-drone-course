@@ -46,6 +46,8 @@ For this camera at 60 m: 60 m x 1.4 micrometers / 4.74 mm = 1.77 cm. MR-2 asks f
 
 For the reed survey the target is a stand of plants with a shape, a color and a texture, not a warm body. That is a job for many small pixels in daylight. The build task has you write that decision down properly.
 
+**Picture it.** Hold your thumb up at arm's length and look at a parked car across the street. Your eye is the lens, the width of your thumb is the pixel width (1.4 micrometers), the length of your arm is the focal length (4.74 mm), the distance to the car is the height (60 m), and the stretch of car hidden behind your thumb is the GSD. Walk back to twice the distance and the same thumb hides twice as much car, which is the height term in GSD = height x pixel width / focal length. A longer arm would hide less, which is why focal length is underneath. Where the picture breaks: your thumb is in front of your eye and the sensor is behind the lens, so the real image is upside down, and the picture says nothing about blur or focus.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: connect the camera, W4 (8 min)

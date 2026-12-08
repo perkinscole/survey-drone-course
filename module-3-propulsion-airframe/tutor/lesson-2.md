@@ -30,6 +30,10 @@ What a sound prediction looks like, and why. These ranges are reasoning from gen
 - Grams per watt at hover: 6 to 9. Lesson 1 guessed 7.0.
 - Grams per watt is higher at 30%. A propeller moving air slowly makes thrust more cheaply. Predicting 100% is the common wrong model ("the motor is working best flat out").
 
+## Picture it
+
+The lesson's physical picture: a hand out of a car window, where doubling the speed makes about four times the push, as thrust rises with the square of propeller speed. This is not one of the three probing questions. After them, ask the learner to explain why 50% throttle gives well under half of full thrust using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask them one at a time.

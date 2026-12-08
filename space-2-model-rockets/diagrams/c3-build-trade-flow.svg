@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>The trade study, in order</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The trade study, in order</text>
+  <text x="20" y="58" class="small">A trade study is a decision you can defend. The order matters: criteria and weights come before results.</text>
+  <rect x="40" y="80" width="340" height="70" class="tint"/>
+  <text x="56" y="108" class="b">1. Requirements</text>
+  <text x="56" y="132" class="small">CR-1 to CR-10, with numbers</text>
+  <path d="M380,115 L418,115" class="flow"/>
+  <rect x="420" y="80" width="340" height="70" class="warn"/>
+  <text x="436" y="108" class="b">2. Criteria and weights</text>
+  <text x="436" y="132" class="small">written and dated BEFORE any run</text>
+  <path d="M590,150 L590,161 L210,161 L210,170" class="flow"/>
+  <rect x="40" y="172" width="340" height="70" class="tint"/>
+  <text x="56" y="200" class="b">3. Three or more candidates</text>
+  <text x="56" y="224" class="small">one two-stage, one three-stage</text>
+  <path d="M380,207 L418,207" class="flow"/>
+  <rect x="420" y="172" width="340" height="70" class="tint"/>
+  <text x="436" y="200" class="b">4. Simulate each</text>
+  <text x="436" y="224" class="small">stack_sheet.py, trade_study.py</text>
+  <path d="M590,242 L590,253 L210,253 L210,262" class="flow"/>
+  <rect x="40" y="264" width="340" height="70" class="tint"/>
+  <text x="56" y="292" class="b">5. Screen</text>
+  <text x="56" y="316" class="small">a candidate with a failed check is out or fixed</text>
+  <path d="M380,299 L418,299" class="flow"/>
+  <rect x="420" y="264" width="340" height="70" class="tint"/>
+  <text x="436" y="292" class="b">6. Score and choose</text>
+  <text x="436" y="316" class="small">then change one weight: does the winner change?</text>
+  <path d="M590,334 L590,345 L210,345 L210,354" class="flow"/>
+  <rect x="40" y="356" width="340" height="70" class="warn"/>
+  <text x="56" y="384" class="b">7. Mentor review</text>
+  <text x="56" y="408" class="small">a named club member reads it</text>
+  <path d="M380,391 L418,391" class="flow"/>
+  <rect x="420" y="356" width="340" height="70" class="warn"/>
+  <text x="436" y="384" class="b">8. Range safety officer</text>
+  <text x="436" y="408" class="small">approves the design before it flies</text>
+</svg>

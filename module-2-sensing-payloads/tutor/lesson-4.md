@@ -37,6 +37,10 @@ Build Session B, expected signatures:
 - Ribbon out: service restarts over and over, log says it cannot start the camera, `rpicam-hello --list-cameras` lists none.
 - Software: wrong baud or wrong device give "no heartbeat" or "cannot open". Nearly full card stops the service with a free space message and no restart. Wrong trigger distance, Pi-clock time source and long exposure leave the service running and show only as FAIL lines in `check_log.py` or as odd CSV columns.
 
+## Picture it
+
+The lesson's physical picture: setting fence posts by pacing, where each footfall is a position message, each post is a photo and the set distance is the trigger distance, so gaps are always a little long. This is not one of the three probing questions. After them, ask the learner to explain why photos are triggered by distance and why the real spacing is a little longer than the setting using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 One at a time. Wait.

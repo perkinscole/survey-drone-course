@@ -1,0 +1,81 @@
+{
+ "name": "Review design 5: instrument carrier",
+ "nose": {
+  "shape": "ogive",
+  "length_mm": 70
+ },
+ "body": {
+  "length_mm": 230,
+  "diameter_mm": 25
+ },
+ "fins": {
+  "count": 3,
+  "root_mm": 50,
+  "tip_mm": 30,
+  "span_mm": 40,
+  "sweep_mm": 25,
+  "le_from_nose_mm": 250
+ },
+ "masses": [
+  {
+   "item": "nose cone",
+   "mass_g": 8,
+   "cg_from_nose_mm": 45
+  },
+  {
+   "item": "body tube",
+   "mass_g": 9,
+   "cg_from_nose_mm": 185
+  },
+  {
+   "item": "fins",
+   "mass_g": 5,
+   "cg_from_nose_mm": 277
+  },
+  {
+   "item": "motor mount and hook",
+   "mass_g": 6,
+   "cg_from_nose_mm": 270
+  },
+  {
+   "item": "parachute, shock cord, wadding",
+   "mass_g": 7,
+   "cg_from_nose_mm": 120
+  },
+  {
+   "item": "launch lug",
+   "mass_g": 1,
+   "cg_from_nose_mm": 200
+  },
+  {
+   "item": "glue and paint",
+   "mass_g": 4,
+   "cg_from_nose_mm": 185
+  },
+  {
+   "item": "payload bay with instrument",
+   "mass_g": 85,
+   "cg_from_nose_mm": 110
+  }
+ ],
+ "motor": {
+  "file": "Estes_A8.eng",
+  "code": "A8-3",
+  "aft_end_from_nose_mm": 305,
+  "weighed_mass_g": null,
+  "maker_max_liftoff_g": null,
+  "available_delays_s": [
+   3,
+   5
+  ]
+ },
+ "recovery": {
+  "type": "parachute",
+  "diameter_mm": 450,
+  "cd": 0.8
+ },
+ "cd": 0.6,
+ "rod_length_m": 0.9,
+ "design_wind_ms": 4,
+ "field_shortest_side_m": 800
+}

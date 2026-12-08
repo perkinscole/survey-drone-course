@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410">
+  <title>Four marks from a Wi-Fi router: a level reading at 1, 2, 4 and 8 meters</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="410" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo: three doublings of distance</text>
+  <rect x="0" y="300" width="800" height="40" rx="0" class="ground"/>
+  <rect x="40" y="230" width="110" height="70" rx="6" class="tint"/>
+  <text x="95.0" y="261.0" class="b mid">Wi-Fi router</text>
+  <text x="95.0" y="280.0" class="small mid">transmitter</text>
+  <path d="M150,250 L150,210" class="line"/>
+  <path d="M220,300 L220,325" class="line"/>
+  <text x="220" y="345" class="b mid">1 m</text>
+  <path d="M290,300 L290,325" class="line"/>
+  <text x="290" y="345" class="b mid">2 m</text>
+  <path d="M430,300 L430,325" class="line"/>
+  <text x="430" y="345" class="b mid">4 m</text>
+  <path d="M710,300 L710,325" class="line"/>
+  <text x="710" y="345" class="b mid">8 m</text>
+  <rect x="655" y="200" width="110" height="60" rx="6" class="tint"/>
+  <text x="710.0" y="226.0" class="b mid">Laptop</text>
+  <text x="710.0" y="245.0" class="small mid">reads dBm</text>
+  <path d="M160,225 L640,225" class="dash"/>
+  <text x="400" y="215" class="small mid">each doubling of distance: 6 dB less in free space</text>
+  <text x="20" y="70" class="small">Read the received level at four marks. Keep the laptop at the same height and facing the same way.</text>
+  <text x="20" y="92" class="small">1 m to 8 m is three doublings: predict 18 dB. Indoors, reflections off walls will move it.</text>
+  <text x="20" y="385" class="small">Tape marks on the floor, measured from the router antenna. Clear line of sight, no person in the path.</text>
+</svg>

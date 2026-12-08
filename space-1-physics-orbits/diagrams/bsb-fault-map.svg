@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>Fault map for the mission sheet: four symptoms, the error each usually means, and the check that confirms it</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Fault map: from symptom to planted error</text>
+  <rect x="20" y="60" width="250" height="40" rx="0" class="tint"/>
+  <rect x="270" y="60" width="250" height="40" rx="0" class="tint"/>
+  <rect x="520" y="60" width="260" height="40" rx="0" class="tint"/>
+  <text x="30" y="85" class="b">What you notice</text>
+  <text x="280" y="85" class="b">What it usually is</text>
+  <text x="530" y="85" class="b">The check that pins it</text>
+  <rect x="20" y="100" width="250" height="80" rx="0" class="box"/>
+  <rect x="270" y="100" width="250" height="80" rx="0" class="warn"/>
+  <rect x="520" y="100" width="260" height="80" rx="0" class="box"/>
+  <text x="30" y="126" class="small">A speed far above 11 km/s</text>
+  <text x="30" y="146" class="small">near the Earth</text>
+  <text x="280" y="126" class="small">Unit slip: km fed in where m</text>
+  <text x="280" y="146" class="small">belongs</text>
+  <text x="530" y="126" class="small">Redo it in SI. Look for a</text>
+  <text x="530" y="146" class="small">factor of 31.6 or 1000</text>
+  <rect x="20" y="180" width="250" height="80" rx="0" class="box"/>
+  <rect x="270" y="180" width="250" height="80" rx="0" class="warn"/>
+  <rect x="520" y="180" width="260" height="80" rx="0" class="box"/>
+  <text x="30" y="206" class="small">An axis or radius smaller</text>
+  <text x="30" y="226" class="small">than the Earth's</text>
+  <text x="280" y="206" class="small">Altitude used where radius</text>
+  <text x="280" y="226" class="small">is needed</text>
+  <text x="530" y="206" class="small">Add 6,378 km. Is every r from</text>
+  <text x="530" y="226" class="small">the center?</text>
+  <rect x="20" y="260" width="250" height="80" rx="0" class="box"/>
+  <rect x="270" y="260" width="250" height="80" rx="0" class="warn"/>
+  <rect x="520" y="260" width="260" height="80" rx="0" class="box"/>
+  <text x="30" y="286" class="small">T^2 / r^3 differs between</text>
+  <text x="30" y="306" class="small">two orbits</text>
+  <text x="280" y="286" class="small">A period that breaks</text>
+  <text x="280" y="306" class="small">Kepler's third law</text>
+  <text x="530" y="286" class="small">Compute the ratio for both.</text>
+  <text x="530" y="306" class="small">Recompute each T</text>
+  <rect x="20" y="340" width="250" height="80" rx="0" class="box"/>
+  <rect x="270" y="340" width="250" height="80" rx="0" class="warn"/>
+  <rect x="520" y="340" width="260" height="80" rx="0" class="box"/>
+  <text x="30" y="366" class="small">Full mass / empty mass is</text>
+  <text x="30" y="386" class="small">not the ratio</text>
+  <text x="280" y="366" class="small">Mass ratio used upside down</text>
+  <text x="530" y="366" class="small">Recompute e^(dv/ve) and the</text>
+  <text x="530" y="386" class="small">propellant</text>
+  <text x="20" y="450">Work down the sheet with your own code. Write the evidence before you open the sealed answer.</text>
+  <text x="20" y="474" class="small">A wrong cell can poison the cells computed from it: find the first wrong one in each chain.</text>
+</svg>

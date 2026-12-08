@@ -26,6 +26,12 @@ Before measuring, the learner must have written four predictions. Ask for them f
 
 Compare each with what they found. Where they differ, ask why before offering anything.
 
+## The picture
+
+The lesson's physical picture, in one line: paddling a canoe with a wide paddle and then a soup spoon, where the push is thrust, blade area is disc area, the speed given to the water is the square root term in hover power, and a wing is the widest paddle because it meets a lot of air each second and pushes it down gently. It breaks because a paddle works in strokes in water and gives trends, not numbers.
+
+After the predict step and before the three probing questions, ask the learner to explain why holding up the same weight costs a multirotor so much more power than a wing using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to recompute.

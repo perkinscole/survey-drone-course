@@ -56,6 +56,8 @@ The link budget column assumes 22 dBm of transmit power and 0 dBi antennas. Take
 
 **Nodes hear each other only if region and preset match.** The region sets the legal band. A node whose region is unset does not transmit at all.
 
+**Picture it.** Think of a crowded, noisy room where a friend signals you with a slide whistle, always the same rising sweep. A short peep is lost in the noise, but a long sweep whose shape you already know can be followed from start to end, and the crowd's noise has no such shape. The crowd is the background noise, the sweep is the chirp, and the note the sweep starts on is the data. Make each sweep twice as long (one step up in spreading factor) and you can pick it out from a little farther away, but each message takes twice as long, and while your friend is whistling nobody else in the room can use a whistle, which is airtime. Where the picture breaks: your ear follows the sweep only roughly, while a LoRa receiver compares the incoming signal with the exact known sweep and adds up the whole chirp, which is how it decodes a signal weaker than the noise, and the room cannot give you the figure of about 2.5 dB per step.
+
 ## 3. Bench demo (20 min)
 
 ### First connection to one node

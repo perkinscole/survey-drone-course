@@ -33,6 +33,10 @@ Build Session A:
 4. Sharpest lens position. Sound: 0.0, or the next step up. Reasoning: 1 / 60 m is 0.017, practically infinity, and with a 4.74 mm lens everything beyond a few meters is in focus together.
 5. Blur at four times the limit. Sound: about 4 pixels, which is 14 mm of wall at 12 m.
 
+## Picture it
+
+The lesson's physical picture: a thumb at arm's length hiding part of a distant car, where thumb width is the pixel width, arm length is the focal length, distance to the car is the height and the hidden width is the GSD. This is not one of the three probing questions. After them, ask the learner to explain why GSD grows in step with height using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time and wait.

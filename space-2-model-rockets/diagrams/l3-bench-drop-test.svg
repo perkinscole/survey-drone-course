@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>A timed parachute drop test from a measured height to find the drag coefficient</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Drop test: measure your parachute's drag coefficient</text>
+  <rect x="60" y="80" width="150" height="14" class="ground"/>
+  <text x="60" y="72" class="small">landing, balcony or stair</text>
+  <path d="M250,110 m-45,0 a45,28 0 0 1 90,0 z" class="tint"/>
+  <path d="M205,110 L250,165 L295,110" class="thin"/>
+  <rect x="244" y="165" width="12" height="26" class="box"/>
+  <text x="305" y="172" class="small">test mass = descent</text>
+  <text x="305" y="190" class="small">mass of your design</text>
+  <path d="M250,200 L250,395" class="dash"/>
+  <rect x="60" y="400" width="420" height="14" class="ground"/>
+  <path d="M150,96 L150,398" class="line"/><path d="M143,96 L157,96" class="line"/><path d="M143,398 L157,398" class="line"/>
+  <text x="140" y="250" class="b end">drop height</text>
+  <text x="140" y="270" class="small end">3 m or more,</text>
+  <text x="140" y="288" class="small end">tape measured</text>
+  <text x="270" y="300" class="small">time from release</text>
+  <text x="270" y="318" class="small">to the mass touching down</text>
+  <rect x="520" y="70" width="260" height="344" class="tint"/>
+  <text x="535" y="96" class="b">Method</text>
+  <text x="535" y="122" class="small">1. Canopy held open by its top,</text>
+  <text x="550" y="140" class="small">mass hanging, lines straight.</text>
+  <text x="535" y="166" class="small">2. Nobody below. Indoors or</text>
+  <text x="550" y="184" class="small">in still air.</text>
+  <text x="535" y="210" class="small">3. Time 5 drops. Drop the</text>
+  <text x="550" y="228" class="small">fastest and slowest, average 3.</text>
+  <text x="535" y="254" class="small">4. recovery_report.py fits Cd</text>
+  <text x="550" y="272" class="small">to your height and time.</text>
+  <text x="535" y="310" class="b">The error you know about</text>
+  <text x="535" y="334" class="small">The mass starts from rest, so</text>
+  <text x="535" y="352" class="small">height / time is slower than the</text>
+  <text x="535" y="370" class="small">steady speed. The tool steps</text>
+  <text x="535" y="388" class="small">through the fall to allow for it.</text>
+</svg>

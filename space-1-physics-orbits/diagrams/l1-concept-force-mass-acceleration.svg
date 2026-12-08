@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>The same force on twice the mass gives half the acceleration, and weight is the force of gravity on a mass</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Force, mass and acceleration</text>
+  <path d="M40,170 L560,170" class="line"/>
+  <rect x="200" y="110" width="90" height="60" rx="6" class="tint"/>
+  <text x="245" y="146" class="b mid">m = 1 kg</text>
+  <circle cx="215" cy="170" r="0" class="box"/>
+  <path d="M80,140 L196,140" class="flow"/>
+  <text x="84" y="128" class="b">push F = 2 N</text>
+  <path d="M300,140 L420,140" class="flow"/>
+  <text x="304" y="128">a = 2 m/s^2</text>
+  <path d="M40,300 L560,300" class="line"/>
+  <rect x="200" y="240" width="150" height="60" rx="6" class="tint"/>
+  <text x="275" y="276" class="b mid">m = 2 kg</text>
+  <circle cx="215" cy="300" r="0" class="box"/>
+  <path d="M80,270 L196,270" class="flow"/>
+  <text x="84" y="258" class="b">push F = 2 N</text>
+  <path d="M360,270 L420,270" class="flow"/>
+  <text x="364" y="258">a = 1 m/s^2</text>
+  <text x="40" y="96">Same push, twice the mass, half the acceleration: F = m a</text>
+  <path d="M590,70 L590,420" class="thin"/>
+  <text x="610" y="96" class="b">Weight is a force</text>
+  <rect x="650" y="130" width="70" height="70" rx="6" class="tint"/>
+  <text x="685" y="170" class="b mid">1 kg</text>
+  <path d="M685,200 L685,300" class="flow"/>
+  <text x="610" y="325">W = m g</text>
+  <text x="610" y="347">= 1 kg x 9.81 m/s^2</text>
+  <text x="610" y="369" class="b">= 9.81 N</text>
+  <text x="610" y="400" class="small">Mass: 1 kg anywhere.</text>
+  <text x="610" y="418" class="small">Weight: depends on g.</text>
+  <text x="40" y="370">Force F in newtons (N). Mass m in kilograms (kg).</text>
+  <text x="40" y="394">Acceleration a in meters per second, per second (m/s^2).</text>
+  <text x="40" y="418" class="b">Units check: 1 N = 1 kg x 1 m/s^2.</text>
+</svg>

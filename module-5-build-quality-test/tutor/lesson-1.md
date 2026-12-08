@@ -20,6 +20,10 @@ Before the inspection the learner must have written three numbers: expected coun
 
 A sound prediction: more than zero mismatches. On a first build inspected against its own drawings for the first time, several mismatches are normal, most of them labels, routing, and drawings that were never updated after a change. Learner-built wires (W2, W3, W8) are the likely worst because they were built and reworked by hand. A first draft instruction usually has several gaps, because the writer knows the job and skips what feels obvious. A prediction of zero mismatches and zero gaps is the one to probe: ask what evidence supported it.
 
+## Picture it
+
+The lesson's physical picture: a house wall, where the inspector signs off the wiring (the crimp) before the drywall (the heat shrink) hides it, and the permit card on site is the traveler. This is not one of the three probing questions. After them, ask the learner to explain why an inspection point sits where it does and what a buy-off proves using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

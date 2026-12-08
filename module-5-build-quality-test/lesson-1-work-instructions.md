@@ -42,6 +42,8 @@ You are one person, so you cannot be your own independent inspector. The substit
 
 ![How one build step is controlled](diagrams/l1-build-record-chain.svg)
 
+**Picture it.** Think of a house being built. The inspector looks at the wiring in a wall before the drywall goes up, because after that nobody can see it. The wiring is your crimp, the drywall is the heat shrink or housing, the inspector's signature on the permit card is the buy-off, and the permit card that stays at the site is the traveler. If the wiring does not match the plans, the plans are changed and approved first or the wiring is redone, which is the nonconformance report and configuration control. Where the picture breaks: a building inspector is always another person, and you are one person, so your inspection point relies on a night's gap, a photo for the tutor prompt or a second pair of eyes.
+
 ## 3. Bench demo (20 min)
 
 You write a work instruction and prove it on a practice wire before it touches the aircraft.

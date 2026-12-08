@@ -29,21 +29,25 @@ md = (
 )
 
 MODULES = [
-    ("module-0-setup", "Module 0", "Setup"),
-    ("module-1-electricity-wiring", "Module 1", "Electricity and wiring"),
-    ("module-2-sensing-payloads", "Module 2", "Sensing and payloads"),
-    ("module-3-propulsion-airframe", "Module 3", "Propulsion and airframe"),
-    ("module-4-flight-control-autonomy", "Module 4", "Flight control and autonomy"),
-    ("module-5-build-quality-test", "Module 5", "Build quality and test"),
-    ("module-6-field-mission", "Module 6", "Field mission"),
-    ("module-7-nasa-practice", "Module 7", "NASA practice (stretch)"),
-    ("module-8-aircraft-design", "Module 8", "Aircraft design: multirotor, fixed wing, VTOL"),
-    ("module-9-radio-mesh", "Module 9", "Radio and Meshtastic mesh"),
-    ("module-10-forest-autonomy", "Module 10", "Autonomy in forests"),
-    ("module-11-jungle-applications", "Module 11", "Autonomous systems in South American forests"),
+    ("space-1-physics-orbits", "Space 1", "Physics to orbits", "Space track"),
+    ("space-2-model-rockets", "Space 2", "Model rockets", "Space track"),
+    ("space-3-comms-satellites", "Space 3", "Radio and satellites", "Space track"),
+    ("space-4-rover", "Space 4", "Rover", "Space track"),
+    ("module-0-setup", "Module 0", "Setup", "Aircraft track"),
+    ("module-1-electricity-wiring", "Module 1", "Electricity and wiring", "Aircraft track"),
+    ("module-2-sensing-payloads", "Module 2", "Sensing and payloads", "Aircraft track"),
+    ("module-3-propulsion-airframe", "Module 3", "Propulsion and airframe", "Aircraft track"),
+    ("module-4-flight-control-autonomy", "Module 4", "Flight control and autonomy", "Aircraft track"),
+    ("module-5-build-quality-test", "Module 5", "Build quality and test", "Aircraft track"),
+    ("module-6-field-mission", "Module 6", "Field mission", "Aircraft track"),
+    ("module-7-nasa-practice", "Module 7", "NASA practice (stretch)", "Aircraft track"),
+    ("module-8-aircraft-design", "Module 8", "Aircraft design: multirotor, fixed wing, VTOL", "Aircraft track"),
+    ("module-9-radio-mesh", "Module 9", "Radio and Meshtastic mesh", "Aircraft track"),
+    ("module-10-forest-autonomy", "Module 10", "Autonomy in forests", "Aircraft track"),
+    ("module-11-jungle-applications", "Module 11", "Autonomous systems in South American forests", "Aircraft track"),
 ]
 REFERENCE = [
-    "MISSION.md", "AIRCRAFT.md", "SAFETY.md", "PARTS.md", "VERIFY-FIRST.md",
+    "SPACE.md", "MISSION.md", "AIRCRAFT.md", "SAFETY.md", "PARTS.md", "VERIFY-FIRST.md",
     "faa-study/README.md", "faa-study/study-plan.md", "faa-study/rules-for-this-mission.md",
     "build-record/README.md", "PROGRESS.md", "BUILD_LOG.md",
 ]
@@ -58,6 +62,7 @@ def tracked(pattern):
 def slug(path):
     s = path[:-3] if path.endswith(".md") else path
     s = re.sub(r"^module-(\d+)-[a-z-]+?/", r"m\1-", s)
+    s = re.sub(r"^space-(\d+)-[a-z-]+?/", r"s\1-", s)
     s = re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower()
     return "p-" + s
 
@@ -68,7 +73,7 @@ def title_of(text, fallback):
 
 
 def short_title(title):
-    t = re.sub(r"^Module \d+[,:]?\s*", "", title)
+    t = re.sub(r"^(Module|Space) \d+[,:]?\s*", "", title)
     return t[:1].upper() + t[1:]
 
 
@@ -105,12 +110,17 @@ def main():
     slugs = {p: slug(p) for p in all_md}
     slugs["README.md"] = "home"
     pages, nav = [], []
+    videos = json.loads((SRC / "videos.json").read_text())
 
     def add(path, group, kind):
         text = (ROOT / path).read_text()
         title = title_of(text, path)
         page = {"id": slugs[path], "path": path, "title": title, "short": short_title(title),
                 "group": group, "kind": kind, "html": render(path, text, slugs)}
+        vkey = re.sub(r"^(space-\d+)-[a-z-]+/(lesson-\d+)-.*$", r"\1/\2", path)
+        vids = videos.get(path) or videos.get(vkey) or []
+        if vids:
+            page["videos"] = vids
         if kind == "session":
             n = re.search(r"lesson-(\d)", path)
             tutor = posixpath.join(posixpath.dirname(path), "tutor", f"lesson-{n.group(1)}.md") if n else None
@@ -121,7 +131,7 @@ def main():
         return page["id"]
 
     quiz = json.loads((SRC / "quiz.json").read_text())
-    for folder, label, name in MODULES:
+    for folder, label, name, track in MODULES:
         if not (ROOT / folder / "README.md").is_file():
             continue
         files = [p for p in all_md if p.startswith(folder + "/")]
@@ -135,7 +145,7 @@ def main():
         order += sorted(p for p in top if p not in order)
         extras = sorted(p for p in files if p not in order and not p.endswith("/README.md") or
                         (p.endswith("/README.md") and p.count("/") > 1))
-        entry = {"label": label, "name": name,
+        entry = {"label": label, "name": name, "track": track, "badge": ("S" if track.startswith("Space") else "") + label.split()[-1],
                  "overview": add(folder + "/README.md", label, "overview"),
                  "sessions": [add(p, label, "session") for p in order],
                  "extras": [add(p, label, "extra") for p in extras]}
@@ -147,7 +157,7 @@ def main():
             area["lessons"] = [slugs[p] for p in order if re.search(r"/lesson-\d", p)]
             quiz["areas"].append(area)
 
-    reference = [add(p, "Reference", "reference") for p in REFERENCE]
+    reference = [add(p, "Reference", "reference") for p in REFERENCE if p in slugs]
     done = {p["path"] for p in pages}
     for p in all_md:
         if p not in done:

@@ -37,6 +37,8 @@ The Pi is a **companion computer**: a second computer on the aircraft that does 
 
 **The service.** On the aircraft nobody types a command. **systemd**, the program that starts everything on the Pi, starts the logger at power-up and restarts it if it stops. Power also disappears without warning when the battery is unplugged, so each CSV row is forced onto the SD card before the next photo.
 
+**Picture it.** Think of setting fence posts by pacing along a field edge. You put in a post each time your count reaches a set distance from the last post, however fast you walk, so the posts stay evenly spaced when you hurry. Each footfall is one position message (10 a second), each post is a photo, and the set distance is the trigger distance. You can only stop on a footfall, never mid-stride, so each gap comes out a little longer than the setting, never shorter. Where the picture breaks: a walker stands still to set the post, while the aircraft keeps moving between the position message and the exposure, half a meter for each tenth of a second at 5 m/s, and its stride over the ground changes with the wind.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: W3 and the Pi's serial port (12 min)

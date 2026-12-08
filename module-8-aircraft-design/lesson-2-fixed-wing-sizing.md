@@ -46,6 +46,8 @@ CD0 is the drag of everything the air has to pass: skin, fuselage, camera pod. T
 
 **Small wings are different.** The **Reynolds number**, speed x chord / 0.0000146, says how the air behaves near the surface. A light aircraft flies at several million. Your design will be near 180,000, and a chuck glider near 20,000. Below about 200,000 the smooth layer of air over the wing tends to separate from the surface, and at the lowest values it does not reattach. Thick sections suffer most, so small aircraft use thin sections with a little curve (camber), and CL max is lower than textbook figures for full size wings. The course uses **CL max 1.0** as a careful starting guess.
 
+**Picture it.** Think of holding your flat hand out of a car window as a passenger. Tilt the front edge up a little and the air pushes your hand up: the tilt is the angle of attack that sets CL, your palm is the wing area, and the road speed is the speed in the lift equation. At twice the speed the same hand at the same tilt is pushed four times as hard, which is the speed x speed term, and a heavier hand on the same palm (more wing loading) needs more speed before the air will carry it. Tilt too far and the push turns from mostly up to mostly backward, which is the hand's version of going past CL max. Where the picture breaks: a flat hand is a poor wing, with far more drag for its lift than any wing section and no sharp stall, so it shows the trends in the equation and none of the numbers.
+
 ## 3. Bench demo (20 min)
 
 The paper dart shows the one fact this lesson rests on: wing loading sets speed.

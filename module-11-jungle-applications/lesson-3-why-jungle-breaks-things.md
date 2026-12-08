@@ -42,6 +42,8 @@ Two more facts shape the engineering:
 
 A failure table turns this list into rows you can test.
 
+**Picture it.** Think of driving your own car off the town streets onto a long forest track. The car is the same, and what has changed is what the surroundings no longer supply: no fuel station or garage (distance), no phone signal for maps or a call for help (no network), mud and stream crossings (water and heat), and a dashboard GPS that loses its fix under the trees (canopy). How far one tank takes you matters less than whether you can keep the car running with what you carried. The list you write before leaving, with each thing that could stop the car, what you packed for it and how you tried it at home, is the failure table. Where the picture breaks: you ride in the car and can get out and fix it, while the aircraft flies away from you over ground you may not be able to walk to, so some of its failures cannot be repaired or even recovered.
+
 ## 3. Bench demo (25 min)
 
 You repeat the Module 2 GPS scatter test in two places and compare. The observable result is one ratio.

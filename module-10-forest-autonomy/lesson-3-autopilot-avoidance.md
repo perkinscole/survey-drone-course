@@ -51,6 +51,8 @@ Simple avoidance does nothing in Auto. Missions use the path planners (`OA_TYPE`
 
 ArduPilot's own page carries a warning: the feature can misbehave on a sensor glitch, and you should be able to **switch it off quickly in flight**. That is what the switch is for.
 
+**Picture it.** Think of crossing a dark room with a flashlight whose beam is as thin as a pencil, held fixed straight ahead. The room around you is cut into 8 slices like a pizza, which are the 45 degree sectors, and the thin beam is the 3.6 degree rangefinder: it shows you one small spot in the front slice. If the spot lands far away you treat the whole front slice as clear, so a post 10 degrees to one side is missed, and you know nothing at all about the other seven slices. Simple avoidance in Loiter is the sensible way to walk with it: you know your own speed and how quickly you can stop, so you slow early and halt `AVOID_MARGIN` (2 m) short of whatever the spot lands on. Where the picture breaks: a flashlight never shows you a wall that is not there, while a rangefinder can glitch and report a false distance, which is why you fit the switch on `RC7_OPTION`.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: from rangefinder to avoidance (10 min)

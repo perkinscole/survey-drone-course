@@ -50,6 +50,8 @@ A field flight is a test card with more ways to go wrong, so you prepare three t
 
 **After a failsafe or a crash.** Make the aircraft safe (disarm, unplug, pack in the box if damaged), check people, then write what happened before you touch a log. Under 14 CFR 107.9 the remote pilot in command reports to the FAA within 10 calendar days if the flight caused serious injury or loss of consciousness to any person, or damage to property other than the aircraft, unless the repair cost or the property's market value is $500 or less. A death, serious injury or midair collision must also be reported to the NTSB, a separate duty. How to file is under Sources.
 
+**Picture it.** Take a squeeze bottle of honey out of a cold car. The bottle is full, but the honey is thick, and most of your squeeze is used up pushing it through the nozzle. The honey in the bottle is the charge in the pack, the thick honey in the nozzle is the higher internal resistance of a cold pack, and the squeeze lost in the nozzle is the voltage lost inside the pack under load. The more current the motors draw, the more voltage is lost, so a full cold pack reaches the 14.0 V land-now level sooner, which is why the packs wait warm in the insulated cooler. Where the picture breaks: cold honey comes to no harm, and the bottle gives you no reason for the rule that a cold pack is never charged.
+
 ## 3. Bench demo (20 min)
 
 Props off. This is done on a tailgate or a ground sheet at the test field.

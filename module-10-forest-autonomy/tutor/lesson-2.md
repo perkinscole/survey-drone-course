@@ -34,6 +34,12 @@ Build Session A:
 3. Safe speed for 6 m, 2 m, 2.5 m/s/s, 0.3 s: 3.7 m/s. Reasoning: 0.3 v + v x v / 5 = 4.
 4. Doubling the range to 12 m does not double the speed. It gives about 6.4 m/s, 1.7 times, because braking distance grows with the square of speed.
 
+## The picture
+
+The lesson's physical picture, in one line: a puck let go on an air hockey table 1 degree off level, which accelerates at 0.17 m/s/s and covers four times the distance in double the time; an IMU with a 1 degree level error computes the same slide, and b in 1/2 x b x t squared is the slope. It breaks because the puck really moves while only the aircraft's estimate does, and the tilt error in flight is not constant.
+
+After the predict step and before the three probing questions, ask the learner to explain why a small tilt error makes an IMU-only position drift with time squared, and what a velocity source changes using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Reporting Lesson 2: ask questions 1 and 2 in full, then question 3 as a look ahead and accept a reasoned estimate. Reporting Build Session A: ask question 3 first and require their own numbers, then 1 and 2 if they were not settled before.

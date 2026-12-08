@@ -41,6 +41,8 @@ What the pinouts say about this aircraft, which you confirm today:
 - The Pi's header pins 8 and 10 are its serial transmit and receive. They are 3.3 V and are damaged by 5 V.
 - Both sides use 3.3 V logic, so W3 connects them directly with no level converter.
 
+**Picture it.** Think of a subway map next to a street map of the same city. The subway map is the schematic: it shows which stations connect and ignores distance and the real route of the tunnels. The stations are pins, each colored line is a net, and a station name printed in two places on the map is still one station, like a net label. The street map with the real tunnel routes is the wiring diagram, and the printed list of stops is the wire list. Where the picture breaks: a rider can change lines at any shared station, but two nets never join unless a dot is drawn, and no map tells you the voltage on a pin, only the pinout does.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1. From the page to the part (10 min)**

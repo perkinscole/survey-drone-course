@@ -28,6 +28,12 @@ Three predictions were asked for. Ask to see each next to its result.
 
 Facts from the Meshtastic documentation: managed flooding (a node waits before repeating, a shorter wait for a lower SNR, and cancels if it hears another node repeat first). `ROUTER` repeats regardless. Each repeat lowers the hop limit by one and a packet at 0 is not repeated. Direct messages get a real ACK from the destination and up to five transmissions in total. A broadcast gets an implicit ACK when the sender hears any repeat. A traceroute records SNR at each hop, and the node allows one every 30 seconds.
 
+## The picture
+
+The lesson's physical picture, in one line: passing an announcement across a field by shouting, where those who barely heard it repeat first, anyone who hears a neighbor repeat stays quiet, the message carries a "pass on 3 more times" count (hop limit) and a `ROUTER` shouts regardless. It breaks because people can separate overlapping voices and radios on one frequency cannot.
+
+After the predict step and before the three probing questions, ask the learner to explain how managed flooding decides who repeats a packet and what each repeat costs using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

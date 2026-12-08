@@ -49,6 +49,12 @@ Fault signatures, for your reference (none was tested on real nodes while the co
 - `lora.tx_enabled` false: the node hears everything and sends nothing.
 - Hop limit 0 on a notice: it arrives when sender and receiver are in direct range, with `hop_start` 0, and would never be repeated.
 
+## The picture
+
+The lesson's physical picture, in one line: a person on a stepladder relaying calls between two people on either side of a tall hedge (the ladder is hover height), with a second person on the same ladder using a megaphone (the SiK radio) so that faint calls are missed (desensitization). It breaks because the ladder shows only looking over obstacles, not the 6 dB per doubling of height from the ground reflection.
+
+After the predict step and before the three probing questions, ask the learner to explain why height helps a relay and what desensitization is using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

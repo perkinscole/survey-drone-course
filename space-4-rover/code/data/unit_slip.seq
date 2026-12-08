@@ -1,0 +1,6 @@
+SEQ 3
+# Written by someone thinking in centimeters.
+DRIVE 150
+TURN 90
+DRIVE 100
+END

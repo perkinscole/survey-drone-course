@@ -43,6 +43,12 @@ Build Session A:
 
 Compare each with what they measured. Where they differ, ask why before offering anything.
 
+## The picture
+
+The lesson's physical picture, in one line: a flat hand held out of a car window, where the tilt sets CL, the palm is the wing area, doubling the road speed gives four times the push, and tilting too far turns lift into drag. It breaks because a hand is a poor wing with no sharp stall, so it gives trends and no numbers.
+
+After the predict step and before the three probing questions, ask the learner to explain the lift equation and why wing loading sets the stall speed using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to measure.

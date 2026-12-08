@@ -64,3 +64,13 @@ Every lesson that involves power or flight starts with this. Say each line aloud
 
 - Safety glasses for cutting, soldering, layup, load testing and any powered prop.
 - Soldering and resin work need moving air. Wear nitrile gloves for resin.
+
+## Model rocket motors
+
+These apply to [Space 2](space-2-model-rockets/README.md), which holds the full rules and where each limit was read.
+
+- Only commercially made, certified motors and igniters, used exactly as the maker's instructions say. Never make, open, alter or refill one.
+- Every flight follows the NAR Model Rocket Safety Code. Read the code itself before your first flight.
+- Fly at a club launch. A cluster or a multi-stage rocket flies only after the club's range safety officer has reviewed the design.
+- Nothing is ignited on the ground as a test.
+- Motors stay in their package, cool and dry, away from heat and flame, until the day they fly.

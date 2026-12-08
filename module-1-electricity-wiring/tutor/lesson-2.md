@@ -28,6 +28,10 @@ The learner had to write, before measuring:
 
 Planning sums in the budget, for your reference: 2000 g / 8 g per watt = 250 W, plus about 10 W, / 14.8 V = about 17.6 A hover. About 4.4 A per ESC. About 3.5C. Usable 3.5 Ah / 17.6 A = about 12 minutes, which leaves no margin against the 12 minute limit. BEC input at full load about 1.3 A at 14.0 V. Dead short on the source leg about 420 A with the assumed resistances. The 8 g per watt figure is a planning value that Module 3 replaces with a measurement. Accept other values if the arithmetic follows from stated assumptions.
 
+## Picture it
+
+The lesson's physical picture: a garden hose fed from a rain barrel, where the barrel is the battery, the hose is W2, and fuse F1 is a shut-off valve that only helps if it sits at the barrel end. This is not one of the three probing questions. After them, ask the learner to explain why a fuse sits at the source end of the wire and what it does and does not protect using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

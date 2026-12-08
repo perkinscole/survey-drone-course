@@ -1,0 +1,11 @@
+SEQ 1
+# A 1 m square, turning left. Meters and degrees.
+DRIVE 1.0
+TURN 90
+DRIVE 1.0
+TURN 90
+DRIVE 1.0
+TURN 90
+DRIVE 1.0
+TURN 90
+END

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="435" viewBox="0 0 800 435">
+  <title>One pass of a low satellite: it rises far away, passes close, and sets far away, and the range rate sets the Doppler shift</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="435" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One pass: far, near, far</text>
+  <circle cx="400" cy="1010" r="700" class="ground" style="stroke:#222;stroke-width:2"/>
+  <circle cx="400" cy="1010" r="790" class="dash"/>
+  <path d="M400,310 L400,290" class="line"/>
+  <text x="400" y="332" class="b mid">you</text>
+  <path d="M60,310 L740,310" class="thin"/>
+  <text x="735" y="304" class="small end">your horizon</text>
+  <rect x="121" y="262" width="18" height="12" class="tint"/>
+  <rect x="391" y="214" width="18" height="12" class="tint"/>
+  <rect x="661" y="262" width="18" height="12" class="tint"/>
+  <path d="M400,290 L400,226" class="flow"/>
+  <text x="410" y="260" class="small">820 km</text>
+  <path d="M400,290 L139,272" class="flow"/>
+  <text x="170" y="265" class="small">about 3,300 km</text>
+  <text x="60" y="185" class="small">rising: range shrinking</text>
+  <text x="60" y="205" class="b">received frequency HIGH</text>
+  <path d="M400,290 L661,272" class="flow"/>
+  <text x="570" y="185" class="small">setting: range growing</text>
+  <text x="570" y="205" class="b">received frequency LOW</text>
+  <text x="400" y="170" class="small mid">overhead: range not changing, no shift</text>
+  <text x="400" y="70" class="small mid">orbit at 820 km, speed 7.4 km/s, one lap in 101 minutes</text>
+  <text x="20" y="395" class="small">Above your horizon for about 15 minutes at most. Range changes 4 to 1, which is 12 dB of path loss.</text>
+  <text x="20" y="417" class="small">Drawn to scale: the orbit is a thin shell just above the ground. The Earth has a radius of 6,371 km.</text>
+</svg>

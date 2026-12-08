@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Taped course for Build Session A: out 1.5 m, left 1 m, scan, and return, with start cross and checkpoints</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">Taped course, 1.5 m by 1.0 m. Tape a cross at every corner.</text>
+  <path d="M150,340 L600,340 L600,110 L150,110 z" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="140" y1="330" x2="160" y2="350" stroke="#222" stroke-width="3"/>
+  <line x1="140" y1="350" x2="160" y2="330" stroke="#222" stroke-width="3"/>
+  <line x1="590" y1="330" x2="610" y2="350" stroke="#222" stroke-width="3"/>
+  <line x1="590" y1="350" x2="610" y2="330" stroke="#222" stroke-width="3"/>
+  <line x1="590" y1="100" x2="610" y2="120" stroke="#222" stroke-width="3"/>
+  <line x1="590" y1="120" x2="610" y2="100" stroke="#222" stroke-width="3"/>
+  <line x1="140" y1="100" x2="160" y2="120" stroke="#222" stroke-width="3"/>
+  <line x1="140" y1="120" x2="160" y2="100" stroke="#222" stroke-width="3"/>
+  <text x="150" y="372" font-size="14" text-anchor="middle" fill="#111">A start (0, 0)</text>
+  <text x="600" y="372" font-size="14" text-anchor="middle" fill="#111">B (1.5, 0)</text>
+  <text x="600" y="96" font-size="14" text-anchor="middle" fill="#111">C (1.5, 1.0): SCAN here</text>
+  <text x="150" y="96" font-size="14" text-anchor="middle" fill="#111">D (0, 1.0)</text>
+  <line x1="170" y1="340" x2="580" y2="340" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="600" y1="320" x2="600" y2="130" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="580" y1="110" x2="170" y2="110" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="150" y1="130" x2="150" y2="320" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="660" y="180" width="120" height="80" rx="6" fill="#e9e9e9" stroke="#222" stroke-width="2"/>
+  <text x="720.0" y="216.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">box or bin</text>
+  <text x="720.0" y="234.0" font-size="14" text-anchor="middle" fill="#111">0.5 m past C</text>
+  <line x1="150" y1="340" x2="230" y2="340" stroke="#222" stroke-width="3" marker-end="url(#a)"/>
+  <text x="240" y="330" font-size="14" text-anchor="start" fill="#111">x, heading 0</text>
+  <text x="20" y="410" font-size="14" text-anchor="start" fill="#111">Measure where the rover really is at B, C, D and back at A. Write each beside what it reported.</text>
+</svg>

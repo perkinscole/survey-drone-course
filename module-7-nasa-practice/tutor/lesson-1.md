@@ -22,6 +22,12 @@ In the bench demo they also predicted that a 100 mm ruler photographed from 2.00
 
 Ask for the prediction and the actual number first. If they did not write the prediction down before counting, say so and move on.
 
+## The picture
+
+The lesson's physical picture, in one line: a building inspector's checklist, where each line is a requirement with a number and a condition, the four ways of checking a line are test, analysis, inspection and demonstration, and the clipboard of signature boxes is the verification matrix. It breaks because the learner wrote the requirements himself and no code stands behind them.
+
+After the predict step and before the three probing questions, ask the learner to explain what a requirement, a parent and child, and a verification method are using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not offer the answer.

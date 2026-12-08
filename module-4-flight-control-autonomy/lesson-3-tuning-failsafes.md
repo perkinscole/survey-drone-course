@@ -48,6 +48,8 @@ RTL climbs to a set **return height** before flying home. Over the marsh that he
 
 A failsafe you have not triggered is a guess. Trigger each one in SITL, then the radio one on the real aircraft with props off.
 
+**Picture it.** Think of holding a car in its lane in a steady crosswind. P is steering in proportion to how far you are from the lane center right now, and D is easing the wheel back as the car swings quickly toward the center, so you do not shoot past it. I is the steady extra steering you build up because the wind keeps holding you a little to one side, and it grows until that offset is gone. Gains too high is sawing at the wheel and weaving, which is oscillation, and gains too low is a slow drift toward the shoulder. Where the picture breaks: a driver looks ahead and steers for the bend before reaching it, while a PID rule only reacts to the error now, its history and its rate of change.
+
 ## 3. Bench demo (20 min)
 
 In SITL. Start from a fresh `sim_vehicle.py -v copter --console --map -w` for each stage. After each start, type these two lines at the MAVProxy prompt:

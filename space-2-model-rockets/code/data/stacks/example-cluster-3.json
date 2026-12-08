@@ -1,0 +1,94 @@
+{
+ "name": "K3 example three motor cluster (made-up numbers, not a real kit)",
+ "note": "Made-up numbers for the worked examples. Not a kit, not a recommendation, and not a design to build.",
+ "nose": {
+  "shape": "ogive",
+  "length_mm": 100,
+  "base_diameter_mm": 50
+ },
+ "rod_length_m": 1.2,
+ "design_wind_ms": 4,
+ "field_shortest_side_m": 400,
+ "stages": [
+  {
+   "name": "rocket",
+   "diameter_mm": 50,
+   "cd": 0.75,
+   "front_from_nose_mm": 0,
+   "masses": [
+    {
+     "item": "nose cone",
+     "mass_g": 20,
+     "cg_from_nose_mm": 65
+    },
+    {
+     "item": "body tube",
+     "mass_g": 22,
+     "cg_from_nose_mm": 300
+    },
+    {
+     "item": "fins",
+     "mass_g": 12,
+     "cg_from_nose_mm": 465
+    },
+    {
+     "item": "three motor mount",
+     "mass_g": 14,
+     "cg_from_nose_mm": 465
+    },
+    {
+     "item": "parachute, shock cord, wadding",
+     "mass_g": 14,
+     "cg_from_nose_mm": 200
+    },
+    {
+     "item": "launch lug",
+     "mass_g": 1,
+     "cg_from_nose_mm": 330
+    },
+    {
+     "item": "altimeter",
+     "mass_g": 10,
+     "cg_from_nose_mm": 150
+    },
+    {
+     "item": "nose weight",
+     "mass_g": 15,
+     "cg_from_nose_mm": 70
+    },
+    {
+     "item": "glue and paint",
+     "mass_g": 9,
+     "cg_from_nose_mm": 300
+    }
+   ],
+   "fins": {
+    "count": 3,
+    "root_mm": 90,
+    "tip_mm": 45,
+    "span_mm": 80,
+    "sweep_mm": 50,
+    "le_from_nose_mm": 410
+   },
+   "motors": {
+    "file": "Estes_B6.eng",
+    "codes": [
+     "B6-4",
+     "B6-4",
+     "B6-4"
+    ],
+    "layout": "triangle",
+    "pitch_mm": 21,
+    "aft_end_from_nose_mm": 505,
+    "weighed_mass_g": null,
+    "propellant_g_from_package": null,
+    "maker_max_liftoff_g": null
+   },
+   "recovery": {
+    "type": "parachute",
+    "diameter_mm": 400,
+    "cd": 0.8
+   }
+  }
+ ]
+}

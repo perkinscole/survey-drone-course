@@ -47,6 +47,8 @@ A wing alone has its neutral point near 25% of the chord. A tailplane moves it a
 
 **A multirotor has none of this.** Tilt a quadcopter and its four thrusts tilt with it. Nothing in the airframe turns it back. It stays upright only because the autopilot reads the gyroscopes and changes motor speeds many times each second. A sensor or software failure is a loss of control. A stable fixed wing with a dead autopilot is still a glider.
 
+**Picture it.** Think of a dart. Its heavy metal tip puts the balance point (the CG) near the front, and its flights put the place where the air pushes when the dart is knocked crooked (the NP) near the back. Knock it crooked and the air pushes on the flights behind the balance point and swings it straight again, which is CG ahead of NP, but throw it flights first and it swaps ends, which is CG behind NP. The distance between the two points is the static margin, and bigger flights on a longer shaft are more tail volume. Where the picture breaks: a dart carries no weight on a wing, so it never needs up elevator to hold its nose up, and it cannot show why too much static margin costs drag and can run out of elevator at low speed.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: where the glider balances, and where the code says it must (8 min)

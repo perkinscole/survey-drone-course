@@ -52,6 +52,8 @@ Two things make real numbers worse than the label. Grams per watt falls as a pro
 
 You do not yet know your motor's grams per watt or full thrust. Today you use an estimate. Lesson 2 measures both.
 
+**Picture it.** Think of treading water. To keep your head up you must keep pushing water down, and you tire even though you go nowhere, just as a hover uses power without climbing. Your kick is the thrust, your stamina is the 74 Wh in the battery, the strength you save to swim back to the bank is the 30% reserve in MR-7, and how much push you get for your effort is the grams per watt. A swimmer who can kick twice as hard as floating needs has a thrust to weight ratio of 2 to 1, with the spare for climbing out or fighting a current. Where the picture breaks: water holds up nearly all of a swimmer, so the kick carries only a small part of the weight, while air holds up none of the aircraft and thrust must equal the whole takeoff weight.
+
 ## 3. Bench demo (20 min)
 
 ![Three stages: check the scale, weigh a part, run the budget](diagrams/l1-demo-weighing.svg)

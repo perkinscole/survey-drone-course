@@ -25,6 +25,10 @@ Before the recording, the learner must have written three predictions. Ask for t
 
 Compare each with what they measured. Where they differ, ask why before offering anything.
 
+## Picture it
+
+The lesson's physical picture: walking a dark field by counting steps (the IMU, which drifts) while glimpsing a lighthouse through fog once a second (GPS, which scatters), with the walker as the estimator. This is not one of the three probing questions. After them, ask the learner to explain the difference between drift and scatter and why the estimator needs both kinds of sensor using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to measure.

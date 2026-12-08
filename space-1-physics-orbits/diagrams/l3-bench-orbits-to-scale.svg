@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <title>Low Earth orbit, GPS orbit and geostationary orbit drawn to scale from the Earth's center, with speed and period for each</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three orbits to scale</text>
+  <path d="M60,400 L780,400" class="thin"/>
+  <path d="M60,400 L153.8,400 A93.8,93.8 0 0 0 133.9,342.3 z" class="tint"/>
+  <text x="60" y="430" class="small">Earth</text>
+  <path d="M159.7,400 A99.7,99.7 0 0 0 138.5,338.6" class="line"/>
+  <path d="M450.8,400 A390.8,390.8 0 0 0 368.0,159.4" class="line"/>
+  <path d="M680.0,400 A620.0,620.0 0 0 0 618.1,130.0" class="line"/>
+  <path d="M159.7,400 L159.7,412" class="thin"/>
+  <path d="M450.8,400 L450.8,412" class="thin"/>
+  <path d="M680.0,400 L680.0,412" class="thin"/>
+  <text x="151.667" y="430" class="b">Space Station</text>
+  <text x="151.667" y="450" class="small">400 km up</text>
+  <text x="151.667" y="468" class="small">7.67 km/s, 92.6 min</text>
+  <text x="390.816" y="430" class="b">GPS</text>
+  <text x="390.816" y="450" class="small">20,200 km up</text>
+  <text x="390.816" y="468" class="small">3.87 km/s, 11.98 h</text>
+  <text x="570" y="430" class="b">Geostationary</text>
+  <text x="570" y="450" class="small">35,786 km up</text>
+  <text x="570" y="468" class="small">3.07 km/s, 23.93 h</text>
+  <text x="60" y="70">Radii drawn to scale. Higher orbits are slower AND longer, so the period grows fast:</text>
+  <text x="60" y="94" class="b">T = 2 pi sqrt( r^3 / mu )</text>
+  <text x="60" y="130" class="small">The Moon: 384,400 km from the</text>
+  <text x="60" y="148" class="small">Earth's center, 1.02 km/s, 27.3 days.</text>
+  <text x="60" y="166" class="small">On this scale it is 5.6 m to the</text>
+  <text x="60" y="184" class="small">right of the page.</text>
+  <text x="60" y="500" class="small">Speeds and periods computed with code/tools/periods.py from the altitudes shown.</text>
+</svg>

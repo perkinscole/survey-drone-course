@@ -43,6 +43,8 @@ Many organizations use the stack: space agencies, enforcement agencies (in Brazi
 
 Your aircraft is one box in this picture. It flies at 60 m and gives 1.8 cm pixels over 3 hectares. Its natural job is the verification step.
 
+**Picture it.** Think of one farm seen three ways. From an airliner window you see every field in the county at once but cannot tell a tractor from a shed, which is the satellite layer: wide coverage with a coarse detection threshold. From a ladder at the edge of one field you can count the rows but see only that field, which is the aircraft, and a person who stands in the field all day and can talk to the neighbors is the ground sensor and the patrol. Revisit is how often the airliner passes over, and latency is how long the photo from its window takes to reach someone who can walk to the field. Where the picture breaks: a passenger can choose where to look and for how long, while a satellite's pixel size and pass times are fixed and cloud can blank an optical one entirely, and the picture says nothing about who holds each layer or why.
+
 ## 3. Bench demo (20 min)
 
 A data exercise. The observable result is a table of numbers you predicted first.

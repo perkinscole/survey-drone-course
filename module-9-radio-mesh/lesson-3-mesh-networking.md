@@ -56,6 +56,8 @@ The documentation tells users to avoid `ROUTER` except on a well placed, planned
 
 It is for short, occasional facts: "photo 41 taken here", "node alive".
 
+**Picture it.** Think of passing an announcement across a large field of people by shouting, where nobody can be heard from one end to the other. Everyone who hears it gets ready to shout it on, the people who barely heard it (the far ones, low SNR) wait the shortest time, and anyone who hears a neighbor repeat it first stays quiet, which is managed flooding. The message carries a count, "pass this on 3 more times", which is the hop limit, and a `ROUTER` is the person who shouts it again even after a neighbor already has. Only one person near you can usefully shout at a time, which is the airtime cost of every repeat. Where the picture breaks: people can tell voices apart and often follow two shouts at once, while two packets that overlap on one frequency can both be lost, and a node knows a broadcast went on only by hearing one repeat (the implicit ACK).
+
 ## 3. Bench demo (20 min)
 
 All three nodes in one room at their Lesson 2 settings, a few meters apart.

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="495" viewBox="0 0 800 495">
+  <title>A link budget drawn as a ladder of decibels from transmit power down to the receiver's sensitivity</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="495" fill="#ffffff"/>
+  <text x="20" y="30" class="h">A link budget is a ladder: start with power, add gains, take away losses</text>
+  <rect x="30" y="60" width="120" height="50" rx="6" class="tint"/>
+  <text x="90.0" y="82" class="b mid">Transmitter</text>
+  <text x="90.0" y="101" class="small mid">22 dBm</text>
+  <path d="M170,85 L170,59" class="line" stroke-width="4"/>
+  <rect x="630" y="60" width="120" height="50" rx="6" class="tint"/>
+  <text x="690.0" y="82" class="b mid">Receiver</text>
+  <text x="690.0" y="101" class="small mid">needs -131 dBm</text>
+  <path d="M620,85 L620,59" class="line" stroke-width="4"/>
+  <path d="M185,72 C260,40 300,104 370,72 S520,40 605,72" class="dash"/>
+  <text x="320" y="112" class="small">path loss: 86 dB at 500 m</text>
+  <path d="M120,150 L120,440" class="line"/>
+  <text x="20" y="146" class="small">dBm</text>
+  <path d="M114,170 L126,170" class="line"/>
+  <text x="70" y="175" class="small">+20</text>
+  <path d="M114,230 L126,230" class="line"/>
+  <text x="70" y="235" class="small">-20</text>
+  <path d="M114,290 L126,290" class="line"/>
+  <text x="70" y="295" class="small">-60</text>
+  <path d="M114,350 L126,350" class="line"/>
+  <text x="70" y="355" class="small">-100</text>
+  <path d="M114,410 L126,410" class="line"/>
+  <text x="70" y="415" class="small">-140</text>
+  <rect x="170" y="167" width="90" height="243" rx="0" class="tint"/>
+  <text x="215" y="160" class="b mid">+22</text>
+  <text x="170" y="432" class="small">transmit</text>
+  <text x="170" y="449" class="small">power</text>
+  <rect x="300" y="167" width="90" height="129" rx="0" class="box"/>
+  <text x="345" y="240" class="b mid">-86</text>
+  <text x="300" y="432" class="small">path loss</text>
+  <text x="300" y="449" class="small">(free space)</text>
+  <path d="M260,167 L300,167" class="dash"/>
+  <path d="M390,296 L640,296" class="dash"/>
+  <rect x="430" y="296" width="90" height="114" rx="0" class="tint"/>
+  <text x="475" y="290" class="b mid">-64 dBm</text>
+  <text x="430" y="432" class="small">received</text>
+  <text x="430" y="449" class="small">level</text>
+  <path d="M130,396.5 L780,396.5" class="line" stroke-width="3"/>
+  <text x="560" y="418" class="small">sensitivity: -131 dBm (Long Fast)</text>
+  <path d="M600,392 L600,302" class="flow"/>
+  <path d="M600,302 L600,392" class="flow"/>
+  <text x="612" y="340" class="b">margin</text>
+  <text x="612" y="360">67 dB</text>
+  <text x="20" y="478" class="small">Antenna gains of 0 dBi are assumed here. A real site adds losses this picture leaves out.</text>
+</svg>

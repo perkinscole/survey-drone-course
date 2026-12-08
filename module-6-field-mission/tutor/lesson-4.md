@@ -23,6 +23,10 @@ Before searching the repository, the learner must have written how many files th
 
 A sound prediction names more than the obvious data files: mission files, simulator logs and saved start locations, autopilot logs, flight log rows, screenshots, photo metadata, the protocol and go or no-go sheets, shell history pasted into notes. Most people name two or three and find more. If their search found fewer than they predicted, ask what the search pattern could not see: images, binary logs, coordinates in degrees and minutes, place names.
 
+## Picture it
+
+The lesson's physical picture: an expense claim, where each line is a sentence in Results, the stapled receipt is the output file it points to and a line with no receipt is struck out. This is not one of the three probing questions. After them, ask the learner to explain why every result needs a file behind it and a limit beside it using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask these one at a time.

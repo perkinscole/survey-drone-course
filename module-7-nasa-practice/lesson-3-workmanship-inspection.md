@@ -44,6 +44,8 @@ What transfers is the method and the criteria that are about physics, not about 
 
 The discipline is to write which criterion you used, where in the standard you read it, and whether it transfers.
 
+**Picture it.** Think of a tire check at a vehicle inspection station. The feature is the tread, the condition is a groove depth read off a gauge against a printed limit, and the verdict is pass or fail, so two inspectors with the same gauge agree. A tire below the limit fails even if the car still stops well today, just as a crimp outside the stated condition is a finding even when the cable works. Now use the same gauge on a bicycle tire: the method still works (name the feature, measure it, compare it with a written limit, record it), but the limit was set for car tires and you cannot put a car inspection sticker on the bicycle, which is where your JST-GH and XT60 crimps stand under NASA-STD-8739.4. Where the picture breaks: tread depth is one number, while most crimp criteria are judged by eye at 4X to 10X magnification, so the wording of the criterion has to do the work that the gauge does for the tire.
+
 ## 3. Bench demo (20 min)
 
 Make one good crimp and one deliberately bad one, inspect both, then pull both. Use the same terminal type, wire and tool you used on W3.

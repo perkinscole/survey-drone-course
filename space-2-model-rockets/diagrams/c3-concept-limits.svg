@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530">
+  <title>Model rocket or high power: the arithmetic for ten motors</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="530" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Model rocket or high power: the arithmetic for ten motors</text>
+  <text x="20" y="58" class="small">Three limits decide whether a ten motor rocket is still a model rocket. Propellant is the one that binds.</text>
+  <text x="40" y="92" class="b">Ten C6 motors, 18 mm</text>
+  <text x="40" y="122" class="b">propellant</text>
+  <rect x="230" y="104" width="420" height="26" class="box"/>
+  <rect x="230" y="104" width="419.328" height="26" class="warn"/>
+  <path d="M650,98 L650,136" class="line"/>
+  <text x="662" y="122" class="small">124.8 of 125 g</text>
+  <text x="230" y="150" class="small">108.0 g by one published file, 124.8 g by another. Read your packages.</text>
+  <text x="40" y="188" class="b">total impulse</text>
+  <rect x="230" y="170" width="420" height="26" class="box"/>
+  <rect x="230" y="170" width="115.763" height="26" class="warn"/>
+  <path d="M650,164 L650,202" class="line"/>
+  <text x="662" y="188" class="small">88.2 of 320 N s</text>
+  <text x="230" y="216" class="small">Safety code rule 7 counts every motor installed.</text>
+  <text x="40" y="254" class="b">liftoff mass</text>
+  <rect x="230" y="236" width="420" height="26" class="box"/>
+  <rect x="230" y="236" width="140" height="26" class="warn"/>
+  <path d="M650,230 L650,268" class="line"/>
+  <text x="662" y="254" class="small">500 of 1500 g</text>
+  <text x="230" y="282" class="small">About 500 g for the example designs.</text>
+  <text x="40" y="316" class="b">Ten D12 motors, 24 mm</text>
+  <text x="40" y="346" class="b">propellant</text>
+  <rect x="230" y="328" width="420" height="26" class="box"/>
+  <rect x="230" y="328" width="420" height="26" class="dark"/>
+  <rect x="650" y="328" width="84" height="26" class="dark"/>
+  <path d="M650,322 L650,360" class="line"/>
+  <text x="662" y="320" class="small">211.0 of 125 g</text>
+  <text x="230" y="374" class="small">Over the line: a high power rocket. FAA Class 2, certification, FAA authorization.</text>
+  <text x="40" y="412" class="b">total impulse</text>
+  <rect x="230" y="394" width="420" height="26" class="box"/>
+  <rect x="230" y="394" width="221.025" height="26" class="warn"/>
+  <path d="M650,388 L650,426" class="line"/>
+  <text x="662" y="412" class="small">168.4 of 320 N s</text>
+  <text x="230" y="440" class="small">Under 320 N s, and it does not matter: one limit crossed is enough.</text>
+  <rect x="40" y="462" width="720" height="50" class="tint"/>
+  <text x="56" y="484" class="small">14 CFR 101.22: Class 1 is 125 g of propellant or less and 1,500 g or less at liftoff.</text>
+  <text x="56" y="504" class="small">NAR Model Rocket Safety Code rule 7: the same two, and 320 N s of total impulse or less.</text>
+</svg>

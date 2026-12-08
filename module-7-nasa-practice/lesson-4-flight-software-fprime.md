@@ -40,6 +40,8 @@ The Python logger from Module 2 becomes four components. The starter code gives 
 
 **Why F Prime and not cFS.** NASA's other open framework is the core Flight System (cFS) from Goddard Space Flight Center, written in C, in which applications exchange messages over a software bus. Both are flight proven. AIRCRAFT.md chose F Prime: its documentation lists the Raspberry Pi as a supported platform with a cross-compilation tutorial, its typed ports map directly onto the logger's parts, and it generates the test harness.
 
+**Picture it.** Think of a home stereo made of separate boxes: a turntable, an amplifier and speakers. Each box is a component, each socket on the back is a port, and the plug shapes are the port types, so a speaker plug does not fit a phono socket. The boxes touch each other only through cables, which is why you can put one box alone on a bench, feed its inputs and meter its outputs, as the generated unit test harness does, and the drawing of which cable goes to which socket is the topology. On the amplifier, the buttons on the remote are commands, the level meter is a telemetry channel, the overload light that flashes once is an event, and the volume knob that stays where you left it is a parameter. Where the picture breaks: a stereo cable carries a continuous signal that is always there, while a port carries separate typed calls, and an active component puts them in a queue and handles them on its own thread, which no stereo box does.
+
 ## 3. Bench demo (20 min)
 
 Build the starter component, run its tests, then break it on purpose.

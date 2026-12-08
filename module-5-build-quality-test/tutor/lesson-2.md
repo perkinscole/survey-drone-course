@@ -21,6 +21,10 @@ Before measuring, the learner must have written: takeoff weight in grams from th
 
 Sound predictions: weight within about 50 g of the budget if the budget was kept current. More than that means something was added without being recorded. CG direction: any reasoned answer (the pod, camera and GPS mast are the usual off-center items). Battery shift: 10 mm x (total mass / battery mass). With a battery around a quarter to a third of the total, the answer is roughly 30 to 40 mm. Check their arithmetic with their own two masses. An answer of "10 mm" shows the wrong model: moving the battery 10 mm moves the CG by much less than 10 mm.
 
+## Picture it
+
+The lesson's physical picture: a rubber band round a deck of cards, where the stretched band is the screw, its squeeze is the clamp load and the friction between cards stops the parts sliding. This is not one of the three probing questions. After them, ask the learner to explain how a screw holds parts and why the same torque does not always give the same clamp load using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

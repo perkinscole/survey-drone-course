@@ -56,6 +56,10 @@ At least 60 of the 90 minutes is with tools or parts in hand. Parts 3, 4 and the
 9. Question the method. Every lesson has an industry note with one possible improvement.
 10. Civil use only. Nothing the learner builds or practices is for weapons, targeting or surveillance of people. Module 11 may describe security and military uses from public sources, as analysis only.
 
+Space track exceptions. The space modules (`space-1` to `space-4`) do not point back to MISSION.md or AIRCRAFT.md. Each one states its own goal in its README. Rules 3 to 10 still bind them. Their records go in `build-record/`, in the folder each module's README names.
+
+Every lesson, in both tracks, has a "Picture it" paragraph in its Concept part: one physical picture, each part of it matched to a term of the equation or a part of the hardware, ending with a sentence that starts "Where the picture breaks:". The tutor prompt gives the same picture and asks the learner for one of his own.
+
 Also out of scope: crewed aircraft, mains wiring, circuit board design, welding, machining, math beyond arithmetic and simple ratios.
 
 ## Safety line
@@ -65,6 +69,8 @@ Every lesson or build session that involves power or flight starts with this exa
 ```
 > **Safety check.** Do the power check in [SAFETY.md](../SAFETY.md) before connecting a battery. Props off.
 ```
+
+Space 2 sessions use their own safety line, which says whether a motor is handled in that session. The rocket limits are in [SAFETY.md](SAFETY.md) under "Model rocket motors" and in the Space 2 README. No lesson, tutor prompt or code in this course covers making or changing a motor, propellant, igniter or ejection charge.
 
 For sessions that fly, use: `Do the power check and the flight check in [SAFETY.md](../SAFETY.md).` and say whether props are on.
 

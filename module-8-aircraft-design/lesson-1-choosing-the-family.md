@@ -48,6 +48,8 @@ This is the Breguet range idea in its battery form. It says three things matter:
 
 So the family follows from four mission facts: the size of the site, the launch and landing ground, the speed the camera accepts, and how far away you can see the aircraft.
 
+**Picture it.** Think of paddling a canoe with a wide paddle, then with a soup spoon. To get the same push you can move a lot of water slowly or fling a little water fast, and flinging it fast tires you much sooner, because the effort goes up with the speed you give the water. The push is thrust, the blade area is the rotor disc area, the speed you give the water is the square root term in the hover power line, and your effort is hover power, so a small disc carrying the same weight (high disc loading) is the spoon. A wing is the widest paddle of all: by moving forward it meets a very large amount of air each second and pushes it down only gently. Where the picture breaks: a paddle works in strokes in water, which is about 800 times denser than air, and a rotor works without pause in air, so take the trend from the picture and the numbers from the equation and your thrust table.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: the rotor disc of your own aircraft (8 min)

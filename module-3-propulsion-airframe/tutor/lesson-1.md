@@ -29,6 +29,10 @@ What a sound prediction looks like, and why:
 
 Ask for the predictions first, then the measured results, then ask the learner to account for each gap larger than 10%.
 
+## Picture it
+
+The lesson's physical picture: treading water, where the kick is thrust, stamina is the 74 Wh battery, the strength saved to reach the bank is the 30% reserve and push per effort is grams per watt. This is not one of the three probing questions. After them, ask the learner to explain why hovering costs power and how weight turns into minutes using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask them one at a time.

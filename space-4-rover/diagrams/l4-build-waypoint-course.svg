@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Lesson 4 course: a waypoint 3 m ahead with one obstacle placed on the line after the plan was written</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">Waypoint course: GOTO 3.0 0.0 with a rock nobody told the rover about</text>
+  <line x1="80" y1="220" x2="740" y2="220" stroke="#222" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="70" y1="210" x2="90" y2="230" stroke="#222" stroke-width="3"/>
+  <line x1="70" y1="230" x2="90" y2="210" stroke="#222" stroke-width="3"/>
+  <text x="80" y="260" font-size="14" text-anchor="middle" fill="#111">start (0, 0)</text>
+  <line x1="730" y1="210" x2="750" y2="230" stroke="#222" stroke-width="3"/>
+  <line x1="730" y1="230" x2="750" y2="210" stroke="#222" stroke-width="3"/>
+  <text x="740" y="260" font-size="14" text-anchor="middle" fill="#111">waypoint (3, 0)</text>
+  <circle cx="410" cy="214" r="30" fill="#bbb" stroke="#222" stroke-width="2"/>
+  <text x="410" y="172" font-size="14" text-anchor="middle" fill="#111">box, bin or bucket near 1.5 m</text>
+  <path d="M80,220 L300,220 C330,220 340,130 410,120 C480,112 560,170 740,218" fill="none" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <text x="410" y="105" font-size="14" text-anchor="middle" fill="#003c9e">path the rover chose</text>
+  <circle cx="740" cy="220" r="44" fill="none" stroke="#006000" stroke-width="2"/>
+  <text x="740" y="300" font-size="14" text-anchor="middle" fill="#006000">done: rover inside 0.20 m</text>
+  <text x="740" y="318" font-size="14" text-anchor="middle" fill="#006000">of the tape cross</text>
+  <text x="20" y="370" font-size="14" text-anchor="start" fill="#111">Keep 1 m of clear floor each side of the line. Soft or thin objects reflect sound badly: use a hard box.</text>
+</svg>

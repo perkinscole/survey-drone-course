@@ -29,6 +29,12 @@ Lesson 4:
 
 Build Session B: predicted symptoms for each fault. Planner: every flight still reaches the goal. The closest gap falls below the 0.5 m margin, worst beside thick trunks. Orientation: the distance value still changes as the board approaches, and the proximity display stays empty. Range in centimeters: the far wall appears on the proximity display with 600 and not with 6. Scoring script: precision and recall near 1.00, far above the module's own location split on the same tiles.
 
+## The picture
+
+The lesson's physical picture, in one line: learning to sort ripe from unripe apples with crates from three orchards: testing on the other half of crates you practiced on (random split) flatters the score, a crate from an unseen orchard (location split) does not; the ripe bin's purity is precision and the share of ripe apples that reached it is recall. It breaks because any apple can be bitten to learn the truth and most tiles cannot be checked.
+
+After the predict step and before the three probing questions, ask the learner to explain why a random split inflates the score, and what precision and recall each measure using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Reporting Lesson 4: ask all three. Reporting Build Session B: ask question 1 about the planted scoring fault, question 2 as written, and question 3 about the design.

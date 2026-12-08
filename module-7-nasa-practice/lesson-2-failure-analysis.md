@@ -44,6 +44,8 @@ A **fault tree** works the other way, from the top down. Start with one bad outc
 
 The FMEA finds the failures. The fault tree shows which ones combine.
 
+**Picture it.** Think of fire safety in a house. The FMEA is a walk from room to room: at the stove you ask how it could start a fire (failure mode), why (cause), what burns first (local effect) and what happens to the people in the house (mission effect), then what notices (the smoke alarm is detection), what limits the harm (a closed door and an extinguisher are mitigation) and how you know those work (pressing the alarm's test button and holding a fire drill are the proving tests). The fault tree starts from the other end, with the top event "someone is hurt by a fire", which needs a fire AND a silent alarm. If the alarm is wired to the same circuit that started the fire, one electrical fault sits under both sides of that AND gate, and that is a common cause. Where the picture breaks: house fires have decades of statistics behind them, while your likelihood scores are guesses from a handful of flights, which is why the severity 5 rule does not depend on them.
+
 ## 3. Bench demo (20 min)
 
 Take two rows from the template FMEA and make them happen on the bench, props off. For each, write the prediction, then watch what detects it.

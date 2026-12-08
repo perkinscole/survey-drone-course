@@ -48,6 +48,8 @@ The **flight envelope** is the set of conditions the aircraft has been shown to 
 
 ![Build-up test sequence](diagrams/l3-build-up.svg)
 
+**Picture it.** Think of walking out onto a frozen pond. You start at the bank and take one step beyond ice you have already stood on, never ten. The ice you have stood on is the flight envelope, each new step is the next test card, and the bank is the ground tests and SITL. Before you step you decide that any cracking sound means you go back toward the bank, which is the knock-it-off criterion written at a desk. Where the picture breaks: ice has one edge to push out, while the envelope has several (height, speed, wind, duration), and standing safely on one says nothing about the others.
+
 ## 3. Bench demo (20 min)
 
 A simulated flight, run from a card, then read from its log. This is TC-04 in small.

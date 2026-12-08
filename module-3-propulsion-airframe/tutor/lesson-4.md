@@ -30,6 +30,10 @@ What a sound prediction looks like, and why. These are reasoned ranges, not data
 - Fiberglass: thinner than the prints, and thickness counts twice in the formula, so the failure load may be similar to or lower than the flat print even though the material is far stronger. Per gram it should rank first or close to it. Expect fibers breaking on the bottom face or layers separating, often with noise before failure.
 - Ranking by strength per gram: fiberglass and printed flat near the top, printed on end last. The exact order of the top two depends on the learner's layup quality. Accept either with reasoning.
 
+## Picture it
+
+The lesson's physical picture: a wooden board across two bricks with a person standing in the middle, where the bricks are the supports, the gap is the span, the weight is the load and the underside is the stretched face. This is not one of the three probing questions. After them, ask the learner to explain what span and thickness do to the load a coupon carries in a three-point bend using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask them one at a time.

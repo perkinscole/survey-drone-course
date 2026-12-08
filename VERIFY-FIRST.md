@@ -74,3 +74,15 @@ Written on 2026-12-07. Their tests pass, but:
 - **Module 10**: the lidar's supply voltage and wire colors came from the PX4 project's documentation, not the maker's. Lesson 1 has you read the datasheet and use the meter before connecting it. The research papers were read as search summaries.
 - **Module 11**: every claim about a state, force or organization was read as a search summary, except one NASA page. Lessons 1 and 2 have you open each source before you rely on it. Brazil's drone rules and the US export control history were also summaries only. Nothing in that module is legal advice.
 - **Module 8**: treating a hand-thrown balsa glider as outside Part 107 is the course's reading. No FAA page was found that names it.
+
+## Space track
+
+Written on 2026-12-08. The tests pass, but:
+
+- **Nothing was run on real hardware.** No rocket was flown, no radio or receiver was used, no rover was built.
+- **Every price is an estimate.** Most seller pages could not be opened.
+- **Space 1**: the published orbit figures the code is checked against are listed in its TO-VERIFY.md with where each was read.
+- **Space 2**: the NAR safety code was read in a 2012 reprint, not on nar.org. The club (CMASS), its schedule and fees, and the Massachusetts rules (M.G.L. c.148 s.9A, 527 CMR 1.00) were read as search summaries. Whether your town needs a launch permit is unknown: ask the club. The stability equations were not checked against their original source, and no simulation was compared with a real flight. Motor maximum liftoff weights are read by you from the maker's sheet. The capstone's legal limits are listed in the module's TO-VERIFY.md: read 14 CFR 101.22 and the NAR code yourself before you design the ten motor rocket.
+- **Space 3**: the satellite target (Meteor-M N2-4 on 137.9 MHz) was confirmed only from one hobbyist's repository. Lesson 4 Step 1 has you check the satellite's current state before every attempt. No board's FCC certification was checked.
+- **Space 4**: the wiring was written from documentation, not from a built rover. The lessons have you measure before you connect.
+- **Videos**: every video link came from search results and none was played. A link may be dead or off topic.

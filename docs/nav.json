@@ -3,6 +3,8 @@
   {
    "label": "Module 0",
    "name": "Setup",
+   "track": "Aircraft track",
+   "badge": "0",
    "overview": "p-m0-readme",
    "sessions": [
     "p-m0-bench-setup",
@@ -20,6 +22,8 @@
   {
    "label": "Module 1",
    "name": "Electricity and wiring",
+   "track": "Aircraft track",
+   "badge": "1",
    "overview": "p-m1-readme",
    "sessions": [
     "p-m1-lesson-1-measure",
@@ -42,6 +46,8 @@
   {
    "label": "Module 2",
    "name": "Sensing and payloads",
+   "track": "Aircraft track",
+   "badge": "2",
    "overview": "p-m2-readme",
    "sessions": [
     "p-m2-lesson-1-position-sensors",
@@ -65,6 +71,8 @@
   {
    "label": "Module 3",
    "name": "Propulsion and airframe",
+   "track": "Aircraft track",
+   "badge": "3",
    "overview": "p-m3-readme",
    "sessions": [
     "p-m3-lesson-1-weight-budget",
@@ -87,6 +95,8 @@
   {
    "label": "Module 4",
    "name": "Flight control and autonomy",
+   "track": "Aircraft track",
+   "badge": "4",
    "overview": "p-m4-readme",
    "sessions": [
     "p-m4-lesson-1-autopilot-setup",
@@ -109,6 +119,8 @@
   {
    "label": "Module 5",
    "name": "Build quality and test",
+   "track": "Aircraft track",
+   "badge": "5",
    "overview": "p-m5-readme",
    "sessions": [
     "p-m5-lesson-1-work-instructions",
@@ -150,6 +162,8 @@
   {
    "label": "Module 6",
    "name": "Field mission",
+   "track": "Aircraft track",
+   "badge": "6",
    "overview": "p-m6-readme",
    "sessions": [
     "p-m6-lesson-1-mission-planning",
@@ -179,6 +193,8 @@
   {
    "label": "Module 7",
    "name": "NASA practice (stretch)",
+   "track": "Aircraft track",
+   "badge": "7",
    "overview": "p-m7-readme",
    "sessions": [
     "p-m7-lesson-1-requirements-verification",
@@ -210,6 +226,8 @@
   {
    "label": "Module 8",
    "name": "Aircraft design: multirotor, fixed wing, VTOL",
+   "track": "Aircraft track",
+   "badge": "8",
    "overview": "p-m8-readme",
    "sessions": [
     "p-m8-lesson-1-choosing-the-family",
@@ -233,6 +251,8 @@
   {
    "label": "Module 9",
    "name": "Radio and Meshtastic mesh",
+   "track": "Aircraft track",
+   "badge": "9",
    "overview": "p-m9-readme",
    "sessions": [
     "p-m9-lesson-1-link-budget",
@@ -257,6 +277,8 @@
   {
    "label": "Module 10",
    "name": "Autonomy in forests",
+   "track": "Aircraft track",
+   "badge": "10",
    "overview": "p-m10-readme",
    "sessions": [
     "p-m10-lesson-1-forest-sensing",
@@ -280,6 +302,8 @@
   {
    "label": "Module 11",
    "name": "Autonomous systems in South American forests",
+   "track": "Aircraft track",
+   "badge": "11",
    "overview": "p-m11-readme",
    "sessions": [
     "p-m11-lesson-1-monitoring-stack",

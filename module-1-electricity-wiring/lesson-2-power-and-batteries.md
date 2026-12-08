@@ -42,6 +42,8 @@ A payload wire chafes through on a carbon frame edge in flight. If the wire has 
 
 **Fuses.** A fuse is a thin link that melts when the current passes its rating. It protects the wire after it, so it sits at the source end of that wire. It does not protect the load from a wrong voltage. Choose a rating above the normal load and far below what the wire can carry.
 
+**Picture it.** Think of a garden hose fed from a rain barrel, with a shut-off valve. The barrel is the battery, the hose is wire W2, the water is the current, and the valve is fuse F1. If the hose splits halfway along, a valve at the barrel stops the spill, and a valve at the nozzle end does nothing because the water never reaches it. That is why the fuse sits at the source end and protects the wire after it. Where the picture breaks: a valve is closed by a person and opens again, while a fuse acts by itself when the heat from current x current x resistance melts its link, stays open for good, and reacts to too much current, never to a wrong voltage.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1. Start the balance charge (8 min)**

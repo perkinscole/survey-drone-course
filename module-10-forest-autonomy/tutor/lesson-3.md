@@ -26,6 +26,12 @@ Ask for the four written predictions first.
 3. Highest approach speed for their measured range: from 0.2 v + v x v / 5 + 2 = range. For 6 m, about 4.0 m/s. For 4 m, about 2.7 m/s.
 4. A person walking up behind: the aircraft sees nothing. Only sector 0 has a sensor. With `AVOID_BACKUP_SPD` 0 it would not back away even from something ahead that moved closer.
 
+## The picture
+
+The lesson's physical picture, in one line: crossing a dark room with a pencil-thin flashlight beam held straight ahead, the room cut into 8 pizza slices (sectors): one lit spot is taken to clear the whole front slice, a post 10 degrees aside is missed, the other seven slices are dark, and you slow early to stop 2 m short of the spot. It breaks because a flashlight never shows a false wall and a rangefinder can.
+
+After the predict step and before the three probing questions, ask the learner to explain what the autopilot believes about a 45 degree sector fed by a 3.6 degree beam, and how Loiter avoidance decides where to stop using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Do not move on until the answer is sound or the learner has gone back to measure.

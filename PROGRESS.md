@@ -20,3 +20,7 @@ Module 0 fills this in. Mark each assumed gap as confirmed, partly true or not a
 | Aerospace build and test practice | 5 |  |  |
 | Field science method | 6 |  |  |
 | Flight rules | 0 to 6 |  |  |
+| Mechanics, energy and orbits | Space 1 |  |  |
+| Rocket propulsion, stability and staging | Space 2 |  |  |
+| Radio links and satellite reception | Space 3 |  |  |
+| Remote operations and fault protection | Space 4 |  |  |

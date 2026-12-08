@@ -1,0 +1,4 @@
+# The library and its tests need only Python 3.9 or newer and pytest.
+pytest
+# Build Session B installs this one on purpose, for predicting satellite passes:
+#   pip install sgp4

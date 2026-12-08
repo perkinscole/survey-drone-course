@@ -46,6 +46,8 @@ received level = transmit power + antenna gains - path loss - other losses
 
 Free space and flat ground are both best cases. Real ground has banks, trees and reeds. You calculate the best case and you measure the rest.
 
+**Picture it.** Think of reading a page by a bare light bulb across a dark field. The bulb's wattage is the transmit power, a reflector behind it is antenna gain (it adds no light, it only sends more of it your way), and the dimmest light you can still read by is the sensitivity. Step back to twice the distance and the same light is spread over four times the area, so the page gets a quarter of the light, which is the 6 dB per doubling of free space path loss. Margin is how much dimmer the page could get before you can no longer read it. Where the picture breaks: lamp light reflected off the ground only adds brightness, while a 0.33 m radio wave reflected off the ground can cancel the direct wave, so the bulb shows nothing of the Fresnel zone or of the 12 dB per doubling beyond the break distance.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: the aircraft's radios in dB (8 min)

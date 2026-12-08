@@ -24,6 +24,10 @@ Before running the table script on both observers' marks, the learner must have 
 
 There is no correct number in advance. A sound prediction is specific and comes with a reason, for example "the short stand at the north edge is easy to miss, so I expect one difference". Most people predict zero differences and get one or more, and areas differ even when counts agree, because two people draw the edge of a stand in different places. If the two tables agree exactly, ask how independent the second marking really was: did the second observer see the marks, the totals, or hear the first observer talk about the map?
 
+## Picture it
+
+The lesson's physical picture: pins on a corkboard map and a coin, where each pin is a mark, the coin's width is the 10 m merge distance and all pins under one coin count as one patch. This is not one of the three probing questions. After them, ask the learner to explain the double-count rule, why it is 10 m and what it costs using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask these one at a time.

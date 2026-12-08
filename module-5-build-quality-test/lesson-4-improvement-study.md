@@ -53,6 +53,8 @@ For a build technique the weakest sample often matters more than the mean. A met
 
 ![One question, one variable, one measurement](diagrams/l4-experiment.svg)
 
+**Picture it.** Roll one ordinary die 8 times and write down the mean, then roll the same die 8 more times and write that mean. The two means will differ, often by half a point or more, though nothing about the die changed. The die is one unchanged technique, each roll is one sample, and the two sets of 8 are group A and group B. That gap is what chance alone produces at this sample size, so a gap of that kind between your two techniques is no evidence, and the rule about ranges that do not overlap is there to guard against it. Where the picture breaks: a die stays the same all evening, while your hand tires and a fixture warms, so a real study also needs the mixed order that a die does not.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1: build and check the fixture (12 min).**

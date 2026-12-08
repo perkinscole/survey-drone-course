@@ -1,0 +1,7 @@
+# The tests need pytest and numpy.
+pytest
+numpy
+# Lesson 2 installs the Meshtastic tool (mesh_logger.py and plant_fault.py need it):
+#   pip install "meshtastic[cli]"
+# Lesson 3 installs skyfield (predict_passes.py needs it):
+#   pip install skyfield

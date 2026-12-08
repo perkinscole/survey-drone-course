@@ -1,0 +1,4 @@
+SEQ 4
+GOTO 3.0 0.0
+SCAN 12
+END

@@ -40,6 +40,8 @@ A **load path** is the route a force takes through the structure. In hover, thru
 - A screw into a hole it cuts in a printed part holds for a few assemblies, then strips.
 - Too long is a fault too: a screw that bottoms out or pokes through can clamp nothing, or damage what is behind it.
 
+**Picture it.** Hold a plastic ruler flat over the edge of a table with one hand and press down on the free end. The ruler is an arm, your hand on the table is the center plates, your finger is the motor's thrust, and the bend is sharpest at the table edge, where the arm meets the plates. Now turn the ruler on its edge and press again: the same plastic barely moves, because its material now sits far above and below the middle of the bend. A tube does that in every direction at once, with its wall as the far material and the hollow as the middle that does little. Where the picture breaks: the ruler's plastic is equally strong in every direction, while carbon fiber is strong along the fibers and weak when crushed across them, so a tube that shrugs off bending can still crack under a clamp.
+
 ## 3. Bench demo (20 min)
 
 Lay up one fiberglass plate, 220 x 160 mm, six layers. It becomes the fiberglass version of the pod and the test coupons for Lesson 4.

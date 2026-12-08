@@ -45,6 +45,8 @@ Today you measure scatter. Build Session B checks accuracy against a line you me
 
 Why it matters for the reed survey: MR-6 allows 5 m of position error. A stand is 2 m or more across. If stamps are good to a few meters, a stand found in a photo can be found again on foot from the bank, and next year's map can be laid over this year's.
 
+**Picture it.** Think of walking across a dark field by counting your steps, with a lighthouse you can glimpse through fog once a second. Counting steps is the IMU: fast and smooth, but each small error adds to the last, so after a minute you are well off line, and that is drift. Each glimpse of the lighthouse is a GPS fix: it never gets worse with time, but the fog shifts it a little each time, and that is scatter. You are the estimator, walking on step counts between glimpses and using the glimpses to pull your count back. Where the picture breaks: you weigh the two by feel, while EKF3 weighs each sensor by a number for its expected error, and real GPS error also wanders slowly, which is the accuracy question and not the scatter you measure today.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: connect over USB (5 min)

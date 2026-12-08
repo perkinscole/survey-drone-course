@@ -50,6 +50,8 @@ Three meter rules. Each one prevents a common way to destroy a part.
 2. **Amps: in the loop.** You break the circuit and the meter bridges the gap. Set to amps, the meter is nearly a bare wire. Put it across a battery in that mode and it is a short circuit.
 3. **Ohms: power off.** The meter supplies its own tiny current. Battery unplugged, always.
 
+**Picture it.** Think of water in a loop of pipe driven by a pump. Voltage is the pressure difference between two points on the pipe, which is why a meter needs two probes, like a gauge with two ports. Current is the liters per second passing one point, so a flow meter has to be plumbed into the pipe, and resistance is a narrow section that the pump has to push through. In voltage = current x resistance, the 10 ohm R-LOAD is the narrow section: hold the pressure at 5 V, make the section twice as hard to push through, and the flow halves from 0.5 A to 0.25 A. Where the picture breaks: an open pipe end spills water, but an open wire end carries no current at all, so nothing moves until the loop is closed.
+
 ## 3. Bench demo (20 min)
 
 Lay the parts on the mat. Nothing is mounted yet.

@@ -48,6 +48,8 @@ Most of that bias is not the sensor. It is **gravity leaking in**. If the aircra
 
 Why this matters for the reed survey: every photo stamp comes out of this estimator. Today you see what it would be worth without GPS.
 
+**Picture it.** Think of an air hockey table that is 1 degree off level, with the puck let go from rest. Gravity pulls the puck down the slope at 9.81 x sin(1 degree) = 0.17 m/s/s, so it creeps and then runs: 0.34 m after 2 seconds and 1.36 m after 4, which is 1/2 x b x t squared, with double the time giving four times the distance. An IMU that believes it is level when it is tilted 1 degree feels that same 0.17 m/s/s and takes it for a real sideways push, so its computed position slides away as the puck does, and b is the slope. Optical flow is like glancing down at the table surface to see how fast the puck is really crossing it. Where the picture breaks: the puck really moves and the aircraft does not, only its estimate does, and in flight the tilt error keeps changing, so the bias is not the one fixed number the table gives you.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: drift in the sample log (10 min)

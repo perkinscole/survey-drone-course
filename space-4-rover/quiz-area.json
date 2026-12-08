@@ -1,0 +1,76 @@
+{
+ "id": "rover",
+ "name": "Rovers: mobility, operations across a delay, autonomy",
+ "module": "Space 4",
+ "lessons": [],
+ "always": "The wiring and first power-up checks in Lesson 1, the calibration and the taped square in Lesson 2, the fault hunt in Build Session A, the first sol out of sight in Lesson 3, the planted fault and safe mode in Lesson 4, and all of Build Session B stay in full.",
+ "bridge": "Before Space 4, spend 20 minutes on two sums by hand. First, the force down a slope, F = m x g x sin(angle), for a 1 kg cart on 10, 20 and 30 degrees. Second, the time for a radio signal to cross 60 million km at 299,792 km/s, and how long a question and its answer take at that distance.",
+ "questions": [
+  {
+   "type": "choice",
+   "q": "A rover is far enough away that a radio signal takes 240 seconds to reach it. You send a plan at time zero. The rover takes 60 seconds to carry it out and replies at once. Ignore the time the messages themselves take to transmit. When is the earliest you can see the result?",
+   "options": [
+    "240 s",
+    "300 s",
+    "480 s",
+    "540 s"
+   ],
+   "answer": 3,
+   "why": "The plan takes 240 s to arrive, the rover works for 60 s, and the reply takes another 240 s to come back: 240 + 60 + 240 = 540 s. The delay is paid once in each direction.",
+   "key": true
+  },
+  {
+   "type": "number",
+   "q": "A 2 kg rover sits on a 30 degree slope. Use g = 9.81 m/s/s and sin(30 degrees) = 0.5. What force, in newtons, pulls it down the slope?",
+   "answer": 9.81,
+   "tol": 0.1,
+   "unit": "N",
+   "why": "F = m x g x sin(angle) = 2 x 9.81 x 0.5 = 9.81 N. Half of the rover's weight points down a 30 degree slope.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A wheel encoder gives 20 ticks for each full turn of the wheel. The wheel rolls 0.20 m per turn. The rover counts 150 ticks with no slip. How far did it travel, in meters?",
+   "answer": 1.5,
+   "tol": 0.01,
+   "unit": "m",
+   "why": "150 ticks / 20 ticks per turn = 7.5 turns. 7.5 turns x 0.20 m per turn = 1.5 m.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A rover's report is 200 bytes long. The link carries 100 bits per second. A byte is 8 bits. How many seconds does the report take to send?",
+   "answer": 16,
+   "tol": 0.1,
+   "unit": "s",
+   "why": "200 bytes x 8 = 1,600 bits. 1,600 bits / 100 bits per second = 16 s.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A rover works out its distance traveled only by counting wheel rotations. Its wheels spin in loose sand for a while without moving it forward. Compared with the true distance traveled, the distance the rover believes it has traveled is:",
+   "options": [
+    "Greater than the true distance",
+    "Equal to the true distance",
+    "Less than the true distance",
+    "Zero"
+   ],
+   "answer": 0,
+   "why": "The wheels turned, so the count went up, but the rover did not move. Counting rotations measures what the wheels did, not what the rover did, so the believed distance is too large.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A rover's tilt monitor trips only after the tilt has stayed over its limit for 0.3 seconds without a break. What is the main purpose of that waiting time?",
+   "options": [
+    "To save battery energy",
+    "To stop one brief bad reading, such as a bump, from halting the rover",
+    "To give the ground time to send a command",
+    "To make the rover drive faster"
+   ],
+   "answer": 1,
+   "why": "A single noisy reading or a short bump can cross the limit for an instant. Requiring the condition to last filters those out, at the cost of reacting slightly later to a real fault.",
+   "key": false
+  }
+ ]
+}

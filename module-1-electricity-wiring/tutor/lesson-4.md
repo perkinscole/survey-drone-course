@@ -29,6 +29,10 @@ Before powering the Pi, the learner had to write **the header voltage expected w
 
 Correct range: the learner's own BEC no-load output minus 0.02 to 0.10 V. Reasoning: about 1.2 A through 30 cm of 22 AWG (0.016 ohm) is about 0.02 V. Two crimped contacts and the header pins add a few hundredths of a volt each way. If the load leg is 28 AWG, the wire alone drops about 0.08 V. A prediction equal to the no-load voltage ignores the path. A prediction far below it suggests the learner mixed up the 5 V side and the battery side.
 
+## Picture it
+
+The lesson's physical picture: a thin plank across a stream that carries a walker (the meter's tiny test current, the beep) but sags under a loaded cart (the Pi's real current through a poor crimp). This is not one of the three probing questions. After them, ask the learner to explain why a continuity beep does not prove a crimp can carry current using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

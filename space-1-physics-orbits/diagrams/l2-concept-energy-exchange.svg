@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>A falling ball trades potential energy for kinetic energy while the total stays the same</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Energy changes form. The total stays put</text>
+  <rect x="0" y="390" width="800" height="30" rx="0" class="ground"/>
+  <text x="740" y="410" class="small">floor</text>
+  <path d="M90,70 L90,390" class="thin"/>
+  <path d="M82,90 L98,90" class="thin"/>
+  <text x="30" y="95" class="small">1.00 m</text>
+  <path d="M82,240 L98,240" class="thin"/>
+  <text x="30" y="245" class="small">0.50 m</text>
+  <path d="M82,385 L98,385" class="thin"/>
+  <text x="30" y="390" class="small">0 m</text>
+  <circle cx="150" cy="78" r="12" class="tint"/>
+  <text x="190" y="62" class="b">at release</text>
+  <text x="190" y="82" class="small">speed 0 m/s</text>
+  <rect x="190" y="140" width="50" height="220" rx="0" class="tint"/>
+  <rect x="250" y="360" width="50" height="0.01" rx="0" class="warn"/>
+  <path d="M184,360 L306,360" class="thin"/>
+  <path d="M184,140 L306,140" class="dash"/>
+  <text x="215" y="380" class="small mid">PE</text>
+  <text x="275" y="380" class="small mid">KE</text>
+  <circle cx="350" cy="228" r="12" class="tint"/>
+  <text x="390" y="62" class="b">half way</text>
+  <text x="390" y="82" class="small">speed 3.13 m/s</text>
+  <rect x="390" y="250" width="50" height="110" rx="0" class="tint"/>
+  <rect x="450" y="250" width="50" height="110" rx="0" class="warn"/>
+  <path d="M384,360 L506,360" class="thin"/>
+  <path d="M384,140 L506,140" class="dash"/>
+  <text x="415" y="380" class="small mid">PE</text>
+  <text x="475" y="380" class="small mid">KE</text>
+  <circle cx="550" cy="378" r="12" class="tint"/>
+  <text x="590" y="62" class="b">at the floor</text>
+  <text x="590" y="82" class="small">speed 4.43 m/s</text>
+  <rect x="590" y="360" width="50" height="0.01" rx="0" class="tint"/>
+  <rect x="650" y="140" width="50" height="220" rx="0" class="warn"/>
+  <path d="M584,360 L706,360" class="thin"/>
+  <path d="M584,140 L706,140" class="dash"/>
+  <text x="615" y="380" class="small mid">PE</text>
+  <text x="675" y="380" class="small mid">KE</text>
+  <text x="20" y="450">PE = m g h (energy of height). KE = (1/2) m v^2 (energy of motion). The dashed line is the total: it does not move.</text>
+  <text x="20" y="474" class="small">Numbers are for any mass dropped 1.00 m with no air: the mass cancels.</text>
+</svg>

@@ -26,6 +26,10 @@ A sound prediction: lines = site width / 28, rounded up, plus one. Photos per li
 
 Ask for the prediction and the simulator result before anything else. If no prediction was written before the run, say so and have them predict the effect of one change (for example a 100 m longer crossing) and run it.
 
+## Picture it
+
+The lesson's physical picture: painting a wall with a roller, where each stripe is a flight line, the roller width is the 82 m footprint and the sideways step is the 28 m line spacing, so 65% of each stripe overlaps the last. This is not one of the three probing questions. After them, ask the learner to explain how line spacing follows from the footprint and the overlap, and why the overlap is so large using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask these one at a time.

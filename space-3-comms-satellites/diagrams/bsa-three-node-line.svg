@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="465" viewBox="0 0 800 465">
+  <title>Three node line with A and B out of each other's reach, and the probe log expected in each case</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="465" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Three node line: A and B cannot hear each other, M sits between</text>
+  <rect x="40" y="110" width="170" height="56" rx="6" class="tint"/>
+  <text x="125.0" y="132" class="b mid">Node A</text>
+  <text x="125.0" y="151" class="small mid">laptop, probes B</text>
+  <rect x="315" y="60" width="170" height="56" rx="6" class="tint"/>
+  <text x="400.0" y="82" class="b mid">Node M</text>
+  <text x="400.0" y="101" class="small mid">relay, own battery</text>
+  <rect x="590" y="110" width="170" height="56" rx="6" class="tint"/>
+  <text x="675.0" y="132" class="b mid">Node B</text>
+  <text x="675.0" y="151" class="small mid">USB power bank</text>
+  <path d="M210,138 L588,138" class="dash"/>
+  <path d="M385,126 L415,150 M415,126 L385,150" class="line" stroke-width="4"/>
+  <text x="222" y="176" class="small">out of reach: low power, fast preset, an obstacle</text>
+  <text x="222" y="194" class="small">(short range test settings, the same on all three nodes)</text>
+  <path d="M150,108 L313,90" class="flow"/>
+  <path d="M485,90 L650,108" class="flow"/>
+  <text x="170" y="84" class="small">probe</text>
+  <text x="560" y="84" class="small">probe</text>
+  <path d="M640,110 L487,100" class="flow"/>
+  <path d="M313,100 L160,110" class="flow"/>
+  <text x="20" y="240" class="b">What probes.csv on the laptop shows</text>
+  <rect x="20" y="248" width="760" height="30" rx="0" class="tint"/>
+  <text x="32" y="268" class="b">Case</text>
+  <text x="300" y="268" class="b">result</text>
+  <text x="440" y="268" class="b">ack_hops</text>
+  <text x="580" y="268" class="b">ack_relay_node</text>
+  <rect x="20" y="278" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="298">M on, role CLIENT</text>
+  <text x="300" y="298">ack</text>
+  <text x="440" y="298">1</text>
+  <text x="580" y="298">last byte of M</text>
+  <rect x="20" y="308" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="328">M switched off</text>
+  <text x="300" y="328">timeout</text>
+  <text x="440" y="328"></text>
+  <text x="580" y="328"></text>
+  <rect x="20" y="338" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="358">M on, role CLIENT_MUTE</text>
+  <text x="300" y="358">timeout</text>
+  <text x="440" y="358"></text>
+  <text x="580" y="358"></text>
+  <rect x="20" y="368" width="760" height="30" rx="0" class="box"/>
+  <text x="32" y="388">B carried back in reach, M off</text>
+  <text x="300" y="388">ack</text>
+  <text x="440" y="388">0</text>
+  <text x="580" y="388">last byte of B</text>
+  <text x="20" y="430" class="small">The proof that M relayed is in the first row: a real ACK from B that travelled one hop,</text>
+  <text x="20" y="448" class="small">with M's byte in the relay column, and a traceroute that prints A, then M, then B.</text>
+</svg>

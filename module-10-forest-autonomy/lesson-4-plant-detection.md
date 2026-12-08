@@ -44,6 +44,8 @@ In Module 4 you found the tarp with fixed limits on color and size. Real reed ne
 - **Light.** Brightness and color shift with sun angle and cloud. A rule that leans on brightness fails on the next flight.
 - **Look-alikes.** Other tall tan plants. Cattail is a likely one on a freshwater marsh. Your ground check says which ones your site has.
 
+**Picture it.** Think of learning to sort ripe apples from unripe ones using crates from three orchards. Apples from one crate share a variety, a soil and the same marks, as tiles from one stand share light, season and background. Practice on half of each crate and test on the other halves (the random split) and you score well partly because you know those crates, while a crate from an orchard you have never seen (the split by location) gives the score a new site will give you. Of the apples you put in the ripe bin, the share that are ripe is precision, and of all the ripe apples, the share that reached the bin is recall. Where the picture breaks: you can bite any apple to learn the truth, while for tiles the truth is known only where you stood on the ground check, and every other label is your opinion from the photo.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: features on synthetic tiles (8 min)

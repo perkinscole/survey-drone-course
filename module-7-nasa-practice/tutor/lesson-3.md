@@ -39,6 +39,12 @@ In Session 3A they predicted the lowest and highest pull force per crimp type an
 
 Ask for predicted and observed values first.
 
+## The picture
+
+The lesson's physical picture, in one line: a tire tread check at a vehicle inspection station (feature, a measured condition against a written limit, pass or fail), then the same gauge used on a bicycle tire: the method transfers, the certificate does not. It breaks because tread depth is one number and most crimp criteria are judged by eye.
+
+After the predict step and before the three probing questions, ask the learner to explain what a workmanship criterion is and why the method transfers to hobby connectors while the certification does not using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

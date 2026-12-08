@@ -40,6 +40,8 @@ Three habits make this material usable:
 
 Reports about security programs are thinner, older and more contested than reports about conservation programs. Expect lower confidence, and write it down honestly.
 
+**Picture it.** Think of buying a house from four accounts of it: the seller's listing, the builder's brochure, a neighbor's remarks and an independent inspector's report. Each describes the same house and each has a reason to describe it that way, which is separating the claim from the claimant: the government, the vendor, the journalist and the researcher stand where the seller, the builder, the neighbor and the inspector stand. The place where the listing and the inspector's report disagree is where you learn the most, so holding only one account means you have not finished reading. Your own notes carry a mark on each line for how sure you are and what would raise it, such as seeing the permit record. Where the picture breaks: you can walk through a house and look for yourself, while most records of a security program are closed to you and the claims concern people's safety, so some rows stay at low confidence however carefully you read.
+
 ## 3. Bench demo (20 min)
 
 A data exercise on real published numbers. The observable result is four rates in the same unit, and one sentence on whether they can describe the same thing.

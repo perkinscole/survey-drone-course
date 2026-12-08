@@ -25,6 +25,12 @@ Ask for the three written predictions before the measurements.
 
 Do not let the learner turn the result into a figure for rainforest. The stand is thinner and shorter than tropical forest. The result gives the direction and a lower bound.
 
+## The picture
+
+The lesson's physical picture, in one line: driving your own car from town streets onto a long forest track: the car is unchanged, but there is no garage or fuel (distance), no phone signal (no network), mud and streams (water and heat) and a GPS that loses its fix under trees (canopy), and the packing list with a home trial for each item is the failure table. It breaks because you ride in the car and can fix it, while the aircraft flies away over ground you may not reach.
+
+After the predict step and before the three probing questions, ask the learner to explain how each of the four stresses removes something the home site supplied for free using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time and wait.

@@ -46,6 +46,8 @@ Calibration is how you make box 1 honest:
 
 **Pre-arm checks** are the autopilot's own inspection. Arming means allowing the motors to run. Before it arms, ArduPilot checks sensors, calibration, radio, battery and position, and prints a message for each failure. Treat each message as a finding to fix. Do not switch the checks off.
 
+**Picture it.** Balance a broom upright on your open palm. Your eyes on the broom head are the sensors, your sense of which way it is falling is the estimator, the choice of how far to move is the controller, and your arm muscles turning that one choice into several pulls are the mixer. Upright is the target. Close one eye or look away and the broom falls, which is why calibration and pre-arm checks come before arming: a loop fed bad readings corrects in the wrong place. Where the picture breaks: you correct a few times a second with one sense, while the autopilot runs its loop several hundred times a second on five sensors, and in Loiter or Auto its target moves.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: firmware and frame, on USB power only

@@ -79,11 +79,12 @@
     return ' <span class="pill small ' + MARKS[mk].cls + '">' + MARKS[mk].label + "</span>";
   }
   function renderSide(current) {
-    var h = '<a class="plain" href="#home">Course home</a><h2>Modules</h2>';
+    var h = '<a class="plain" href="#home">Course home</a>', lastTrack = "";
     nav.modules.forEach(function (m, i) {
+      if (m.track !== lastTrack) { h += "<h2>" + esc(m.track) + "</h2>"; lastTrack = m.track; }
       var d = modDone(m), all = d === m.sessions.length;
       var open = m.overview === current || m.sessions.indexOf(current) >= 0 || m.extras.indexOf(current) >= 0;
-      h += "<details" + (open ? " open" : "") + '><summary class="' + (all ? "all-done" : "") + '"><span class="num">' + i +
+      h += "<details" + (open ? " open" : "") + '><summary class="' + (all ? "all-done" : "") + '"><span class="num">' + esc(m.badge) +
         "</span><span>" + esc(m.name) + '</span><span class="frac">' + d + "/" + m.sessions.length + "</span></summary><ul>";
       h += '<li><a class="plain' + (m.overview === current ? " current" : "") + '" href="#' + m.overview + '">Overview</a></li>';
       m.sessions.forEach(function (id) {
@@ -112,20 +113,21 @@
 
   function renderHome() {
     var total = order.length, d = order.filter(function (id) { return state.done[id]; }).length, nx = nextUp();
-    var h = '<div class="hero"><div class="eyebrow">Build, fly, then design</div><h1>Build a survey drone. Map invasive plants on the Charles.</h1>' +
-      "<p>You build a small quadcopter to aerospace practice, pass the FAA remote pilot exam, and fly a survey of invasive reed on a river marsh. Then you learn to design fixed wing and VTOL aircraft, build a Meshtastic radio mesh, study flight through forests, and look at how these systems are used in South American jungle. Each session ends with something you can measure.</p>" +
+    var h = '<div class="hero"><div class="eyebrow">Toward rockets and satellites</div><h1>Learn the physics. Fly a rocket. Hear a satellite. Drive a rover.</h1>' +
+      "<p>Four modules take you from the basic equations of motion to orbits, from a store-bought rocket kit to one you designed, from a two radio link to data from a real satellite, and to a rover you command across a delay. No calculus needed. Each session ends with something you can measure.</p>" +
       '<div class="row">';
     if (nx) h += '<a class="btn go" href="#' + nx + '">' + (d ? "Continue" : "Start") + ": " + esc(nx === QUIZ_PAGE ? "Placement quiz" : pages[nx].short) + "</a>";
     else h += "<strong>Every session is done.</strong>";
     h += '<span class="note">' + d + " of " + total + " sessions done</span></div></div>";
     h += '<div class="chips">';
-    [["p-mission", "The mission"], ["p-aircraft", "The aircraft"], ["p-safety", "Safety"], ["p-parts", "Parts list"], ["p-verify-first", "What was checked"]]
+    [["p-space", "Start here"], ["p-safety", "Safety"], ["p-verify-first", "What was checked"], ["p-mission", "Aircraft mission"], ["p-parts", "Aircraft parts"]]
       .forEach(function (c) { if (pages[c[0]]) h += '<a class="chip" href="#' + c[0] + '">' + c[1] + "</a>"; });
     h += "</div>";
     if (quiz && state.quiz) h += '<section class="plan"><h2>Your plan from the placement quiz</h2>' + planTable() + "</section>";
     else if (quiz) h += '<a class="card quiz-card" href="#' + QUIZ_PAGE + '"><span class="label">Start here</span><span class="name">Take the placement quiz</span><span class="frac">' + qCount() + ' questions, about ' + Math.round(qCount() / 2) + ' minutes. Your score decides which lessons are shortened and which get extra groundwork.</span></a>';
-    h += '<div class="cards">';
+    var lastT = "";
     nav.modules.forEach(function (m) {
+      if (m.track !== lastT) { h += (lastT ? "</div>" : "") + '<h2 class="track">' + esc(m.track) + '</h2><p class="note">' + (m.track.indexOf("Space") === 0 ? "The main course. Physics, rockets, radio and satellites, and a rover." : "The earlier course, kept in full: build and fly a survey quadcopter, then design, mesh, forest autonomy and applications.") + '</p><div class="cards">'; lastT = m.track; }
       var md = modDone(m), n = m.sessions.length;
       h += '<a class="card" href="#' + m.overview + '"><span class="label">' + esc(m.label) + '</span><span class="name">' + esc(m.name) +
         '</span><span class="meter"><div style="width:' + (n ? 100 * md / n : 0) + '%"></div></span><span class="frac">' + md + " of " + n + " sessions</span></a>";

@@ -43,6 +43,8 @@ Use newtons and millimetres (1 kg of load is 9.8 newtons) and the answer is in m
 
 A fair comparison changes one thing at a time: same span, same width, same loading steps, same person pouring.
 
+**Picture it.** Lay a wooden board across two bricks and stand on the middle. The bricks are the supports, the gap between them is the span, your weight is the load, and the underside of the board is the stretched face where the break starts. Move the bricks further apart and the same board breaks under less weight, which is the span term on top of stress = 3 x load x span / (2 x width x thickness x thickness). A board twice as thick carries about four times the load at the same stress, which is thickness counting twice underneath. Where the picture breaks: the formula assumes one even material that fails at the stretched face, while a layered coupon can delaminate first, so the stress number is for comparing coupons and is not a full account of how they fail.
+
 ## 3. Bench demo (20 min)
 
 Cut the coupons, then break one printed-flat coupon from start to finish.

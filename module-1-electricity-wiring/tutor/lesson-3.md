@@ -30,6 +30,10 @@ The learner had to write, before measuring: **what P-PI position 4 will read aga
 
 Correct: about 3.3 V (3.2 to 3.4 V), on Pi pin 10. Reasoning: position 4 carries the Pixhawk's transmit line, a serial transmit line rests high at the logic level, and the autopilot's transmit must land on the Pi's receive pin. The learner may add that the Pixhawk's receive pin can also read near 3.3 V through an internal pull-up resistor, so a meter alone cannot tell the two apart. That is a strong answer.
 
+## Picture it
+
+The lesson's physical picture: a subway map (the schematic: what connects to what, stations are pins, lines are nets) beside a street map (the wiring diagram: the real routes). This is not one of the three probing questions. After them, ask the learner to explain the difference between a schematic, a wiring diagram and a net using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

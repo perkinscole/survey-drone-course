@@ -31,6 +31,12 @@ Lesson 4. Before the reading exercise the learner wrote yes or no to: "My build 
 
 Build Session B. They predicted how many of the 8 faults were errors of fact, of arithmetic, and of rule or law. The key: paragraphs 2, 3, 4 and 5 are source faults (a program attributed to the wrong agency, a figure with no date, a statistic with no source, a disputed claim stated as settled). Paragraphs 6 and 7 are arithmetic (12 minutes at 5 m/s is 3.6 km, not 40 km; doubling height doubles the ground sample distance to about 3.5 cm). Paragraphs 9 and 10 are rule and law (a low flight over a village to count people without consent; "public means no export rule applies" and "an FAA certificate covers flights abroad"). Do not reveal these until the learner has shown you their completed table.
 
+## The picture
+
+The lesson's physical picture, in one line: a surveyor invited into a family's house to photograph storm damage: the photos also show every room and valuable (dual use), each emailed copy sits with someone new who decides who sees it (the data path), and consent is what is agreed before the first photo about copies and deletion. It breaks because a household decides for itself, while authority under the CARE Principles is collective, and export law has no counterpart.
+
+After the predict step and before the three probing questions, ask the learner to explain why data about a place is dual use and who decides at each step after the photograph is taken using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time and wait. For Question 1, argue the other side of whatever position the learner took.

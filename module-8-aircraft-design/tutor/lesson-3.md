@@ -26,6 +26,12 @@ Ask for the written predictions first, and do not accept "I had a rough idea".
 
 Compare each with what they found. Where they differ, ask why before offering anything.
 
+## The picture
+
+The lesson's physical picture, in one line: a dart, whose heavy tip puts the CG forward and whose flights put the neutral point aft, so it straightens itself, and which swaps ends if thrown flights first; bigger flights on a longer shaft are more tail volume. It breaks because a dart carries no weight on a wing and so never shows the cost of too much static margin.
+
+After the predict step and before the three probing questions, ask the learner to explain why the CG must be ahead of the neutral point using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to recompute.

@@ -30,6 +30,10 @@ What a sound prediction looks like, and why:
 - Tray weight: volume of plastic times density. A sound method is wall area times thickness. For walls 2 mm thick the tray is likely 35 to 70 g. A guess from the outside box volume gives several hundred grams and is the common mistake.
 - First crack: at the clamp beams where they join the end walls, or across a beam at the screw holes. All of the pod's weight passes through those four small areas, and a pull straight down tries to peel printed layers apart there, because the tray prints floor-down with layers horizontal. A learner who says "the floor" has not followed the load path.
 
+## Picture it
+
+The lesson's physical picture: a plastic ruler held over a table edge (an arm, with the bend sharpest at the table edge) that is floppy flat and stiff on edge because the material sits far from the middle. This is not one of the three probing questions. After them, ask the learner to explain why bending is largest where the arm meets the plates and why a tube is stiff for its weight using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask them one at a time.

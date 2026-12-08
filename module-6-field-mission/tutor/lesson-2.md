@@ -22,6 +22,10 @@ Before takeoff the learner must have written: pack voltage at the end of a 30 to
 
 A sound prediction starts from their own earlier flights. In the cold, a lithium polymer pack sags more under load, so the hover voltage should be predicted lower than on a mild day (commonly a few tenths of a volt for the pack), and percent remaining lower for the same flight. Row count = lines x photos per line from the plan, give or take a few at the line ends. There is no single right number. What matters is that the prediction moved in the right direction for today's temperature and that they can say why. If the measured sag was much larger than predicted, ask about pack temperature at takeoff and how the packs were carried.
 
+## Picture it
+
+The lesson's physical picture: a full squeeze bottle of cold honey, where the honey is the charge, the thick honey in the nozzle is the cold pack's higher internal resistance and the squeeze lost there is the voltage drop under load. This is not one of the three probing questions. After them, ask the learner to explain why a fully charged cold pack reaches the land-now voltage sooner using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask these one at a time.

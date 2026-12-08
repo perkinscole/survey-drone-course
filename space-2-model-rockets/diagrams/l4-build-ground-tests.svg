@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>The seven ground tests that qualify a scratch built rocket before flight</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Ground tests G1 to G7, in this order</text>
+  <text x="20" y="62" class="b">ID</text><text x="70" y="62" class="b">Check</text><text x="240" y="62" class="b">How</text><text x="520" y="62" class="b">Pass means</text>
+  <rect x="15" y="75" width="770" height="40" class="tint"/>
+  <text x="25" y="100" class="b">G1</text><text x="70" y="100">Mass</text><text x="240" y="100" class="small">weigh flight ready, no motor</text><text x="520" y="100" class="small">within 5% of the design sheet</text>
+  <rect x="15" y="115" width="770" height="40" class="box"/>
+  <text x="25" y="140" class="b">G2</text><text x="70" y="140">Center of gravity</text><text x="240" y="140" class="small">balance with the heaviest motor</text><text x="520" y="140" class="small">margin 1.0 calibers or more</text>
+  <rect x="15" y="155" width="770" height="40" class="tint"/>
+  <text x="25" y="180" class="b">G3</text><text x="70" y="180">Swing test</text><text x="240" y="180" class="small">loaded, no starter, 5 m clear</text><text x="520" y="180" class="small">nose leads on 3 of 3 swings</text>
+  <rect x="15" y="195" width="770" height="40" class="box"/>
+  <text x="25" y="220" class="b">G4</text><text x="70" y="220">Fins and lug</text><text x="240" y="220" class="small">sight along the tube, tug each fin</text><text x="520" y="220" class="small">1 mm at the tip, no movement</text>
+  <rect x="15" y="235" width="770" height="40" class="tint"/>
+  <text x="25" y="260" class="b">G5</text><text x="70" y="260">Motor retention</text><text x="240" y="260" class="small">push and pull the motor by hand</text><text x="520" y="260" class="small">no movement either way</text>
+  <rect x="15" y="275" width="770" height="40" class="box"/>
+  <text x="25" y="300" class="b">G6</text><text x="70" y="300">Nose cone fit</text><text x="240" y="300" class="small">lift by the nose, then shake once</text><text x="520" y="300" class="small">holds the weight, slides off on the shake</text>
+  <rect x="15" y="315" width="770" height="40" class="tint"/>
+  <text x="25" y="340" class="b">G7</text><text x="70" y="340">Recovery, by hand</text><text x="240" y="340" class="small">pull the nose: cord, canopy, lines</text><text x="520" y="340" class="small">canopy opens fully, cord holds a firm tug</text>
+  <rect x="15" y="370" width="770" height="62" class="warn"/>
+  <text x="30" y="395" class="b">Nothing is ignited on the ground. Every check is by hand, scale, ruler or string.</text>
+  <text x="30" y="417" class="small">One fail stops the list. Fix it, record the fix, then start again at G1, because a fix changes mass.</text>
+</svg>

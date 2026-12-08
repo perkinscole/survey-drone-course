@@ -41,6 +41,8 @@ To find a tag you use a **directional antenna**, usually a Yagi: a boom with a r
 
 An aircraft can do it faster. It climbs above the trees, turns slowly through a full circle, and logs signal strength against heading. The payload would be a receiver, a directional antenna and a logger, and at 216 MHz the antenna rods are about 70 cm long, wider than this aircraft.
 
+**Picture it.** Shine a flashlight at a wall in a dim room, then step back to twice the distance. The lit patch is twice as wide and twice as tall, so the same light is spread over four times the area and any one spot gets a quarter of it. The flashlight is the transmitter, a card held in the beam is the receiving antenna, the brightness on the card is the RSSI, and the room light is the noise. That quarter is the 6 dB lost for each doubling, and you can pick out the spot only while it is brighter than the room light, which is the fade margin. Where the picture breaks: a flashlight has a reflector that makes a narrow beam, while a straight wire antenna radiates in a ring out to its sides and badly off its ends, and the quarter rule holds only in open space.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: every radio on the aircraft (5 min)

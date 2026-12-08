@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Cluster layouts and the tube each one needs</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Cluster layouts and the tube each one needs</text>
+  <text x="20" y="58" class="small">Rear views. Motors are 18 mm, with 21 mm from centre to centre. The circle is the smallest tube that holds them.</text>
+  <circle cx="110" cy="170" r="46.42" class="box"/>
+  <circle cx="136.674" cy="170" r="19.8" class="warn"/>
+  <circle cx="96.6632" cy="146.9" r="19.8" class="warn"/>
+  <circle cx="96.6632" cy="193.1" r="19.8" class="warn"/>
+  <circle cx="110" cy="170" r="3" class="dot"/>
+  <text x="110" y="240.42" class="b mid">triangle, 3</text>
+  <text x="110" y="260.42" class="small mid">tube 42.2 mm inside</text>
+  <circle cx="300" cy="170" r="66" class="box"/>
+  <circle cx="300" cy="170" r="19.8" class="warn"/>
+  <circle cx="253.8" cy="170" r="19.8" class="warn"/>
+  <circle cx="346.2" cy="170" r="19.8" class="warn"/>
+  <circle cx="300" cy="170" r="3" class="dot"/>
+  <text x="300" y="260" class="b mid">inline3, 3</text>
+  <text x="300" y="280" class="small mid">tube 60 mm inside</text>
+  <circle cx="490" cy="170" r="66" class="box"/>
+  <circle cx="490" cy="170" r="19.8" class="warn"/>
+  <circle cx="536.2" cy="170" r="19.8" class="warn"/>
+  <circle cx="490" cy="123.8" r="19.8" class="warn"/>
+  <circle cx="443.8" cy="170" r="19.8" class="warn"/>
+  <circle cx="490" cy="216.2" r="19.8" class="warn"/>
+  <circle cx="490" cy="170" r="3" class="dot"/>
+  <text x="490" y="260" class="b mid">center+4, 5</text>
+  <text x="490" y="280" class="small mid">tube 60 mm inside</text>
+  <circle cx="680" cy="170" r="66" class="box"/>
+  <circle cx="680" cy="170" r="19.8" class="warn"/>
+  <circle cx="726.2" cy="170" r="19.8" class="warn"/>
+  <circle cx="703.1" cy="129.99" r="19.8" class="warn"/>
+  <circle cx="656.9" cy="129.99" r="19.8" class="warn"/>
+  <circle cx="633.8" cy="170" r="19.8" class="warn"/>
+  <circle cx="656.9" cy="210.01" r="19.8" class="warn"/>
+  <circle cx="703.1" cy="210.01" r="19.8" class="warn"/>
+  <circle cx="680" cy="170" r="3" class="dot"/>
+  <text x="680" y="260" class="b mid">center+6, 7</text>
+  <text x="680" y="280" class="small mid">tube 60 mm inside</text>
+  <rect x="40" y="300" width="720" height="110" class="tint"/>
+  <text x="56" y="326" class="small">The further a motor sits from the centre, the bigger the moment if it fails: moment = T x r.</text>
+  <text x="56" y="350" class="small">Triangle: every motor is 12.1 mm out. Rings of 4 and 6: every ring motor is 21 mm out.</text>
+  <text x="56" y="374" class="small">A centre motor that fails makes no moment at all. It only costs thrust.</text>
+  <text x="56" y="398" class="small b">Measure your own tube and motor tubes. These diameters are geometry, not a parts list.</text>
+</svg>

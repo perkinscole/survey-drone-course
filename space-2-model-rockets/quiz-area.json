@@ -1,0 +1,80 @@
+{
+ "id": "modelrockets",
+ "name": "Model rocket flight, stability and recovery",
+ "module": "Space 2",
+ "lessons": [],
+ "always": "The safety rules and the launch day check in the README, reading the NAR Model Rocket Safety Code and the club's own page yourself, the ground tests G1 to G7 in Lesson 4, and every flight card with its prediction written before the flight stay in full.",
+ "bridge": "Before Space 2, spend 20 minutes with Space 1: write down what impulse is and its unit, the rocket equation with the meaning of each term, and how you would find the net force on an object with two forces acting in opposite directions.",
+ "questions": [
+  {
+   "type": "choice",
+   "q": "A rocket balances at a point 200 mm back from its nose tip (its center of gravity). The sideways force from the air acts at a point 170 mm back from the nose tip (its center of pressure). What will it do in flight?",
+   "options": [
+    "Fly straight, because the two points are close together",
+    "Fly straight, because the center of pressure is nearer the nose",
+    "Tumble, because the center of pressure is ahead of the center of gravity",
+    "Fly straight but lower, because the fins are too large"
+   ],
+   "answer": 2,
+   "why": "A rocket turns about its center of gravity. If the air's sideways force acts ahead of that point, any small tilt is pushed further and the rocket tumbles. For stable flight the center of pressure must be behind the center of gravity.",
+   "key": true
+  },
+  {
+   "type": "choice",
+   "q": "A model rocket motor is marked B6-4. What does the 4 mean?",
+   "options": [
+    "Its total impulse is 4 newton-seconds",
+    "It burns for 4 seconds",
+    "It delays 4 seconds between the end of thrust and the ejection charge",
+    "It is the fourth size in the B class"
+   ],
+   "answer": 2,
+   "why": "The letter is the total impulse class, the first number is the average thrust in newtons, and the number after the dash is the delay in seconds from burnout to the ejection charge that pushes out the recovery system.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A motor pushes with a steady thrust of 6 newtons for 0.8 seconds. What is its total impulse in newton-seconds?",
+   "answer": 4.8,
+   "tol": 0.05,
+   "unit": "N s",
+   "why": "Impulse is force multiplied by the time it acts: 6 N x 0.8 s = 4.8 N s. On a graph of thrust against time it is the area under the curve.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A rocket coasting upward doubles its speed through the air. Everything else is the same. What happens to the drag force on it?",
+   "options": [
+    "It stays the same",
+    "It doubles",
+    "It becomes four times as large",
+    "It halves"
+   ],
+   "answer": 2,
+   "why": "Drag is 0.5 x air density x speed squared x drag coefficient x frontal area. Speed is squared, so twice the speed gives four times the drag.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A rocket has a mass of 0.05 kg. At one instant its motor's thrust is 5 N straight up, and drag is small enough to ignore. Taking g as 9.8 m/s^2, what is its upward acceleration in m/s^2?",
+   "answer": 90.2,
+   "tol": 0.5,
+   "unit": "m/s^2",
+   "why": "Weight is 0.05 x 9.8 = 0.49 N down. Net force is 5 - 0.49 = 4.51 N up. Acceleration is net force divided by mass: 4.51 / 0.05 = 90.2 m/s^2.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A rocket comes down under a round parachute at a steady speed. You replace the parachute with one of twice the diameter and the same shape. What is the new steady descent speed?",
+   "options": [
+    "The same",
+    "About 71% of the old speed",
+    "Half the old speed",
+    "A quarter of the old speed"
+   ],
+   "answer": 2,
+   "why": "At steady descent, drag equals weight. Drag goes with area times speed squared. Twice the diameter is four times the area, so speed squared must fall to a quarter, and speed to a half.",
+   "key": false
+  }
+ ]
+}

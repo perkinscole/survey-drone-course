@@ -41,6 +41,8 @@ The footprint is the patch of ground one photo covers: about 82 m x 46 m from 60
 
 Missions are saved in a plain text format, headed `QGC WPL 110`, one tab-separated row per command. Both ground stations and ArduPilot's tools read it. You will write one from Python.
 
+**Picture it.** Think of a driving simulator at a driving school. The driver is real and so are the wheel and pedals, but the road is a screen and the bumps are a moving seat. The driver is the real ArduPilot flight code, the screen and seat are the physics model and simulated sensors, and the cable from the wheel is MAVLink over a network port in place of W3. What the driver does at a red light is tested for real, and what the tires do on ice is not, just as SITL proves the mission logic and failsafes and knows nothing about your motors, battery sag, compass or wind. Where the picture breaks: a person knows it is a simulator and may drive differently on the road, while the flight code cannot tell the difference and runs exactly the same.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: install SITL and make one flight

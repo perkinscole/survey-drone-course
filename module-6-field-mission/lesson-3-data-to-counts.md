@@ -42,6 +42,8 @@ Raw data becomes a patch table through a chain of steps. Each step writes new fi
 
 **Ground check.** A map made from the air can be wrong about what a tan shape is. You visit a sample of patches from the bank or a trail and report how many were really reed.
 
+**Picture it.** Think of a paper map on a corkboard, a box of pins and a coin. Every time a reed stand shows up in a photo you push in a pin, so one stand seen in three photos gets three pins close together, and the rule is that any pins of the same plant that fit under the coin are one stand. The pin is a mark, the coin's width is the 10 m merge distance (twice the 5 m error MR-6 allows), and the pins under one coin become one patch whose sizes are averaged, never added. Two real stands that both fit under the coin also become one, and that is the stated cost of the rule. Where the picture breaks: a pin is a sharp point, while a stand is a ragged shape several meters across and each mark may be up to 5 m off, so the coin cannot settle a close pair and the ground check has to.
+
 ## 3. Bench demo (20 min)
 
 Synthetic data first, so you know what a clean run and a merge look like before your own data surprises you.

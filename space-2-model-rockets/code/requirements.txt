@@ -1,0 +1,2 @@
+# The code is standard library Python. The tests need only pytest. numpy is not used.
+pytest

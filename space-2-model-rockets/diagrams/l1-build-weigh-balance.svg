@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>Finding the center of gravity by balancing the rocket on an edge, and weighing it</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Weigh it, then find where it balances</text>
+  <path d="M150,170 Q188.5,157.0 220,157.0 L450,157.0 L450,183.0 L220,183.0 Q188.5,183.0 150,170 z" class="box"/>
+  <path d="M400,157.0 L425,117.0 L455,117.0 L450,157.0 z" class="tint"/>
+  <path d="M400,183.0 L425,223.0 L455,223.0 L450,183.0 z" class="tint"/>
+
+  <path d="M330,183 L315,225 L345,225 z" class="tint"/>
+  <rect x="100" y="225" width="560" height="14" class="ground"/>
+  <text x="150" y="215" class="small">edge of a ruler or pencil</text>
+  <path d="M150,110 L150,150" class="thin"/>
+  <path d="M330,110 L330,150" class="thin"/>
+  <path d="M152,125 L328,125" class="flow"/>
+  <text x="240" y="118" class="b mid">CG distance, mm</text>
+  <text x="150" y="100" class="small mid">nose tip = 0</text>
+  <path d="M150,275 L150,255" class="thin"/>
+  <path d="M450,275 L450,255" class="thin"/>
+  <path d="M152,265 L448,265" class="flow"/>
+  <text x="300" y="290" class="b mid">length, mm</text>
+  <circle cx="330" cy="170" r="7" class="dot"/>
+  <text x="520" y="110" class="b">Measure three times:</text>
+  <text x="520" y="132" class="small">1. no motor</text>
+  <text x="520" y="152" class="small">2. lightest motor allowed</text>
+  <text x="520" y="172" class="small">3. heaviest motor allowed</text>
+  <text x="520" y="196" class="small">Parachute and wadding</text>
+  <text x="520" y="214" class="small">packed each time.</text>
+  <rect x="60" y="320" width="200" height="90" class="box"/>
+  <rect x="80" y="345" width="160" height="14" class="tint"/>
+  <text x="160" y="385" class="b mid">scale, 0.1 g</text>
+  <text x="290" y="345" class="small">Weigh the rocket with no motor,</text>
+  <text x="290" y="365" class="small">then each motor on its own.</text>
+  <text x="290" y="385" class="small">Write the mass on the motor's own card.</text>
+  <text x="290" y="405" class="small">Every position is measured from the nose tip.</text>
+</svg>

@@ -18,6 +18,10 @@ Definition of done: in SITL at 60 m the program pauses, takes 5 burst photos wit
 
 Before the override test he must have written what the aircraft does when he types `mode loiter` during the pause, and what would happen in a real flight with the throttle stick at the bottom. Sound prediction: the autopilot enters Loiter at once because the pilot's mode change always applies. The companion logs a stand down and sends nothing more. In Loiter the throttle stick commands climb or descent, so a stick at the bottom makes the aircraft descend. That is why the program holds in Brake, which ignores the sticks, and why his thumb goes to mid-stick before he takes over. A prediction that "the Pi switches it back to Auto" shows he has the authority order backwards. Have him find the test in `test_state_machine.py` that covers it and re-run the SITL test.
 
+## Picture it
+
+The lesson's physical picture: a locked door with a letter slot, where the detector and state machine can only push cards through, the slot (the safety monitor) fits only Brake and Auto, and the autopilot and pilot are on the other side. This is not one of the three probing questions. After them, ask the learner to explain why the detector, the state machine and the safety monitor are separate and what each is allowed to do using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

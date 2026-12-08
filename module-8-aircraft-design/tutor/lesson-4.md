@@ -43,6 +43,12 @@ Build Session B:
 
 Compare each with what they found. Where they differ, ask why before offering anything.
 
+## The picture
+
+The lesson's physical picture, in one line: a water skier starting from deep water, where floating is the lift motors, the boat's pull is the forward motor, the skis are the wing with lift growing as speed x speed, and the start is the transition. It breaks because floating is free and fades by itself, while lift motors cost hover watts and are faded by the autopilot on a timer.
+
+After the predict step and before the three probing questions, ask the learner to explain what happens during transition and why `AIRSPEED_MIN` is tied to the stall speed using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time. Wait for the answer. Do not move on until the answer is sound or the learner has gone back to recompute.

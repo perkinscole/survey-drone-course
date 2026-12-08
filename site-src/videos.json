@@ -1,0 +1,774 @@
+{
+ "space-1/lesson-1": [
+  {
+   "url": "https://www.youtube.com/watch?v=kWMd_OIu7H4",
+   "title": "Newton's Laws of Motion: Crash Course",
+   "channel": "Crash Course",
+   "why": "Walks through Newton's first, second and third laws and inertia in one short episode."
+  }
+ ],
+ "space-1/lesson-2": [
+  {
+   "url": "https://www.youtube.com/watch?v=w4QFJb9a8vo",
+   "title": "Work, Energy, and Power: Crash Course Physics #9",
+   "channel": "Crash Course",
+   "why": "Covers the physics meaning of work, kinetic and potential energy, and power."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hODlmGK7pl8",
+   "title": "Introduction to Impulse & Momentum - Physics",
+   "channel": "",
+   "why": "An introduction to momentum and impulse to pair with the energy video."
+  }
+ ],
+ "space-1/lesson-3": [
+  {
+   "url": "https://www.youtube.com/watch?v=Ig_DzmEEJ1M",
+   "title": "What is an Orbit?",
+   "channel": "",
+   "why": "Defines what an orbit is and introduces the orbital elements used to describe one."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6TGCPXhMLtU",
+   "title": "Understanding Kepler's 3 Laws and Orbits",
+   "channel": "",
+   "why": "Introduces Kepler's three laws and ties them to orbiting objects using simulations."
+  }
+ ],
+ "space-1/lesson-4": [
+  {
+   "url": "https://www.youtube.com/watch?v=pJHluGiM5X4",
+   "title": "Easy Orbital Mechanics II - Hohmann Transfers",
+   "channel": "",
+   "why": "A visual, low-math explanation of how a Hohmann transfer moves a spacecraft between orbits."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Z1s3yg5dpTw",
+   "title": "The Tsiolkovsky Rocket Equation Explained",
+   "channel": "",
+   "why": "Explains the rocket equation and how delta-v depends on exhaust velocity and mass ratio."
+  }
+ ],
+ "space-2/lesson-1": [
+  {
+   "url": "https://www.youtube.com/watch?v=gSjA-iEN9iM",
+   "title": "How to Read the Rocket Motor Code",
+   "channel": "",
+   "why": "A rocketry club member explains what the letters and numbers on a model rocket motor mean."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wrdQ6zN4Hxg",
+   "title": "Estes B6-4 Engine Burn (in a motor mount)",
+   "channel": "",
+   "why": "Shows a commercial Estes B6-4 motor going through its thrust, coast delay and ejection phases."
+  }
+ ],
+ "space-2/lesson-2": [
+  {
+   "url": "https://www.youtube.com/watch?v=3S7_fg6ZCF4",
+   "title": "Model Rocket Stability (Rocket Swing Test) Tutorial",
+   "channel": "",
+   "why": "Presents the swing test as a simple way to check stability without heavy math."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=jqNbRm5xeqY",
+   "title": "Rocket Science: Stability - Center of Pressure Mikes Inventions",
+   "channel": "Mikes Inventions",
+   "why": "Shows an easy way to find a model rocket's center of pressure."
+  }
+ ],
+ "space-2/lesson-3": [
+  {
+   "url": "https://www.youtube.com/watch?v=d695RUPto6U",
+   "title": "OpenRocket Tutorial - Beginner Level (quick version)",
+   "channel": "",
+   "why": "A short beginner walkthrough of designing and simulating a rocket in OpenRocket 23.09."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=egHbZUEr_Co",
+   "title": "OpenRocket Tutorial Part 1: Basic Rocket Design",
+   "channel": "",
+   "why": "First part of an OpenRocket tutorial covering a basic rocket design."
+  }
+ ],
+ "space-2/lesson-4": [
+  {
+   "url": "https://www.youtube.com/watch?v=9czY6RheMrw",
+   "title": "Fin Installation for Model Rockets",
+   "channel": "",
+   "why": "Shows how to install and position fins on a model rocket body tube."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Q_OjOHVX0oE",
+   "title": "NAR Safety Code and E2X Launch",
+   "channel": "",
+   "why": "Explains the National Association of Rocketry safety code and shows an Estes launch."
+  }
+ ],
+ "space-3/lesson-1": [
+  {
+   "url": "https://www.youtube.com/watch?v=Zk0QCPLRatY",
+   "title": "Lesson 13 - Chapter 16: Wavelength and Antenna Size",
+   "channel": "",
+   "why": "Covers how wavelength and frequency relate and why they set antenna size."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GkLxgEZh41Q",
+   "title": "Link Budget Calculations",
+   "channel": "",
+   "why": "An animated overview of link budgets, free space path loss and how wireless signals propagate."
+  }
+ ],
+ "space-3/lesson-2": [
+  {
+   "url": "https://www.youtube.com/watch?v=GnRRutaqE5s",
+   "title": "Understanding Bluetooth Low Energy (BLE) - Theoretical Overview",
+   "channel": "",
+   "why": "An overview of the core principles and applications of Bluetooth Low Energy."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=igWP0O_VuUo",
+   "title": "Meshtastic For Dummies AND Heltec V3 Setup for $10",
+   "channel": "",
+   "why": "Covers the basics of Meshtastic and how to set up a first node on a Heltec V3 board."
+  }
+ ],
+ "space-3/lesson-3": [
+  {
+   "url": "https://www.youtube.com/watch?v=257_29egVt8",
+   "title": "How We Communicate With Spacecraft Millions of Miles Away",
+   "channel": "",
+   "why": "Describes the Deep Space Network antennas in California, Spain and Australia and how they pick up faint signals."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6ZEK64MaLzg",
+   "title": "Doppler effect demonstration on RF, using a satellite pass",
+   "channel": "",
+   "why": "Shows the Doppler shift on a satellite beacon as received during a pass."
+  }
+ ],
+ "space-3/lesson-4": [
+  {
+   "url": "https://www.youtube.com/watch?v=C01wLvwjLIs",
+   "title": "Getting Started with the RTL-SDR (Software Defined Radio)",
+   "channel": "",
+   "why": "Introduces the RTL-SDR dongle, its parts and driver installation."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n1X-f7wFOKM",
+   "title": "How To Receive Weather Images Directly from Space",
+   "channel": "",
+   "why": "A beginner walkthrough of receiving weather satellite images with an RTL-SDR and a V-dipole antenna."
+  }
+ ],
+ "space-4/lesson-1": [
+  {
+   "url": "https://www.youtube.com/watch?v=NzUq-CE6b1s",
+   "title": "Building Curiosity - Rover Rocks Rocker-Bogie",
+   "channel": "",
+   "why": "Shows JPL engineers testing Curiosity's rocker-bogie mobility system on an obstacle course."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3N-Cvaudjqc",
+   "title": "JPL Open Source Rover Rocker-Bogie Assembly",
+   "channel": "",
+   "why": "The mechanical build video for the rocker-bogie assembly of the JPL Open Source Rover."
+  }
+ ],
+ "space-4/lesson-2": [
+  {
+   "url": "https://www.youtube.com/watch?v=NHrELZmYJ1U",
+   "title": "How Mobile Robots Track Their Position: Odometry and Localization",
+   "channel": "",
+   "why": "Explains how encoders measure wheel rotation and how that is turned into an estimate of robot motion."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ktZTN5aUYPY",
+   "title": "Mark 01 - Differential Robot #3 : Wheel Encoders",
+   "channel": "",
+   "why": "Uses wheel encoders on a differential drive robot to compute wheel speeds and the robot's linear and angular velocity."
+  }
+ ],
+ "space-4/lesson-3": [
+  {
+   "url": "https://www.youtube.com/watch?v=Uw-rL6tSPtA",
+   "title": "How Do Rovers Drive on Mars?",
+   "channel": "",
+   "why": "A short NASA JPL video on how rover drivers operate the vehicles from millions of miles away."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=j_u20FX7FHA",
+   "title": "Why Controlling a Mars Rover Is So Hard",
+   "channel": "",
+   "why": "Explains how the signal delay of many minutes makes direct remote control impractical."
+  }
+ ],
+ "space-4/lesson-4": [
+  {
+   "url": "https://www.youtube.com/watch?v=8USTGyUhnJk",
+   "title": "Watch Perseverance drive itself on Mars in 'autonav' mode",
+   "channel": "",
+   "why": "Navigation camera footage of Perseverance driving with its auto-navigation system."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ppDjCJMXItc",
+   "title": "How Perseverance and Curiosity Navigate Mars Using AI - Operation Exploration with Rebecca Anklam",
+   "channel": "",
+   "why": "Discusses how the Perseverance and Curiosity rovers navigate Mars on their own."
+  }
+ ],
+ "module-1-electricity-wiring/lesson-1-measure.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=NxxNu9Cek1E",
+   "title": "Ohm's Law Explained - Voltage, Current, Resistance, Power - Volts, Amps & Watts - Basic Electricity",
+   "channel": "",
+   "why": "Expected to explain how voltage, current, resistance and power relate through Ohm's law."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=n9Obx15AjdM",
+   "title": "Intro to Multimeters - How To Measure Voltage, Current, Resistance, Capacitance, & Inductance",
+   "channel": "",
+   "why": "Expected to show how to set up a multimeter for voltage, current and resistance readings."
+  }
+ ],
+ "module-1-electricity-wiring/lesson-2-power-and-batteries.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=UH285PzOoa0",
+   "title": "How to Safely Charge & Balance 4S / 6S Li-ion & LiPo Drone Batteries",
+   "channel": "",
+   "why": "Expected to walk through safe balance charging of multi-cell drone battery packs."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3jjcQ5GMLrQ",
+   "title": "How to Choose Wire and Fuse Size",
+   "channel": "",
+   "why": "Expected to cover picking a wire gauge and a fuse rating for a given current."
+  }
+ ],
+ "module-1-electricity-wiring/lesson-3-schematics.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=_HZ-EQ8Hc8E",
+   "title": "How to Read a Schematic",
+   "channel": "",
+   "why": "Expected to introduce schematic symbols and how connections are drawn, for beginners."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=k7fVxjY1Xy0",
+   "title": "How to Read Schematics (Beginner's Guide)",
+   "channel": "",
+   "why": "Expected to be a beginner walkthrough of reading a circuit schematic."
+  }
+ ],
+ "module-1-electricity-wiring/lesson-4-harness.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=zu2K0Y8avog",
+   "title": "GH/GHD Series 1.25mm Wire to Board Connectors",
+   "channel": "",
+   "why": "Expected to introduce the JST GH crimp connector family used on Pixhawk ports."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=3Zc_keQrEMs",
+   "title": "Wire Crimping : How To Get Professional Results",
+   "channel": "",
+   "why": "Expected to show what a good crimp looks like and how to make one."
+  }
+ ],
+ "module-10-forest-autonomy/lesson-1-forest-sensing.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=2jbS2xJ1KFk",
+   "title": "What is LiDAR? Light Detection and Ranging Explained",
+   "channel": "",
+   "why": "Expected to explain how lidar measures distance with laser pulses."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IPs2ttgkMkg",
+   "title": "High Speed Autonomous Aerial Navigation Through Trees",
+   "channel": "",
+   "why": "Expected to show a research drone flying autonomously among trees."
+  }
+ ],
+ "module-10-forest-autonomy/lesson-2-no-gps-navigation.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=hN8dL55rP5I",
+   "title": "Understanding Sensor Fusion and Tracking, Part 3: Fusing a ...",
+   "channel": "",
+   "why": "Expected to explain fusing GPS and inertial sensors to estimate position."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Xq-ecwgFKzA",
+   "title": "Copter Dead Reckoning with Wind Estimates",
+   "channel": "",
+   "why": "Expected to show an ArduPilot copter flying by dead reckoning without GPS."
+  }
+ ],
+ "module-10-forest-autonomy/lesson-3-autopilot-avoidance.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=ztGovDXdZLM",
+   "title": "Lightware SF45/B and Simple Avoidance on Copter-4.1.0-dev",
+   "channel": "",
+   "why": "Expected to show ArduPilot Copter simple avoidance tested with a lidar proximity sensor."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4ZcntYgLvEs",
+   "title": "Obstacle Avoidance in Action: ArduCopter - Setup & Testing",
+   "channel": "",
+   "why": "Expected to cover setting up and testing obstacle avoidance on ArduCopter."
+  }
+ ],
+ "module-10-forest-autonomy/lesson-4-plant-detection.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=FWBoW04gyew",
+   "title": "What are Precision and Recall in Machine Learning?",
+   "channel": "",
+   "why": "Expected to define precision and recall for a classifier."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JWimEY_f5e0",
+   "title": "Precision vs. Recall Explained with Cats and Dogs",
+   "channel": "",
+   "why": "Expected to explain precision and recall with an image example and a decision threshold."
+  }
+ ],
+ "module-11-jungle-applications/lesson-1-monitoring-stack.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=bhm7dgqfsw4",
+   "title": "Using Satellite Imagery to Investigate Deforestation on GFW",
+   "channel": "",
+   "why": "Expected to show how satellite imagery on Global Forest Watch is used to investigate deforestation."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_9b9DPPgXRI",
+   "title": "Mongabay drone flight uncovers coca farm in the Amazon",
+   "channel": "",
+   "why": "Expected to show a Mongabay drone flight checking a forest clearing first seen in satellite alerts."
+  }
+ ],
+ "module-11-jungle-applications/lesson-2-security-and-military.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=u1YLZzJncpY",
+   "title": "Drones: A new weapon for Colombia’s guerrillas • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "why": "Expected to be a France 24 news report on armed groups in Colombia using drones."
+  }
+ ],
+ "module-11-jungle-applications/lesson-3-why-jungle-breaks-things.md": [],
+ "module-11-jungle-applications/lesson-4-dual-use-consent-law.md": [],
+ "module-2-sensing-payloads/lesson-1-position-sensors.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=7fEGhl4_75I",
+   "title": "How does GPS work?",
+   "channel": "",
+   "why": "Expected to explain how a receiver works out position from satellite signal timing."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LjeFZetmfYc",
+   "title": "Intro to Inertial Measurement Units (IMU)",
+   "channel": "",
+   "why": "Expected to introduce the accelerometers and gyroscopes inside an IMU."
+  }
+ ],
+ "module-2-sensing-payloads/lesson-2-cameras.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=y59pnUxu3nI",
+   "title": "GSD Explained (Ground Sample Distance)",
+   "channel": "",
+   "why": "Expected to explain how much ground one camera pixel covers at a given height."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=I5GMW9uNoYE",
+   "title": "Technology and Conservation Management: Thermal Imaging",
+   "channel": "",
+   "why": "Expected to show thermal imaging used to detect wildlife by heat signature."
+  }
+ ],
+ "module-2-sensing-payloads/lesson-3-radio-telemetry.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=gXCrvnTilgI",
+   "title": "WILDLIFE TECHNIQUES - Telemetry 101",
+   "channel": "",
+   "why": "Expected to demonstrate tracking tagged animals with a VHF receiver and triangulation."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Uwi0cQfo1Jw",
+   "title": "Basics about handheld telemetry receivers",
+   "channel": "",
+   "why": "Expected to cover how a handheld VHF telemetry receiver is used to receive tag signals."
+  }
+ ],
+ "module-2-sensing-payloads/lesson-4-position-stamped-logging.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=u-NOD0PegwA",
+   "title": "How to connect Pixhawk 6c Drone to Raspberry Pi",
+   "channel": "",
+   "why": "Expected to show the serial connection between a Pixhawk 6C and a Raspberry Pi companion computer."
+  }
+ ],
+ "module-3-propulsion-airframe/lesson-1-weight-budget.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=I2Xik8WYYTo",
+   "title": "How to calculate your drone's required thrust!",
+   "channel": "",
+   "why": "Expected to work through how much thrust a drone needs for its weight."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rePCnsTosls",
+   "title": "Quadcopter Flight Basics: Forces, Lift vs Weight, and Differential Thrust",
+   "channel": "",
+   "why": "Expected to explain the balance of lift and weight in a hovering quadcopter."
+  }
+ ],
+ "module-3-propulsion-airframe/lesson-2-thrust-stand.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=yiD5nCfmbV0",
+   "title": "Brushless Motor - How they work BLDC ESC PWM",
+   "channel": "",
+   "why": "Expected to explain how a brushless motor and its speed controller work."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DSbACBjrTjk",
+   "title": "How to Measure the Thrust of a Propeller With a Test Stand",
+   "channel": "",
+   "why": "Expected to show measuring propeller thrust on a test stand."
+  }
+ ],
+ "module-3-propulsion-airframe/lesson-3-structures.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=Dh9MRpAtei0",
+   "title": "Fiberglass Layup Basics",
+   "channel": "",
+   "why": "Expected to demonstrate a basic hand layup of fiberglass cloth and resin."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=j1GLlFDb7wE",
+   "title": "How to Print Stronger 3d Printed Parts",
+   "channel": "",
+   "why": "Expected to cover print settings and orientation choices that make printed parts stronger."
+  }
+ ],
+ "module-3-propulsion-airframe/lesson-4-load-to-failure.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=in3-kUxwEe8",
+   "title": "Does 3D Print Orientation Actually Matter? I Tested It!",
+   "channel": "",
+   "why": "Expected to compare the strength of parts printed in different orientations on a test rig."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AmEaNAwFSfI",
+   "title": "INFILL pattern and SHELLS - How to get the maximum STRENGTH out of your 3D prints?",
+   "channel": "",
+   "why": "Expected to report strength tests of printed specimens with different infill and shell settings."
+  }
+ ],
+ "module-4-flight-control-autonomy/lesson-1-autopilot-setup.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=S1GpChrf58g",
+   "title": "Setting up the PixHawk 6C with Ardupilot on a larger quad (HolyBro X650 Dev. Kit)",
+   "channel": "",
+   "why": "Expected to walk through ArduPilot setup on a Pixhawk 6C in a Holybro quad kit."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HmtwK0WSr9I",
+   "title": "How to update Pixhawk 6C",
+   "channel": "",
+   "why": "Expected to show loading ArduPilot firmware onto a Pixhawk 6C with Mission Planner."
+  }
+ ],
+ "module-4-flight-control-autonomy/lesson-2-simulation.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=KqN7RFiPcUo",
+   "title": "🚁 How to Conduct a SITL Simulation for a Quadcopter in ArduPilot Mission Planner! 🎮",
+   "channel": "",
+   "why": "Expected to show running a simulated quadcopter with ArduPilot SITL."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_-kJ_x0hmb8",
+   "title": "🚀 Mission Planning Made Easy with ArduPilot SITL Simulation!-Survey Grid 🚀",
+   "channel": "",
+   "why": "Expected to show planning and flying a survey grid mission in the simulator."
+  }
+ ],
+ "module-4-flight-control-autonomy/lesson-3-tuning-failsafes.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=_yyTj5Zxr30",
+   "title": "Beginner's Tutorial: How to Setup Failsafe Features - Arducopter - Pixhawk Drone",
+   "channel": "",
+   "why": "Expected to cover setting up radio, ground station and battery failsafes in Mission Planner."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0vqWyramGy8",
+   "title": "What PIDs do and how they do it",
+   "channel": "",
+   "why": "Expected to give an intuitive explanation of what the P, I and D terms do in a flight controller."
+  }
+ ],
+ "module-4-flight-control-autonomy/lesson-4-onboard-autonomy.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=yyt4VjBRG_Y",
+   "title": "04 Pymavlink Movement",
+   "channel": "",
+   "why": "Expected to show commanding an ArduPilot drone to move from Python with pymavlink."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kq0_9bPjb-g",
+   "title": "Object Tracking using OpenCV & PID Control",
+   "channel": "",
+   "why": "Expected to show a Raspberry Pi tracking an object with OpenCV and steering an ArduPilot vehicle."
+  }
+ ],
+ "module-5-build-quality-test/lesson-1-work-instructions.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=9U7JvFGg1SA",
+   "title": "Airbus A380: How The World's Largest Passenger Airliner Is Built",
+   "channel": "",
+   "why": "Expected to follow an airliner through assembly to its final inspection."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ahuvymLcI34",
+   "title": "The Importance Of Traceability In Aerospace",
+   "channel": "",
+   "why": "Expected to explain why aerospace parts are tracked through manufacture and assembly."
+  }
+ ],
+ "module-5-build-quality-test/lesson-2-torque-weight-balance.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=y4Oii1x3F9w",
+   "title": "How to prevent screws from loosening: Loctite, Safety Wire, Jam nuts & More Part 1 of 2",
+   "channel": "",
+   "why": "Expected to compare ways of locking fasteners against vibration."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FNC5NHRv5KE",
+   "title": "How Center of Gravity Affects Flight",
+   "channel": "",
+   "why": "Expected to explain how the position of the center of gravity changes how an aircraft handles."
+  }
+ ],
+ "module-5-build-quality-test/lesson-3-test-cards.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=FYrZQ-5Xz2k",
+   "title": "Example flight test cards for test pilots and flight test engineers",
+   "channel": "",
+   "why": "Expected to show what flight test cards look like and how they are built."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SKdcAK-m53Y",
+   "title": "Basic Dataflash Log Analysis in Mission Planner and UAV Log Viewer",
+   "channel": "",
+   "why": "Expected to show how to open and read an ArduPilot flight log."
+  }
+ ],
+ "module-5-build-quality-test/lesson-4-improvement-study.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=eUAJKpYp3qM",
+   "title": "DoE 02: Basic Principles of the Design of Experiments",
+   "channel": "",
+   "why": "Expected to introduce the basic principles of a designed experiment, such as randomization and replication."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=67zCIqdeXpo",
+   "title": "Sample Size and Effective Sample Size, Clearly Explained!!!",
+   "channel": "",
+   "why": "Expected to explain how sample size and replicates limit what an experiment can claim."
+  }
+ ],
+ "module-6-field-mission/lesson-1-mission-planning.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=hGrrUpElVPA",
+   "title": "Types of Overlap in Photogrammetry Explained",
+   "channel": "",
+   "why": "Expected to explain front and side overlap between survey photos."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=9WMTc3HH4uM",
+   "title": "Testing the Limits of Overlap in Drone Mapping",
+   "channel": "",
+   "why": "Expected to show how map quality changes as photo overlap is reduced."
+  }
+ ],
+ "module-6-field-mission/lesson-2-flying-the-survey.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=dHwozpnmKT8",
+   "title": "Takeoff with Confidence: Building a Comprehensive Drone Preflight Checklist",
+   "channel": "",
+   "why": "Expected to cover building and using a preflight checklist for drone operations."
+  }
+ ],
+ "module-6-field-mission/lesson-3-data-to-counts.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=81gig5QbxEM",
+   "title": "How to Install and Use WebODM: Free Drone Mapping ...",
+   "channel": "",
+   "why": "Expected to walk through installing WebODM and processing a first set of drone photos into a map."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ca_yF7aGXKM",
+   "title": "Calculate Areas of Polygons in QGIS",
+   "channel": "",
+   "why": "Expected to show calculating polygon areas in QGIS."
+  }
+ ],
+ "module-6-field-mission/lesson-4-report-and-videos.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=Q0sPXowVC7Q",
+   "title": "The Georgian Bay Forever Drone",
+   "channel": "",
+   "why": "Expected to be a short case study video of a group using a drone to map invasive Phragmites reed."
+  }
+ ],
+ "module-7-nasa-practice/lesson-1-requirements-verification.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=TeflovJMueI",
+   "title": "Writing Good Requirements Course Session 0: Introduction",
+   "channel": "",
+   "why": "Expected to introduce why poorly written requirements are common and what good ones need."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Hnd0nQ5iYBU",
+   "title": "RVTM - Make an Requirements Verification Traceability Matrix",
+   "channel": "",
+   "why": "Expected to show building a matrix that links each requirement to how it is verified."
+  }
+ ],
+ "module-7-nasa-practice/lesson-2-failure-analysis.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=WXqsNNrFMY8",
+   "title": "What Is Failure Mode and Effects Analysis (FMEA)?",
+   "channel": "",
+   "why": "Expected to introduce failure mode and effects analysis."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Bk6HYlwpbXI",
+   "title": "FMEA Explained",
+   "channel": "",
+   "why": "Expected to explain the steps of an FMEA and how risks are ranked."
+  }
+ ],
+ "module-7-nasa-practice/lesson-3-workmanship-inspection.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=LF7dKpa5ipI",
+   "title": "NASA Spot Ties / Aerospace Wiring Harness technique",
+   "channel": "",
+   "why": "Expected to show harness lacing spot ties with reference to NASA-STD-8739.4."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N4-Hf7mO1Kg",
+   "title": "Crimp Inspection with Bob Willis",
+   "channel": "",
+   "why": "Expected to discuss inspecting crimped connections for defects."
+  }
+ ],
+ "module-7-nasa-practice/lesson-4-flight-software-fprime.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=c8oy3j0Gkv0",
+   "title": "FSW 2021: Leveraging Open Source Development to Enhance the F Prime FSW Framework - Michael Starch",
+   "channel": "",
+   "why": "Expected to be a workshop talk by a JPL engineer on the F Prime flight software framework."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HgvmXtLg18Y",
+   "title": "Ingenuity Helicopter on Mars Software F Prime Open Source NASA University students",
+   "channel": "",
+   "why": "Expected to describe F Prime as the open source flight software used on the Ingenuity Mars helicopter."
+  }
+ ],
+ "module-8-aircraft-design/lesson-1-choosing-the-family.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=UXjxCjVCTx4",
+   "title": "Why Fly a Fixed-Wing Drone? 5 Reasons to Fly a Fixed-Wing Drone",
+   "channel": "",
+   "why": "Expected to give the main reasons to pick a fixed wing over a multirotor, such as area covered per flight."
+  }
+ ],
+ "module-8-aircraft-design/lesson-2-fixed-wing-sizing.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=yA0x3K98Es8",
+   "title": "How to design an aircraft: Wing Loading",
+   "channel": "",
+   "why": "Expected to explain wing loading and its role in sizing a wing."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4EDgwew44Is",
+   "title": "How Aspect Ratio Affects Aircraft Performance",
+   "channel": "",
+   "why": "Expected to explain how wing aspect ratio changes aircraft performance."
+  }
+ ],
+ "module-8-aircraft-design/lesson-3-stability-control.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=AmWOzlYDrrU",
+   "title": "Aero Terminology: Neutral Point",
+   "channel": "",
+   "why": "Expected to explain what the neutral point is."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XKXgTY73mpw",
+   "title": "Finding Airplane Neutral Point (Tutorial)",
+   "channel": "",
+   "why": "Expected to show how to find the neutral point of an airplane design."
+  }
+ ],
+ "module-8-aircraft-design/lesson-4-multirotor-vtol.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=PpGRzKJacyU",
+   "title": "I built a VTOL plane using ArduPilot",
+   "channel": "",
+   "why": "Expected to follow a build of a plane that takes off vertically and cruises on a wing with ArduPilot."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FReN0mNNosM",
+   "title": "Beginner's Tutorial: Ardupilot VTOL - Building & Flight Testing",
+   "channel": "",
+   "why": "Expected to show building and flight testing an ArduPilot VTOL airplane."
+  }
+ ],
+ "module-9-radio-mesh/lesson-1-link-budget.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=xkIcdZvXLac",
+   "title": "Lecture 4 Satellite link design Part 1",
+   "channel": "",
+   "why": "Expected to introduce the link budget, decibel notation and free space loss."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=GkLxgEZh41Q",
+   "title": "Link Budget Calculations",
+   "channel": "",
+   "why": "Expected to work through a link budget calculation for a radio link."
+  }
+ ],
+ "module-9-radio-mesh/lesson-2-lora-meshtastic.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=jHWepP1ZWTk",
+   "title": "How LoRa Modulation really works - long range communication using chirps",
+   "channel": "",
+   "why": "Expected to explain how LoRa uses chirps to reach long range at low data rate."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=knfJwfvbq1M",
+   "title": "What is Meshtastic? Setting Up Your First Node (Beginner Guide)",
+   "channel": "",
+   "why": "Expected to introduce Meshtastic and show setting up a first node."
+  }
+ ],
+ "module-9-radio-mesh/lesson-3-mesh-networking.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=qu1hOaePWTU",
+   "title": "How to Master the Mesh - EP1 Meshtastic Routing",
+   "channel": "",
+   "why": "Expected to explain how Meshtastic routes messages from node to node."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7v6UbC5blJU",
+   "title": "Meshtastic Explained - Flood Routing & Upcoming Changes!",
+   "channel": "",
+   "why": "Expected to explain Meshtastic flood routing; it describes an older firmware version."
+  }
+ ],
+ "module-9-radio-mesh/lesson-4-airborne-relay.md": [
+  {
+   "url": "https://www.youtube.com/watch?v=XCWFMlJaxkE",
+   "title": "Meshtastic Aerial Relay",
+   "channel": "",
+   "why": "Expected to show a test of a Meshtastic node flown as an aerial relay."
+  }
+ ]
+}

@@ -53,6 +53,8 @@ The transect numbers follow from the camera. At 60 m one photo covers about 82 m
 
 Your plan matches both: a small electric aircraft on a fixed grid, launched away from the marsh. Neither abstract gives a distance that is safe for every species, so the MR-10 numbers are conservative starting values.
 
+**Picture it.** Think of painting a wall with a roller. Each stripe is one flight line, the roller's width is the 82 m a photo covers across the line, and the sideways step between stripes is the line spacing. Stepping a full roller width leaves gaps wherever your hand wanders, so here you step only 28 m with an 82 m roller, and 65% of each stripe lies over the one before. That is the (1 - 0.65) in line spacing = 82 m x (1 - 0.65). Where the picture breaks: with paint a thin overlap is enough because it only guards against gaps, while the stitching software needs the same ground to appear in neighboring photos to match them, so less than 65% fails even with no gap.
+
 ## 3. Bench demo (20 min)
 
 You plan the **rehearsal flight** first: a small box over the 2 m tarp at your Module 5 test field. It is the same procedure as the real site at one sixth the size. The tarp stands in for a tan reed stand.

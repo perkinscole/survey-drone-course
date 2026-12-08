@@ -1,0 +1,84 @@
+{
+ "id": "physicsorbits",
+ "name": "Physics and orbits",
+ "module": "Space 1",
+ "lessons": [],
+ "always": "The pendulum measurement of g with its error budget in Lesson 1, the time-step simulator in Build Session A, reading a two line element set in Lesson 3, and all of Build Session B (the fault hunt and the Space Station pass) stay in full.",
+ "bridge": "Before Space 1, spend 20 minutes with a kitchen scale and three objects. Write each mass in kilograms, then its weight in newtons (mass times 9.81). Then write, in one sentence each, which of the two numbers would change on the Moon and which would not, and why a scale that shows kilograms is really measuring a force.",
+ "questions": [
+  {
+   "type": "choice",
+   "q": "A cart with a mass of 2 kg is pushed with a net force of 6 N. What is its acceleration?",
+   "options": [
+    "0.33 m/s^2",
+    "3 m/s^2",
+    "8 m/s^2",
+    "12 m/s^2"
+   ],
+   "answer": 1,
+   "why": "Newton's second law: force = mass x acceleration, so acceleration = force / mass = 6 N / 2 kg = 3 m/s^2. A newton is a kilogram meter per second squared, so the units come out right.",
+   "key": true
+  },
+  {
+   "type": "number",
+   "q": "A ball is dropped from rest. Ignore the air and take g as 9.8 m/s^2. How fast is it moving after 2 seconds?",
+   "answer": 19.6,
+   "tol": 0.2,
+   "unit": "m/s",
+   "why": "With a steady acceleration from rest, speed = acceleration x time = 9.8 m/s^2 x 2 s = 19.6 m/s. The mass of the ball does not come into it.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A ball's speed doubles. What happens to its kinetic energy?",
+   "options": [
+    "It stays the same",
+    "It doubles",
+    "It becomes four times as large",
+    "It becomes eight times as large"
+   ],
+   "answer": 2,
+   "why": "Kinetic energy is one half x mass x speed squared. Speed is squared, so twice the speed is 2 x 2 = 4 times the energy.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A 10 kg toolbox is taken from the Earth to the surface of the Moon. What happens to its mass and its weight?",
+   "options": [
+    "Both stay the same",
+    "Its mass stays 10 kg and its weight becomes smaller",
+    "Its mass becomes smaller and its weight stays the same",
+    "Both become smaller"
+   ],
+   "answer": 1,
+   "why": "Mass is the amount of matter and does not depend on where you are. Weight is the force of gravity on that mass, mass x local gravity. Gravity at the Moon's surface is weaker than at the Earth's, so the weight is smaller.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "Astronauts float inside the International Space Station, about 400 km above the Earth. Why?",
+   "options": [
+    "There is no gravity at that height",
+    "They and the station are falling together around the Earth, so nothing presses them against the floor",
+    "The station's spin cancels gravity",
+    "The air inside the station holds them up"
+   ],
+   "answer": 1,
+   "why": "Gravity at 400 km is still close to nine tenths of its value on the ground. The station and everyone in it are in free fall together. They do not come down because they are also moving sideways at about 7.7 km/s, and the Earth's surface curves away beneath them.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "Two satellites are in circular orbits around the Earth. Satellite B is much higher than satellite A. Which statement is true?",
+   "options": [
+    "B moves faster and takes less time for one orbit",
+    "B moves faster but takes longer for one orbit",
+    "B moves slower and takes longer for one orbit",
+    "They move at the same speed because orbital speed does not depend on height"
+   ],
+   "answer": 2,
+   "why": "Circular orbit speed is the square root of (mu / r), so a larger radius means a lower speed. The higher satellite also has farther to go, so its period is longer on both counts. A satellite at 400 km takes about 93 minutes. A geostationary satellite at 35,786 km takes one turn of the Earth.",
+   "key": false
+  }
+ ]
+}

@@ -48,6 +48,8 @@ ArduPilot Plane calls all three **QuadPlanes**. You turn the feature on with `Q_
 
 Hover is short and expensive. Cruise is long and cheap. A hybrid no longer has to be thrown, so its stall speed can be higher and its wing smaller than the Lesson 2 design.
 
+**Picture it.** Think of a water skier starting from deep water. At rest the skier is held up by floating, which is the job of the lift motors, and the pull of the boat is the forward motor. The skis push up harder as speed builds, the way wing lift grows with speed x speed, and below a certain speed they cannot carry the skier, which is the stall speed. The start is the transition: floating does the carrying until the skis can, and `AIRSPEED_MIN` set 25% above the stall speed is the rule for when the skis are trusted. Where the picture breaks: floating costs the skier nothing and fades by itself as the skis take over, while the lift motors draw hover watts for every second of the transition and are faded out by the autopilot over `Q_TRANSITION_MS`.
+
 ## 3. Bench demo (20 min)
 
 ![Hover point and motor alignment](diagrams/l4-bench-thrust-match.svg)

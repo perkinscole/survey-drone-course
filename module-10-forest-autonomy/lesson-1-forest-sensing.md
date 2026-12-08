@@ -53,6 +53,8 @@ Today's sensor is the first kind: the Benewake TFmini Plus. Light out, light bac
 
 Why this matters for the reed survey: it does not, at 60 m over a marsh. It matters for what you would build next, and Build Session B asks you to design that.
 
+**Picture it.** Think of shining a flashlight with a narrow beam at a wall in a dark shed. The flashlight is the TFmini Plus and the lit spot is its beam, which spreads with distance: 3.6 degrees makes a spot about 0.3 m across at 5 m. Hold a pencil in the beam near the wall and it blocks only a sliver of the spot, so nearly all the light that comes back comes from the wall, and a sensor that reports one distance per pulse reports the wall, which is what happens to a 10 mm twig. Hold the pencil close to the flashlight, where the spot is small, and it blocks a much larger share and is seen. Where the picture breaks: your eyes form an image and would notice the pencil's shadow at once, while the lidar times one returning pulse and gives one number with no image at all.
+
 ## 3. Bench demo (20 min)
 
 ### Stage 1: find the pins before any power (8 min)

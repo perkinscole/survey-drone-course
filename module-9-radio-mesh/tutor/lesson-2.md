@@ -33,6 +33,12 @@ Build Session A: lowering the pole from 2.0 m to 0.3 m. Flat ground model: 20 lo
 
 Preset facts from the Meshtastic documentation: Long Fast is spreading factor 11, 250 kHz, 1.07 kbps, link budget 153 dB at 22 dBm. Short Fast is spreading factor 7, 250 kHz, 10.94 kbps, 143 dB. Each spreading factor step doubles airtime and adds about 2.5 dB. Doubling bandwidth halves airtime and costs about 3 dB.
 
+## The picture
+
+The lesson's physical picture, in one line: a friend signaling across a noisy room with a slide whistle, always the same rising sweep: the sweep is the chirp, its starting note is the data, a sweep twice as long (one SF step) is heard from farther away but takes twice the time, and nobody else can whistle meanwhile (airtime). It breaks because the ear follows the sweep roughly and a receiver correlates exactly.
+
+After the predict step and before the three probing questions, ask the learner to explain how a chirp lets a receiver decode a signal weaker than the noise, and what spreading factor trades using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

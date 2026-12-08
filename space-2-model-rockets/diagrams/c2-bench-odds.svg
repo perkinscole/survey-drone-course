@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Ignition odds: all N must light</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Ignition odds: all N must light</text>
+  <text x="20" y="58" class="small">Chance that every motor lights = (chance that one lights) to the power of the number of motors.</text>
+  <rect x="40" y="80" width="720" height="44" class="tint"/>
+  <text x="56" y="108" class="b">one motor lights</text>
+  <text x="300" y="108" class="b mid">1 motor</text>
+  <text x="380" y="108" class="b mid">2 motors</text>
+  <text x="460" y="108" class="b mid">3 motors</text>
+  <text x="540" y="108" class="b mid">5 motors</text>
+  <text x="620" y="108" class="b mid">7 motors</text>
+  <text x="700" y="108" class="b mid">10 motors</text>
+  <rect x="40" y="124" width="720" height="44" class="box"/>
+  <text x="56" y="152">99 times in 100</text>
+  <text x="300" y="152" class="mid">99.0%</text>
+  <text x="380" y="152" class="mid">98.0%</text>
+  <text x="460" y="152" class="mid">97.0%</text>
+  <text x="540" y="152" class="mid">95.1%</text>
+  <text x="620" y="152" class="mid">93.2%</text>
+  <text x="700" y="152" class="mid">90.4%</text>
+  <rect x="40" y="168" width="720" height="44" class="box"/>
+  <text x="56" y="196">98 times in 100</text>
+  <text x="300" y="196" class="mid">98.0%</text>
+  <text x="380" y="196" class="mid">96.0%</text>
+  <text x="460" y="196" class="mid">94.1%</text>
+  <text x="540" y="196" class="mid">90.4%</text>
+  <text x="620" y="196" class="mid">86.8%</text>
+  <text x="700" y="196" class="mid">81.7%</text>
+  <rect x="40" y="212" width="720" height="44" class="box"/>
+  <text x="56" y="240">95 times in 100</text>
+  <text x="300" y="240" class="mid">95.0%</text>
+  <text x="380" y="240" class="mid">90.2%</text>
+  <text x="460" y="240" class="mid">85.7%</text>
+  <text x="540" y="240" class="mid">77.4%</text>
+  <text x="620" y="240" class="mid">69.8%</text>
+  <text x="700" y="240" class="mid">59.9%</text>
+  <rect x="40" y="256" width="720" height="44" class="box"/>
+  <text x="56" y="284">90 times in 100</text>
+  <text x="300" y="284" class="mid">90.0%</text>
+  <text x="380" y="284" class="mid">81.0%</text>
+  <text x="460" y="284" class="mid">72.9%</text>
+  <text x="540" y="284" class="mid">59.0%</text>
+  <text x="620" y="284" class="mid">47.8%</text>
+  <text x="700" y="284" class="mid">34.9%</text>
+  <rect x="40" y="320" width="720" height="100" class="warn"/>
+  <text x="56" y="346" class="small">Read the second row: seven motors all light 86.8% of the time. About 1 flight in 8 has a motor out.</text>
+  <text x="56" y="370" class="small b">These rows are arithmetic, not data. Nobody can hand you the first column.</text>
+  <text x="56" y="394" class="small">30 of your own ignitions with no failure still allow a failure rate near 10% (the rule of three: 3 / 30).</text>
+</svg>

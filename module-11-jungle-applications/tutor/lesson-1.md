@@ -23,6 +23,12 @@ Ask for the written predictions before any results.
 3. Flights to photograph one 250 m pixel at 3 hectares per flight: 6.25 / 3, rounded up, 3 flights. Pixels of theirs along a 30 m pixel: 30 / 0.0177, about 1,700.
 4. How many of the 14 starter rows would be confirmed with no correction. There is no correct number. A prediction of 14 shows too much trust in summaries. A prediction of 0 to 3 is worth asking about as well. What matters is that they counted afterwards and can say what kind of error the corrections were (a date, a number, the wrong organization, a claim the page does not make).
 
+## The picture
+
+The lesson's physical picture, in one line: one farm seen from an airliner window (every field, no detail: the satellite), from a ladder at the field edge (one field, every row: the aircraft) and by a person standing in it all day (ground sensor and patrol), with revisit as how often the airliner passes and latency as how long its photo takes to reach someone who can act. It breaks because a satellite's pixel size and passes are fixed and the picture is silent on who holds each layer.
+
+After the predict step and before the three probing questions, ask the learner to explain how the layers trade coverage for detail, and what detection threshold, revisit and latency mean using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 Ask one at a time and wait.

@@ -44,6 +44,8 @@ The **verification matrix** is a table with one row per requirement: the method,
 
 ![A mission requirement, two levels of the tree, and one matrix row](diagrams/requirement-tree.svg)
 
+**Picture it.** Think of a building inspector signing off a new house. Each line on the checklist is a requirement: one feature, a number and a condition, such as the handrail height measured from the stair tread, and that line is a child of the parent rule that the stairs shall be safe to climb. The inspector checks in four ways, which are your four methods: hanging a weight on the rail and measuring how far it moves is test, reading the engineer's beam calculation is analysis, looking at the wiring before the wall is closed is inspection, and running the tap to see that the sink drains is demonstration. The clipboard with one signature box per line is the verification matrix, and the empty boxes are the gap list. Where the picture breaks: the inspector works from a code that other people wrote and refined over many houses, but you wrote these requirements yourself, so a full sheet of passes is only as good as the requirements.
+
 ## 3. Bench demo (20 min)
 
 Verify two requirements end to end, each by a different method, and write both matrix rows.

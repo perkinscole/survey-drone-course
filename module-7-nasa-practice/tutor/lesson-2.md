@@ -23,6 +23,12 @@ Two predictions, written before the bench demo:
 
 In Sessions 2A and 2B the predictions are per fault: the mode change and seconds for each SITL injection, and how many detection claims would be confirmed in the hunt. Ask for predicted and observed numbers side by side.
 
+## The picture
+
+The lesson's physical picture, in one line: fire safety in a house, where the room by room walk is the FMEA (smoke alarm is detection, door and extinguisher are mitigation, the fire drill is the proving test) and "a fire AND a silent alarm" is the fault tree, with an alarm wired to the circuit that started the fire as the common cause. It breaks because house fires have statistics and the learner's likelihood scores are guesses.
+
+After the predict step and before the three probing questions, ask the learner to explain how an FMEA row, an AND gate and a common cause fit together using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

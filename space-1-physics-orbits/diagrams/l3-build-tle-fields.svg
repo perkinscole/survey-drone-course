@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>A two line element set for the Space Station with each field bracketed and named</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: a two line element set, field by field</text>
+  <text x="110" y="190" class="mono" xml:space="preserve">1 25544U 98067A   08264.51782528 -.00002182  00000-0 -11606-4 0  2927</text>
+  <text x="110" y="330" class="mono" xml:space="preserve">2 25544  51.6416 247.4627 0006703 130.5360 325.0288 15.72125391563537</text>
+  <text x="20" y="190" class="small">line 1</text>
+  <text x="20" y="330" class="small">line 2</text>
+  <path d="M125.8,174 L125.8,168 L165.8,168 L165.8,174" class="thin"/>
+  <path d="M145.8,168 L145.8,156" class="thin"/>
+  <text x="145.8" y="150" class="small mid">catalog number</text>
+  <path d="M184.6,196 L184.6,202 L249.8,202 L249.8,196" class="thin"/>
+  <path d="M217.2,202 L217.2,226" class="thin"/>
+  <text x="150" y="240" class="small">launch year, number, piece</text>
+  <path d="M260.2,174 L260.2,168 L375.8,168 L375.8,174" class="thin"/>
+  <path d="M318.0,168 L318.0,126" class="thin"/>
+  <text x="318" y="120" class="small mid">epoch: year 08, day 264.51782528</text>
+  <path d="M386.2,196 L386.2,202 L468.2,202 L468.2,196" class="thin"/>
+  <path d="M427.2,202 L427.2,248" class="thin"/>
+  <text x="400" y="262" class="small">half of mean motion change</text>
+  <path d="M554.2,174 L554.2,168 L619.4,168 L619.4,174" class="thin"/>
+  <path d="M586.8,168 L586.8,156" class="thin"/>
+  <text x="586.8" y="150" class="small mid">drag term</text>
+  <path d="M680.2,174 L680.2,168 L686.6,168 L686.6,174" class="thin"/>
+  <path d="M683.4,168 L683.4,126" class="thin"/>
+  <text x="683.4" y="120" class="small mid">checksum</text>
+  <path d="M176.2,314 L176.2,308 L241.4,308 L241.4,314" class="thin"/>
+  <path d="M208.8,308 L208.8,302" class="thin"/>
+  <text x="208.8" y="296" class="small mid">inclination</text>
+  <path d="M251.8,336 L251.8,342 L317.0,342 L317.0,336" class="thin"/>
+  <path d="M284.4,342 L284.4,352" class="thin"/>
+  <text x="284.4" y="366" class="small mid">node (RAAN)</text>
+  <path d="M327.4,314 L327.4,308 L384.2,308 L384.2,314" class="thin"/>
+  <path d="M355.8,308 L355.8,302" class="thin"/>
+  <text x="355.8" y="296" class="small mid">eccentricity 0.0006703</text>
+  <path d="M394.6,336 L394.6,342 L459.8,342 L459.8,336" class="thin"/>
+  <path d="M427.2,342 L427.2,352" class="thin"/>
+  <text x="427.2" y="366" class="small mid">perigee angle</text>
+  <path d="M470.2,314 L470.2,308 L535.4,308 L535.4,314" class="thin"/>
+  <path d="M502.8,308 L502.8,302" class="thin"/>
+  <text x="502.8" y="296" class="small mid">mean anomaly</text>
+  <path d="M545.8,336 L545.8,342 L636.2,342 L636.2,336" class="thin"/>
+  <path d="M591.0,342 L591.0,376" class="thin"/>
+  <text x="591" y="390" class="small mid">mean motion: 15.72 orbits per day</text>
+  <path d="M638.2,314 L638.2,308 L678.2,308 L678.2,314" class="thin"/>
+  <path d="M658.2,308 L658.2,302" class="thin"/>
+  <text x="610" y="296" class="small">orbit count</text>
+  <text x="20" y="70">Fixed columns, 69 characters a line. Columns count from 1.</text>
+  <text x="20" y="440" class="b">Mean motion gives the period: 1440 min / 15.72125391 = 91.60 min.</text>
+  <text x="20" y="464">Kepler's third law turns that into a mean altitude of 353 km. This set is from September 2008.</text>
+</svg>

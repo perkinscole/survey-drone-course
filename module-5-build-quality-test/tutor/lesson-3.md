@@ -23,6 +23,10 @@ Sound predictions: a small voltage drop, a few tenths of a volt at most, because
 
 For flight cards (Build Session B): the learner must have written hover throttle and hover current before TC-05, and mAh used at 4 and 12 minutes before TC-06. Check that TC-06's prediction follows from TC-05's measured current by arithmetic: amps x 1000 x minutes / 60.
 
+## Picture it
+
+The lesson's physical picture: walking onto a frozen pond one step past ice already stood on, where the tested ice is the flight envelope, each step is a test card and a crack means back toward the bank. This is not one of the three probing questions. After them, ask the learner to explain what build-up means and why a failed card sends you back down and never up using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

@@ -30,6 +30,12 @@ Session 4B: what happens when the camera helper is stopped (a `PhotoFailed` even
 
 Ask for predicted and observed first.
 
+## The picture
+
+The lesson's physical picture, in one line: a home stereo of separate boxes, where boxes are components, sockets are ports, plug shapes are port types, the cabling drawing is the topology, remote buttons are commands, the level meter is a telemetry channel, the overload light is an event and the volume knob is a parameter. It breaks because a cable carries a continuous signal and a port carries separate typed calls, queued in an active component.
+
+After the predict step and before the three probing questions, ask the learner to explain what components, ports and a topology are, and why components that never call each other directly can be tested alone using a physical picture of his own, not the one above. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically wrong, ask a question that exposes where, and do not supply a better one. This is not a fourth probing question and it is not scored.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

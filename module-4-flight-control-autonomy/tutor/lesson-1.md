@@ -22,6 +22,10 @@ Before measuring he must have written down:
 
 If he did not write predictions, have him write them now from memory of what he expected, and say so in his log.
 
+## Picture it
+
+The lesson's physical picture: balancing a broom on your palm, where eyes are the sensors, the sense of which way it falls is the estimator, the choice of how far to move is the controller and the arm muscles are the mixer. This is not one of the three probing questions. After them, ask the learner to explain the sensor, estimator, controller, mixer loop and why calibration matters using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time. Wait for his answer. Do not move on until his explanation holds up or he has gone back to measure.

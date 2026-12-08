@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>The four questions asked of each of the five review designs in the fault hunt</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Design review: the same four questions on every design</text>
+  <text x="20" y="62" class="b">Five designs. Four have one planted fault. One has none. Run the same four questions on each.</text>
+  <rect x="30" y="85" width="175" height="110" class="tint"/>
+  <text x="117" y="108" class="b mid">Will it fly</text>
+  <text x="117" y="127" class="b mid">straight?</text>
+  <text x="117" y="155" class="small mid">margin, loaded</text>
+  <text x="117" y="180" class="small mid">stability_report.py</text>
+  <path d="M205,140 L218,140" class="flow"/>
+  <rect x="220" y="85" width="175" height="110" class="box"/>
+  <text x="307" y="108" class="b mid">Can the motor</text>
+  <text x="307" y="127" class="b mid">lift it?</text>
+  <text x="307" y="155" class="small mid">rod speed, maker's limit</text>
+  <text x="307" y="180" class="small mid">simulate.py</text>
+  <path d="M395,140 L408,140" class="flow"/>
+  <rect x="410" y="85" width="175" height="110" class="tint"/>
+  <text x="497" y="108" class="b mid">Does it eject</text>
+  <text x="497" y="127" class="b mid">near the peak?</text>
+  <text x="497" y="155" class="small mid">speed at ejection</text>
+  <text x="497" y="180" class="small mid">simulate.py</text>
+  <path d="M585,140 L598,140" class="flow"/>
+  <rect x="600" y="85" width="175" height="110" class="box"/>
+  <text x="687" y="108" class="b mid">Does it land</text>
+  <text x="687" y="127" class="b mid">gently, nearby?</text>
+  <text x="687" y="155" class="small mid">descent rate, drift</text>
+  <text x="687" y="180" class="small mid">recovery_report.py</text>
+
+  <path d="M400,195 L400,235" class="flow"/>
+  <rect x="150" y="238" width="500" height="92" class="warn"/>
+  <text x="400" y="262" class="b mid">One slip per design, before you look at any key</text>
+  <text x="400" y="284" class="small mid">fault or no fault, the number that shows it,</text>
+  <text x="400" y="302" class="small mid">what would happen in flight, the smallest change that fixes it</text>
+  <path d="M400,330 L400,366" class="flow"/>
+  <rect x="150" y="368" width="500" height="50" class="box"/>
+  <text x="400" y="398" class="b mid">Then: design_sheet.py on each file, then review_key.py</text>
+</svg>

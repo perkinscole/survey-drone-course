@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <title>Doppler shift against time for two passes at 137.9 MHz: high first, zero at closest approach, low last</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The Doppler curve of a pass</text>
+  <path d="M90,60 L90,330" class="line"/>
+  <path d="M90,195 L760,195" class="thin"/>
+  <path d="M90,330 L760,330" class="line"/>
+  <path d="M97,78 L104,78 L111,78 L119,78 L126,78 L133,78 L140,78 L147,78 L154,79 L161,79 L168,79 L176,79 L183,80 L190,80 L197,80 L204,81 L211,81 L218,82 L225,83 L233,83 L240,84 L247,85 L254,86 L261,87 L268,88 L275,89 L282,91 L290,92 L297,94 L304,96 L311,99 L318,101 L325,104 L332,107 L339,111 L347,115 L354,119 L361,125 L368,130 L375,136 L382,143 L389,151 L396,159 L404,167 L411,176 L418,186 L425,195 L432,204 L439,214 L446,223 L454,231 L461,239 L468,247 L475,254 L482,260 L489,265 L496,271 L503,275 L511,279 L518,283 L525,286 L532,289 L539,291 L546,294 L553,296 L560,298 L568,299 L575,301 L582,302 L589,303 L596,304 L603,305 L610,306 L617,307 L625,307 L632,308 L639,309 L646,309 L653,310 L660,310 L667,310 L674,311 L682,311 L689,311 L696,311 L703,312 L710,312 L717,312 L724,312 L731,312 L739,312 L746,312 L753,312" class="line" style="stroke-width:3"/>
+  <path d="M140,94 L147,94 L154,95 L161,96 L168,96 L176,97 L183,98 L190,99 L197,100 L204,101 L211,103 L218,104 L225,105 L233,107 L240,108 L247,110 L254,112 L261,114 L268,116 L275,118 L282,120 L290,122 L297,125 L304,128 L311,130 L318,133 L325,137 L332,140 L339,143 L347,147 L354,151 L361,155 L368,159 L375,163 L382,167 L389,172 L396,176 L404,181 L411,186 L418,190 L425,195 L432,200 L439,204 L446,209 L454,214 L461,218 L468,223 L475,227 L482,231 L489,235 L496,239 L503,243 L511,247 L518,250 L525,253 L532,257 L539,260 L546,262 L553,265 L560,268 L568,270 L575,272 L582,274 L589,276 L596,278 L603,280 L610,282 L617,283 L625,285 L632,286 L639,287 L646,289 L653,290 L660,291 L667,292 L674,293 L682,294 L689,294 L696,295 L703,296 L710,296" class="dash"/>
+  <path d="M84,78 L96,78" class="line"/>
+  <text x="78" y="83" class="small end">+3000</text>
+  <path d="M84,195 L96,195" class="line"/>
+  <text x="78" y="200" class="small end">0</text>
+  <path d="M84,312 L96,312" class="line"/>
+  <text x="78" y="317" class="small end">-3000</text>
+  <text x="20" y="50" class="small">shift, Hz</text>
+  <path d="M168,330 L168,338" class="line"/>
+  <text x="168" y="355" class="small mid">-6 min</text>
+  <path d="M297,330 L297,338" class="line"/>
+  <text x="297" y="355" class="small mid">-3 min</text>
+  <path d="M425,330 L425,338" class="line"/>
+  <text x="425" y="355" class="small mid">closest</text>
+  <path d="M553,330 L553,338" class="line"/>
+  <text x="553" y="355" class="small mid">+3 min</text>
+  <path d="M682,330 L682,338" class="line"/>
+  <text x="682" y="355" class="small mid">+6 min</text>
+  <text x="560" y="95" class="b">pass reaching 60 degrees</text>
+  <text x="560" y="115" class="small">(solid)</text>
+  <text x="560" y="150" class="b">pass reaching 20 degrees</text>
+  <text x="560" y="170" class="small">(dashed): flatter, smaller</text>
+  <text x="120" y="300" class="small">steepest at closest approach: about 24 Hz per second</text>
+  <text x="20" y="385" class="small">137.9 MHz, orbit at 820 km. Computed by tools/pass_model.py. The curve crosses zero when the satellite is closest.</text>
+</svg>

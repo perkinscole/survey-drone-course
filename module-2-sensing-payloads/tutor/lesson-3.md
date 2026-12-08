@@ -27,6 +27,10 @@ Real readings will not follow this exactly. Near the ground the direct signal an
 
 Fade margin: about (`rssi` - `noise`) / 2 in dB. Each 6 dB doubles the range. Example: `rssi` 150 and `noise` 40 at 32 m gives 55 dB, about nine doublings, on paper many kilometers. Make them say why that paper number is too generous: obstacles, antenna direction in flight, motor noise, the aircraft's own body in the way.
 
+## Picture it
+
+The lesson's physical picture: a flashlight on a wall in a dim room, where doubling the distance spreads the light over four times the area (6 dB), the brightness on a card is RSSI and the room light is noise. This is not one of the three probing questions. After them, ask the learner to explain why each doubling of distance costs about 6 dB and what fade margin is using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 One at a time. Wait for each answer.

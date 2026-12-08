@@ -18,6 +18,10 @@ Definition of done: a 3 hectare mission completes in SITL with no pilot input, i
 
 Before counting, he must have written how many rows the photo log will have for the 3 hectare mission (300 m x 100 m). Sound reasoning: 100 m / 28.35 m needs 4 gaps, so 5 lines. 5 x 300 m = 1,500 m of line, divided by 11.5 m, is about 130 photos on the lines, plus about 9 on the four 25 m crossovers, plus more on the transit from home and the return if the logger's minimum height lets them through. A prediction between about 135 and 190 with that reasoning is sound. A prediction of exactly 130 forgot the crossovers and transits. A much larger number means he used the wrong footprint side.
 
+## Picture it
+
+The lesson's physical picture: a driving school simulator, where the real driver is the real flight code, the screen and moving seat are the physics model and simulated sensors, and tire grip on ice is what the simulator cannot show. This is not one of the three probing questions. After them, ask the learner to explain what in SITL is real, what is simulated, and what it therefore can and cannot prove using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

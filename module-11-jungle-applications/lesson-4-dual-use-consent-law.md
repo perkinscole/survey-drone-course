@@ -38,6 +38,8 @@ Five hard parts, each documented in your sources:
 
 Then the law. Two US systems control exports: the **ITAR** (State Department, for defense articles on the US Munitions List) and the **EAR** (Commerce Department, for most other items). Both can apply to hardware, software and technical information, and both treat giving controlled information to a foreign person as an export, even inside the United States. And flying in another country means that country's aviation, radio and wildlife rules. Your FAA certificate is a US document.
 
+**Picture it.** Think of a surveyor invited into a family's house to photograph storm damage for a repair. The photographs show the damage and also every room, door and valuable, so the same pictures serve the repair and would serve someone planning a break-in, which is dual use. Once they are sent to an office, an insurer and a contractor, each copy sits with someone who decides again who sees it, and the family cannot call the copies back, which is the data path in the diagram. Consent is what is agreed before the first photograph: what may be taken, who gets copies and who can order them deleted. Where the picture breaks: one household can say yes or no for itself, while under the CARE Principles authority over data belongs to a people and its own governing bodies, so one person's yes is not consent, and the picture has no counterpart for export law.
+
 ## 3. Bench demo (20 min)
 
 A reading exercise at the source. The observable result is a sheet with six phrases copied word for word from the regulations, each with its section number.

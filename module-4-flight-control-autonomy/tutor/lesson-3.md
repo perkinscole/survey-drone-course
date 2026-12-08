@@ -18,6 +18,10 @@ Definition of done: each trigger recorded in SITL with message text, delay in se
 
 Before the ground test he must have written: seconds until the message, and what the motors do. A sound prediction: a message within about 1 to 3 seconds, and the motors stop (disarm) because the aircraft is on the ground at zero throttle. ArduPilot's radio failsafe page says the failsafe triggers after `RC_FS_TIMEOUT` (1 second by default) and that an armed aircraft that has landed is disarmed at once instead of starting a return (read 2026-12-06). A prediction that the motors spin up to "fly home" shows he has not separated the in-flight action from the on-ground one. If his measured result differs from the documentation, the measured result goes on the record and he looks up why.
 
+## Picture it
+
+The lesson's physical picture: holding a car in its lane in a steady crosswind, where P steers in proportion to the offset now, D eases off as the car swings back fast, and I builds up steering against the steady wind. This is not one of the three probing questions. After them, ask the learner to explain what the P, I and D terms each do and what too high or too low a gain looks like using a physical picture of his own, not the lesson's. Ask which part of his picture stands for which term or part, and where his picture breaks. If his picture is physically unsound, do not correct it. Ask a question that exposes where it fails.
+
 ## Three probing questions
 
 Ask one at a time.

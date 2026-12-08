@@ -1,10 +1,19 @@
-# Survey Drone Course
+# Rockets, satellites and aircraft: a hands-on course
+
+This course has two tracks.
+
+- **Space track (the main one).** Physics up to orbits, model rockets as engineering, radio from Bluetooth to satellites, and a rover you operate out of sight. Start at [SPACE.md](SPACE.md).
+- **Aircraft track.** Build, wire, test and fly one survey aircraft, then design, mesh radio, forest autonomy and applications. Everything below this line describes it.
+
+The space track was added on 2026-12-08, after the goal changed to an A&P certificate followed by rocket or satellite work. Nothing in the aircraft track was removed.
+
+## Aircraft track
 
 A course in how small aircraft are built, wired, controlled, tested and designed. The first 12 weeks build one aircraft and fly one survey with it: a map of invasive reed (Phragmites) on a stretch of Charles River marsh. The modules after that use the same aircraft to teach aircraft design, radio mesh networks, flight through forests, and how these systems are used in South American jungle.
 
 This repository was built from the course spec "Building Machines That Sense, Decide and Move".
 
-## Start here
+## Start here (aircraft track)
 
 1. Read [MISSION.md](MISSION.md). It holds the research question and the mission requirements every build task points back to. The mission in it is **chosen**. You need nobody's sign-off to start. The only permission you need up front is from the owner of the launch spot.
 2. Read [AIRCRAFT.md](AIRCRAFT.md). It defines the aircraft, the names of its parts and wires, and the numbers the lessons use.

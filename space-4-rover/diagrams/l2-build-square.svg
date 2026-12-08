@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>The measured square: four 1 m sides, left turns, and the closing error between start mark and finish</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">The square drive and its closing error</text>
+  <path d="M220,350 L520,350 L520,90 L220,90 z" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="370" y="372" font-size="14" text-anchor="middle" fill="#111">side 1: DRIVE 1.0</text>
+  <text x="532" y="225" font-size="14" text-anchor="start" fill="#111">side 2</text>
+  <text x="370" y="82" font-size="14" text-anchor="middle" fill="#111">side 3</text>
+  <text x="210" y="225" font-size="14" text-anchor="end" fill="#111">side 4</text>
+  <circle cx="220" cy="350" r="7" fill="#111" stroke="#222" stroke-width="2"/>
+  <text x="150" y="378" font-size="14" text-anchor="middle" fill="#111">START tape cross</text>
+  <path d="M220,350 L505,345 L525,100 L250,70 L262,330" fill="none" stroke="#003c9e" stroke-width="3" marker-end="url(#a)"/>
+  <circle cx="262" cy="330" r="7" fill="#b00000" stroke="#b00000" stroke-width="2"/>
+  <text x="275" y="322" font-size="14" text-anchor="start" fill="#b00000">where it stopped</text>
+  <line x1="220" y1="350" x2="262" y2="330" stroke="#b00000" stroke-width="3"/>
+  <rect x="560" y="280" width="220" height="90" rx="6" fill="#fff" stroke="#b00000" stroke-width="2"/>
+  <text x="670.0" y="312.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Closing error</text>
+  <text x="670.0" y="330.0" font-size="14" text-anchor="middle" fill="#111">= tape distance from</text>
+  <text x="670.0" y="348.0" font-size="14" text-anchor="middle" fill="#111">START to the rover</text>
+  <rect x="560" y="90" width="220" height="130" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="670.0" y="133.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Run it three ways:</text>
+  <text x="670.0" y="151.0" font-size="14" text-anchor="middle" fill="#111">1. encoders only</text>
+  <text x="670.0" y="169.0" font-size="14" text-anchor="middle" fill="#111">2. encoders, scrub calibrated</text>
+  <text x="670.0" y="187.0" font-size="14" text-anchor="middle" fill="#111">3. gyro heading</text>
+  <text x="20" y="425" font-size="14" text-anchor="start" fill="#111">The rover will report that it is back at (0, 0). The tape measure says how wrong that is.</text>
+</svg>

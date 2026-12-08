@@ -1,0 +1,6 @@
+SEQ 5
+# Looks fine. Passes validation. Written by someone thinking in radians.
+DRIVE 1.0
+TURN 1.57
+DRIVE 1.0
+END

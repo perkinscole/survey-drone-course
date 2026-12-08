@@ -43,6 +43,8 @@ A mechanic finishes a propeller installation and paints a stripe across each nut
 
 ![Clamp load](diagrams/l2-clamp-load.svg)
 
+**Picture it.** Put a rubber band around a deck of cards. The stretched band is the screw, the squeeze it puts on the deck is the clamp load, and the friction between the cards is what stops the parts sliding. Wrap the band round twice so it stretches further and the cards grip harder, while a slack band lets them slip, like a joint with too little torque. You can see a rubber band stretch, but you cannot see a screw stretch, so you measure the turning effort and accept that thread friction takes most of it. Where the picture breaks: a band stretches a long way and springs back, while a steel screw stretches too little to see, and overdoing it strips the aluminum thread or cracks the carbon plate with no warning.
+
 ## 3. Bench demo (20 min)
 
 **Stage 1: make a torque gauge and read a stripe (10 min).**
