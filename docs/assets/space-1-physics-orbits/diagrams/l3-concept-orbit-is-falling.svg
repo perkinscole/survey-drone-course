@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="580" viewBox="0 0 800 580">
+  <title>Newton's cannon: a ball thrown level from a tower lands farther away the faster it is thrown, until it falls all the way around the Earth</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+  <text x="20" y="30" class="h">An orbit is falling without ever reaching the ground</text>
+  <circle cx="300" cy="330" r="190" class="tint"/>
+  <text x="300" y="336" class="b mid">Earth</text>
+  <path d="M288,142 L300,110 L312,142 z" class="box"/>
+  <path d="M300,110 L370,110" class="flow"/>
+  <text x="150" y="104" class="small">thrown level from a tower</text>
+  <path d="M300,110 Q360,110 378,157" class="line"/>
+  <path d="M300,110 Q470,110 472,250" class="line"/>
+  <circle cx="300" cy="330" r="220" class="dash"/>
+  <text x="386" y="146" class="b">A</text>
+  <text x="480" y="246" class="b">B</text>
+  <text x="58" y="336" class="b">C</text>
+  <text x="540" y="90">A: slow. Lands close by.</text>
+  <text x="540" y="116">B: faster. The ground curves</text>
+  <text x="540" y="136">away under it, so it lands</text>
+  <text x="540" y="156">farther round.</text>
+  <text x="540" y="190" class="b">C: fast enough that the ground</text>
+  <text x="540" y="210" class="b">curves away as fast as it falls.</text>
+  <text x="540" y="230">It never lands. That is an orbit.</text>
+  <text x="540" y="274">The Earth's surface drops 5 m</text>
+  <text x="540" y="294">in every 8 km of level travel.</text>
+  <text x="540" y="314">A thing falls 5 m in its first</text>
+  <text x="540" y="334">second. So: about 8 km/s.</text>
+  <text x="540" y="378" class="b">v = sqrt( mu / r )</text>
+  <text x="540" y="402" class="small">7.9 km/s at the surface</text>
+  <text x="540" y="420" class="small">7.67 km/s at 400 km</text>
+  <text x="20" y="560" class="small">Not to scale: at this size the Space Station's orbit would be 12 pixels above the surface.</text>
+</svg>

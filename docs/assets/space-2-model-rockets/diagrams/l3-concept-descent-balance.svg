@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <title>Forces on a rocket under a parachute, and how wind drift follows from descent rate</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Descent: drag grows with speed until it equals weight</text>
+  <path d="M130,150 m-90,0 a90,60 0 0 1 180,0 z" class="tint"/>
+  <path d="M40,150 L130,270 L220,150" class="thin"/>
+  <path d="M130,150 L130,270" class="thin"/>
+  <rect x="122" y="270" width="16" height="70" class="box"/>
+  <path d="M130,120 L130,62" class="flow"/>
+  <text x="142" y="80" class="b">drag = 0.5 x rho x v x v x Cd x A</text>
+  <path d="M130,345 L130,400" class="flow"/>
+  <text x="142" y="392" class="b">weight = m x g</text>
+  <text x="250" y="150" class="small">A: canopy area</text>
+  <text x="250" y="170" class="small">Cd: about 0.8 to start,</text>
+  <text x="250" y="188" class="small">then your drop test value</text>
+  <text x="150" y="312" class="small">m: everything that comes down,</text>
+  <text x="150" y="330" class="small">with the burned out motor</text>
+  <rect x="20" y="420" width="390" height="50" class="tint"/>
+  <text x="215" y="450" class="b mid">steady descent: drag = weight</text>
+  <text x="440" y="70" class="small">time in the air = height / descent rate</text>
+  <text x="440" y="90" class="small">drift = wind speed x time in the air</text>
+  <text x="440" y="116" class="small">Slower descent: softer landing, longer walk.</text>
+  <rect x="440" y="455" width="345" height="12" class="ground"/>
+  <path d="M480,455 L480,190" class="thin"/>
+  <path d="M480,190 L740,455" class="dash"/>
+  <circle cx="480" cy="190" r="6" class="dot"/>
+  <text x="492" y="188" class="small">parachute opens</text>
+  <path d="M620,160 L720,160" class="flow"/>
+  <text x="670" y="150" class="b mid">wind</text>
+  <text x="470" y="330" class="b end">height</text>
+  <path d="M482,440 L738,440" class="flow"/>
+  <text x="560" y="430" class="b mid">drift</text>
+  <text x="480" y="487" class="small mid">pad</text>
+</svg>

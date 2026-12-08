@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430">
+  <title>The design loop from requirements through mass budget and prediction to a checked design</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Design is a loop: requirements first, then go round until every check passes</text>
+  <rect x="30" y="60" width="220" height="96" class="tint"/>
+  <text x="140" y="84" class="b mid">1. Requirements</text>
+  <text x="140" y="106" class="small mid">payload, target altitude,</text>
+  <text x="140" y="124" class="small mid">field size, wind limit,</text>
+  <text x="140" y="142" class="small mid">margin, descent rate</text>
+  <rect x="290" y="60" width="220" height="96" class="box"/>
+  <text x="400" y="84" class="b mid">2. Choose</text>
+  <text x="400" y="106" class="small mid">tube that fits the payload,</text>
+  <text x="400" y="124" class="small mid">nose, fins, motor mount,</text>
+  <text x="400" y="142" class="small mid">parachute, motor</text>
+  <rect x="550" y="60" width="220" height="96" class="box"/>
+  <text x="660" y="84" class="b mid">3. Mass budget</text>
+  <text x="660" y="106" class="small mid">every part: mass and position.</text>
+  <text x="660" y="124" class="small mid">Gives liftoff mass and CG.</text>
+  <text x="660" y="142" class="small mid">Add 10% for glue and paint</text>
+  <rect x="550" y="210" width="220" height="96" class="box"/>
+  <text x="660" y="234" class="b mid">4. Predict</text>
+  <text x="660" y="256" class="small mid">CP and margin (Lesson 2)</text>
+  <text x="660" y="274" class="small mid">altitude and delay (Session A)</text>
+  <text x="660" y="292" class="small mid">descent rate and drift</text>
+  <rect x="290" y="210" width="220" height="96" class="warn"/>
+  <text x="400" y="234" class="b mid">5. Check every requirement</text>
+  <text x="400" y="256" class="small mid">design_sheet.py lists</text>
+  <text x="400" y="274" class="small mid">each check that fails</text>
+  <rect x="30" y="210" width="220" height="96" class="box"/>
+  <text x="140" y="234" class="b mid">6. Change one thing</text>
+  <text x="140" y="256" class="small mid">write down what and why,</text>
+  <text x="140" y="274" class="small mid">then go round again</text>
+  <path d="M250,108 L288,108" class="flow"/>
+  <path d="M510,108 L548,108" class="flow"/>
+  <path d="M660,156 L660,208" class="flow"/>
+  <path d="M550,258 L512,258" class="flow"/>
+  <path d="M290,258 L252,258" class="flow"/>
+  <path d="M140,210 L140,180 L400,180 L400,158" class="flow"/>
+  <text x="150" y="198" class="small">a check failed</text>
+  <path d="M400,306 L400,348" class="flow"/>
+  <text x="412" y="332" class="small">all pass</text>
+  <rect x="250" y="350" width="300" height="60" class="tint"/>
+  <text x="400" y="376" class="b mid">7. Same design in OpenRocket</text>
+  <text x="400" y="396" class="small mid">two tools agree, or you find out why not</text>
+</svg>

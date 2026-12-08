@@ -151,6 +151,7 @@
       renderQuiz(main.querySelector("#quiz-host"));
     } else main.innerHTML = h;
     adapt(id);
+    addVideos(p);
     var boxes = main.querySelectorAll("li input[type=checkbox]");
     var saved = state.checks[id] || {};
     boxes.forEach(function (b, i) {
@@ -405,6 +406,47 @@
       };
       r.readAsText(f);
     });
+  }
+
+
+  // ---------- videos ----------
+  function videoId(url) { var m = /(?:v=|youtu\.be\/)([A-Za-z0-9_-]{11})/.exec(url || ""); return m ? m[1] : null; }
+  function addVideos(p) {
+    if (!p.videos || !p.videos.length) return;
+    var canEmbed = !window.claude && !/claude/i.test(location.hostname);
+    var sec = el("section", { "class": "videos" });
+    sec.appendChild(el("h2", {}, p.videos.length > 1 ? "Watch: " + p.videos.length + " videos for this lesson" : "Watch: a video for this lesson"));
+    var note = el("p", { "class": "note" });
+    note.textContent = "Picked to build intuition for this lesson. They are other people's videos and were chosen from search results, not reviewed minute by minute. Where a video and the lesson disagree on a number, use the lesson.";
+    sec.appendChild(note);
+    p.videos.forEach(function (v) {
+      var id = videoId(v.url); if (!id) return;
+      var card = el("div", { "class": "video" });
+      var frame = el("div", { "class": "video-frame" });
+      if (canEmbed) {
+        var btn = el("button", { type: "button", "class": "video-play", "aria-label": "Play video here" });
+        var img = el("img", { src: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", alt: "", loading: "lazy" });
+        btn.appendChild(img); btn.appendChild(el("span", { "class": "play-badge" }, "Play"));
+        btn.addEventListener("click", function () {
+          frame.innerHTML = "";
+          frame.appendChild(el("iframe", { src: "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1", title: "Video player",
+            allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture", allowfullscreen: "" }));
+        });
+        frame.appendChild(btn);
+        card.appendChild(frame);
+      }
+      var meta = el("div", { "class": "video-meta" });
+      var t = el("a", { href: "https://www.youtube.com/watch?v=" + id, target: "_blank", rel: "noopener", "class": "video-title" }); t.textContent = v.title || "Video";
+      meta.appendChild(t);
+      if (v.channel) { var c = el("span", { "class": "note" }); c.textContent = v.channel; meta.appendChild(c); }
+      if (v.why) { var w = el("p"); w.textContent = v.why; meta.appendChild(w); }
+      var o = el("a", { href: "https://www.youtube.com/watch?v=" + id, target: "_blank", rel: "noopener", "class": "chip" }); o.textContent = "Open on YouTube";
+      meta.appendChild(o);
+      card.appendChild(meta); sec.appendChild(card);
+    });
+    var hs = main.querySelectorAll("h2"), before = null;
+    for (var i = 0; i < hs.length; i++) if (/^\s*\d+\.\s/.test(hs[i].textContent)) { before = hs[i]; break; }
+    if (before) before.parentNode.insertBefore(sec, before); else main.appendChild(sec);
   }
 
   var pendingAnchor = null;

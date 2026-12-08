@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>Staging: drop the dead mass, then burn again</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Staging: drop the dead mass, then burn again</text>
+  <text x="20" y="58" class="small">Each stage is its own rocket equation. The spent booster is dropped before the next burn.</text>
+  <path d="M60,130 Q85,116 110,116 L310,116 L310,144 L110,144 Q85,144 60,130 z" class="box"/>
+  <path d="M265,116 L290,88 L314,88 L310,116 z" class="tint"/>
+  <path d="M265,144 L290,172 L314,172 L310,144 z" class="tint"/>
+  <rect x="310" y="116" width="70" height="28" class="warn"/>
+  <path d="M335,116 L350,88 L384,88 L380,116 z" class="tint"/>
+  <path d="M335,144 L350,172 L384,172 L380,144 z" class="tint"/>
+  <text x="185" y="100" class="small mid">upper stage</text>
+  <text x="345" y="200" class="small mid">booster</text>
+  <text x="60" y="230" class="b">1. Booster burn</text>
+  <text x="60" y="252" class="small">It pushes everything:</text>
+  <text x="60" y="271" class="small">m start = 84.9 g, m end = 79.3 g</text>
+  <text x="60" y="290" class="small">ratio 1.071, gain 53 m/s</text>
+  <path d="M450,110 Q475,96 500,96 L700,96 L700,124 L500,124 Q475,124 450,110 z" class="box"/>
+  <path d="M655,96 L680,68 L704,68 L700,96 z" class="tint"/>
+  <path d="M655,124 L680,152 L704,152 L700,124 z" class="tint"/>
+  <rect x="715" y="150" width="60" height="24" class="warn"/>
+  <path d="M745,178 L745,215" class="flow"/>
+  <text x="575" y="80" class="small mid">upper stage flies on</text>
+  <text x="700" y="235" class="small mid">spent booster falls</text>
+  <text x="450" y="270" class="b">2. Upper stage burn</text>
+  <text x="450" y="292" class="small">It pushes only itself:</text>
+  <text x="450" y="311" class="small">m start = 56.4 g, m end = 53.0 g</text>
+  <text x="450" y="330" class="small">ratio 1.062, gain 42 m/s</text>
+  <path d="M392,130 L440,130" class="flow"/>
+  <rect x="40" y="360" width="720" height="100" class="tint"/>
+  <text x="56" y="386" class="b">gain of one stage = Isp x g0 x ln(m start / m end)</text>
+  <text x="56" y="412" class="small">Staged: 53 + 42 = 95 m/s. The same two motors in one burn, nothing dropped: 83 m/s.</text>
+  <text x="56" y="436" class="small">The 23 g of spent booster is mass the second burn does not have to speed up.</text>
+</svg>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="437" viewBox="0 0 800 437">
+  <title>Two radios in one node: Bluetooth Low Energy to the phone and LoRa to the other node</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="437" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Two radios in one node: a fast short link and a slow long one</text>
+  <rect x="30" y="70" width="150" height="60" rx="6" class="tint"/>
+  <text x="105.0" y="96.0" class="b mid">Phone</text>
+  <text x="105.0" y="115.0" class="small mid">Meshtastic app</text>
+  <rect x="320" y="70" width="160" height="60" rx="6" class="tint"/>
+  <text x="400.0" y="96.0" class="b mid">Node A</text>
+  <text x="400.0" y="115.0" class="small mid">nRF52840 + SX1262</text>
+  <rect x="620" y="70" width="150" height="60" rx="6" class="tint"/>
+  <text x="695.0" y="96.0" class="b mid">Node B</text>
+  <text x="695.0" y="115.0" class="small mid">same settings</text>
+  <path d="M180,100 L318,100" class="flow"/>
+  <path d="M318,112 L182,112" class="flow"/>
+  <path d="M480,100 L618,100" class="flow"/>
+  <path d="M618,112 L482,112" class="flow"/>
+  <text x="250" y="90" class="b mid">Bluetooth LE</text>
+  <text x="250" y="135" class="small mid">2.4 GHz, a few meters</text>
+  <text x="550" y="90" class="b mid">LoRa</text>
+  <text x="550" y="135" class="small mid">915 MHz, kilometers</text>
+  <rect x="20" y="175" width="760" height="32" rx="0" class="tint"/>
+  <text x="32" y="197" class="b"></text>
+  <text x="260" y="197" class="b">Bluetooth Low Energy</text>
+  <text x="530" y="197" class="b">LoRa (Long Fast preset)</text>
+  <rect x="20" y="207" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="229">Band in the US</text>
+  <text x="260" y="229" class="small">2400 to 2483.5 MHz</text>
+  <text x="530" y="229" class="small">902 to 928 MHz</text>
+  <rect x="20" y="239" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="261">Data rate</text>
+  <text x="260" y="261" class="small">1,000,000 bits per second</text>
+  <text x="530" y="261" class="small">about 1,070 bits per second</text>
+  <rect x="20" y="271" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="293">Weakest usable signal</text>
+  <text x="260" y="293" class="small">about -95 dBm</text>
+  <text x="530" y="293" class="small">about -131 dBm</text>
+  <rect x="20" y="303" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="325">Loss in the first meter</text>
+  <text x="260" y="325" class="small">40 dB</text>
+  <text x="530" y="325" class="small">32 dB</text>
+  <rect x="20" y="335" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="357">Good for</text>
+  <text x="260" y="357" class="small">a link to the thing in your hand</text>
+  <text x="530" y="357" class="small">a few bytes sent a long way</text>
+  <text x="20" y="395" class="small">The same node carries both radios. One trades reach for speed, the other speed for reach.</text>
+  <text x="20" y="417" class="small">Sensitivity figures: the chip maker's sheet for Bluetooth, the Meshtastic preset table for LoRa.</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>Ground tests H1 to H8 for a staged, clustered rocket</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Ground tests H1 to H8 for a staged, clustered rocket</text>
+  <text x="20" y="58" class="small">Eight checks by hand, scale, ruler and string. No motor is lit, no starter is fitted, nothing is fired.</text>
+  <rect x="40" y="80" width="350" height="62" class="tint"/>
+  <text x="54" y="105" class="b">H1 mass</text>
+  <text x="54" y="127" class="small">every stage and the stack, within 5% of the sheet</text>
+  <rect x="410" y="80" width="350" height="62" class="tint"/>
+  <text x="424" y="105" class="b">H2 balance, every configuration</text>
+  <text x="424" y="127" class="small">margin 1.0 caliber or more, each one</text>
+  <rect x="40" y="156" width="350" height="62" class="tint"/>
+  <text x="54" y="181" class="b">H3 motor retention</text>
+  <text x="54" y="203" class="small">each motor held both ways, by hand</text>
+  <rect x="410" y="156" width="350" height="62" class="tint"/>
+  <text x="424" y="181" class="b">H4 joint fit</text>
+  <text x="424" y="203" class="small">holds when lifted, parts with a light pull</text>
+  <rect x="40" y="232" width="350" height="62" class="tint"/>
+  <text x="54" y="257" class="b">H5 joint strength</text>
+  <text x="54" y="279" class="small">stack carries the peak load as dead weight</text>
+  <rect x="410" y="232" width="350" height="62" class="tint"/>
+  <text x="424" y="257" class="b">H6 swing test, every configuration</text>
+  <text x="424" y="279" class="small">3 of 3 nose first</text>
+  <rect x="40" y="308" width="350" height="62" class="tint"/>
+  <text x="54" y="333" class="b">H7 recovery, every piece</text>
+  <text x="54" y="355" class="small">drawn out by hand, opens, lines straight</text>
+  <rect x="410" y="308" width="350" height="62" class="tint"/>
+  <text x="424" y="333" class="b">H8 rail fit</text>
+  <text x="424" y="355" class="small">slides the full rail under its own weight</text>
+  <rect x="40" y="396" width="720" height="74" class="warn"/>
+  <text x="56" y="420" class="b">H5: the joint under the upper stage sees F = m above x (a + g) + drag.</text>
+  <text x="56" y="442" class="small">Candidate A: 0.234 kg x (19.9 + 1) x 9.81 = 48 N, the weight of about 4.9 kg.</text>
+  <text x="56" y="462" class="small">Stand the stack on the bench and rest that weight on the nose for 10 seconds. Nothing may crease or slip.</text>
+</svg>

@@ -1,6 +1,124 @@
 {
  "modules": [
   {
+   "label": "Space 1",
+   "name": "Physics to orbits",
+   "track": "Space track",
+   "badge": "S1",
+   "overview": "p-s1-readme",
+   "sessions": [
+    "p-s1-lesson-1-motion-force",
+    "p-s1-lesson-2-energy-momentum",
+    "p-s1-build-session-a",
+    "p-s1-lesson-3-gravity-orbits",
+    "p-s1-lesson-4-getting-around",
+    "p-s1-build-session-b"
+   ],
+   "extras": [
+    "p-s1-photos-needed",
+    "p-s1-to-verify",
+    "p-s1-code-readme",
+    "p-s1-parts",
+    "p-s1-tutor-lesson-1",
+    "p-s1-tutor-lesson-2",
+    "p-s1-tutor-lesson-3",
+    "p-s1-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Space 2",
+   "name": "Model rockets",
+   "track": "Space track",
+   "badge": "S2",
+   "overview": "p-s2-readme",
+   "sessions": [
+    "p-s2-lesson-1-how-rockets-fly",
+    "p-s2-lesson-2-stability",
+    "p-s2-build-session-a",
+    "p-s2-lesson-3-design-your-own",
+    "p-s2-lesson-4-build-and-qualify",
+    "p-s2-build-session-b",
+    "p-s2-capstone-1-staging",
+    "p-s2-capstone-2-clusters",
+    "p-s2-capstone-3-design-ten-motor",
+    "p-s2-capstone-4-build-and-fly"
+   ],
+   "extras": [
+    "p-s2-photos-needed",
+    "p-s2-to-verify",
+    "p-s2-code-readme",
+    "p-s2-code-data-motors-source",
+    "p-s2-parts",
+    "p-s2-templates-build-record",
+    "p-s2-templates-capstone-design-sheet",
+    "p-s2-templates-capstone-flight-card",
+    "p-s2-templates-capstone-review-packet",
+    "p-s2-templates-capstone-trade-study",
+    "p-s2-templates-design-sheet",
+    "p-s2-templates-flight-card",
+    "p-s2-templates-flight-report",
+    "p-s2-tutor-capstone-1",
+    "p-s2-tutor-capstone-2",
+    "p-s2-tutor-capstone-3",
+    "p-s2-tutor-capstone-4",
+    "p-s2-tutor-lesson-1",
+    "p-s2-tutor-lesson-2",
+    "p-s2-tutor-lesson-3",
+    "p-s2-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Space 3",
+   "name": "Radio and satellites",
+   "track": "Space track",
+   "badge": "S3",
+   "overview": "p-s3-readme",
+   "sessions": [
+    "p-s3-lesson-1-link-budget",
+    "p-s3-lesson-2-bluetooth-meshtastic",
+    "p-s3-build-session-a",
+    "p-s3-lesson-3-satellite-links",
+    "p-s3-lesson-4-receiving-a-satellite",
+    "p-s3-build-session-b"
+   ],
+   "extras": [
+    "p-s3-photos-needed",
+    "p-s3-to-verify",
+    "p-s3-code-readme",
+    "p-s3-parts",
+    "p-s3-tutor-lesson-1",
+    "p-s3-tutor-lesson-2",
+    "p-s3-tutor-lesson-3",
+    "p-s3-tutor-lesson-4"
+   ]
+  },
+  {
+   "label": "Space 4",
+   "name": "Rover",
+   "track": "Space track",
+   "badge": "S4",
+   "overview": "p-s4-readme",
+   "sessions": [
+    "p-s4-lesson-1-mobility",
+    "p-s4-lesson-2-odometry",
+    "p-s4-build-session-a",
+    "p-s4-lesson-3-operations-delay",
+    "p-s4-lesson-4-autonomy-fault-protection",
+    "p-s4-build-session-b"
+   ],
+   "extras": [
+    "p-s4-photos-needed",
+    "p-s4-to-verify",
+    "p-s4-code-readme",
+    "p-s4-parts",
+    "p-s4-templates-sol-plan-card",
+    "p-s4-tutor-lesson-1",
+    "p-s4-tutor-lesson-2",
+    "p-s4-tutor-lesson-3",
+    "p-s4-tutor-lesson-4"
+   ]
+  },
+  {
    "label": "Module 0",
    "name": "Setup",
    "track": "Aircraft track",
@@ -327,6 +445,7 @@
   }
  ],
  "reference": [
+  "p-space",
   "p-mission",
   "p-aircraft",
   "p-safety",
@@ -338,6 +457,9 @@
   "p-build-record-readme",
   "p-progress",
   "p-build-log",
+  "p-build-record-rover-readme",
+  "p-build-record-space-1-readme",
+  "p-build-record-space-3-readme",
   "p-faa-study-to-verify"
  ]
 }

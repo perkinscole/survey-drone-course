@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Marking three fin lines on a body tube with a paper strip and a door frame</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Fin alignment: mark, transfer, draw, check</text>
+  <text x="20" y="62" class="b">1. Wrap a paper strip, mark the overlap</text>
+  <rect x="40" y="90" width="300" height="50" class="box"/>
+  <path d="M60,80 L60,150" class="line"/><path d="M320,80 L320,150" class="line"/>
+  <path d="M62,165 L318,165" class="flow"/>
+  <text x="190" y="188" class="small mid">circumference C. Diameter = C / 3.1416</text>
+  <path d="M146.7,90 L146.7,140" class="dash"/><path d="M233.3,90 L233.3,140" class="dash"/>
+  <text x="103" y="120" class="small mid">C / 3</text>
+  <text x="190" y="120" class="small mid">C / 3</text>
+  <text x="277" y="120" class="small mid">C / 3</text>
+  <text x="20" y="230" class="b">2. Transfer the marks to the tube</text>
+  <circle cx="190" cy="330" r="60" class="box"/>
+  <path d="M190,270 L190,240" class="line" stroke-width="5"/>
+  <path d="M242,360 L268,375" class="line" stroke-width="5"/>
+  <path d="M138,360 L112,375" class="line" stroke-width="5"/>
+  <text x="190" y="335" class="small mid">120 degrees</text>
+  <text x="190" y="415" class="small mid">tube seen from behind, three fins</text>
+  <text x="420" y="62" class="b">3. Draw each line along the tube</text>
+  <path d="M430,90 L430,250 L470,250 L470,130 L760,130 L760,90 z" class="ground"/>
+  <text x="560" y="115" class="small">a door frame or a length of angle</text>
+  <rect x="470" y="150" width="280" height="44" class="box"/>
+  <path d="M470,150 L750,150" class="line" stroke-width="4"/>
+  <text x="610" y="178" class="small mid">tube resting in the corner</text>
+  <text x="430" y="275" class="small">The corner holds the tube straight.</text>
+  <text x="430" y="293" class="small">Run the pencil along the edge at each mark.</text>
+  <text x="420" y="335" class="b">4. Check each fin after the glue grabs</text>
+  <text x="430" y="359" class="small">Sight from behind along the tube:</text>
+  <text x="430" y="377" class="small">each fin lies on its line and points</text>
+  <text x="430" y="395" class="small">straight out from the center.</text>
+  <text x="430" y="413" class="small">Limit: 1 mm off the line at the tip.</text>
+</svg>

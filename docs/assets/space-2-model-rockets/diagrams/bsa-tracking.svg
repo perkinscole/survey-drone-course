@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <title>Altitude from elevation angles with one tracker and with two trackers</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Altitude from angles: one tracker or two</text>
+  <text x="20" y="62" class="b">One tracker</text>
+  <rect x="20" y="300" width="350" height="12" class="ground"/>
+  <path d="M60,300 L300,300 L300,110 z" class="thin"/>
+  <path d="M60,300 L300,110" class="dash"/>
+  <circle cx="300" cy="110" r="6" class="dot"/>
+  <text x="310" y="108" class="small">peak</text>
+  <text x="300" y="332" class="small mid">pad</text>
+  <text x="60" y="332" class="small mid">tracker</text>
+  <path d="M110,300 A50,50 0 0 0 99,268" class="line"/>
+  <text x="118" y="286" class="b">angle</text>
+  <text x="180" y="332" class="b mid">baseline</text>
+  <text x="310" y="210" class="b">h</text>
+  <text x="20" y="362" class="small">h = baseline x tan(angle) + eye height</text>
+  <text x="20" y="382" class="small">Wrong if the rocket is not above the pad</text>
+  <text x="20" y="400" class="small">at its peak. Stand across the wind.</text>
+  <text x="420" y="62" class="b">Two trackers, pad between them</text>
+  <rect x="410" y="300" width="380" height="12" class="ground"/>
+  <path d="M440,300 L640,120" class="dash"/>
+  <path d="M760,300 L640,120" class="dash"/>
+  <path d="M640,120 L640,300" class="thin"/>
+  <circle cx="640" cy="120" r="6" class="dot"/>
+  <text x="440" y="332" class="small mid">tracker A</text>
+  <text x="760" y="332" class="small mid">tracker B</text>
+  <text x="600" y="332" class="small mid">pad</text>
+  <path d="M600,300 L600,290" class="line"/>
+  <path d="M490,300 A50,50 0 0 0 477,267" class="line"/>
+  <text x="498" y="286" class="b">A</text>
+  <path d="M710,300 A50,50 0 0 1 732,258" class="line"/>
+  <text x="692" y="286" class="b">B</text>
+  <text x="648" y="215" class="b">h</text>
+  <text x="420" y="362" class="small">h = b x tan(A) x tan(B) / (tan(A) + tan(B))</text>
+  <text x="420" y="382" class="small">b is the distance from A to B. Drift along</text>
+  <text x="420" y="400" class="small">the line A to B cancels. Drift across it does not.</text>
+</svg>

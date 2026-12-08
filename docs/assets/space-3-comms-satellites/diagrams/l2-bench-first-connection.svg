@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="345" viewBox="0 0 800 345">
+  <title>First connection: laptop by USB cable and phone by Bluetooth to one Meshtastic node</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="345" fill="#ffffff"/>
+  <text x="20" y="30" class="h">First connection to one node, by cable and by Bluetooth</text>
+  <rect x="30" y="80" width="150" height="60" rx="6" class="tint"/>
+  <text x="105.0" y="106.0" class="b mid">Laptop</text>
+  <text x="105.0" y="125.0" class="small mid">meshtastic CLI</text>
+  <rect x="320" y="80" width="160" height="60" rx="6" class="tint"/>
+  <text x="400.0" y="106.0" class="b mid">Node A</text>
+  <text x="400.0" y="125.0" class="small mid">antenna on first</text>
+  <rect x="30" y="200" width="150" height="60" rx="6" class="tint"/>
+  <text x="105.0" y="226.0" class="b mid">Phone</text>
+  <text x="105.0" y="245.0" class="small mid">Meshtastic app</text>
+  <path d="M180,110 L318,110" class="flow"/>
+  <text x="250" y="100" class="small mid">USB-C data cable</text>
+  <path d="M180,230 L350,230 L350,142" class="flow"/>
+  <text x="265" y="250" class="small mid">Bluetooth LE, PIN pairing</text>
+  <path d="M400,80 L400,48" class="line"/>
+  <text x="410" y="58" class="small">LoRa antenna</text>
+  <rect x="560" y="60" width="210" height="200" rx="6" class="warn"/>
+  <text x="665" y="85" class="b mid">Read and write down</text>
+  <text x="572" y="125" class="small">FCC ID on the board</text>
+  <text x="572" y="149" class="small">frequency marking: 915 MHz</text>
+  <text x="572" y="173" class="small">firmware version</text>
+  <text x="572" y="197" class="small">node id, like !a1b2c3d4</text>
+  <text x="572" y="221" class="small">region: UNSET until you set it</text>
+  <text x="20" y="300" class="small">Order: antenna, then power. Region US and preset Long Fast before anything else.</text>
+  <text x="20" y="322" class="small">The phone reaches the node only from a few meters. The laptop cable works at any time.</text>
+</svg>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>The capstone progression</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The capstone progression</text>
+  <text x="20" y="58" class="small">Five gates. Each closes on logged flights that went as planned. The next one stays locked until it does.</text>
+  <rect x="24" y="90" width="136" height="130" class="tint"/>
+  <text x="92" y="116" class="b mid">Gate 1</text>
+  <text x="92" y="144" class="small mid">your own single</text>
+  <text x="92" y="163" class="small mid">motor design</text>
+  <text x="92" y="200" class="b mid">1 flight</text>
+  <path d="M160,155 L176,155" class="flow"/>
+  <rect x="178" y="90" width="136" height="130" class="tint"/>
+  <text x="246" y="116" class="b mid">Gate 2</text>
+  <text x="246" y="144" class="small mid">commercial</text>
+  <text x="246" y="163" class="small mid">two-stage kit</text>
+  <text x="246" y="200" class="b mid">2 flights</text>
+  <path d="M314,155 L330,155" class="flow"/>
+  <rect x="332" y="90" width="136" height="130" class="tint"/>
+  <text x="400" y="116" class="b mid">Gate 3</text>
+  <text x="400" y="144" class="small mid">three motor</text>
+  <text x="400" y="163" class="small mid">cluster</text>
+  <text x="400" y="200" class="b mid">2 flights</text>
+  <path d="M468,155 L484,155" class="flow"/>
+  <rect x="486" y="90" width="136" height="130" class="tint"/>
+  <text x="554" y="116" class="b mid">Gate 4</text>
+  <text x="554" y="144" class="small mid">pathfinder: 2 stages,</text>
+  <text x="554" y="163" class="small mid">clustered booster</text>
+  <text x="554" y="200" class="b mid">2 flights</text>
+  <path d="M622,155 L638,155" class="flow"/>
+  <rect x="640" y="90" width="136" height="130" class="warn"/>
+  <text x="708" y="116" class="b mid">Gate 5</text>
+  <text x="708" y="144" class="small mid">the ten motor</text>
+  <text x="708" y="163" class="small mid">rocket</text>
+  <text x="708" y="200" class="b mid">1 flight</text>
+  <text x="24" y="256" class="b">What each gate adds</text>
+  <text x="24" y="282" class="small">Gate 2: an ignition that happens in the air, a part that is dropped, two stability margins.</text>
+  <text x="24" y="306" class="small">Gate 3: several starters at once, summed thrust, a motor that may not light.</text>
+  <text x="24" y="330" class="small">Gate 4: both together, in your own design, with a booster that needs its own recovery.</text>
+  <text x="24" y="354" class="small">Gate 5: the same again, with seven or so motors on the pad and a trade study behind it.</text>
+  <rect x="24" y="384" width="752" height="56" class="tint"/>
+  <text x="40" y="408" class="small">A flight counts only if: the range safety officer approved it, every motor lit, every stage lit,</text>
+  <text x="40" y="428" class="small">every piece came back, and a prediction was written first. python3 tools/progression.py shows where you are.</text>
+</svg>

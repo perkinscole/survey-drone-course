@@ -3,7 +3,7 @@
  "name": "Model rocket flight, stability and recovery",
  "module": "Space 2",
  "lessons": [],
- "always": "The safety rules and the launch day check in the README, reading the NAR Model Rocket Safety Code and the club's own page yourself, the ground tests G1 to G7 in Lesson 4, and every flight card with its prediction written before the flight stay in full.",
+ "always": "The safety rules and the launch day check in the README, reading the NAR Model Rocket Safety Code and the club's own page yourself, the ground tests G1 to G7 in Lesson 4, and every flight card with its prediction written before the flight stay in full. In the capstone, the five gates in order, the model rocket limits summed from the motor packages, and the range safety officer's approval of every clustered or staged design stay in full.",
  "bridge": "Before Space 2, spend 20 minutes with Space 1: write down what impulse is and its unit, the rocket equation with the meaning of each term, and how you would find the net force on an object with two forces acting in opposite directions.",
  "questions": [
   {
@@ -74,6 +74,41 @@
    ],
    "answer": 2,
    "why": "At steady descent, drag equals weight. Drag goes with area times speed squared. Twice the diameter is four times the area, so speed squared must fall to a quarter, and speed to a half.",
+   "key": false
+  },
+  {
+   "type": "number",
+   "q": "A rocket has two motors that must both light on the pad. Each one lights 9 times in 10, and one does not affect the other. What is the chance that both light? Answer as a number between 0 and 1.",
+   "answer": 0.81,
+   "tol": 0.005,
+   "unit": "",
+   "why": "Independent chances multiply: 0.9 x 0.9 = 0.81. Every motor added multiplies in another factor below 1, so a ten motor rocket needs each motor to be far more reliable than a one motor rocket does.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "Three identical motors are lit together in a cluster. Compared with one of those motors alone, what happens to the total impulse and to the burn time?",
+   "options": [
+    "Both triple",
+    "Total impulse triples, burn time stays the same",
+    "Total impulse stays the same, burn time triples",
+    "Both stay the same, only the peak thrust triples"
+   ],
+   "answer": 1,
+   "why": "Motors burning side by side push at the same time, so thrust adds and total impulse adds. Each motor still burns for as long as it would alone. Propellant mass also adds, and for model rockets that is the limit a large cluster reaches first.",
+   "key": false
+  },
+  {
+   "type": "choice",
+   "q": "A two-stage rocket drops its empty booster and lights the upper stage. Why does the same upper motor add more speed than it would with the empty booster still attached?",
+   "options": [
+    "The upper motor burns hotter at altitude",
+    "The air is thinner, so drag is gone",
+    "The mass the motor has to accelerate is smaller, so the ratio of start mass to end mass is larger",
+    "The booster's leftover thrust adds to it"
+   ],
+   "answer": 2,
+   "why": "The rocket equation gives the speed gained as exhaust speed times the logarithm of start mass over end mass. Dropping dead mass lowers both, and that raises their ratio. The motor is unchanged.",
    "key": false
   }
  ]

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>One motor out: an off-centre push against the fins</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One motor out: an off-centre push against the fins</text>
+  <text x="20" y="58" class="small">Seen from behind: three motors, one did not light. Seen from the side: who wins the turning contest.</text>
+  <circle cx="150" cy="190" r="95" class="box"/>
+  <circle cx="196" cy="190" r="34" class="dark"/>
+  <circle cx="127" cy="150.163" r="34" class="warn"/>
+  <circle cx="127" cy="229.837" r="34" class="warn"/>
+  <circle cx="150" cy="190" r="4" class="dot"/>
+  <circle cx="127" cy="190" r="6" class="dot"/>
+  <text x="196" y="195" class="mid b" style="fill:#ffffff">out</text>
+  <text x="150" y="310" class="small mid">thrust line moves away</text>
+  <text x="150" y="328" class="small mid">from the dead motor</text>
+  <path d="M127,198 L127,296" class="thin"/>
+  <path d="M330,190 Q355,170 380,170 L690,170 L690,210 L380,210 Q355,210 330,190 z" class="box"/>
+  <path d="M645,170 L670,142 L694,142 L690,170 z" class="tint"/>
+  <path d="M645,210 L670,238 L694,238 L690,210 z" class="tint"/>
+  <circle cx="520" cy="190" r="7" class="dot"/>
+  <text x="520" y="160" class="b mid">CG</text>
+  <circle cx="610" cy="190" r="7" class="box"/>
+  <text x="610" y="160" class="b mid">CP</text>
+  <path d="M735,200 L695,200" class="flow"/>
+  <text x="742" y="186" class="b">T</text>
+  <text x="790" y="222" class="small end">off centre by r</text>
+  <path d="M610,280 L610,216" class="flow"/>
+  <text x="610" y="300" class="small mid">fins push back: N</text>
+  <path d="M520,255 L610,255" class="thin"/>
+  <text x="565" y="250" class="small mid">arm</text>
+  <rect x="40" y="350" width="720" height="120" class="tint"/>
+  <text x="56" y="376" class="b">moment from the missing motor = T out x r</text>
+  <text x="56" y="400" class="b">moment from the fins = 0.5 x rho x v x v x A x CNa x angle x arm</text>
+  <text x="56" y="426" class="small">They balance at: angle = (T out x r) / (0.5 x rho x v x v x A x CNa x arm)</text>
+  <text x="56" y="450" class="small">Example: 5.05 N x 0.0121 m = 0.061 N m. At 15 m/s the balance angle is 8.3 degrees. At 30 m/s, 2.1.</text>
+</svg>

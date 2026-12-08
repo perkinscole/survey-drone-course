@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="335" viewBox="0 0 800 335">
+  <title>The link budget from a satellite at 820 km to a dipole on the ground, with the noise floor and the signal to noise ratio</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="335" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The link from low orbit, line by line</text>
+  <rect x="20" y="70" width="140" height="80" rx="6" class="tint"/>
+  <text x="90" y="95" class="b mid">Satellite EIRP</text>
+  <text x="90" y="118" class="mid">+37 dBm</text>
+  <text x="90" y="139" class="small mid">assumed: 5 W</text>
+  <path d="M160,110 L173,110" class="flow"/>
+  <rect x="175" y="70" width="140" height="80" rx="6" class="tint"/>
+  <text x="245" y="95" class="b mid">Path, 820 km</text>
+  <text x="245" y="118" class="mid">-133.5 dB</text>
+  <text x="245" y="139" class="small mid">straight overhead</text>
+  <path d="M315,110 L328,110" class="flow"/>
+  <rect x="330" y="70" width="140" height="80" rx="6" class="tint"/>
+  <text x="400" y="95" class="b mid">Polarization</text>
+  <text x="400" y="118" class="mid">-3 dB</text>
+  <text x="400" y="139" class="small mid">straight antenna</text>
+  <path d="M470,110 L483,110" class="flow"/>
+  <rect x="485" y="70" width="140" height="80" rx="6" class="tint"/>
+  <text x="555" y="95" class="b mid">Your antenna</text>
+  <text x="555" y="118" class="mid">+2 dBi</text>
+  <text x="555" y="139" class="small mid">dipole</text>
+  <path d="M625,110 L638,110" class="flow"/>
+  <rect x="640" y="70" width="140" height="80" rx="6" class="warn"/>
+  <text x="710" y="95" class="b mid">Received</text>
+  <text x="710" y="118" class="mid">-97.5 dBm</text>
+  <text x="710" y="139" class="small mid"></text>
+  <rect x="20" y="190" width="295" height="70" rx="6" class="box"/>
+  <text x="32" y="215" class="b">Noise floor in 120 kHz</text>
+  <text x="32" y="238" class="small">-174 + 50.8 + 6 = -117.2 dBm</text>
+  <rect x="330" y="190" width="450" height="70" rx="6" class="warn"/>
+  <text x="342" y="215" class="b">Signal to noise ratio</text>
+  <text x="342" y="238" class="small">-97.5 - (-117.2) = 19.7 dB overhead, 10.3 dB at 10 degrees</text>
+  <text x="20" y="295" class="small">The 37 dBm is a stated assumption, not a published figure. Your measured SNR in Build Session B tests it.</text>
+  <text x="20" y="317" class="small">Low in the sky the satellite is 2,400 km away: 9.4 dB more path loss than overhead.</text>
+</svg>

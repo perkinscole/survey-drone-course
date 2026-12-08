@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="385" viewBox="0 0 800 385">
+  <title>From recording to image: the five decoding steps and the four claims your write-up must support with evidence</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="385" fill="#ffffff"/>
+  <text x="20" y="30" class="h">From recording to image, and what your write-up must show</text>
+  <rect x="20" y="70" width="140" height="60" rx="6" class="tint"/>
+  <text x="90.0" y="96.0" class="b mid">Recording</text>
+  <text x="90.0" y="115.0" class="small mid">IQ samples</text>
+  <path d="M160,100 L173,100" class="flow"/>
+  <rect x="175" y="70" width="140" height="60" rx="6" class="tint"/>
+  <text x="245.0" y="96.0" class="b mid">Demodulator</text>
+  <text x="245.0" y="115.0" class="small mid">OQPSK, 72k sym/s</text>
+  <path d="M315,100 L328,100" class="flow"/>
+  <rect x="330" y="70" width="140" height="60" rx="6" class="tint"/>
+  <text x="400.0" y="96.0" class="b mid">Error correction</text>
+  <text x="400.0" y="115.0" class="small mid">two decoders</text>
+  <path d="M470,100 L483,100" class="flow"/>
+  <rect x="485" y="70" width="140" height="60" rx="6" class="tint"/>
+  <text x="555.0" y="96.0" class="b mid">Frames</text>
+  <text x="555.0" y="115.0" class="small mid">CADUs, counted</text>
+  <path d="M625,100 L638,100" class="flow"/>
+  <rect x="640" y="70" width="140" height="60" rx="6" class="tint"/>
+  <text x="710.0" y="96.0" class="b mid">Images</text>
+  <text x="710.0" y="115.0" class="small mid">MSU-MR channels</text>
+  <text x="20" y="160" class="b">SatDump does all five steps. Your job is the evidence around them:</text>
+  <rect x="20" y="180" width="760" height="32" rx="0" class="tint"/>
+  <text x="32" y="202" class="b">Claim</text>
+  <text x="250" y="202" class="b">Evidence</text>
+  <text x="640" y="202" class="b">Tool</text>
+  <rect x="20" y="212" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="234" class="small">The pass came when predicted</text>
+  <text x="250" y="234" class="small">signal start, peak and end times against the pass table</text>
+  <text x="640" y="234" class="small">waterfall_report.py</text>
+  <rect x="20" y="244" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="266" class="small">It was this satellite</text>
+  <text x="250" y="266" class="small">Doppler curve matches the predicted curve</text>
+  <text x="640" y="266" class="small">doppler_compare.py</text>
+  <rect x="20" y="276" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="298" class="small">The link closed as budgeted</text>
+  <text x="250" y="298" class="small">best SNR against the Lesson 3 line for that elevation</text>
+  <text x="640" y="298" class="small">sat_link.py</text>
+  <rect x="20" y="308" width="760" height="32" rx="0" class="box"/>
+  <text x="32" y="330" class="small">Data was decoded</text>
+  <text x="250" y="330" class="small">frame count above zero, and a real image</text>
+  <text x="640" y="330" class="small">SatDump</text>
+  <text x="20" y="368" class="small">No signal: check frequency, antenna, gain. Signal but no lock: noise, low pass, or the wrong symbol rate.</text>
+</svg>

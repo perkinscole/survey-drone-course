@@ -1,6 +1,6 @@
 # Space 2: Model rockets as engineering
 
-Two weeks of bench work. Six sessions of 90 minutes, plus glue drying time and two launch days. Take it after [Space 1: physics and orbits](../space-1-physics-orbits/README.md), which gives you force, momentum, impulse and the rocket equation. The first two lessons need no launch at all.
+Two weeks of bench work. Six sessions of 90 minutes, plus glue drying time and two launch days. Take it after [Space 1: physics and orbits](../space-1-physics-orbits/README.md), which gives you force, momentum, impulse and the rocket equation. The first two lessons need no launch at all. After the six sessions there is an optional, hard **capstone** of four more sessions: a staged progression, one flown and logged step at a time, to a ten motor, two or three stage rocket of your own design. It takes a flying season, not two weeks.
 
 **The gap this module closes:** you can buy a model rocket kit, build it and fly it. You cannot yet say why it flies straight, how high it will go, which motor and delay it needs, or how to design one of your own. This module takes you from following a kit's instructions to **designing, predicting, building and flying a rocket of your own design**, and explaining its flight with physics: thrust, impulse, drag, stability and recovery.
 
@@ -28,11 +28,11 @@ At the end you can:
 
 These are limits, not advice. They apply to every session, to the tutor prompts and to anything you add yourself.
 
-1. **Motors.** Only commercially made, certified model rocket motors, used exactly as the maker's instructions say. You never make, mix, open, alter or refill a motor. You never use more than one motor at a time unless a kit's own instructions say so, and nothing in this module does. This module says nothing about propellant chemistry beyond one paragraph in Lesson 1, on purpose.
-2. **Low power only.** Everything here is a model rocket: FAA Class 1 (limits below), motors of class A to C. High power rocketry exists. It needs certification through a national rocketry organization and FAA authorization. It is not taught here.
+1. **Motors.** Only commercially made, certified model rocket motors, used exactly as the maker's instructions say. You never make, mix, open, alter or refill a motor. **In sessions 1 to 6 you never use more than one motor at a time.** More than one motor, and motors that light other motors, are allowed only in the capstone, only under "Capstone rules" below, and only with the maker's own booster motors and instructions. This module says nothing about propellant chemistry beyond one paragraph in Lesson 1, on purpose.
+2. **Low power only.** Everything here is a model rocket: FAA Class 1 (limits below), motors of class A to C. That holds for the capstone too: its ten motors together stay inside the model rocket limits. High power rocketry exists. It needs certification through a national rocketry organization and FAA authorization. It is not taught here. "Capstone rules" says exactly where the line is.
 3. **The NAR Model Rocket Safety Code** governs every flight. The summary is below. Read the code itself before your first flight.
-4. **Launch equipment** is a commercial launch pad and a commercial electrical launch controller, or the club's own range equipment. Nothing home made carries current to a motor.
-5. **Nothing is ignited on the ground for a test.** No motor, no ejection charge, no starter. Every ground check in this module is done by hand, scale, ruler, string or stopwatch.
+4. **Launch equipment** is a commercial launch pad and a commercial electrical launch controller, or the club's own range equipment. Nothing home made carries current to a motor. That includes anything for lighting several motors at once.
+5. **Nothing is ignited on the ground for a test.** No motor, no ejection charge, no starter. You never make an ejection charge or any other pyrotechnic device. Every ground check in this module is done by hand, scale, ruler, string or stopwatch.
 6. **Where you fly.** Every flight in this module is at a launch run by a local rocketry club that already has the site and the permissions. See "Law and where to fly" below.
 7. **Payload.** The only payload is a small altimeter. Nothing alive, nothing hazardous, nothing flammable, and no camera aimed at people.
 8. **Storage.** Motors stay in their package, in a cool dry place away from heat and flame, until the day they fly.
@@ -117,8 +117,94 @@ Section 101.23 applies to every amateur rocket, Class 1 included: it must fly a 
 | 4 | [Lesson 3: Design your own](lesson-3-design-your-own.md) | Requirements first. Parachute sizing from a drop test. Mass budget. A design sheet where every check passes, compared with OpenRocket |
 | 5 | [Lesson 4: Build and qualify it](lesson-4-build-and-qualify.md) | Scratch build from standard parts, fin alignment, motor retention, and seven ground tests. A build record and a flight card |
 | 6 | [Build Session B](build-session-b.md) | **Fault hunt** on five review designs, then the flight of your own design and a one page flight report |
+| 7 | [**Capstone 1:** Staging](capstone-1-staging.md) | **Capstone, gate 2.** Why staging helps: the rocket equation stage by stage. Booster motors, separation, a stability margin for every configuration, recovery of a dropped booster. Build a commercial two-stage kit to its instructions, simulate it, fly it twice |
+| 8 | [**Capstone 2:** Clusters](capstone-2-clusters.md) | **Capstone, gate 3.** Thrust and impulse add. The chance that all N motors light. What one dead motor does: moment, lean, speed off the rail. Build a three motor cluster, fly it twice |
+| 9 | [**Capstone 3:** Design the ten motor rocket](capstone-3-design-ten-motor.md) | **Capstone, design.** Where a model rocket ends and high power begins, and what ten motors can be. Loads on joints. Design a pathfinder. Simulate three or more ten motor configurations and choose one with a written trade study |
+| 10 | [**Capstone 4:** Build and fly](capstone-4-build-and-fly.md) | **Capstone, gates 4 and 5.** Fly the pathfinder (your own two-stage with a clustered booster) twice. Then build the ten, pass ground tests H1 to H8, put a review packet in front of the range safety officer, fly it, and report |
 
-Each lesson has a tutor prompt in [tutor/](tutor/). Paste it into an AI assistant for the Predict and explain step. The Lesson 2 prompt also covers Build Session A, and the Lesson 4 prompt covers Build Session B.
+Each lesson has a tutor prompt in [tutor/](tutor/). Paste it into an AI assistant for the Predict and explain step. The Lesson 2 prompt also covers Build Session A, and the Lesson 4 prompt covers Build Session B. Each capstone session has its own.
+
+**Sessions 7 to 10 are the capstone. They are optional, they are hard, and they have their own rules, in "Capstone rules" below. Read that section before you open Capstone 1.**
+
+## Capstone rules
+
+The capstone is a ten motor, two or three stage rocket of your own design, reached in five steps. It is difficult on purpose. The difficulty is in the engineering: every configuration stable, every failure case computed, every piece recovered, every claim reviewed by someone else. **None of the difficulty is in the motors.** They are the same certified 18 mm motors as before, used exactly as their maker says.
+
+### The five gates
+
+| Gate | Rocket | Flights that must go as planned | Session |
+| --- | --- | --- | --- |
+| 1 | Your own single motor design | 1 | Build Session B |
+| 2 | A commercial two-stage kit, built and flown to its instructions | 2 | Capstone 1 |
+| 3 | A three motor cluster, a commercial kit or your own design | 2 | Capstone 2 |
+| 4 | The pathfinder: your own two-stage design with a clustered booster | 2 | Capstones 3 and 4 |
+| 5 | The ten motor rocket | 1 | Capstones 3 and 4 |
+
+**A gate opens only when the one before it is closed.** A flight counts only if the range safety officer approved it, every motor lit, every stage lit, every piece came back, and a prediction was written first. Every flight is logged in `code/rocketlab/my_capstone.py`, whether it counts or not. `python3 tools/progression.py` shows where you are.
+
+### Limits that do not bend
+
+1. **Commercial and certified, to the maker's instructions.** Motors, starters, launch controllers, kits. You make, modify or improvise none of them. No home made ejection charge, igniter, cluster wiring or staging device, and no opening or altering a motor for any reason.
+2. **Staging is direct staging with the maker's booster motors**, done the way a commercial two-stage kit's instructions show. This course does not describe how motors are joined or prepared: the kit's and the motor maker's instructions do. A design whose upper motors cannot be lit that way is not built.
+3. **Electronics that light a motor or fire a charge are outside this capstone.** They exist as commercial, certified products. If you ever use one, it is that product, used to its maker's instructions, under a club mentor who has flown it. Nothing here teaches it.
+4. **Every rocket is a model rocket by every limit**, with the propellant mass read from the motor packages. See the next section.
+5. **Clusters and staged rockets fly only at a NAR or Tripoli club launch, and only after the range safety officer has approved the design.** You bring the design sheet, the simulation results and the stability margin of every configuration, as the [review packet](templates/capstone-review-packet.md). Send it to the club before launch day. If the answer is no, the rocket does not fly.
+6. **Standoff distance.** The model rocket safety code's rule 5 gives 15 feet for D motors or smaller and 30 feet for larger. Clubs commonly put clustered and staged rockets further away. **Distance the range safety officer set for yours: ______ .** Ask before every flight and stand where they say. The course found no number in the model rocket code for this and does not supply one.
+7. **A named mentor** at the club, who has flown clusters and staged rockets, sees the design before parts are bought.
+8. **A motor that did not light is still live.** After every flight every motor is checked, and an unlit one is handled as the range safety officer says.
+9. **A passed check in this course's code is not an approval.** The code is simplified and has never been compared with a flight.
+
+### Model rocket or high power: where ten motors stand
+
+**What was read at its source** (eCFR API, 2026-12-08, Title 14 current as of 2026-12-04): 14 CFR 101.22 defines a Class 1 model rocket as above, and a **Class 2 high power rocket** as an amateur rocket "other than a model rocket" whose motors have a combined total impulse of 40,960 N s or less. So there is no gap between them: **a rocket that misses any one Class 1 condition is a Class 2 high power rocket in federal law.** Sections 101.25 to 101.29 then apply. Among other things: no flight into cloud, at night, in controlled airspace or within 5 nautical miles of an airport without FAA authorization, everyone not involved kept back at least one quarter of the expected altitude or 1,500 feet, whichever is greater, and notice to air traffic control. A club's high power launch runs under an FAA authorization the club has obtained.
+
+**What was read in a reprint:** the NAR Model Rocket Safety Code, rule 7, adds a third number: no more than **320 N s of total impulse**, all motors counted. Its launch site table is by installed total impulse:
+
+| Installed total impulse | Equivalent motor type | Minimum site dimension |
+| --- | --- | --- |
+| 10.01 to 20.00 N s | D | 500 ft (152 m) |
+| 20.01 to 40.00 N s | E | 1,000 ft (305 m) |
+| 40.01 to 80.00 N s | F | 1,000 ft (305 m) |
+| 80.01 to 160.00 N s | G | 1,000 ft (305 m) |
+| 160.01 to 320.00 N s | Two Gs | 1,500 ft (457 m) |
+
+**What could only be read as search summaries**, so treat it as a pointer and read the source: NAR's pages describe a rocket as high power if any one motor has more than 160 N s of total impulse or more than 80 N of average thrust, or the motors together exceed 320 N s or 125 g of propellant, or the rocket exceeds 1,500 g. Flying one takes high power certification through NAR or Tripoli (Level 1 is the first level), at a launch run under the high power code, NFPA 1127. The code for model rocketry is NFPA 1122. **The course could not open either NFPA code and quotes no number from them.** Details in [TO-VERIFY.md](TO-VERIFY.md).
+
+**The arithmetic for ten motors**, from published curve files (sources in [code/data/motors/SOURCE.md](code/data/motors/SOURCE.md)):
+
+| Ten of | Propellant | Total impulse | Verdict |
+| --- | --- | --- | --- |
+| B6 (18 mm) | 56 g | 43 N s | Model rocket |
+| C6 (18 mm) | **108 g by one file, 124.8 g by another** | 88 N s | Model rocket, with as little as 0.2 g to spare |
+| D12 (24 mm) | **211 g** | 168 N s | **Not a model rocket.** Over 125 g of propellant, although under 320 N s |
+
+So:
+
+- **A ten motor rocket can be a model rocket only with 18 mm motors of class C or smaller.** The limit that binds is propellant mass, not impulse and not liftoff mass.
+- Ten C motors sit on the line, and the published figures disagree by more than the margin. **The capstone therefore mixes B and C motors, keeps about 10 g of headroom, and sums the propellant mass printed by the maker.** The course's example is seven C6 and three B6: 92 g and 75 N s by the files.
+- By the code's table, that much installed impulse needs a field of at least 1,000 ft. The club's field and the range safety officer decide.
+- **Ten D motors, or anything larger, is a high power rocket.** That needs certification, a club launch with FAA authorization, and the high power code. It is a legitimate next step and it is not this course. Do not build toward it by "nearly" meeting a limit.
+
+**Massachusetts.** Everything in "Law and where to fly" above applies unchanged, including what the course could not read. The capstone adds one thing: you will store more motors than before, still far below the storage quantity named there. Every capstone flight is a club launch.
+
+### Capstone requirements
+
+The capstone sessions refer to these by ID. `tools/stack_sheet.py` checks the ones a computer can check.
+
+| ID | Requirement | Where it comes from |
+| --- | --- | --- |
+| CR-1 | A model rocket by every limit: **125 g or less of propellant summed from the motor packages, with about 10 g of headroom**, 1,500 g or less at liftoff, 320 N s or less installed, and the materials of SR-1 | 14 CFR 101.22(a), safety code rule 7. The headroom is this course's choice |
+| CR-2 | Certified commercial 18 mm motors of class A, B or C, to their instructions. Liftoff mass at or under the maker's maximum liftoff weight for one motor times the number lit together | Safety code rule 2, the maker's chart. The multiplication is this course's assumption: ask your mentor |
+| CR-3 | Stability margin of **1.0 caliber or more in every flight configuration**, at ignition and at burnout, using the widest tube in that configuration | The one caliber rule of thumb, applied to each configuration |
+| CR-4 | Speed leaving the rod or rail at least **3 times your wind limit, with all motors lit and with any one motor out** | This course's choice |
+| CR-5 | Tilt of **20 degrees or less** at staging in your design wind, and **30 degrees or less** at booster burnout with one motor out | This course's choice, from its own simplified model |
+| CR-6 | A staging plan: every upper stage motor is lit by a booster motor (code ending -0) directly beneath it. Every other booster position holds a motor with a delay. No booster motor has nothing above it | Capstone rule 2 |
+| CR-7 | Recovery for every piece: the last stage as SR-5 and SR-6. A dropped stage comes down by parachute or streamer pushed out by its own delay motors, or tumbles in at **1.0 J or less**. The case of an upper stage that does not light is computed and shown to the range safety officer | Safety code rule 10. The energy figure is this course's choice |
+| CR-8 | A club launch, a field at least the size the code's table gives for the installed impulse, a named mentor, and the range safety officer's approval of the review packet. Standoff as they set it | Capstone rules 5 to 7 |
+| CR-9 | Structure: every motor held both ways, and every joint carries the peak load **F = m above × (a + g) + drag** as dead weight for 10 seconds | This course's choice (Capstone 3, ground tests H3 to H5) |
+| CR-10 | Records: a design sheet, a flight card written before each flight, every flight logged, gates closed in order | Capstone rules, SR-9 |
+
+CR-3 to CR-5, the numbers in CR-7 and CR-9, and the headroom in CR-1 are this course's choices. A club's range safety officer may ask for more, and their word is final.
 
 ## Requirements for your own design
 
@@ -140,7 +226,7 @@ SR-4, SR-5 and SR-6 are numbers this course chose and explains. They are not fro
 
 ## You need
 
-Parts are in [parts.md](parts.md): **a beginner launch set, three packs of motors, an altimeter, tubes, nose cones, balsa and a small scale, about $213 in total, every price an estimate.**
+Parts are in [parts.md](parts.md): **a beginner launch set, three packs of motors, an altimeter, tubes, nose cones, balsa and a small scale, about $213 in total, every price an estimate.** The capstone is a separate section there: **about $383 more, also an estimate**, bought gate by gate.
 
 Also:
 
@@ -153,10 +239,13 @@ Also:
 
 | Folder | What | Tests |
 | --- | --- | --- |
-| [code/rocketlab/](code/README.md) | Motor codes and thrust curves, center of gravity and Barrowman center of pressure, the flight simulator, drag fit, parachute sizing, angle tracking, the design sheet and its checks | `python3 -m pytest -q` in `code/`: 76 pass, 7 skipped (the 7 are your exercises) |
+| [code/rocketlab/](code/README.md) | Motor codes and thrust curves, center of gravity and Barrowman center of pressure, the flight simulator, drag fit, parachute sizing, angle tracking, the design sheet and its checks | `python3 -m pytest -q` in `code/`: 125 pass, 13 skipped (the 13 are your exercises and records) |
 | [code/exercises/](code/README.md) | **Your code.** Four stubs: impulse, Barrowman, the simulator, descent rate | `LEARNER=1 python3 -m pytest -q tests/test_learner_exercises.py` |
 | [code/tools/](code/README.md) | Command line tools for each session | Covered by the same run |
-| [code/data/motors/](code/data/motors/SOURCE.md) | Published thrust curves for the Estes A8, B6 and C6 | Checked by the tests |
+| [code/rocketlab/](code/README.md), capstone part | Clusters and ignition odds, the staged simulator with a margin for every configuration, one motor out, the model rocket limits, the capstone design sheet, the five gates | In the same run |
+| [code/exercises/](code/README.md), capstone part | **Your code.** Three more stubs: staging, ignition odds, cluster sums and moment | `LEARNER=1 python3 -m pytest -q tests/test_learner_capstone.py` |
+| [code/data/stacks/](code/README.md) | Seven made-up stack files for the capstone's worked examples. None is a design to build | Checked by the tests |
+| [code/data/motors/](code/data/motors/SOURCE.md) | Published thrust curves for the Estes A8, B6 and C6, and the D12 for one comparison | Checked by the tests |
 
 Standard library Python only. **None of it has been compared with a real flight.** [code/README.md](code/README.md) says what was and was not tested.
 
@@ -174,6 +263,18 @@ No scores. The module is done when all of these are in `build-record/`, each wit
 8. **Flight report.** `build-record/test-cards/s2-flight-report.md`: one page, predicted against measured, and what the simulator got wrong and why.
 
 Items 4 and 8 may read "waiting on launch date". Nothing else may.
+
+**The capstone is graded separately, and the module is complete without it.** It is done when these are in `build-record/`:
+
+1. **Gate record.** `tools/progression.py` shows gates 1 to 5 closed in order, from honestly logged flights.
+2. **Design sheets** for the two-stage kit, the cluster, the pathfinder and the ten, each at zero failed checks with as-built numbers.
+3. **Ignition record** with the planning probability it supports.
+4. **Trade study.** One page, criteria timed before the first run, a sensitivity check, read by a named mentor.
+5. **Ground tests** H1 to H8 for the pathfinder and for the ten.
+6. **Review packets** with the range safety officer's decision on each.
+7. **Flight report** for the ten.
+
+A capstone that stops at gate 3 or 4 with complete records is a good result. A ten motor flight without them is not.
 
 ## Why this matters for the work you want
 
@@ -195,5 +296,5 @@ This module is not A&P training and earns no credit toward the certificate. Chec
 - [parts.md](parts.md): what to buy, with every price marked as an estimate.
 - [PHOTOS-NEEDED.md](PHOTOS-NEEDED.md): the photos to take for the build record.
 - [TO-VERIFY.md](TO-VERIFY.md): what was read at its source on 2026-12-08 and what is still open, with the lesson step that covers each open item.
-- [templates/](templates/): the flight card, the design sheet, the build record and the flight report.
+- [templates/](templates/): the flight card, the design sheet, the build record and the flight report. For the capstone: its own [design sheet](templates/capstone-design-sheet.md), [flight card](templates/capstone-flight-card.md), [trade study](templates/capstone-trade-study.md) and [review packet](templates/capstone-review-packet.md).
 - [quiz-area.json](quiz-area.json): the placement questions for this module, for the course site.

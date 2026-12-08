@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410">
+  <title>A V-dipole for 137.9 MHz seen from above: two legs of 53.3 cm, 120 degrees apart, flat and level</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="410" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The V-dipole: two legs cut from the wavelength</text>
+  <path d="M300,250 L499,135" class="line" style="stroke-width:5"/>
+  <path d="M300,250 L101,135" class="line" style="stroke-width:5"/>
+  <circle cx="300" cy="250" r="12" class="tint"/>
+  <path d="M300,262 L300,360" class="line"/>
+  <text x="310" y="350" class="small">coax to the receiver, kept short</text>
+  <path d="M352,220 A60,60 0 0 0 248,220" class="thin"/>
+  <text x="300" y="180" class="b mid">120 degrees</text>
+  <text x="545" y="120" class="b">each leg 53.3 cm</text>
+  <text x="545" y="140" class="small">center to tip, for 137.9 MHz</text>
+  <text x="545" y="165" class="small">= wavelength / 4 x 0.98</text>
+  <text x="545" y="185" class="small">= 217.4 cm / 4 x 0.98</text>
+  <path d="M300,140 L300,65" class="flow"/>
+  <text x="312" y="85" class="small">open side toward north or south</text>
+  <text x="20" y="372" class="small">View from above. Both legs lie flat and level, 1 m or more above the ground.</text>
+  <rect x="540" y="230" width="240" height="110" rx="6" class="warn"/>
+  <text x="552" y="255" class="b">Receive only.</text>
+  <text x="552" y="278" class="small">Nothing here transmits.</text>
+  <text x="552" y="300" class="small">Keep it away from power</text>
+  <text x="552" y="320" class="small">lines, and indoors in storms.</text>
+  <text x="20" y="395" class="small">One leg goes to the coax center wire and the other to its shield. Design: Adam 9A4QV, as published by RTL-SDR Blog.</text>
+</svg>

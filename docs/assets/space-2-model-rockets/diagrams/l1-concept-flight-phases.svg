@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>The four phases of a model rocket flight and the forces in each</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">One flight, four phases</text>
+  <rect x="0" y="430" width="800" height="20" class="ground"/>
+  <path d="M90,430 L110,330 Q200,70 330,70 Q380,70 400,120 L470,410" class="dash"/>
+  <path d="M90,430 L110,330" class="line" stroke-width="4"/>
+  <path d="M90,372 Q85.0,380.8 85.0,388 L85.0,430 L95.0,430 L95.0,388 Q95.0,380.8 90,372 z" class="box"/>
+  <path d="M85.0,406 L69.0,422 L69.0,434 L85.0,430 z" class="tint"/>
+  <path d="M95.0,406 L111.0,422 L111.0,434 L95.0,430 z" class="tint"/>
+
+  <circle cx="110" cy="330" r="5" class="dot"/>
+  <circle cx="330" cy="70" r="5" class="dot"/>
+  <path d="M400,120 m-34,0 a34,22 0 0 1 68,0 z" class="tint"/>
+  <path d="M366,120 L400,165 L434,120" class="thin"/>
+  <rect x="395" y="165" width="10" height="34" class="box"/>
+  <text x="20" y="62" class="b">Height</text>
+  <path d="M30,425 L30,75" class="flow"/>
+  <text x="40" y="350" class="b">1. Boost</text>
+  <text x="130" y="325" class="small">burnout: thrust ends,</text>
+  <text x="130" y="343" class="small">speed is at its highest</text>
+  <text x="205" y="180" class="b">2. Coast</text>
+  <text x="205" y="200" class="small">no thrust. Weight and</text>
+  <text x="205" y="218" class="small">drag slow the rocket.</text>
+  <text x="205" y="236" class="small">The delay is burning.</text>
+  <text x="330" y="55" class="b mid">3. Peak (apogee): speed is zero</text>
+  <text x="450" y="80" class="small">the ejection charge fires here</text>
+  <text x="450" y="98" class="small">if the delay is right</text>
+  <text x="470" y="200" class="b">4. Descent</text>
+  <text x="470" y="220" class="small">parachute drag equals weight:</text>
+  <text x="470" y="238" class="small">steady speed, wind carries it</text>
+  <text x="70" y="468" class="small">pad</text>
+  <text x="455" y="468" class="small">landing</text>
+  <rect x="590" y="270" width="195" height="150" class="box"/>
+  <text x="600" y="292" class="b">Forces during boost</text>
+  <rect x="680" y="320" width="14" height="50" class="tint"/>
+  <path d="M687,320 L687,300" class="flow"/>
+  <text x="697" y="310" class="small">thrust</text>
+  <path d="M675,345 L675,395" class="flow"/>
+  <text x="600" y="375" class="small">weight</text>
+  <path d="M699,345 L699,395" class="flow"/>
+  <text x="705" y="375" class="small">drag</text>
+  <text x="600" y="412" class="small">drag opposes the motion</text>
+</svg>

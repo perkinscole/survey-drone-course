@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>A satellite pass seen from the ground: rising in the west-southwest, climbing to 53 degrees and fading as it enters the Earth's shadow</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">A visible pass: rise, climb, and fade into shadow</text>
+  <path d="M50,400 A250,250 0 0 1 550,400" class="line"/>
+  <rect x="0" y="400" width="800" height="30" rx="0" class="ground"/>
+  <text x="30" y="420" class="small">WSW</text>
+  <text x="540" y="420" class="small">NE</text>
+  <text x="270" y="420" class="b">you</text>
+  <circle cx="300" cy="400" r="5" class="tint"/>
+  <path d="M50.0,400.0 L50.2,391.3 L50.6,382.6 L51.4,373.9 L52.4,365.2 L53.8,356.6 L55.5,348.0 L57.4,339.5 L59.7,331.1 L62.2,322.7 L65.1,314.5 L68.2,306.3 L71.6,298.3 L75.3,290.4 L79.3,282.6 L83.5,275.0 L88.0,267.5 L92.7,260.2 L97.7,253.1 L103.0,246.1 L108.5,239.3 L114.2,232.7 L120.2,226.3 L126.3,220.2 L132.7,214.2 L139.3,208.5 L146.1,203.0" class="flow"/>
+  <circle cx="152.085" cy="200.997" r="6" class="warn"/>
+  <path d="M156.1,199.0 A250,250 0 0 1 550,400" class="dash"/>
+  <text x="216.085" y="232.997" class="small">fades here: it has entered</text>
+  <text x="216.085" y="250.997" class="small">the Earth's shadow</text>
+  <path d="M300,400 L53.8,356.6" class="thin"/>
+  <text x="100" y="390" class="small">10 deg: easy to see from here</text>
+  <path d="M300,400 L146.1,203.0" class="thin"/>
+  <text x="260" y="330" class="small">elevation 53 deg</text>
+  <text x="570" y="90" class="b">A pass you can see needs</text>
+  <text x="570" y="112" class="b">three things at once:</text>
+  <text x="570" y="146">1. The satellite is above</text>
+  <text x="570" y="166">your horizon.</text>
+  <text x="570" y="200">2. Your sky is dark: the Sun</text>
+  <text x="570" y="220">is 6 degrees or more below</text>
+  <text x="570" y="240">your horizon.</text>
+  <text x="570" y="274">3. The satellite, 400 km up,</text>
+  <text x="570" y="294">is still in sunlight.</text>
+  <text x="570" y="328" class="small">Azimuth: compass direction,</text>
+  <text x="570" y="346" class="small">0 N, 90 E, 180 S, 270 W.</text>
+  <text x="570" y="370" class="small">Elevation: angle above the</text>
+  <text x="570" y="388" class="small">horizon. Overhead is 90.</text>
+  <text x="20" y="462" class="small">The sample pass of 20 September 2008 over Boston: rises WSW 20:24:40, fades at 20:29:40 local time, 53 degrees up.</text>
+</svg>

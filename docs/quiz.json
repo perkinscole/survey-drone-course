@@ -611,6 +611,377 @@
    ]
   },
   {
+   "id": "physicsorbits",
+   "name": "Physics and orbits",
+   "module": "Space 1",
+   "lessons": [
+    "p-s1-lesson-1-motion-force",
+    "p-s1-lesson-2-energy-momentum",
+    "p-s1-lesson-3-gravity-orbits",
+    "p-s1-lesson-4-getting-around"
+   ],
+   "always": "The pendulum measurement of g with its error budget in Lesson 1, the time-step simulator in Build Session A, reading a two line element set in Lesson 3, and all of Build Session B (the fault hunt and the Space Station pass) stay in full.",
+   "bridge": "Before Space 1, spend 20 minutes with a kitchen scale and three objects. Write each mass in kilograms, then its weight in newtons (mass times 9.81). Then write, in one sentence each, which of the two numbers would change on the Moon and which would not, and why a scale that shows kilograms is really measuring a force.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A cart with a mass of 2 kg is pushed with a net force of 6 N. What is its acceleration?",
+     "options": [
+      "0.33 m/s^2",
+      "3 m/s^2",
+      "8 m/s^2",
+      "12 m/s^2"
+     ],
+     "answer": 1,
+     "why": "Newton's second law: force = mass x acceleration, so acceleration = force / mass = 6 N / 2 kg = 3 m/s^2. A newton is a kilogram meter per second squared, so the units come out right.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "A ball is dropped from rest. Ignore the air and take g as 9.8 m/s^2. How fast is it moving after 2 seconds?",
+     "answer": 19.6,
+     "tol": 0.2,
+     "unit": "m/s",
+     "why": "With a steady acceleration from rest, speed = acceleration x time = 9.8 m/s^2 x 2 s = 19.6 m/s. The mass of the ball does not come into it.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A ball's speed doubles. What happens to its kinetic energy?",
+     "options": [
+      "It stays the same",
+      "It doubles",
+      "It becomes four times as large",
+      "It becomes eight times as large"
+     ],
+     "answer": 2,
+     "why": "Kinetic energy is one half x mass x speed squared. Speed is squared, so twice the speed is 2 x 2 = 4 times the energy.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A 10 kg toolbox is taken from the Earth to the surface of the Moon. What happens to its mass and its weight?",
+     "options": [
+      "Both stay the same",
+      "Its mass stays 10 kg and its weight becomes smaller",
+      "Its mass becomes smaller and its weight stays the same",
+      "Both become smaller"
+     ],
+     "answer": 1,
+     "why": "Mass is the amount of matter and does not depend on where you are. Weight is the force of gravity on that mass, mass x local gravity. Gravity at the Moon's surface is weaker than at the Earth's, so the weight is smaller.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Astronauts float inside the International Space Station, about 400 km above the Earth. Why?",
+     "options": [
+      "There is no gravity at that height",
+      "They and the station are falling together around the Earth, so nothing presses them against the floor",
+      "The station's spin cancels gravity",
+      "The air inside the station holds them up"
+     ],
+     "answer": 1,
+     "why": "Gravity at 400 km is still close to nine tenths of its value on the ground. The station and everyone in it are in free fall together. They do not come down because they are also moving sideways at about 7.7 km/s, and the Earth's surface curves away beneath them.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Two satellites are in circular orbits around the Earth. Satellite B is much higher than satellite A. Which statement is true?",
+     "options": [
+      "B moves faster and takes less time for one orbit",
+      "B moves faster but takes longer for one orbit",
+      "B moves slower and takes longer for one orbit",
+      "They move at the same speed because orbital speed does not depend on height"
+     ],
+     "answer": 2,
+     "why": "Circular orbit speed is the square root of (mu / r), so a larger radius means a lower speed. The higher satellite also has farther to go, so its period is longer on both counts. A satellite at 400 km takes about 93 minutes. A geostationary satellite at 35,786 km takes one turn of the Earth.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "modelrockets",
+   "name": "Model rocket flight, stability and recovery",
+   "module": "Space 2",
+   "lessons": [
+    "p-s2-lesson-1-how-rockets-fly",
+    "p-s2-lesson-2-stability",
+    "p-s2-lesson-3-design-your-own",
+    "p-s2-lesson-4-build-and-qualify"
+   ],
+   "always": "The safety rules and the launch day check in the README, reading the NAR Model Rocket Safety Code and the club's own page yourself, the ground tests G1 to G7 in Lesson 4, and every flight card with its prediction written before the flight stay in full. In the capstone, the five gates in order, the model rocket limits summed from the motor packages, and the range safety officer's approval of every clustered or staged design stay in full.",
+   "bridge": "Before Space 2, spend 20 minutes with Space 1: write down what impulse is and its unit, the rocket equation with the meaning of each term, and how you would find the net force on an object with two forces acting in opposite directions.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A rocket balances at a point 200 mm back from its nose tip (its center of gravity). The sideways force from the air acts at a point 170 mm back from the nose tip (its center of pressure). What will it do in flight?",
+     "options": [
+      "Fly straight, because the two points are close together",
+      "Fly straight, because the center of pressure is nearer the nose",
+      "Tumble, because the center of pressure is ahead of the center of gravity",
+      "Fly straight but lower, because the fins are too large"
+     ],
+     "answer": 2,
+     "why": "A rocket turns about its center of gravity. If the air's sideways force acts ahead of that point, any small tilt is pushed further and the rocket tumbles. For stable flight the center of pressure must be behind the center of gravity.",
+     "key": true
+    },
+    {
+     "type": "choice",
+     "q": "A model rocket motor is marked B6-4. What does the 4 mean?",
+     "options": [
+      "Its total impulse is 4 newton-seconds",
+      "It burns for 4 seconds",
+      "It delays 4 seconds between the end of thrust and the ejection charge",
+      "It is the fourth size in the B class"
+     ],
+     "answer": 2,
+     "why": "The letter is the total impulse class, the first number is the average thrust in newtons, and the number after the dash is the delay in seconds from burnout to the ejection charge that pushes out the recovery system.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A motor pushes with a steady thrust of 6 newtons for 0.8 seconds. What is its total impulse in newton-seconds?",
+     "answer": 4.8,
+     "tol": 0.05,
+     "unit": "N s",
+     "why": "Impulse is force multiplied by the time it acts: 6 N x 0.8 s = 4.8 N s. On a graph of thrust against time it is the area under the curve.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A rocket coasting upward doubles its speed through the air. Everything else is the same. What happens to the drag force on it?",
+     "options": [
+      "It stays the same",
+      "It doubles",
+      "It becomes four times as large",
+      "It halves"
+     ],
+     "answer": 2,
+     "why": "Drag is 0.5 x air density x speed squared x drag coefficient x frontal area. Speed is squared, so twice the speed gives four times the drag.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A rocket has a mass of 0.05 kg. At one instant its motor's thrust is 5 N straight up, and drag is small enough to ignore. Taking g as 9.8 m/s^2, what is its upward acceleration in m/s^2?",
+     "answer": 90.2,
+     "tol": 0.5,
+     "unit": "m/s^2",
+     "why": "Weight is 0.05 x 9.8 = 0.49 N down. Net force is 5 - 0.49 = 4.51 N up. Acceleration is net force divided by mass: 4.51 / 0.05 = 90.2 m/s^2.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A rocket comes down under a round parachute at a steady speed. You replace the parachute with one of twice the diameter and the same shape. What is the new steady descent speed?",
+     "options": [
+      "The same",
+      "About 71% of the old speed",
+      "Half the old speed",
+      "A quarter of the old speed"
+     ],
+     "answer": 2,
+     "why": "At steady descent, drag equals weight. Drag goes with area times speed squared. Twice the diameter is four times the area, so speed squared must fall to a quarter, and speed to a half.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A rocket has two motors that must both light on the pad. Each one lights 9 times in 10, and one does not affect the other. What is the chance that both light? Answer as a number between 0 and 1.",
+     "answer": 0.81,
+     "tol": 0.005,
+     "unit": "",
+     "why": "Independent chances multiply: 0.9 x 0.9 = 0.81. Every motor added multiplies in another factor below 1, so a ten motor rocket needs each motor to be far more reliable than a one motor rocket does.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "Three identical motors are lit together in a cluster. Compared with one of those motors alone, what happens to the total impulse and to the burn time?",
+     "options": [
+      "Both triple",
+      "Total impulse triples, burn time stays the same",
+      "Total impulse stays the same, burn time triples",
+      "Both stay the same, only the peak thrust triples"
+     ],
+     "answer": 1,
+     "why": "Motors burning side by side push at the same time, so thrust adds and total impulse adds. Each motor still burns for as long as it would alone. Propellant mass also adds, and for model rockets that is the limit a large cluster reaches first.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A two-stage rocket drops its empty booster and lights the upper stage. Why does the same upper motor add more speed than it would with the empty booster still attached?",
+     "options": [
+      "The upper motor burns hotter at altitude",
+      "The air is thinner, so drag is gone",
+      "The mass the motor has to accelerate is smaller, so the ratio of start mass to end mass is larger",
+      "The booster's leftover thrust adds to it"
+     ],
+     "answer": 2,
+     "why": "The rocket equation gives the speed gained as exhaust speed times the logarithm of start mass over end mass. Dropping dead mass lowers both, and that raises their ratio. The motor is unchanged.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "spacecomms",
+   "name": "Radio links and satellite communication",
+   "module": "Space 3",
+   "lessons": [
+    "p-s3-lesson-1-link-budget",
+    "p-s3-lesson-2-bluetooth-meshtastic",
+    "p-s3-lesson-3-satellite-links",
+    "p-s3-lesson-4-receiving-a-satellite"
+   ],
+   "always": "The radio rules and settings record in Lesson 2 (region US, stock antenna, the FCC ID read off each board), the fault hunt in Build Session A, the target status check and antenna build in Lesson 4, and all of Build Session B stay in full.",
+   "bridge": "Before Space 3, spend 20 minutes with decibels. Write the dBm value of 1 mW, 10 mW, 100 mW and 1 W, then work out by hand how many dB are lost when a distance grows from 1 km to 8 km in free space (6 dB for each doubling).",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A transmitter puts out 20 dBm. Both antennas have 0 dBi of gain. The path loss is 100 dB. The receiver can decode signals down to -110 dBm. What is the link margin?",
+     "options": [
+      "10 dB",
+      "30 dB",
+      "80 dB",
+      "130 dB"
+     ],
+     "answer": 1,
+     "why": "Received level = 20 + 0 + 0 - 100 = -80 dBm. Margin is the received level minus the weakest decodable level: -80 - (-110) = 30 dB.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "A radio's transmit power is given as 30 dBm (decibels relative to one milliwatt). How many milliwatts is that?",
+     "answer": 1000,
+     "tol": 1,
+     "unit": "mW",
+     "why": "0 dBm is 1 mW and every 10 dB is ten times the power. 30 dB is ten times ten times ten, so 30 dBm is 1,000 mW, which is 1 W.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "In free space, with nothing near the path, the distance between two antennas is doubled. By how many decibels does the path loss rise? (Round to the nearest whole number.)",
+     "answer": 6,
+     "tol": 0.1,
+     "unit": "dB",
+     "why": "Free space loss grows with the square of distance. Doubling the distance is four times the loss, and a factor of four in power is 6 dB.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A satellite in a low orbit passes directly over you while sending on a fixed frequency. What does your receiver see?",
+     "options": [
+      "The same frequency for the whole pass",
+      "A frequency slightly higher than the one sent while the satellite approaches, and slightly lower while it moves away",
+      "A frequency slightly lower than the one sent while the satellite approaches, and slightly higher while it moves away",
+      "A frequency that rises steadily for the whole pass"
+     ],
+     "answer": 1,
+     "why": "This is the Doppler shift. While the distance to the satellite is shrinking, the waves arrive bunched up and the received frequency is higher. While the distance is growing it is lower. At the closest point the distance is not changing and there is no shift.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "From one place on the ground, a satellite about 800 km up can be received for roughly how long on a single pass?",
+     "options": [
+      "A few seconds",
+      "About 10 to 15 minutes at most",
+      "About 6 hours",
+      "All the time, because it stays over the same spot"
+     ],
+     "answer": 1,
+     "why": "At that height a satellite circles the Earth in about 100 minutes and is above any one observer's horizon for only a small part of each orbit: about 15 minutes for a pass straight overhead, less for a pass off to one side. Only a geostationary satellite, about 36,000 km up, stays over one spot.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A simple dipole antenna works best when each of its two legs is about a quarter of a wavelength long. The wavelength in meters is about 300 divided by the frequency in megahertz. For a signal at 150 MHz, how long is a quarter wavelength, in centimeters?",
+     "answer": 50,
+     "tol": 1,
+     "unit": "cm",
+     "why": "Wavelength = 300 / 150 = 2 m. A quarter of 2 m is 0.5 m, which is 50 cm. Real legs are cut a few percent shorter.",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "rover",
+   "name": "Rovers: mobility, operations across a delay, autonomy",
+   "module": "Space 4",
+   "lessons": [
+    "p-s4-lesson-1-mobility",
+    "p-s4-lesson-2-odometry",
+    "p-s4-lesson-3-operations-delay",
+    "p-s4-lesson-4-autonomy-fault-protection"
+   ],
+   "always": "The wiring and first power-up checks in Lesson 1, the calibration and the taped square in Lesson 2, the fault hunt in Build Session A, the first sol out of sight in Lesson 3, the planted fault and safe mode in Lesson 4, and all of Build Session B stay in full.",
+   "bridge": "Before Space 4, spend 20 minutes on two sums by hand. First, the force down a slope, F = m x g x sin(angle), for a 1 kg cart on 10, 20 and 30 degrees. Second, the time for a radio signal to cross 60 million km at 299,792 km/s, and how long a question and its answer take at that distance.",
+   "questions": [
+    {
+     "type": "choice",
+     "q": "A rover is far enough away that a radio signal takes 240 seconds to reach it. You send a plan at time zero. The rover takes 60 seconds to carry it out and replies at once. Ignore the time the messages themselves take to transmit. When is the earliest you can see the result?",
+     "options": [
+      "240 s",
+      "300 s",
+      "480 s",
+      "540 s"
+     ],
+     "answer": 3,
+     "why": "The plan takes 240 s to arrive, the rover works for 60 s, and the reply takes another 240 s to come back: 240 + 60 + 240 = 540 s. The delay is paid once in each direction.",
+     "key": true
+    },
+    {
+     "type": "number",
+     "q": "A 2 kg rover sits on a 30 degree slope. Use g = 9.81 m/s/s and sin(30 degrees) = 0.5. What force, in newtons, pulls it down the slope?",
+     "answer": 9.81,
+     "tol": 0.1,
+     "unit": "N",
+     "why": "F = m x g x sin(angle) = 2 x 9.81 x 0.5 = 9.81 N. Half of the rover's weight points down a 30 degree slope.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A wheel encoder gives 20 ticks for each full turn of the wheel. The wheel rolls 0.20 m per turn. The rover counts 150 ticks with no slip. How far did it travel, in meters?",
+     "answer": 1.5,
+     "tol": 0.01,
+     "unit": "m",
+     "why": "150 ticks / 20 ticks per turn = 7.5 turns. 7.5 turns x 0.20 m per turn = 1.5 m.",
+     "key": false
+    },
+    {
+     "type": "number",
+     "q": "A rover's report is 200 bytes long. The link carries 100 bits per second. A byte is 8 bits. How many seconds does the report take to send?",
+     "answer": 16,
+     "tol": 0.1,
+     "unit": "s",
+     "why": "200 bytes x 8 = 1,600 bits. 1,600 bits / 100 bits per second = 16 s.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A rover works out its distance traveled only by counting wheel rotations. Its wheels spin in loose sand for a while without moving it forward. Compared with the true distance traveled, the distance the rover believes it has traveled is:",
+     "options": [
+      "Greater than the true distance",
+      "Equal to the true distance",
+      "Less than the true distance",
+      "Zero"
+     ],
+     "answer": 0,
+     "why": "The wheels turned, so the count went up, but the rover did not move. Counting rotations measures what the wheels did, not what the rover did, so the believed distance is too large.",
+     "key": false
+    },
+    {
+     "type": "choice",
+     "q": "A rover's tilt monitor trips only after the tilt has stayed over its limit for 0.3 seconds without a break. What is the main purpose of that waiting time?",
+     "options": [
+      "To save battery energy",
+      "To stop one brief bad reading, such as a bump, from halting the rover",
+      "To give the ground time to send a command",
+      "To make the rover drive faster"
+     ],
+     "answer": 1,
+     "why": "A single noisy reading or a short bump can cross the limit for an instant. Requiring the condition to last filters those out, at the cost of reacting slightly later to a real fault.",
+     "key": false
+    }
+   ]
+  },
+  {
    "id": "design",
    "name": "Aircraft design",
    "module": "Module 8",

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="405" viewBox="0 0 800 405">
+  <title>A software defined radio: antenna, tuner and sampler in the USB receiver, and everything else in software, with the slice of spectrum it delivers</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .sig { fill: #c9d9ea; stroke: #222222; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="405" fill="#ffffff"/>
+  <text x="20" y="30" class="h">A software defined radio samples a slice of spectrum</text>
+  <rect x="20" y="80" width="110" height="60" rx="6" class="tint"/>
+  <text x="75.0" y="106.0" class="b mid">Antenna</text>
+  <text x="75.0" y="125.0" class="small mid">V-dipole</text>
+  <rect x="160" y="80" width="120" height="60" rx="6" class="tint"/>
+  <text x="220.0" y="106.0" class="b mid">Tuner</text>
+  <text x="220.0" y="125.0" class="small mid">shifts 137.9 MHz</text>
+  <rect x="310" y="80" width="130" height="60" rx="6" class="tint"/>
+  <text x="375.0" y="106.0" class="b mid">Sampler</text>
+  <text x="375.0" y="125.0" class="small mid">1,024,000 / s</text>
+  <rect x="470" y="80" width="120" height="60" rx="6" class="tint"/>
+  <text x="530.0" y="106.0" class="b mid">USB</text>
+  <text x="530.0" y="125.0" class="small mid">IQ samples</text>
+  <rect x="620" y="80" width="160" height="60" rx="6" class="tint"/>
+  <text x="700.0" y="106.0" class="b mid">Computer</text>
+  <text x="700.0" y="125.0" class="small mid">all the rest</text>
+  <path d="M130,110 L158,110" class="flow"/>
+  <path d="M280,110 L308,110" class="flow"/>
+  <path d="M440,110 L468,110" class="flow"/>
+  <path d="M590,110 L618,110" class="flow"/>
+  <rect x="160" y="60" width="430" height="100" rx="6" class="dash"/>
+  <text x="375" y="178" class="small mid">inside the USB receiver</text>
+  <text x="20" y="215" class="b">What the computer sees: a slice of spectrum as wide as the sample rate, centered where you tuned</text>
+  <path d="M60,330 L740,330" class="line"/>
+  <path d="M60,330 L60,240" class="line"/>
+  <path d="M60,315 L120,312 L180,316 L240,313 L300,314 L360,311 L394,316 L400,250 L406,314 L440,313 L470,312 L480,275 L600,275 L610,313 L680,315 L740,312" class="line"/>
+  <text x="400" y="243" class="small mid">spike at the tuned frequency (ignore it)</text>
+  <text x="540" y="268" class="small mid">satellite signal, about 110 kHz wide</text>
+  <path d="M60,330 L60,338" class="line"/>
+  <text x="60" y="355" class="small">137.238</text>
+  <path d="M400,330 L400,338" class="line"/>
+  <text x="400" y="355" class="small mid">137.750 tuned</text>
+  <path d="M540,330 L540,338" class="line"/>
+  <text x="540" y="355" class="small mid">137.900</text>
+  <path d="M740,330 L740,338" class="line"/>
+  <text x="740" y="355" class="small end">138.262 MHz</text>
+  <text x="20" y="390" class="small">Tune 150 kHz to one side so the spike does not sit on the signal. Width shown = sample rate = 1.024 MHz.</text>
+</svg>

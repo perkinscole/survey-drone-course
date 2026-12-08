@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 800 490">
+  <title>Propellant share of starting mass against delta-v divided by exhaust velocity: 63 percent at one, 86 percent at two, 95 percent at three</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The rocket equation as a curve</text>
+  <path d="M90,400 L90,90" class="line"/>
+  <path d="M90,400 L570,400" class="line"/>
+  <text x="240" y="446">delta-v divided by exhaust velocity</text>
+  <text x="20" y="72" class="small">propellant share of starting mass</text>
+  <path d="M84,400 L90,400" class="thin"/>
+  <text x="78" y="405" class="small end">0%</text>
+  <path d="M84,325 L90,325" class="thin"/>
+  <text x="78" y="330" class="small end">25%</text>
+  <path d="M84,250 L90,250" class="thin"/>
+  <text x="78" y="255" class="small end">50%</text>
+  <path d="M84,175 L90,175" class="thin"/>
+  <text x="78" y="180" class="small end">75%</text>
+  <path d="M84,100 L90,100" class="thin"/>
+  <text x="78" y="105" class="small end">100%</text>
+  <path d="M90,400 L90,406" class="thin"/>
+  <text x="90" y="422" class="small mid">0</text>
+  <path d="M207.5,400 L207.5,406" class="thin"/>
+  <text x="207.5" y="422" class="small mid">1</text>
+  <path d="M325,400 L325,406" class="thin"/>
+  <text x="325" y="422" class="small mid">2</text>
+  <path d="M442.5,400 L442.5,406" class="thin"/>
+  <text x="442.5" y="422" class="small mid">3</text>
+  <path d="M560,400 L560,406" class="thin"/>
+  <text x="560" y="422" class="small mid">4</text>
+  <path d="M90,100 L560,100" class="dash"/>
+  <path d="M90.0,400.0 L95.9,385.4 L101.8,371.5 L107.6,358.2 L113.5,345.6 L119.4,333.6 L125.2,322.2 L131.1,311.4 L137.0,301.1 L142.9,291.3 L148.8,282.0 L154.6,273.1 L160.5,264.6 L166.4,256.6 L172.2,249.0 L178.1,241.7 L184.0,234.8 L189.9,228.2 L195.8,222.0 L201.6,216.0 L207.5,210.4 L213.4,205.0 L219.2,199.9 L225.1,195.0 L231.0,190.4 L236.9,186.0 L242.8,181.8 L248.6,177.8 L254.5,174.0 L260.4,170.4 L266.2,166.9 L272.1,163.7 L278.0,160.6 L283.9,157.6 L289.8,154.8 L295.6,152.1 L301.5,149.6 L307.4,147.2 L313.2,144.9 L319.1,142.7 L325.0,140.6 L330.9,138.6 L336.8,136.7 L342.6,134.9 L348.5,133.2 L354.4,131.6 L360.2,130.1 L366.1,128.6 L372.0,127.2 L377.9,125.9 L383.8,124.6 L389.6,123.4 L395.5,122.3 L401.4,121.2 L407.2,120.2 L413.1,119.2 L419.0,118.2 L424.9,117.4 L430.8,116.5 L436.6,115.7 L442.5,114.9 L448.4,114.2 L454.2,113.5 L460.1,112.9 L466.0,112.2 L471.9,111.6 L477.8,111.1 L483.6,110.5 L489.5,110.0 L495.4,109.5 L501.2,109.1 L507.1,108.6 L513.0,108.2 L518.9,107.8 L524.8,107.4 L530.6,107.1 L536.5,106.7 L542.4,106.4 L548.2,106.1 L554.1,105.8 L560.0,105.5" class="line"/>
+  <circle cx="207.5" cy="210.364" r="5" class="warn"/>
+  <text x="217.5" y="232.364" class="b">63%</text>
+  <circle cx="325" cy="140.601" r="5" class="warn"/>
+  <text x="335" y="162.601" class="b">86%</text>
+  <circle cx="442.5" cy="114.936" r="5" class="warn"/>
+  <text x="452.5" y="136.936" class="b">95%</text>
+  <text x="590" y="120" class="b">dv = ve x ln( m0 / mf )</text>
+  <text x="590" y="160">Each extra 'one exhaust</text>
+  <text x="590" y="180">velocity' of delta-v</text>
+  <text x="590" y="200">multiplies the mass ratio</text>
+  <text x="590" y="220">by 2.72.</text>
+  <text x="590" y="260">1 x ve: ratio 2.72</text>
+  <text x="590" y="282">2 x ve: ratio 7.39</text>
+  <text x="590" y="304">3 x ve: ratio 20.1</text>
+  <text x="590" y="344">The curve flattens toward</text>
+  <text x="590" y="364">100% and never gets there:</text>
+  <text x="590" y="384" class="b">that is why rockets stage.</text>
+  <text x="20" y="470" class="small">Share = 1 - e^(-dv/ve). The rest of the starting mass has to be tanks, engines, structure and payload.</text>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <title>Center of gravity and center of pressure on a stable and an unstable rocket</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The rocket pivots about its CG. The air pushes at its CP.</text>
+  <text x="20" y="62" class="b">Stable: CG ahead of CP</text>
+  <path d="M90,150 Q128.5,137.0 160,137.0 L390,137.0 L390,163.0 L160,163.0 Q128.5,163.0 90,150 z" class="box"/>
+  <path d="M340,137.0 L365,97.0 L395,97.0 L390,137.0 z" class="tint"/>
+  <path d="M340,163.0 L365,203.0 L395,203.0 L390,163.0 z" class="tint"/>
+
+  <circle cx="262" cy="150" r="7" class="dot"/>
+  <text x="262" y="125" class="b mid">CG</text>
+  <circle cx="316" cy="150" r="7" fill="#ffffff" stroke="#222" stroke-width="3"/>
+  <text x="316" y="125" class="b mid">CP</text>
+  <path d="M262,205 L316,205" class="line"/>
+  <path d="M262,198 L262,212" class="line"/>
+  <path d="M316,198 L316,212" class="line"/>
+  <text x="254" y="210" class="small end">margin</text>
+  <path d="M20,85 L80,112" class="flow"/>
+  <text x="20" y="78" class="small">air meets the rocket at a small angle</text>
+  <path d="M316,262 L316,222" class="flow"/>
+  <text x="330" y="250" class="small">air force acts at the CP,</text>
+  <text x="330" y="268" class="small">behind the pivot: the tail is</text>
+  <text x="330" y="286" class="small">pushed back into line</text>
+  <rect x="560" y="60" width="225" height="150" class="tint"/>
+  <text x="572" y="84" class="b">Margin in calibers</text>
+  <text x="572" y="108" class="small">(CP - CG) / body diameter</text>
+  <text x="572" y="134" class="small">below 0: unstable</text>
+  <text x="572" y="154" class="small">0 to 1: too little</text>
+  <text x="572" y="174" class="small">1 to 2: the usual target</text>
+  <text x="572" y="194" class="small">far above 2: turns into wind</text>
+  <text x="20" y="330" class="b">Unstable: CP ahead of CG</text>
+  <path d="M90,410 Q128.5,397.0 160,397.0 L390,397.0 L390,423.0 L160,423.0 Q128.5,423.0 90,410 z" class="box"/>
+
+  <path d="M355,397 L372,383 L392,383 L390,397 z" class="tint"/>
+  <path d="M355,423 L372,437 L392,437 L390,423 z" class="tint"/>
+  <circle cx="300" cy="410" r="7" class="dot"/>
+  <text x="300" y="385" class="b mid">CG</text>
+  <circle cx="240" cy="410" r="7" fill="#ffffff" stroke="#222" stroke-width="3"/>
+  <text x="240" y="385" class="b mid">CP</text>
+  <path d="M240,480 L240,430" class="flow"/>
+  <text x="255" y="470" class="small">air force acts ahead of the pivot: the nose is pushed further off line. It tumbles.</text>
+  <text x="420" y="400" class="small">fins too small, or tail too heavy</text>
+</svg>

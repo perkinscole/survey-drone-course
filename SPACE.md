@@ -13,11 +13,11 @@ Two weeks each, three sessions of 90 minutes a week. Take them in order.
 | Order | Module | What you end up with | Parts (estimate) |
 | --- | --- | --- | --- |
 | 1 | [Space 1: Physics from the ground up to orbits](space-1-physics-orbits/README.md) | A measured value of g, your own orbit simulator, transfer and rocket equation functions, and a Space Station pass you predicted and timed | About $34 |
-| 2 | [Space 2: Model rockets as engineering](space-2-model-rockets/README.md) | A flight simulator, a rocket of your own design that carries an altimeter, and a flight report. Then the capstone: clusters, staging and a ten motor multi-stage rocket | About $213, plus the capstone |
+| 2 | [Space 2: Model rockets as engineering](space-2-model-rockets/README.md) | A flight simulator, a rocket of your own design that carries an altimeter, and a flight report. Then the capstone: clusters, staging and a ten motor multi-stage rocket | About $213, plus about $383 for the capstone |
 | 3 | [Space 3: Communication, from Bluetooth to satellites](space-3-comms-satellites/README.md) | A link budget calculator, a three node Meshtastic mesh, an antenna you cut yourself, and a weather image decoded from a satellite pass | About $178 |
 | 4 | [Space 4: A rover you cannot see](space-4-rover/README.md) | A four wheel rover you operate out of sight through command sequences, a delayed link, fault monitors and a safe mode | About $174 |
 
-**Total: about $600 before the rocket capstone. Every price is an estimate.** Each module's `parts.md` lists what you may already own. If you bought the Meshtastic radios for Module 9 of the aircraft track, Space 3 reuses them.
+**Total: about $600, or about $980 with the rocket capstone. Every price is an estimate.** Each module's `parts.md` lists what you may already own. If you bought the Meshtastic radios for Module 9 of the aircraft track, Space 3 reuses them.
 
 No calculus is needed anywhere. Where calculus would appear, you write a small time step in Python.
 

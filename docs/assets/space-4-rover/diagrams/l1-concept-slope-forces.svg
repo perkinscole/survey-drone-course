@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Forces on a rover on a slope: weight, the part along the slope, and wheel torque</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">A rover on a slope: what the motors must beat</text>
+  <path d="M60,360 L700,360 L700,150 z" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+  <text x="600" y="348" font-size="14" text-anchor="middle" fill="#111">slope angle θ</text>
+  <path d="M640,360 A60,60 0 0 0 645,338" fill="none" stroke="#222" stroke-width="2"/>
+  <path d="M290,237 L442,187 L450,213 L298,263 z" fill="#cfe0f5" stroke="#222" stroke-width="2"/>
+  <circle cx="327" cy="270" r="17" fill="#888" stroke="#222" stroke-width="2"/>
+  <circle cx="432" cy="236" r="17" fill="#888" stroke="#222" stroke-width="2"/>
+  <circle cx="370" cy="225" r="4" fill="#111" stroke="#222" stroke-width="2"/>
+  <line x1="370" y1="225" x2="370" y2="345" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="378" y="343" font-size="14" text-anchor="start" fill="#111">weight = m × g</text>
+  <line x1="370" y1="225" x2="299" y2="248" stroke="#b00000" stroke-width="3" marker-end="url(#a)"/>
+  <text x="289" y="270" font-size="14" text-anchor="end" fill="#b00000">pull down the slope</text>
+  <text x="289" y="288" font-size="14" text-anchor="end" font-weight="bold" fill="#b00000">F = m × g × sin(θ)</text>
+  <line x1="370" y1="225" x2="441" y2="201" stroke="#006000" stroke-width="3" marker-end="url(#a)"/>
+  <text x="449" y="195" font-size="14" text-anchor="start" fill="#006000">push from the wheels</text>
+  <rect x="30" y="60" width="330" height="84" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>
+  <text x="195.0" y="89.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Torque each wheel must give</text>
+  <text x="195.0" y="107.0" font-size="14" text-anchor="middle" fill="#111">= F × wheel radius ÷ driven wheels</text>
+  <text x="195.0" y="125.0" font-size="14" text-anchor="middle" fill="#111">0.75 kg, 15°: 1.9 N, 0.015 N·m per wheel</text>
+  <text x="20" y="400" font-size="14" text-anchor="start" fill="#111">Three limits: motor torque, tread grip (tan θ = friction), and tipping over. The lowest one decides.</text>
+</svg>

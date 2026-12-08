@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="590" viewBox="0 0 800 590">
+  <title>A Hohmann transfer from a 400 km orbit to geostationary orbit: two forward burns joined by half an ellipse</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The Hohmann transfer: two burns and a coast</text>
+  <circle cx="330" cy="300" r="230" class="line"/>
+  <circle cx="330" cy="300" r="60" class="line"/>
+  <circle cx="330" cy="300" r="26" class="tint"/>
+  <path d="M390,300 A145,117.473 0 0 0 100,300" class="dash"/>
+  <circle cx="390" cy="300" r="6" class="warn"/>
+  <circle cx="100" cy="300" r="6" class="warn"/>
+  <path d="M390,300 L390,250" class="flow"/>
+  <path d="M100,300 L100,340" class="flow"/>
+  <text x="402" y="324" class="b">burn 1: +2.40 km/s</text>
+  <text x="402" y="344" class="small">7.67 to 10.07 km/s</text>
+  <text x="20" y="260" class="b">burn 2:</text>
+  <text x="20" y="280" class="b">+1.46</text>
+  <text x="20" y="300" class="b">km/s</text>
+  <text x="300" y="168" class="small">coast: half an ellipse, 5.29 hours</text>
+  <text x="306" y="380" class="small">400 km</text>
+  <text x="250" y="550" class="small">geostationary, 35,786 km</text>
+  <text x="580" y="110">1. Burn forward at the low</text>
+  <text x="580" y="130">orbit. The far side of the</text>
+  <text x="580" y="150">orbit rises.</text>
+  <text x="580" y="190">2. Coast up. You slow all</text>
+  <text x="580" y="210">the way: 10.07 km/s down</text>
+  <text x="580" y="230">to 1.62 km/s.</text>
+  <text x="580" y="270">3. Burn forward again at</text>
+  <text x="580" y="290">the top to reach 3.07 km/s,</text>
+  <text x="580" y="310">the circular speed there.</text>
+  <text x="580" y="360" class="b">Total: 3.85 km/s</text>
+  <text x="20" y="572" class="small">Not to scale. Both orbits in the same plane. A launch from a real site also has to change the plane.</text>
+</svg>

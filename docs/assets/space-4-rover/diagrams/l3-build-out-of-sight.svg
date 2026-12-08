@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Out of sight operations: laptop in one room, rover and course in another, with the delayed link between</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">Out of sight: you in one room, the rover in another</text>
+  <rect x="30" y="70" width="300" height="280" rx="6" fill="#fafafa" stroke="#222" stroke-width="2"/>
+  <text x="180" y="95" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Room 1: mission control</text>
+  <rect x="70" y="150" width="180" height="90" rx="6" fill="#e6f2e6" stroke="#222" stroke-width="2"/>
+  <text x="160.0" y="182.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Laptop</text>
+  <text x="160.0" y="200.0" font-size="14" text-anchor="middle" fill="#111">ground.py</text>
+  <text x="160.0" y="218.0" font-size="14" text-anchor="middle" fill="#111">paper map of the course</text>
+  <rect x="470" y="70" width="300" height="280" rx="6" fill="#fafafa" stroke="#222" stroke-width="2"/>
+  <text x="620" y="95" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Room 2: the surface</text>
+  <line x1="330" y1="70" x2="330" y2="350" stroke="#222" stroke-width="6"/>
+  <line x1="470" y1="70" x2="470" y2="350" stroke="#222" stroke-width="6"/>
+  <text x="400" y="215" font-size="14" text-anchor="middle" fill="#111">door shut</text>
+  <rect x="500" y="270" width="70" height="40" rx="6" fill="#dfe9fb" stroke="#222" stroke-width="2"/>
+  <text x="535.0" y="295.0" font-size="14" text-anchor="middle" fill="#111">rover</text>
+  <line x1="500" y1="250" x2="520" y2="250" stroke="#222" stroke-width="2"/>
+  <line x1="535" y1="290" x2="720" y2="150" stroke="#003c9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <circle cx="640" cy="220" r="16" fill="#bbb" stroke="#222" stroke-width="2"/>
+  <text x="662" y="240" font-size="14" text-anchor="start" fill="#111">rock you</text>
+  <text x="662" y="258" font-size="14" text-anchor="start" fill="#111">did not plan for</text>
+  <line x1="710" y1="130" x2="730" y2="150" stroke="#222" stroke-width="3"/>
+  <line x1="710" y1="150" x2="730" y2="130" stroke="#222" stroke-width="3"/>
+  <text x="720" y="122" font-size="14" text-anchor="middle" fill="#111">target</text>
+  <path d="M250,180 C340,120 430,330 500,290" fill="none" stroke="#b00000" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="400" y="140" font-size="14" text-anchor="middle" fill="#b00000">240 s each way,</text>
+  <text x="400" y="158" font-size="14" text-anchor="middle" fill="#b00000">100 bit/s</text>
+  <text x="20" y="385" font-size="14" text-anchor="start" fill="#111">A helper may place one obstacle after you leave the room. You learn about it only from the downlink.</text>
+  <text x="20" y="405" font-size="14" text-anchor="start" fill="#111">No camera feed, no looking through the door, no walking in until the cycle is closed.</text>
+</svg>

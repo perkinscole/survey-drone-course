@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <title>CG and CP shift at separation (positions in mm from the nose tip)</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="20" y="30" class="h">CG and CP shift at separation (positions in mm from the nose tip)</text>
+  <text x="20" y="58" class="small">Two flight configurations of the example stack. Each needs its own CG, CP and margin.</text>
+  <path d="M120,150 Q145,136 170,136 L435,136 L435,164 L170,164 Q145,164 120,150 z" class="box"/>
+  <path d="M390,136 L415,108 L439,108 L435,136 z" class="tint"/>
+  <path d="M390,164 L415,192 L439,192 L435,164 z" class="tint"/>
+  <rect x="435" y="136" width="80" height="28" class="warn"/>
+  <path d="M470,136 l15,-30 l34,0 l-4,30 z" class="tint"/>
+  <path d="M470,164 l15,30 l34,0 l-4,-30 z" class="tint"/>
+  <circle cx="379.455" cy="150" r="7" class="dot"/>
+  <text x="379.455" y="98" class="b mid">CG 247.1</text>
+  <path d="M379.455,104 L379.455,142" class="thin"/>
+  <circle cx="429.225" cy="150" r="7" class="box"/>
+  <text x="429.225" y="218" class="b mid">CP 294.5</text>
+  <path d="M429.225,158 L429.225,202" class="thin"/>
+  <text x="20" y="98" class="b">Full stack</text>
+  <text x="560" y="120" class="small">84.9 g with both motors</text>
+  <text x="560" y="140" class="small">margin (294.5 - 247.1) / 25</text>
+  <text x="560" y="160" class="b">= 1.89 calibers</text>
+  <path d="M120,330 Q145,316 170,316 L435,316 L435,344 L170,344 Q145,344 120,330 z" class="box"/>
+  <path d="M390,316 L415,288 L439,288 L435,316 z" class="tint"/>
+  <path d="M390,344 L415,372 L439,372 L435,344 z" class="tint"/>
+  <circle cx="329.16" cy="330" r="7" class="dot"/>
+  <text x="329.16" y="278" class="b mid">CG 199.2</text>
+  <path d="M329.16,284 L329.16,322" class="thin"/>
+  <circle cx="376.515" cy="330" r="7" class="box"/>
+  <text x="376.515" y="398" class="b mid">CP 244.3</text>
+  <path d="M376.515,338 L376.515,382" class="thin"/>
+  <text x="20" y="278" class="b">After separation</text>
+  <text x="560" y="300" class="small">56.4 g with its motor</text>
+  <text x="560" y="320" class="small">margin (244.3 - 199.2) / 25</text>
+  <text x="560" y="340" class="b">= 1.80 calibers</text>
+  <rect x="40" y="420" width="720" height="80" class="tint"/>
+  <text x="56" y="446" class="small">Dropping the booster takes away tail mass, so the CG moves forward 48 mm.</text>
+  <text x="56" y="468" class="small">It also takes away the booster's fins, so the CP moves forward 50 mm.</text>
+  <text x="56" y="490" class="small b">Both moved. The margin is a new number, and it has to be checked on its own.</text>
+</svg>

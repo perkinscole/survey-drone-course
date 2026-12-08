@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>The four steps of the flight simulator loop and what is read from a run</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" fill="#ffffff"/>
+  <text x="20" y="30" class="h">The simulator: four lines of physics inside a loop</text>
+  <rect x="30" y="60" width="330" height="56" class="tint"/>
+  <text x="195" y="84" class="b mid">1. Look up thrust(t) and mass(t)</text>
+  <text x="195" y="104" class="small mid">from the thrust curve file</text>
+  <rect x="30" y="150" width="330" height="76" class="box"/>
+  <text x="195" y="174" class="b mid">2. Add up the forces</text>
+  <text x="195" y="194" class="small mid">net = thrust - weight - drag</text>
+  <text x="195" y="214" class="small mid">drag = 0.5 x rho x v x v x Cd x A</text>
+  <rect x="30" y="260" width="330" height="56" class="box"/>
+  <text x="195" y="284" class="b mid">3. acceleration = net / mass</text>
+  <text x="195" y="304" class="small mid">Newton's second law, from Space 1</text>
+  <rect x="30" y="350" width="330" height="76" class="box"/>
+  <text x="195" y="374" class="b mid">4. Step forward by dt</text>
+  <text x="195" y="394" class="small mid">v = v + acceleration x dt</text>
+  <text x="195" y="414" class="small mid">h = h + v x dt,   t = t + dt</text>
+  <path d="M195,116 L195,148" class="flow"/>
+  <path d="M195,226 L195,258" class="flow"/>
+  <path d="M195,316 L195,348" class="flow"/>
+  <path d="M360,388 L410,388 L410,88 L362,88" class="flow"/>
+  <text x="420" y="230" class="small">repeat until</text>
+  <text x="420" y="248" class="small">h is back to 0</text>
+  <rect x="530" y="60" width="250" height="366" class="box"/>
+  <text x="545" y="84" class="b">What you read off the run</text>
+  <text x="545" y="112" class="small">speed leaving the rod:</text>
+  <text x="545" y="130" class="small">v when h passes the rod length</text>
+  <text x="545" y="160" class="small">burnout speed:</text>
+  <text x="545" y="178" class="small">v when thrust reaches zero</text>
+  <text x="545" y="208" class="small">peak altitude:</text>
+  <text x="545" y="226" class="small">the largest h, where v crosses 0</text>
+  <text x="545" y="256" class="small">the delay you want:</text>
+  <text x="545" y="274" class="small">time of peak - burn time</text>
+  <text x="545" y="304" class="small">speed at ejection:</text>
+  <text x="545" y="322" class="small">v at burn time + delay</text>
+  <text x="545" y="360" class="b">dt = 0.001 s</text>
+  <text x="545" y="380" class="small">Halve it. If the answer moves</text>
+  <text x="545" y="398" class="small">by less than 0.5 m, it is</text>
+  <text x="545" y="416" class="small">small enough.</text>
+</svg>

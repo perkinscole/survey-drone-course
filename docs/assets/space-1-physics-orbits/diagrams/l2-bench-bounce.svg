@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>A ball dropped from 1.00 m beside a tape measure, with the height of the first bounce read from video</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Bench demo: how much energy does a bounce keep?</text>
+  <rect x="0" y="400" width="800" height="30" rx="0" class="ground"/>
+  <text x="20" y="420" class="small">hard floor</text>
+  <path d="M110,60 L110,400" class="line"/>
+  <path d="M102,100 L118,100" class="line"/>
+  <text x="20" y="105" class="small">1.00 m</text>
+  <path d="M102,235 L118,235" class="line"/>
+  <text x="20" y="240" class="small">0.55 m</text>
+  <rect x="104" y="100" width="12" height="300" rx="0" class="warn"/>
+  <text x="124" y="60" class="small">tape measure on the wall</text>
+  <circle cx="200" cy="88" r="12" class="tint"/>
+  <path d="M200,104 L200,384" class="flow"/>
+  <text x="214" y="160">drop height h0</text>
+  <path d="M200,388 C230,150 290,150 320,388" class="dash"/>
+  <circle cx="260" cy="223" r="12" class="box"/>
+  <text x="300" y="200" class="small">top of first</text>
+  <text x="300" y="218" class="small">bounce: h1</text>
+  <path d="M150,235 L330,235" class="thin"/>
+  <text x="460" y="90" class="b">Read heights at the BOTTOM of the ball.</text>
+  <text x="460" y="130" class="b">energy kept = h1 / h0</text>
+  <text x="460" y="154">speed in  = sqrt(2 g h0)</text>
+  <text x="460" y="178">speed out = sqrt(2 g h1)</text>
+  <text x="460" y="202">impulse  = m x (speed in + speed out)</text>
+  <text x="460" y="246">Example: 1.00 m down, 0.55 m up</text>
+  <text x="460" y="270">keeps 55% of the energy,</text>
+  <text x="460" y="294">4.43 m/s in, 3.28 m/s out.</text>
+  <rect x="560" y="320" width="26" height="56" rx="6" class="tint"/>
+  <path d="M573,376 L573,400" class="line"/>
+  <text x="600" y="352" class="small">phone level with</text>
+  <text x="600" y="370" class="small">the bounce top</text>
+  <text x="20" y="462" class="small">The camera sits level with where you expect the bounce to top out, so you read the tape square on.</text>
+</svg>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+  <title>The six fin measurements the Barrowman equations need</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Six measurements of one fin</text>
+  <rect x="60" y="300" width="640" height="60" class="box"/>
+  <text x="80" y="336" class="small">body tube (the nose is off to the left)</text>
+  <path d="M330,300 L430,140 L550,140 L530,300 z" class="tint"/>
+  <path d="M430,300 L490,140" class="dash"/>
+  <text x="150" y="200" class="small">mid chord line (dashed)</text>
+  <path d="M305,196 L462,215" class="thin"/>
+  <path d="M330,385 L530,385" class="line"/><path d="M330,378 L330,392" class="line"/><path d="M530,378 L530,392" class="line"/>
+  <text x="430" y="408" class="b mid">root chord</text>
+  <path d="M430,120 L550,120" class="line"/><path d="M430,113 L430,127" class="line"/><path d="M550,113 L550,127" class="line"/>
+  <text x="490" y="108" class="b mid">tip chord</text>
+  <path d="M600,300 L600,140" class="line"/><path d="M593,300 L607,300" class="line"/><path d="M593,140 L607,140" class="line"/>
+  <text x="612" y="215" class="b">span</text>
+  <text x="612" y="235" class="small">body surface</text>
+  <text x="612" y="253" class="small">out to the tip</text>
+  <path d="M330,80 L430,80" class="line"/><path d="M330,73 L330,300" class="thin"/><path d="M430,73 L430,140" class="thin"/>
+  <text x="380" y="68" class="b mid">sweep</text>
+  <path d="M62,430 L328,430" class="flow"/>
+  <text x="195" y="452" class="b mid">nose tip to the front of the root chord</text>
+  <path d="M330,300 L330,440" class="thin"/>
+  <path d="M35,300 L35,360" class="line"/><path d="M28,300 L42,300" class="line"/><path d="M28,360 L42,360" class="line"/>
+  <text x="30" y="290" class="small">diameter</text>
+  <text x="60" y="62" class="small">air flows this way over the fin</text>
+  <path d="M60,75 L160,75" class="flow"/>
+</svg>

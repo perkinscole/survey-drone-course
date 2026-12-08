@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Sensor wiring: two photo interrupter encoders, the ultrasonic sensor and the IMU on the Raspberry Pi header</title>
+  <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker></defs>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" text-anchor="start" font-weight="bold" fill="#111">Sensor wiring. Read every label on your own parts before you connect.</text>
+  <rect x="300" y="60" width="200" height="500" rx="6" fill="#e6f2e6" stroke="#222" stroke-width="2"/>
+  <text x="400.0" y="198.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Raspberry Pi header</text>
+  <text x="400.0" y="216.0" font-size="14" text-anchor="middle" fill="#111"></text>
+  <text x="400.0" y="234.0" font-size="14" text-anchor="middle" fill="#111">pin 1   3V3</text>
+  <text x="400.0" y="252.0" font-size="14" text-anchor="middle" fill="#111">pin 2   5V</text>
+  <text x="400.0" y="270.0" font-size="14" text-anchor="middle" fill="#111">pin 3   GPIO2 SDA</text>
+  <text x="400.0" y="288.0" font-size="14" text-anchor="middle" fill="#111">pin 5   GPIO3 SCL</text>
+  <text x="400.0" y="306.0" font-size="14" text-anchor="middle" fill="#111">pin 6   GND</text>
+  <text x="400.0" y="324.0" font-size="14" text-anchor="middle" fill="#111">pin 7   GPIO4</text>
+  <text x="400.0" y="342.0" font-size="14" text-anchor="middle" fill="#111">pin 9   GND</text>
+  <text x="400.0" y="360.0" font-size="14" text-anchor="middle" fill="#111">pin 12  GPIO18</text>
+  <text x="400.0" y="378.0" font-size="14" text-anchor="middle" fill="#111">pin 14  GND</text>
+  <text x="400.0" y="396.0" font-size="14" text-anchor="middle" fill="#111">pin 17  3V3</text>
+  <text x="400.0" y="414.0" font-size="14" text-anchor="middle" fill="#111">pin 18  GPIO24</text>
+  <text x="400.0" y="432.0" font-size="14" text-anchor="middle" fill="#111">pin 22  GPIO25</text>
+  <rect x="20" y="70" width="200" height="120" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="120.0" y="108.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Left encoder</text>
+  <text x="120.0" y="126.0" font-size="14" text-anchor="middle" fill="#111">brown + pink → pin 2 (5V)</text>
+  <text x="120.0" y="144.0" font-size="14" text-anchor="middle" fill="#111">blue → pin 6 (GND)</text>
+  <text x="120.0" y="162.0" font-size="14" text-anchor="middle" fill="#111">black → pin 18</text>
+  <rect x="20" y="220" width="200" height="120" rx="6" fill="#fdf3d8" stroke="#222" stroke-width="2"/>
+  <text x="120.0" y="258.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Right encoder</text>
+  <text x="120.0" y="276.0" font-size="14" text-anchor="middle" fill="#111">brown + pink → pin 2 (5V)</text>
+  <text x="120.0" y="294.0" font-size="14" text-anchor="middle" fill="#111">blue → pin 6 (GND)</text>
+  <text x="120.0" y="312.0" font-size="14" text-anchor="middle" fill="#111">black → pin 22</text>
+  <rect x="20" y="400" width="200" height="130" rx="6" fill="#dfe9fb" stroke="#222" stroke-width="2"/>
+  <text x="120.0" y="434.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">Ultrasonic sensor</text>
+  <text x="120.0" y="452.0" font-size="14" text-anchor="middle" fill="#111">VCC → pin 17 (3V3)</text>
+  <text x="120.0" y="470.0" font-size="14" text-anchor="middle" fill="#111">Trig → pin 12</text>
+  <text x="120.0" y="488.0" font-size="14" text-anchor="middle" fill="#111">Echo → pin 7</text>
+  <text x="120.0" y="506.0" font-size="14" text-anchor="middle" fill="#111">GND → pin 14</text>
+  <rect x="580" y="90" width="200" height="130" rx="6" fill="#dfe9fb" stroke="#222" stroke-width="2"/>
+  <text x="680.0" y="115.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">IMU (LSM6DSOX)</text>
+  <text x="680.0" y="133.0" font-size="14" text-anchor="middle" fill="#111">QT cable:</text>
+  <text x="680.0" y="151.0" font-size="14" text-anchor="middle" fill="#111">red → pin 1 (3V3)</text>
+  <text x="680.0" y="169.0" font-size="14" text-anchor="middle" fill="#111">blue → pin 3 (SDA)</text>
+  <text x="680.0" y="187.0" font-size="14" text-anchor="middle" fill="#111">yellow → pin 5 (SCL)</text>
+  <text x="680.0" y="205.0" font-size="14" text-anchor="middle" fill="#111">black → pin 9 (GND)</text>
+  <rect x="580" y="280" width="200" height="80" rx="6" fill="#dfe9fb" stroke="#222" stroke-width="2"/>
+  <text x="680.0" y="307.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">INA219</text>
+  <text x="680.0" y="325.0" font-size="14" text-anchor="middle" fill="#111">short QT cable</text>
+  <text x="680.0" y="343.0" font-size="14" text-anchor="middle" fill="#111">from the IMU</text>
+  <line x1="220" y1="130" x2="300" y2="130" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="260" y="122" font-size="14" text-anchor="middle" fill="#111">E1-E4</text>
+  <line x1="220" y1="280" x2="300" y2="280" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="260" y="272" font-size="14" text-anchor="middle" fill="#111">E5-E8</text>
+  <line x1="220" y1="465" x2="300" y2="465" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="260" y="457" font-size="14" text-anchor="middle" fill="#111">S1-S4</text>
+  <line x1="580" y1="155" x2="500" y2="155" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="540" y="147" font-size="14" text-anchor="middle" fill="#111">Q1-Q4</text>
+  <line x1="680" y1="220" x2="680" y2="280" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="540" y="420" width="240" height="130" rx="6" fill="#fff" stroke="#b00000" stroke-width="2"/>
+  <text x="660.0" y="463.0" font-size="14" text-anchor="middle" fill="#111">Encoder outputs are open collector.</text>
+  <text x="660.0" y="481.0" font-size="14" text-anchor="middle" fill="#111">The Pi pulls them up to 3.3 V inside.</text>
+  <text x="660.0" y="499.0" font-size="14" text-anchor="middle" fill="#111">NEVER add a pull-up to 5 V:</text>
+  <text x="660.0" y="517.0" font-size="14" text-anchor="middle" fill="#111">a Pi input must not see 5 V.</text>
+</svg>

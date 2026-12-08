@@ -40,5 +40,26 @@ Take these as you go. Each goes in `build-record/photos/space-2/` with the file 
 | 32 * | Build Session B | `s2-b-on-pad.jpg` | Your rocket on the pad at the club launch |
 | 33 | Build Session B | `s2-b-altimeter-reading.jpg` | The altimeter reading right after recovery |
 | 34 | Build Session B | `s2-b-inspection.jpg` | Your rocket after recovery, with a close photo of anything listed as damage |
+| 35 | Capstone 1 | `s2-c1-two-stage-parts.jpg` | The two-stage kit's booster and upper stage side by side with a ruler, and the kit's instruction sheet open at its motor list |
+| 36 | Capstone 1 | `s2-c1-balance-configs.jpg` | Each configuration on its balance point: the full stack, then the upper stage alone. Motors in, no starter in the frame |
+| 37 | Capstone 1 | `s2-c1-booster-drop.jpg` | The booster with its coin dummy mass, at the drop height |
+| 38 * | Capstone 1 | `s2-c1-after-flight.jpg` | Both pieces after recovery, with a close photo of the booster's forward end and the upper stage's tail |
+| 39 | Capstone 2 | `s2-c2-ignition-record.jpg` | Your ignition count and the planning value from `ignition_odds.py`, written down |
+| 40 | Capstone 2 | `s2-c2-cluster-mount.jpg` | The three motor mount from behind: tubes symmetric, every gap sealed, a retainer for each motor |
+| 41 | Capstone 2 | `s2-c2-card-procedure.jpg` | The flight card with the launch control officer's ignition procedure, your mentor's name and the one-out line |
+| 42 * | Capstone 2 | `s2-c2-spent-motors.jpg` | The three spent motors after a flight, nozzle ends toward the camera |
+| 43 | Capstone 3 | `s2-c3-criteria-timed.jpg` | Section 1 of the trade study with its time, taken before the first ten motor run |
+| 44 * | Capstone 3 | `s2-c3-packages.jpg` | The motor packages with the propellant mass and maximum liftoff weight readable |
+| 45 | Capstone 3 | `s2-c3-trade-study.jpg` | The finished one page trade study with the mentor's name |
+| 46 | Capstone 4 | `s2-c4-pathfinder-stages.jpg` | The pathfinder's stages on the scale, one at a time, readings legible |
+| 47 * | Capstone 4 | `s2-c4-pathfinder-recovered.jpg` | Every piece of the pathfinder laid out after a flight, with every spent motor |
+| 48 | Capstone 4 | `s2-c4-ten-mounts.jpg` | Each motor mount of the ten from behind, position numbers and motor types marked |
+| 49 | Capstone 4 | `s2-c4-ten-balance.jpg` | The full stack on its balance point with all motors in, tape measure visible. No starter in the frame |
+| 50 | Capstone 4 | `s2-c4-h5-load.jpg` | Ground test H5: the dead weight on the nose of the stack, no motors in, and the weight's scale reading |
+| 51 | Capstone 4 | `s2-c4-review-packet.jpg` | The first page of the review packet with the range safety officer's decision filled in |
+| 52 * | Capstone 4 | `s2-c4-ten-on-pad.jpg` | The ten motor rocket on the club's rail, taken from the distance the range safety officer set |
+| 53 | Capstone 4 | `s2-c4-ten-recovered.jpg` | Every piece and every motor after the flight, and the altimeter reading |
 
-Photos 14 to 16 and 32 to 34 are taken at a club launch. If no launch has happened, they wait with the flight parts.
+Photos 14 to 16 and 32 to 34 are taken at a club launch. Photos 38, 42, 47 and 52 to 53 are too.
+
+**Capstone photos, extra rule.** No photo shows ignition wiring, clips or a controller that you built or changed, because you build and change none. Photos of the club's range equipment need the club's permission. If no launch has happened, they wait with the flight parts.

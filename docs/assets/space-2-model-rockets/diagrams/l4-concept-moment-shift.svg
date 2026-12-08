@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>How mass added away from the center of gravity moves the center of gravity</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">A few grams far from the CG move it more than many grams near it</text>
+  <path d="M120,150 Q169.5,135.0 210,135.0 L540,135.0 L540,165.0 L210,165.0 Q169.5,165.0 120,150 z" class="box"/>
+  <path d="M490,135.0 L515,95.0 L545,95.0 L540,135.0 z" class="tint"/>
+  <path d="M490,165.0 L515,205.0 L545,205.0 L540,165.0 z" class="tint"/>
+
+  <circle cx="398" cy="150" r="7" class="dot"/>
+  <text x="398" y="122" class="b mid">CG before</text>
+  <rect x="500" y="170" width="26" height="26" class="warn"/>
+  <text x="570" y="180" class="small">added mass:</text>
+  <text x="570" y="198" class="small">glue and paint at the fins</text>
+  <path d="M400,236 L511,236" class="flow"/>
+  <text x="455" y="258" class="b mid">arm</text>
+  <path d="M398,160 L398,246" class="thin"/>
+  <path d="M513,196 L513,246" class="thin"/>
+  <path d="M400,72 L425,72" class="flow"/>
+  <text x="435" y="77" class="small">CG moves toward the added mass</text>
+  <path d="M120,290 L120,160" class="thin"/>
+  <text x="120" y="308" class="small mid">nose tip = 0</text>
+  <rect x="40" y="330" width="720" height="130" class="tint"/>
+  <text x="56" y="356" class="b">CG shift = added mass x arm / new total mass</text>
+  <text x="56" y="384" class="small">Example: 3 g at the fins, 78.8 mm behind the CG, on a 55.6 g rocket:</text>
+  <text x="56" y="404" class="small">3 x 78.8 / 58.6 = 4.0 mm toward the tail. Margin falls by 4.0 / 25 = 0.16 calibers.</text>
+  <text x="56" y="432" class="small">The same 3 g in the nose tip, 178.2 mm ahead of the CG:</text>
+  <text x="56" y="452" class="small">3 x 178.2 / 58.6 = 9.1 mm toward the nose. Margin rises by 0.36 calibers.</text>
+</svg>

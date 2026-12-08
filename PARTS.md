@@ -358,10 +358,10 @@ Not in any total above. Buy them when you reach the module. Every price is an es
 | Module | What you buy | Estimated cost | Full list |
 | --- | --- | --- | --- |
 | Space 1. Physics and orbits | String, tennis ball, tape measure, coffee filters, kitchen scale | about $34 | [space-1-physics-orbits/parts.md](space-1-physics-orbits/parts.md) |
-| Space 2. Model rockets | A beginner kit, launch set, motors, parts for your own design, an altimeter. The capstone parts are listed separately in the same file | about $213 plus the capstone | [space-2-model-rockets/parts.md](space-2-model-rockets/parts.md) |
+| Space 2. Model rockets | A beginner kit, launch set, motors, parts for your own design, an altimeter. The capstone parts are listed separately in the same file | about $213, plus about $383 for the capstone | [space-2-model-rockets/parts.md](space-2-model-rockets/parts.md) |
 | Space 3. Communication and satellites | Three Meshtastic radios and an RTL-SDR Blog V4 dipole kit. The radios are the same ones Module 9 uses | about $178 | [space-3-comms-satellites/parts.md](space-3-comms-satellites/parts.md) |
 | Space 4. Rover | Chassis parts, motors, drivers, Raspberry Pi, sensors, AA NiMH cells | about $174 | [space-4-rover/parts.md](space-4-rover/parts.md) |
-| **Total** |  | **about $600 before the rocket capstone** |  |
+| **Total** |  | **about $600, or about $980 with the capstone** |  |
 
 ## Sources
 

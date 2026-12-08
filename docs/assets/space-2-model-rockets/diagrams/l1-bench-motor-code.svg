@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410">
+  <title>Reading the motor code C6-5 and the published thrust curve of an Estes C6</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="410" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Read the code one character at a time, then read the curve</text>
+  <text x="90" y="130" class="big">C</text>
+  <text x="170" y="130" class="big">6</text>
+  <text x="225" y="130" class="big">-</text>
+  <text x="265" y="130" class="big">5</text>
+  <text x="112" y="165" class="b mid">1</text>
+  <text x="190" y="165" class="b mid">2</text>
+  <text x="285" y="165" class="b mid">3</text>
+  <text x="30" y="210" class="b">1. Letter: total impulse class</text>
+  <text x="30" y="230" class="small">C is more than 5 and up to 10 N s.</text>
+  <text x="30" y="248" class="small">Each letter doubles the one before.</text>
+  <text x="30" y="285" class="b">2. Number: average thrust, newtons</text>
+  <text x="30" y="305" class="small">How hard it pushes, as printed on the label.</text>
+  <text x="30" y="323" class="small">Impulse / thrust = burn time.</text>
+  <text x="30" y="360" class="b">3. After the dash: delay, seconds</text>
+  <text x="30" y="380" class="small">From burnout to the ejection charge.</text>
+  <text x="30" y="398" class="small">0 means a booster: no delay, no charge.</text>
+  <text x="470" y="70" class="b">Published thrust curve, Estes C6</text>
+  <path d="M480,330 L480,90" class="flow"/>
+  <path d="M480,330 L780,330" class="flow"/>
+  <path d="M480,330 L485,314 L495,248 L502,161 L511,91 L513,135 L517,205 L520,226 L527,237 L540,246 L557,254 L588,258 L593,253 L597,259 L617,254 L651,256 L675,256 L680,261 L690,258 L717,256 L747,254 L774,254 L776,280 L778,307 L780,330 z" class="fillarea"/>
+  <path d="M480,330 L485,314 L495,248 L502,161 L511,91 L513,135 L517,205 L520,226 L527,237 L540,246 L557,254 L588,258 L593,253 L597,259 L617,254 L651,256 L675,256 L680,261 L690,258 L717,256 L747,254 L774,254 L776,280 L778,307 L780,330" class="line"/>
+  <text x="520" y="88" class="small">peak 14.1 N</text>
+  <text x="630" y="300" class="b mid">area = total impulse</text>
+  <text x="630" y="318" class="small mid">8.82 N s</text>
+  <text x="470" y="100" class="small end">N</text>
+  <text x="780" y="350" class="small end">1.86 s</text>
+  <text x="480" y="350" class="small">0</text>
+  <text x="630" y="372" class="small mid">time since ignition</text>
+  <path d="M480,253 L780,253" class="dash"/>
+  <text x="640" y="243" class="small">average 4.74 N</text>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+  <title>The flight card flow from prediction to measurement to explanation, and which inputs move the predicted altitude most</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .big { font-size: 64px; font-weight: bold; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .fillarea { fill: #cfdcea; stroke: none; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Predicted against measured: write the prediction first</text>
+  <text x="20" y="62" class="b">Before the flight</text>
+  <rect x="20" y="75" width="230" height="130" class="tint"/>
+  <text x="32" y="100" class="small">weighed mass today</text>
+  <text x="32" y="120" class="small">air pressure and temperature</text>
+  <text x="32" y="140" class="small">motor code and its weighed mass</text>
+  <text x="32" y="160" class="small">Cd: your kit's fitted value</text>
+  <text x="32" y="190" class="b">predicted altitude, written first</text>
+  <text x="290" y="62" class="b">The flight</text>
+  <rect x="290" y="75" width="220" height="130" class="box"/>
+  <text x="302" y="100" class="small">altimeter reading</text>
+  <text x="302" y="120" class="small">tracked angle, with a helper</text>
+  <text x="302" y="140" class="small">time to peak, time to landing</text>
+  <text x="302" y="160" class="small">what you saw: tilt, spin, ejection</text>
+  <text x="302" y="190" class="b">measured altitude</text>
+  <text x="550" y="62" class="b">After</text>
+  <rect x="550" y="75" width="230" height="130" class="warn"/>
+  <text x="562" y="100" class="small">difference in m and in %</text>
+  <text x="562" y="120" class="small">Cd that would match</text>
+  <text x="562" y="140" class="small">descent rate = height / time</text>
+  <text x="562" y="160" class="small">damage found on inspection</text>
+  <text x="562" y="190" class="b">what the model left out</text>
+  <path d="M250,140 L288,140" class="flow"/>
+  <path d="M510,140 L548,140" class="flow"/>
+  <text x="20" y="250" class="b">What moves the predicted altitude, for the example rocket on a B6-4 (base 170 m)</text>
+  <text x="250" y="282" class="small end">total impulse +10%</text><rect x="260" y="268" width="246" height="18" class="tint"/><text x="514" y="282" class="small">+21 m</text>
+  <text x="250" y="312" class="small end">mass without motor +10%</text><rect x="260" y="298" width="129" height="18" class="warn"/><text x="397" y="312" class="small">-11 m</text>
+  <text x="250" y="342" class="small end">motor 18.5 g, not 15.6 g</text><rect x="260" y="328" width="94" height="18" class="warn"/><text x="362" y="342" class="small">-8 m</text>
+  <text x="250" y="372" class="small end">Cd +10%</text><rect x="260" y="358" width="73" height="18" class="warn"/><text x="341" y="372" class="small">-6 m</text>
+  <text x="250" y="402" class="small end">air at 0 C, not 15 C</text><rect x="260" y="388" width="41" height="18" class="warn"/><text x="309" y="402" class="small">-3.5 m</text>
+  <text x="20" y="440" class="small">Bars from rocketlab/sim.py with dt = 0.001 s. Run the same five changes on your own design before you fly it.</text>
+</svg>

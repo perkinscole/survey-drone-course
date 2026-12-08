@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <title>A pendulum hung from a door frame: length measured from the pivot to the middle of the bob, swing angle of 10 degrees or less</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Build task: measuring g with a pendulum</text>
+  <rect x="120" y="50" width="220" height="20" rx="0" class="ground"/>
+  <text x="350" y="65" class="small">door frame or shelf edge</text>
+  <circle cx="230" cy="70" r="4" class="tint"/>
+  <path d="M230,70 L230,370" class="dash"/>
+  <path d="M230,70 L282.1,365.4" class="line"/>
+  <circle cx="230" cy="386" r="16" class="box"/>
+  <circle cx="282.094" cy="381.199" r="16" class="tint"/>
+  <path d="M160,70 L160,386" class="thin"/>
+  <path d="M152,70 L168,70" class="thin"/>
+  <path d="M152,386 L168,386" class="thin"/>
+  <text x="80" y="230">L</text>
+  <text x="70" y="252" class="small">pivot to the</text>
+  <text x="70" y="270" class="small">MIDDLE of</text>
+  <text x="70" y="288" class="small">the bob</text>
+  <text x="290" y="270" class="small">10 degrees or less</text>
+  <text x="290" y="288" class="small">(17 cm aside for</text>
+  <text x="290" y="306" class="small">a 1 m string)</text>
+  <path d="M230,420 L286,420" class="flow"/>
+  <path d="M286,432 L230,432" class="flow"/>
+  <text x="170" y="462">one swing = there AND back</text>
+  <text x="450" y="110" class="b">T = 2 pi sqrt( L / g )</text>
+  <text x="450" y="136" class="b">so   g = 4 pi^2 L / T^2</text>
+  <text x="450" y="176">Time 20 swings with a stopwatch,</text>
+  <text x="450" y="198">then T = total time / 20.</text>
+  <text x="450" y="238">Start counting at zero as the bob</text>
+  <text x="450" y="260">passes the lowest point, where it</text>
+  <text x="450" y="282">moves fastest and is easiest to time.</text>
+  <text x="450" y="322" class="b">L = 1.000 m gives T = 2.006 s</text>
+  <text x="450" y="344">and 20 swings in 40.1 s.</text>
+  <text x="450" y="384">Bob: a tennis ball in a sock, or a</text>
+  <text x="450" y="406">small bag of rice. Nothing hard.</text>
+</svg>

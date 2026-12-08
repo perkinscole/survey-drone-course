@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="510" viewBox="0 0 800 510">
+  <title>An elliptical orbit with the Earth at one focus, showing the semi-major axis and the fast low point and slow high point</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="510" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Speed on an ellipse: the vis-viva equation</text>
+  <ellipse cx="390" cy="240" rx="240" ry="140" class="line"/>
+  <circle cx="584.936" cy="240" r="14" class="tint"/>
+  <text x="584.936" y="274" class="small mid">Earth at one focus</text>
+  <circle cx="630" cy="240" r="6" class="warn"/>
+  <circle cx="150" cy="240" r="6" class="warn"/>
+  <path d="M150,430 L630,430" class="thin"/>
+  <path d="M150,422 L150,438" class="thin"/>
+  <path d="M630,422 L630,438" class="thin"/>
+  <path d="M390,422 L390,438" class="thin"/>
+  <text x="250" y="422" class="b mid">a</text>
+  <text x="530" y="422" class="b mid">a</text>
+  <text x="390" y="460" class="small mid">2a = long width. a is the semi-major axis</text>
+  <path d="M570.936,240 L150,240" class="dash"/>
+  <text x="220" y="230" class="small">r at the high point (apogee) = 42,164 km</text>
+  <path d="M598.936,240 L630,240" class="dash"/>
+  <path d="M630,240 L630,150" class="flow"/>
+  <path d="M150,240 L150,266" class="flow"/>
+  <text x="642" y="180" class="b">fast:</text>
+  <text x="642" y="200" class="b">10.07 km/s</text>
+  <text x="480" y="302" class="small">low point (perigee):</text>
+  <text x="480" y="320" class="small">r = 6,778 km</text>
+  <text x="20" y="290" class="b">slow:</text>
+  <text x="20" y="310" class="b">1.62 km/s</text>
+  <text x="20" y="70" class="b">v = sqrt( mu x ( 2/r - 1/a ) )</text>
+  <text x="300" y="70">The orbit's size sets a. Where you are sets r. Together they set v.</text>
+  <text x="20" y="490" class="small">Kepler's second law in numbers: 6,778 km x 10.07 km/s = 42,164 km x 1.62 km/s. Near is fast, far is slow.</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <title>Measure the kit in both configurations</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .dark { fill: #555555; stroke: #222222; stroke-width: 2; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+      .dot { fill: #222222; stroke: none; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Measure the kit in both configurations</text>
+  <text x="20" y="58" class="small">Four weighings and two balance points. Motors in, no starters, nothing lit.</text>
+  <path d="M60,140 Q85,127 110,127 L290,127 L290,153 L110,153 Q85,153 60,140 z" class="box"/>
+  <path d="M245,127 L270,99 L294,99 L290,127 z" class="tint"/>
+  <path d="M245,153 L270,181 L294,181 L290,153 z" class="tint"/>
+  <rect x="290" y="127" width="60" height="26" class="warn"/>
+  <path d="M150,175 l15,-20 l15,20 z" class="tint"/>
+  <text x="165" y="200" class="small mid">balance the full stack</text>
+  <text x="165" y="218" class="small mid">booster motor and</text>
+  <text x="165" y="236" class="small mid">upper motor both in</text>
+  <path d="M450,140 Q475,127 500,127 L680,127 L680,153 L500,153 Q475,153 450,140 z" class="box"/>
+  <path d="M635,127 L660,99 L684,99 L680,127 z" class="tint"/>
+  <path d="M635,153 L660,181 L684,181 L680,153 z" class="tint"/>
+  <path d="M530,175 l15,-20 l15,20 z" class="tint"/>
+  <text x="545" y="200" class="small mid">balance the upper stage alone</text>
+  <text x="545" y="218" class="small mid">with its motor in</text>
+  <rect x="40" y="270" width="340" height="150" class="box"/>
+  <text x="56" y="296" class="b">Weigh, to 0.1 g</text>
+  <text x="56" y="320" class="small">1. upper stage, ready to fly, no motor</text>
+  <text x="56" y="342" class="small">2. booster, no motor</text>
+  <text x="56" y="364" class="small">3. each motor</text>
+  <text x="56" y="386" class="small">4. the full stack: must equal 1 + 2 + 3</text>
+  <text x="56" y="408" class="small">   within 0.5 g</text>
+  <rect x="420" y="270" width="340" height="150" class="tint"/>
+  <text x="436" y="296" class="b">Measure, from the nose tip</text>
+  <text x="436" y="320" class="small">CG of the full stack</text>
+  <text x="436" y="342" class="small">CG of the upper stage alone</text>
+  <text x="436" y="364" class="small">the separation plane</text>
+  <text x="436" y="386" class="small">both fin sets: root, tip, span,</text>
+  <text x="436" y="408" class="small">sweep, front of the root chord</text>
+</svg>

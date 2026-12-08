@@ -128,7 +128,7 @@ def test_short_rod_makes_the_motor_out_case_worse():
 def test_sheet_is_text_with_no_long_dashes():
     for name in os.listdir(STACKS):
         text = "\n".join(stackdesign.sheet(stackdesign.evaluate(load(name))))
-        assert "peak altitude" in text and "—" not in text and "–" not in text
+        assert "peak altitude" in text and "\u2014" not in text and "\u2013" not in text
 
 
 def test_progression_gates_open_in_order():

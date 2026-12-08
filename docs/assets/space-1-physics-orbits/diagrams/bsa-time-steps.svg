@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="580" viewBox="0 0 800 580">
+  <title>The same circular orbit stepped with plain Euler, which spirals outward, and with leapfrog, which stays on the circle</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#222"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+      .h { font-size: 18px; font-weight: bold; }
+      .b { font-weight: bold; }
+      .small { font-size: 14px; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 14px; }
+      .mid { text-anchor: middle; }
+      .end { text-anchor: end; }
+      .box { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .tint { fill: #eef3f8; stroke: #222222; stroke-width: 2; }
+      .warn { fill: #fdf1dc; stroke: #222222; stroke-width: 2; }
+      .ground { fill: #e6e6e6; stroke: none; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .thin { fill: none; stroke: #222222; stroke-width: 1; }
+      .dash { fill: none; stroke: #222222; stroke-width: 2; stroke-dasharray: 7 5; }
+      .flow { fill: none; stroke: #222222; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+  <text x="20" y="30" class="h">Two ways to take a time step around an orbit</text>
+  <circle cx="200" cy="270" r="90" class="dash"/>
+  <circle cx="200" cy="270" r="16" class="tint"/>
+  <text x="200" y="310" class="small mid">Earth</text>
+  <path d="M290.0,270.0 L290.0,229.5 L271.8,189.0 L239.7,154.7 L199.3,129.9 L155.7,114.4 L112.1,106.5" class="line"/>
+  <circle cx="290" cy="270" r="3" class="tint"/>
+  <circle cx="290" cy="229.5" r="3" class="tint"/>
+  <circle cx="271.775" cy="189" r="3" class="tint"/>
+  <circle cx="239.729" cy="154.719" r="3" class="tint"/>
+  <circle cx="199.324" cy="129.872" r="3" class="tint"/>
+  <circle cx="155.684" cy="114.412" r="3" class="tint"/>
+  <circle cx="112.081" cy="106.469" r="3" class="tint"/>
+  <text x="20" y="66" class="b">Plain Euler</text>
+  <text x="20" y="86" class="small">each straight</text>
+  <text x="20" y="104" class="small">step leaves</text>
+  <text x="20" y="122" class="small">the circle</text>
+  <text x="60" y="416" class="small">energy climbs every step</text>
+  <circle cx="580" cy="250" r="110" class="dash"/>
+  <circle cx="580" cy="250" r="16" class="tint"/>
+  <text x="580" y="290" class="small mid">Earth</text>
+  <path d="M690.0,250.0 L678.9,200.5 L648.0,160.9 L604.1,138.3 L555.9,135.9 L511.8,152.9 L478.7,185.5 L461.3,228.1 L462.1,274.1 L481.1,316.4 L515.9,348.1 L561.4,363.4 L610.2,358.5 L653.3,333.2 L682.0,291.4" class="line"/>
+  <circle cx="690" cy="250" r="3" class="tint"/>
+  <circle cx="678.862" cy="200.5" r="3" class="tint"/>
+  <circle cx="648.009" cy="160.872" r="3" class="tint"/>
+  <circle cx="604.148" cy="138.291" r="3" class="tint"/>
+  <circle cx="555.927" cy="135.878" r="3" class="tint"/>
+  <circle cx="511.795" cy="152.852" r="3" class="tint"/>
+  <circle cx="478.656" cy="185.483" r="3" class="tint"/>
+  <circle cx="461.269" cy="228.142" r="3" class="tint"/>
+  <circle cx="462.069" cy="274.15" r="3" class="tint"/>
+  <circle cx="481.092" cy="316.426" r="3" class="tint"/>
+  <circle cx="515.876" cy="348.116" r="3" class="tint"/>
+  <circle cx="561.393" cy="363.384" r="3" class="tint"/>
+  <circle cx="610.217" cy="358.505" r="3" class="tint"/>
+  <circle cx="653.341" cy="333.161" r="3" class="tint"/>
+  <circle cx="681.964" cy="291.374" r="3" class="tint"/>
+  <text x="450" y="66" class="b">Leapfrog</text>
+  <text x="450" y="86" class="small">half kick, move, half kick</text>
+  <text x="450" y="416" class="small">corners stay on the circle</text>
+  <rect x="40" y="440" width="330" height="96" rx="6" class="box"/>
+  <text x="52" y="462" class="b">Euler, one step:</text>
+  <text x="52" y="484" class="mono">x = x + v x dt        (old v)</text>
+  <text x="52" y="504" class="mono">v = v + a(x) x dt     (old x)</text>
+  <rect x="420" y="440" width="350" height="96" rx="6" class="box"/>
+  <text x="432" y="462" class="b">Leapfrog, one step:</text>
+  <text x="432" y="482" class="mono">v = v + a(x) x dt/2</text>
+  <text x="432" y="502" class="mono">x = x + v x dt</text>
+  <text x="432" y="522" class="mono">v = v + a(x) x dt/2   (new x)</text>
+  <text x="20" y="562" class="small">Both drawn with the same, deliberately huge, time step. The dashed circle is the true orbit.</text>
+</svg>
